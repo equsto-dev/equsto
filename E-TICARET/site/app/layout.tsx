@@ -81,7 +81,7 @@ export default function RootLayout({
         <GoogleTagManager />
         <AnalyticsScripts />
         {/* eslint-disable-next-line @next/next/no-css-tags */}
-        <link rel="stylesheet" href={`/eq-mobile.css?v=${SHOP_ASSET_V}&m=20260919-hdr-tools`} />
+        <link rel="stylesheet" href={`/eq-mobile.css?v=${SHOP_ASSET_V}&m=20261129-logo-align`} />
         <GlobalSiteJsonLd />
         <SiteDiscoveryFaqJsonLd />
         <div id="eq-shop-chrome-root" />

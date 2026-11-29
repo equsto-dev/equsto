@@ -1034,26 +1034,21 @@ body.admin-app header.hdr > a.logo .eq-logo-img {
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right,
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .hdr-right {
     display: flex !important;
-    flex: 1 1 auto !important;
+    flex: unset !important;
     align-items: center !important;
-    gap: 10px !important;
-    margin-left: auto !important;
-    order: 2 !important;
+    gap: 8px !important;
+    margin-left: 0 !important;
+    order: unset !important;
     font-size: 11px !important;
-    min-height: 52px;
+    min-height: 44px;
     min-width: 0;
-    padding: 8px 0;
+    padding: 4px 0;
     justify-content: flex-end;
     align-self: center;
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right .eq-hdr-orders {
-    display: flex !important;
-    flex-direction: column;
-    line-height: 1.4;
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
+    display: none !important;
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right a.eq-hdr-account,
@@ -5616,14 +5611,19 @@ html[data-theme="dark"] body.eq-shop:not(.admin-app):not(.bd-page) .eq-photo-upl
     text-size-adjust: 100%;
   }
 
+  /*
+   * İki satır grid: logo + hesap aynı üst satırda (flex wrap ile logo
+   * yalnız kalıp min-height içinde yukarı yapışıyordu — 20261122 orders
+   * görünür olunca tekrar bozuldu).
+   */
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr {
-    display: flex !important;
-    flex-wrap: wrap;
-    align-items: center;
-    align-content: flex-start;
-    row-gap: 10px;
+    display: grid !important;
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+    grid-template-rows: auto auto;
     column-gap: 8px;
-    padding-top: max(6px, env(safe-area-inset-top, 0px));
+    row-gap: 10px;
+    align-items: center;
+    padding-top: max(8px, env(safe-area-inset-top, 0px));
     padding-left: max(12px, env(safe-area-inset-left, 0px));
     padding-right: max(12px, env(safe-area-inset-right, 0px));
     padding-bottom: 10px;
@@ -5635,19 +5635,25 @@ html[data-theme="dark"] body.eq-shop:not(.admin-app):not(.bd-page) .eq-photo-upl
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > a.logo {
-    order: 1 !important;
-    flex: 0 0 auto !important;
-    max-width: 44vw;
-    min-height: 52px;
-    padding: 10px 0;
-    margin: 0;
+    grid-column: 1;
+    grid-row: 1;
+    order: unset !important;
+    flex: unset !important;
+    display: inline-flex !important;
+    align-items: center !important;
     align-self: center;
+    max-width: 44vw;
+    min-height: 44px;
+    padding: 6px 0;
+    margin: 0;
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .pg-inner,
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .pg-inner.hdr-pg-inner {
-    order: 3 !important;
-    flex: 1 1 100% !important;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    order: unset !important;
+    flex: unset !important;
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
@@ -5656,6 +5662,7 @@ html[data-theme="dark"] body.eq-shop:not(.admin-app):not(.bd-page) .eq-photo-upl
     gap: 0 !important;
     flex-wrap: nowrap !important;
     align-items: stretch !important;
+    display: flex !important;
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .pg-inner .srch,
@@ -5744,30 +5751,29 @@ html[data-theme="dark"] body.eq-shop:not(.admin-app):not(.bd-page) .eq-photo-upl
     touch-action: manipulation;
   }
 
-  /* Üstte hesap/sepet/tema — alt şeritte; taşma ve üst üste binme önlenir */
+  /* Üst satır sağ: hesap/sepet/tema — grid sütun 2 (logo ile aynı satır) */
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right,
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .hdr-right {
+    grid-column: 2;
+    grid-row: 1;
     display: flex !important;
-    flex: 1 1 auto !important;
+    flex: unset !important;
     align-items: center !important;
-    gap: 10px !important;
-    margin-left: auto !important;
-    order: 2 !important;
+    gap: 8px !important;
+    margin-left: 0 !important;
+    order: unset !important;
     font-size: 11px !important;
-    min-height: 52px;
+    min-height: 44px;
     min-width: 0;
-    padding: 8px 0;
+    padding: 4px 0;
     justify-content: flex-end;
+    justify-self: end;
     align-self: center;
   }
 
+  /* Telefonda «İadeler ve Siparişler» üst satırı şişirip logoyu alta itmesin */
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right .eq-hdr-orders {
-    display: flex !important;
-    flex-direction: column;
-    line-height: 1.4;
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
+    display: none !important;
   }
 
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr .hdr-right a.eq-hdr-account,
@@ -6632,22 +6638,34 @@ html.eq-vitrin-white-lock body.bd-page {
     display: flex !important;
     visibility: visible !important;
   }
+  body.eq-shop:not(.admin-app):not(.bd-page) header.hdr {
+    display: flex !important;
+    grid-template-columns: unset;
+    grid-template-rows: unset;
+  }
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > a.logo {
     order: unset !important;
+    grid-column: unset;
+    grid-row: unset;
     min-height: unset;
     max-width: var(--eq-hdr-logo-link-max-w);
     padding: 7px 10px 7px 14px;
   }
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .hdr-right {
     order: unset !important;
+    grid-column: unset;
+    grid-row: unset;
     flex: 0 0 auto !important;
     min-height: unset;
     padding: 0;
     padding-right: max(20px, env(safe-area-inset-right, 0px)) !important;
+    justify-self: unset;
   }
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .pg-inner,
   body.eq-shop:not(.admin-app):not(.bd-page) header.hdr > .pg-inner.hdr-pg-inner {
     order: unset !important;
+    grid-column: unset;
+    grid-row: unset;
     flex: 1 1 280px !important;
     width: auto !important;
     max-width: none !important;
