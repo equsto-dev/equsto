@@ -2716,9 +2716,8 @@
     }
     root.querySelectorAll('input[name="eq-odeme-yontem"]').forEach(function (inp) {
       inp.addEventListener('change', function () {
-        var place = document.getElementById('equsto-checkout-place');
-        if (place) delete place.dataset.eqHavaleAck;
-        updatePlaceLabel();
+        releaseCheckoutActions();
+        renderSummaryRows();
       });
     });
     var soz = document.getElementById('eq-sozlesme');
@@ -2943,11 +2942,30 @@
     return 'Havale ile öde';
   }
 
+  var checkoutPayGen = 0;
+
   function updatePlaceLabel() {
     var btn = document.getElementById('equsto-checkout-place');
     if (btn && !btn.disabled) btn.textContent = placeButtonLabel();
     syncHavaleHesap();
     renderSummaryRows();
+  }
+
+  /** Banka sayfasından geri dönünce veya yöntem değişince kilitli düğmeyi aç. */
+  function releaseCheckoutActions() {
+    checkoutPayGen += 1;
+    var place = document.getElementById('equsto-checkout-place');
+    if (place) {
+      place.disabled = false;
+      delete place.dataset.eqHavaleAck;
+      place.textContent = placeButtonLabel();
+    }
+    var pay = document.getElementById('equsto-cart-pay');
+    if (pay) {
+      pay.disabled = false;
+      pay.textContent = __cartT('cart.pay', 'Ödeme Yap');
+    }
+    syncHavaleHesap();
   }
 
   function showCheckoutStep(step) {
@@ -3276,9 +3294,7 @@
         if (payBtn) payBtn.hidden = !enabled;
         if (kartLabel) {
           kartLabel.hidden = !enabled;
-          var kart = document.getElementById('eq-odeme-kart');
           var havale = document.getElementById('eq-odeme-havale');
-          if (enabled && kart) kart.checked = true;
           if (!enabled && havale) havale.checked = true;
           updatePlaceLabel();
         }
@@ -3293,6 +3309,7 @@
   }
 
   function submitPayOrder() {
+    var payGen = ++checkoutPayGen;
     var arr = load();
     if (!arr.length) { toast('Sepet boş.'); return; }
     if (!isLoggedIn()) {
@@ -3326,6 +3343,7 @@
       }).then(function (r) {
         return r.json().then(function (j) { return { ok: r.ok, j: j }; });
       }).then(function (res) {
+        if (payGen !== checkoutPayGen) return;
         var url =
           res.j && res.j.data && (res.j.data.checkoutUrl || res.j.data.paymentPageUrl);
         if (!res.ok || !(res.j && res.j.success) || !url) {
@@ -3340,6 +3358,7 @@
         clearCheckoutRequestId();
         location.href = url;
       }).catch(function (e) {
+        if (payGen !== checkoutPayGen) return;
         if (btn) {
           btn.disabled = false;
           btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.pay', 'Ödeme Yap');
@@ -3350,6 +3369,7 @@
     }
 
     previewKupon(function (err, finalToplam, kuponData) {
+      if (payGen !== checkoutPayGen) return;
       if (err && f.kupon) {
         if (btn) {
           btn.disabled = false;
@@ -3531,6 +3551,7 @@
       if (ev && ev.detail && ev.detail.active === false) resetCartSyncState();
     });
     window.addEventListener('pageshow', function (ev) {
+      releaseCheckoutActions();
       if (ev.persisted) {
         sessionCartPulled = false;
         bootCartSync();
