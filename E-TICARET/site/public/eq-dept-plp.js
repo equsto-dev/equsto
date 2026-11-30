@@ -583,22 +583,8 @@
     return '';
   }
 
-  /** Fiyat altı kısa açıklama — havale indirimi. */
-  function formatPriceNote(raw) {
-    if (!raw) return '';
-    var havaleTl = Number(raw.fiyat_havale_tl);
-    var pct = Number(raw.havale_iskonto_oran);
-    if (!(havaleTl > 0) && pct > 0 && Number(raw.fiyat_tl) > 0) {
-      havaleTl = Math.round(Number(raw.fiyat_tl) * (1 - pct / 100));
-    }
-    if (!(pct > 0) && havaleTl > 0) pct = 2;
-    if (!(havaleTl > 0) || !(pct > 0)) return '';
-    return (
-      'Havale %' +
-      Math.round(pct) +
-      ': ₺' +
-      Math.round(havaleTl).toLocaleString('tr-TR') 
-    );
+  function formatPriceNote() {
+    return '';
   }
 
   function productUrl(item) {

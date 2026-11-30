@@ -161,14 +161,14 @@ export default function ShopCheckoutMain() {
                       <input type="radio" name="eq-odeme-yontem" id="eq-odeme-kart" value="kart" />
                       <span>
                         <strong>Kart</strong>
-                        <small>3D Secure ile tahsil edilir</small>
+                        <small>3D Secure. Sitedeki fiyata %4,5 banka komisyonu eklenir.</small>
                       </span>
                     </label>
                     <label className="eq-checkout-pay__opt">
                       <input type="radio" name="eq-odeme-yontem" id="eq-odeme-havale" value="havale" defaultChecked />
                       <span>
                         <strong>Havale veya sipariş talebi</strong>
-                        <small>Satış ekibi siparişi hazırlar</small>
+                        <small>Sitedeki fiyat. Komisyon yok.</small>
                       </span>
                     </label>
                   </div>

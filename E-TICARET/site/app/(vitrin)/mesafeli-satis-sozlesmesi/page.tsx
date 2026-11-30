@@ -33,7 +33,8 @@ export default function MesafeliSatisSozlesmesiPage() {
         <h2>Madde 3 — Sözleşme konusu ürün</h2>
         <p>
           Ürünün cinsi, markası, modeli, adedi, KDV hariç bedeli, KDV tutarı, KDV dahil bedeli ve ödeme şekli sipariş
-          özetinde yazar. Sipariş tutarına kargo bedeli eklenmez.
+          özetinde yazar. Havale bedeli sitedeki KDV dahil fiyattır. Kart ile ödemede bu fiyata %4,5 banka komisyonu
+          eklenir ve tutar ödeme adımında ayrıca gösterilir. Sipariş tutarına kargo bedeli eklenmez.
         </p>
         <h2>Madde 4 — Genel hükümler</h2>
         <p>

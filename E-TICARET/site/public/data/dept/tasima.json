@@ -84,8 +84,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 17715,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 20833,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -137,8 +135,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8792,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 10339,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -187,8 +183,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 3727,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 4383,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -237,8 +231,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 1863,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2191,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -290,8 +282,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 1863,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2191,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -340,8 +330,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8739,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 10277,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -390,8 +378,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8739,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 10277,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -440,8 +426,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8739,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 10277,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -493,8 +477,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -543,8 +525,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6692,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7869,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -593,8 +573,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 4829,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 5679,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -646,8 +624,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 9474,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 11142,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -699,8 +675,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8241,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 9691,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -752,8 +726,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6902,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 8116,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -805,8 +777,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 5197,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6111,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -858,8 +828,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 4330,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 5092,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -908,8 +876,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -958,8 +924,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1008,8 +972,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1058,8 +1020,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1108,8 +1068,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1158,8 +1116,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1208,8 +1164,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1258,8 +1212,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1308,8 +1260,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 5642,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6635,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1361,8 +1311,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6692,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7869,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1414,8 +1362,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 11679,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 13735,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1464,8 +1410,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6666,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7839,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1514,8 +1458,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6325,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7438,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1564,8 +1506,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 8241,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 9691,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1614,8 +1554,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 5616,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6604,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1664,8 +1602,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 5905,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6944,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1714,8 +1650,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1764,8 +1698,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 56163,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 66048,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1814,8 +1746,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 16770,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 19722,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1864,8 +1794,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1914,8 +1842,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -1964,8 +1890,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 5905,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6944,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2014,8 +1938,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2064,8 +1986,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2117,8 +2037,6 @@
     "iskonto_oran": 55,
     "fiyat_tl_net": 6692,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7869,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2163,8 +2081,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 33461,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 39350,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2209,8 +2125,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 11127,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 13085,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2255,8 +2169,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 1863,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2191,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2301,8 +2213,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 1863,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2191,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2347,8 +2257,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 3727,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 4383,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2393,8 +2301,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 1863,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2191,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2439,8 +2345,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2485,8 +2389,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2531,8 +2433,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 892,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 1049,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2577,8 +2477,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2623,8 +2521,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2669,8 +2565,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2715,8 +2609,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2761,8 +2653,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 2100,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2807,8 +2697,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 5642,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6635,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2853,8 +2741,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 1942,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 2283,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2899,8 +2785,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 4829,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 5679,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2945,8 +2829,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 5905,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6944,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -2991,8 +2873,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 6325,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7438,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3037,8 +2917,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 5616,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6604,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3083,8 +2961,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 56163,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 66048,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3129,8 +3005,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 16770,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 19722,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3175,8 +3049,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 6587,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 7746,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3221,8 +3093,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 5905,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 6944,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3267,8 +3137,6 @@
     "marka_kodu": "AVATHERM",
     "fiyat_tl_net": 8241,
     "fiyat_bekleniyor": false,
-    "fiyat_havale_tl": 9691,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "kur_eur_try": 56.1423,
@@ -3330,8 +3198,6 @@
     "urun_kodu": "7912.12070.00",
     "barkod": "8696676055646",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 51652,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -3401,8 +3267,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 56883,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1500×700×850 mm"
   },
@@ -3473,8 +3337,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 67697,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×700×850 mm"
   },
@@ -3545,8 +3407,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 33585,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×700×850 mm"
   },
@@ -3617,8 +3477,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 35343,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×700×850 mm"
   },
@@ -3686,8 +3544,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 39168,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×700×850 mm"
   },
@@ -3755,8 +3611,6 @@
     "pdf_sayfalar": [
       299
     ],
-    "fiyat_havale_tl": 45343,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nNÖTR SERVİS BANKOSU Servis Üniteleri",
     "olcu_etiket": "1900×700×850 mm"
@@ -3828,8 +3682,6 @@
     "pdf_sayfalar": [
       300
     ],
-    "fiyat_havale_tl": 75257,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "NTV: Normal sıcaklıkta fanlı soğutma sistemi.\nDış ortam sıcaklığı: +32.2 C°                     Bağıl nem: %65",
     "olcu_etiket": "1200×700×850 mm"
@@ -3901,8 +3753,6 @@
     "pdf_sayfalar": [
       300
     ],
-    "fiyat_havale_tl": 82402,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "NTV: Normal sıcaklıkta fanlı soğutma sistemi.\nDış ortam sıcaklığı: +32.2 C°                     Bağıl nem: %65",
     "olcu_etiket": "1500×700×850 mm"
@@ -3974,8 +3824,6 @@
     "pdf_sayfalar": [
       300
     ],
-    "fiyat_havale_tl": 108602,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "3.9 kW Trifaze 30-90°C\nNTV: Normal sıcaklıkta fanlı soğutma sistemi.\nDış ortam sıcaklığı: +32.2 C°                     Bağıl nem: %65",
     "olcu_etiket": "1900×700×850 mm"
@@ -4037,8 +3885,6 @@
     "urun_kodu": "7912.15078.30",
     "barkod": "8696676069216",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 39168,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -4109,8 +3955,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 53631,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×700×850 mm"
   },
@@ -4182,8 +4026,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 59169,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1500×700×850 mm"
   },
@@ -4255,8 +4097,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 72335,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nAHŞAP KAPLAMALI GN SICAK SERVİS BANKOSU",
     "olcu_etiket": "1900×700×850 mm"
@@ -4326,8 +4166,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 39695,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×700×850 mm"
   },
@@ -4396,8 +4234,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 43541,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×700×850 mm"
   },
@@ -4466,8 +4302,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 48552,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×700×850 mm"
   },
@@ -4536,8 +4370,6 @@
     "pdf_sayfalar": [
       301
     ],
-    "fiyat_havale_tl": 56488,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "!GN küvetler ayrıca sipariş edilmelidir. !GN küvetler ayrıca sipariş edilmelidir.",
     "olcu_etiket": "1900×700×850 mm"
@@ -4610,8 +4442,6 @@
     "pdf_sayfalar": [
       302
     ],
-    "fiyat_havale_tl": 78093,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×700×850 mm"
   },
@@ -4683,8 +4513,6 @@
     "pdf_sayfalar": [
       302
     ],
-    "fiyat_havale_tl": 85017,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1500×700×850 mm"
   },
@@ -4757,8 +4585,6 @@
     "pdf_sayfalar": [
       302
     ],
-    "fiyat_havale_tl": 112382,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×700×850 mm"
   },
@@ -4827,8 +4653,6 @@
     "pdf_sayfalar": [
       303
     ],
-    "fiyat_havale_tl": 48552,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nAHŞAP KAPLAMALI NÖTR SERVİS BANKOSU",
     "olcu_etiket": "1500×700×850 mm"
@@ -5186,8 +5010,6 @@
     "pdf_sayfalar": [
       302
     ],
-    "fiyat_havale_tl": 97809,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "NTV: Normal sıcaklıkta fanlı soğutma sistemi.\nDış ortam sıcaklığı: +32.2 C°                      Bağıl nem: %65",
     "olcu_etiket": "1420×700×850 mm"
@@ -5261,8 +5083,6 @@
     "pdf_sayfalar": [
       302
     ],
-    "fiyat_havale_tl": 125261,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "NTV: Normal sıcaklıkta fanlı soğutma sistemi.\nNTV: Normal sıcaklıkta fanlı soğutma sistemi.\nDış ortam sıcaklığı: +32.2 C°                      Bağıl nem: %65",
     "olcu_etiket": "1880×700×850 mm"
@@ -5327,8 +5147,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 1737,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5391,8 +5209,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 1824,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5455,8 +5271,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2023,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5519,8 +5333,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2110,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5583,8 +5395,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2374,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5647,8 +5457,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2463,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5711,8 +5519,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2636,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -5775,8 +5581,6 @@
     "pdf_sayfalar": [
       306
     ],
-    "fiyat_havale_tl": 2792,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "SERVİS ÜNİTESİ BAZALARI ÇİFT KATLI SERVİS RAFI"
   },
@@ -5848,8 +5652,6 @@
     "pdf_sayfalar": [
       308
     ],
-    "fiyat_havale_tl": 158385,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nTel ray ve tepsiler opsiyoneldir.",
     "olcu_etiket": "910×1517×1816 mm"
@@ -5922,8 +5724,6 @@
     "pdf_sayfalar": [
       307
     ],
-    "fiyat_havale_tl": 101765,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1816 mm"
   },
@@ -5995,8 +5795,6 @@
     "pdf_sayfalar": [
       307
     ],
-    "fiyat_havale_tl": 88534,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1816 mm"
   },
@@ -6068,8 +5866,6 @@
     "pdf_sayfalar": [
       308
     ],
-    "fiyat_havale_tl": 150516,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×1517×1816 mm"
   },
@@ -6141,8 +5937,6 @@
     "pdf_sayfalar": [
       307
     ],
-    "fiyat_havale_tl": 97941,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1816 mm"
   },
@@ -6214,8 +6008,6 @@
     "pdf_sayfalar": [
       309
     ],
-    "fiyat_havale_tl": 79763,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1160 mm"
   },
@@ -6287,8 +6079,6 @@
     "pdf_sayfalar": [
       309
     ],
-    "fiyat_havale_tl": 80357,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1160 mm"
   },
@@ -6356,8 +6146,6 @@
     "pdf_sayfalar": [
       311
     ],
-    "fiyat_havale_tl": 54377,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1160 mm"
   },
@@ -6425,8 +6213,6 @@
     "pdf_sayfalar": [
       311
     ],
-    "fiyat_havale_tl": 62246,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×827×1816 mm"
   },
@@ -6501,8 +6287,6 @@
     "pdf_sayfalar": [
       310
     ],
-    "fiyat_havale_tl": 102130,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×850×1816 mm"
   },
@@ -6568,8 +6352,6 @@
     "pdf_sayfalar": [
       311
     ],
-    "fiyat_havale_tl": 463524,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "910×1517×1816 mm"
   },
@@ -6641,8 +6423,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 82863,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1114 mm"
   },
@@ -6714,8 +6494,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 89546,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1469 mm"
   },
@@ -6787,8 +6565,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 95874,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1824 mm"
   },
@@ -6860,8 +6636,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 91062,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "775×999×1114 mm"
   },
@@ -6933,8 +6707,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 101216,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "775×999×1469 mm"
   },
@@ -7006,8 +6778,6 @@
     "pdf_sayfalar": [
       312
     ],
-    "fiyat_havale_tl": 114470,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "775×999×1824 mm"
   },
@@ -7079,8 +6849,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 78291,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1114 mm"
   },
@@ -7152,8 +6920,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 85962,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1469 mm"
   },
@@ -7224,8 +6990,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 92314,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×879×1824 mm"
   },
@@ -7297,8 +7061,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 85588,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "999×775×1114 mm"
   },
@@ -7370,8 +7132,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 95369,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "999×775×1469 mm"
   },
@@ -7442,8 +7202,6 @@
     "pdf_sayfalar": [
       313
     ],
-    "fiyat_havale_tl": 109414,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "999×775×1824 mm"
   },
@@ -7513,8 +7271,6 @@
     "pdf_sayfalar": [
       314
     ],
-    "fiyat_havale_tl": 526125,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×893×1749 mm"
   },
@@ -7586,8 +7342,6 @@
     "pdf_sayfalar": [
       315
     ],
-    "fiyat_havale_tl": 115129,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "570×880×1750 mm"
   },
@@ -7659,8 +7413,6 @@
     "pdf_sayfalar": [
       315
     ],
-    "fiyat_havale_tl": 126602,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "775×1000×1755 mm"
   },
@@ -7728,8 +7480,6 @@
     "pdf_sayfalar": [
       319
     ],
-    "fiyat_havale_tl": 81154,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -7796,8 +7546,6 @@
     "pdf_sayfalar": [
       319
     ],
-    "fiyat_havale_tl": 81154,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -7864,8 +7612,6 @@
     "pdf_sayfalar": [
       319
     ],
-    "fiyat_havale_tl": 81154,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -7932,8 +7678,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 27987,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×610×1780 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8002,8 +7746,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 26207,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×610×1780 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8072,8 +7814,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 22943,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "382×550×1660 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8142,8 +7882,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 21361,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "382×550×1660 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8212,8 +7950,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 24031,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "590×650×1660 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8282,8 +8018,6 @@
     "pdf_sayfalar": [
       338
     ],
-    "fiyat_havale_tl": 22448,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "590×650×1660 mm",
     "description": "Ürünün tamamı paslanmaz çelikten imal edilmiştir.\nGastronomik ölçülere göre imal edilmiştir.\nBoş ve dolu tepsi taşımak için imal edilmiştir.\nKullanıcılar tarafından sökülüp takılabilir."
@@ -8352,8 +8086,6 @@
     "pdf_sayfalar": [
       339
     ],
-    "fiyat_havale_tl": 44675,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "550×650×900 mm"
   },
@@ -8421,8 +8153,6 @@
     "pdf_sayfalar": [
       339
     ],
-    "fiyat_havale_tl": 33518,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×800×850 mm"
   },
@@ -8496,8 +8226,6 @@
       241,
       339
     ],
-    "fiyat_havale_tl": 15229,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×600×850 mm"
   },
@@ -8565,8 +8293,6 @@
     "pdf_sayfalar": [
       339
     ],
-    "fiyat_havale_tl": 25513,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×800×850 mm"
   },
@@ -8632,8 +8358,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 31150,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1000×600×1750 mm"
   },
@@ -8701,8 +8425,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 34118,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×600×1750 mm"
   },
@@ -8770,8 +8492,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 31842,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×600×1750 mm"
   },
@@ -8844,8 +8564,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 34118,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×600×1750 mm"
   },
@@ -8913,8 +8631,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 35601,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Et askıları ﬁyata dahil değildir. Et askıları ﬁyata dahil değildir.",
     "olcu_etiket": "1900×600×1750 mm"
@@ -8984,8 +8700,6 @@
       340,
       424
     ],
-    "fiyat_havale_tl": 376,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×800×850 mm"
   },
@@ -9049,8 +8763,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 21262,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -9117,8 +8829,6 @@
     "pdf_sayfalar": [
       340
     ],
-    "fiyat_havale_tl": 27295,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nTABAK TAŞIMA ARABASI YÜK TAŞIMA ARABASI",
     "olcu_etiket": "980×500×780 mm"
@@ -9187,8 +8897,6 @@
     "pdf_sayfalar": [
       341
     ],
-    "fiyat_havale_tl": 21756,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Üniteler paslanmaz çelikten imal edilmiştir.",
     "olcu_etiket": "800×550×850 mm"
@@ -9257,8 +8965,6 @@
     "pdf_sayfalar": [
       341
     ],
-    "fiyat_havale_tl": 12355,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Üniteler paslanmaz çelikten imal edilmiştir.",
     "olcu_etiket": "550×800×850 mm"
@@ -9327,8 +9033,6 @@
     "pdf_sayfalar": [
       341
     ],
-    "fiyat_havale_tl": 15818,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Üniteler paslanmaz çelikten imal edilmiştir.",
     "olcu_etiket": "550×800×850 mm"
@@ -9397,8 +9101,6 @@
     "pdf_sayfalar": [
       341
     ],
-    "fiyat_havale_tl": 43808,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Üniteler paslanmaz çelikten imal edilmiştir. Arabalar\nÜniteler paslanmaz çelikten imal edilmiştir.",
     "olcu_etiket": "650×750×850 mm"
@@ -9472,8 +9174,6 @@
     "pdf_sayfalar": [
       341
     ],
-    "fiyat_havale_tl": 28679,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×1000×900 mm",
     "description": "Üniteler paslanmaz çelikten imal edilmiştir."
@@ -9542,8 +9242,6 @@
     "pdf_sayfalar": [
       342
     ],
-    "fiyat_havale_tl": 21756,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×500×610 mm"
   },
@@ -9611,8 +9309,6 @@
     "pdf_sayfalar": [
       342
     ],
-    "fiyat_havale_tl": 23833,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "450×650×660 mm"
   },
@@ -9676,8 +9372,6 @@
     "urun_kodu": "8370.USA10.20",
     "barkod": "8699349625702",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 4282,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -9744,8 +9438,6 @@
     "pdf_sayfalar": [
       342
     ],
-    "fiyat_havale_tl": 34711,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "870×690×1760 mm"
   },
@@ -9813,8 +9505,6 @@
     "pdf_sayfalar": [
       342
     ],
-    "fiyat_havale_tl": 2169,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "POLİETİLEN DEMONTE 37 X 53 TEPSİ TAŞIMA ARABASI",
     "olcu_etiket": "870×690×1760 mm"
@@ -9884,8 +9574,6 @@
     "pdf_sayfalar": [
       343
     ],
-    "fiyat_havale_tl": 43789,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1100×730×815 mm",
     "description": "İki ürün arasında sadece montaj farkı vardır Çok Amaçlı Arabalar"
@@ -9955,8 +9643,6 @@
     "pdf_sayfalar": [
       343
     ],
-    "fiyat_havale_tl": 15655,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "İki ürün arasında sadece montaj farkı vardır Çok Amaçlı Arabalar",
     "olcu_etiket": "530×1080×990 mm"
@@ -10027,8 +9713,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 73759,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10098,8 +9782,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 52081,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10169,8 +9851,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 59153,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10240,8 +9920,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 74522,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10311,8 +9989,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 70438,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10382,8 +10058,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 77908,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10453,8 +10127,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 94373,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10524,8 +10196,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 9892,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "340×470×890 mm"
   },
@@ -10595,8 +10265,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 43285,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10666,8 +10334,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 40631,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10737,8 +10403,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 38206,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   },
@@ -10808,8 +10472,6 @@
     "pdf_sayfalar": [
       344
     ],
-    "fiyat_havale_tl": 33228,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "720×720×1820 mm"
   }

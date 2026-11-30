@@ -202,14 +202,14 @@
       <p class="lead">Üye girişi istenmez. Sipariş tutarına kargo bedeli eklenmez.</p>
       <article class="card">
         <h2>Nasıl ödeyeceksiniz</h2>
-        <label class="pay-opt"><input type="radio" name="pay" id="pay-havale" value="havale" checked /><span><strong>EFT ve havale</strong><small>Komisyon yok. Tutar aşağıdaki hesaba gönderilir.</small></span></label>
+        <label class="pay-opt"><input type="radio" name="pay" id="pay-havale" value="havale" checked /><span><strong>EFT ve havale</strong><small>Sitedeki fiyat. Komisyon yok. Tutar aşağıdaki hesaba gönderilir.</small></span></label>
         <div class="iban" id="iban">
           <strong>QNB Finansbank · TL</strong>
           Tepe Endüstriyel Dağcılık ve Cam Alüminyum Ltd. Şti.<br />
           <span>TR22 0011 1000 0000 0099 8200 96</span><br />
           Açıklamaya sipariş numaranızı yazın.
         </div>
-        <label class="pay-opt"><input type="radio" name="pay" id="pay-kart" value="kart" /><span><strong>Kart</strong><small>3D Secure. Komisyon fiyata eklenmez; tutar yukarıdaki toplamdır.</small></span></label>
+        <label class="pay-opt"><input type="radio" name="pay" id="pay-kart" value="kart" /><span><strong>Kart</strong><small>3D Secure. Sitedeki fiyata %4,5 banka komisyonu eklenir.</small></span></label>
       </article>
       <div class="agree">
         <input type="checkbox" id="soz-onay" />
@@ -225,7 +225,7 @@
           <small>UPS.50FT · 1 adet</small>
         </div>
       </div>
-      <ul class="rows">
+      <ul class="rows" id="pay-sum">
         <li><span>KDV hariç</span><strong>₺159.940,00</strong></li>
         <li><span>KDV (%20)</span><strong>₺31.988,00</strong></li>
         <li class="sum"><span>KDV dahil</span><strong>₺191.928,00</strong></li>
@@ -248,7 +248,7 @@
         E-posta: info@equsto.com
       </p>
       <h2>Teslimat ve bedel</h2>
-      <p>Ürün bedeli sipariş özetinde KDV hariç, KDV ve KDV dahil olarak yazılır. Sipariş tutarına kargo bedeli eklenmez. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce yazılan teklif süresidir. Süre ayrıca kararlaştırılmamışsa teslim 30 günü aşmaz.</p>
+      <p>Ürün bedeli sipariş özetinde KDV hariç, KDV ve KDV dahil olarak yazılır. Havale ile ödeme bu KDV dahil fiyattır. Kart ile ödemede aynı fiyata %4,5 banka komisyonu eklenir. Sipariş tutarına kargo bedeli eklenmez. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce yazılan teklif süresidir. Süre ayrıca kararlaştırılmamışsa teslim 30 günü aşmaz.</p>
       <h2>Cayma</h2>
       <p>Tüketici, teslimattan itibaren 14 gün içinde info@equsto.com adresine yazarak cayabilir. Ürün kullanılmamış ve yeniden satılabilir olmalıdır. Cayma nakliyesini satıcı karşılar. Bedel, ürün satıcıya ulaştıktan sonra 14 gün içinde aynı ödeme yoluna iade edilir. Özel üretim, montajı yapılmış ve hijyen nedeniyle geri alınamayacak ekipmanda cayma hakkı yoktur.</p>
     </article>
@@ -264,7 +264,7 @@
       <h2>Madde 2 — Konu</h2>
       <p>Alıcının equsto.com üzerinden sipariş verdiği ürünün satışı ve teslimi, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği çerçevesinde düzenlenir. Tacir veya ticari amaçla alımda ayrıca yazılı teklif şartları uygulanır.</p>
       <h2>Madde 3 — Sözleşme konusu ürün</h2>
-      <p>Ürünün cinsi, markası, modeli, adedi, KDV hariç bedeli, KDV tutarı, KDV dahil bedeli ve ödeme şekli sipariş özetinde yazar. Sipariş tutarına kargo bedeli eklenmez.</p>
+      <p>Ürünün cinsi, markası, modeli, adedi, KDV hariç bedeli, KDV tutarı, KDV dahil bedeli ve ödeme şekli sipariş özetinde yazar. Havale bedeli sitedeki KDV dahil fiyattır. Kart ile ödemede bu fiyata %4,5 banka komisyonu eklenir. Sipariş tutarına kargo bedeli eklenmez.</p>
       <h2>Madde 4 — Genel hükümler</h2>
       <p>4.1 Alıcı, ürünün temel niteliklerini, satış fiyatını, ödeme şeklini ve teslim süresini ön bilgilendirmede okuduğunu ve elektronik ortamda onayladığını kabul eder.</p>
       <p>4.2 Ürün, ön bilgilendirmede yazılan süre içinde alıcının gösterdiği adrese teslim edilir. Süre kararlaştırılmamışsa teslim 30 günü aşmaz.</p>
@@ -318,7 +318,13 @@
     document.getElementById("open-on").onclick = function (e) { openDoc(e, "view-on"); };
     document.getElementById("open-soz").onclick = function (e) { openDoc(e, "view-soz"); };
     function toggleIban() {
-      document.getElementById("iban").hidden = !document.getElementById("pay-havale").checked;
+      var kart = document.getElementById("pay-kart").checked;
+      document.getElementById("iban").hidden = kart;
+      var sum = document.getElementById("pay-sum");
+      if (!sum) return;
+      sum.innerHTML = kart
+        ? '<li><span>KDV hariç</span><strong>₺159.940,00</strong></li><li><span>KDV (%20)</span><strong>₺31.988,00</strong></li><li><span>KDV dahil</span><strong>₺191.928,00</strong></li><li><span>Banka komisyonu (%4,5)</span><strong>₺8.636,76</strong></li><li class="sum"><span>Ödenecek</span><strong>₺200.564,76</strong></li>'
+        : '<li><span>KDV hariç</span><strong>₺159.940,00</strong></li><li><span>KDV (%20)</span><strong>₺31.988,00</strong></li><li class="sum"><span>KDV dahil</span><strong>₺191.928,00</strong></li>';
     }
     document.getElementById("pay-havale").onchange = toggleIban;
     document.getElementById("pay-kart").onchange = toggleIban;

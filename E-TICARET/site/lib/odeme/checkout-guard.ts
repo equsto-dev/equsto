@@ -1,4 +1,8 @@
-import { recomputeToplamTl } from "@/lib/odeme/tepeplatform-checkout";
+import {
+  cardCommissionTl,
+  isCardCheckout,
+  recomputeToplamTl,
+} from "@/lib/odeme/tepeplatform-checkout";
 
 /**
  * Web checkout (havale ve kart) için ortak sunucu sınırı.
@@ -48,15 +52,27 @@ export function assertWebCheckout(
     kalemler,
     Number(body.indirim_tl ?? 0) || 0,
   );
+  const kart = isCardCheckout(body);
+  const kom = kart ? cardCommissionTl(finalTotal) : null;
+  const expected = kom ? kom.pay : finalTotal;
   const client = Number(body.toplam_tl ?? 0) || 0;
-  if (client > 0 && Math.abs(client - finalTotal) > 1) {
+  if (client > 0 && Math.abs(client - expected) > 1) {
     throw new Error("Tutar sunucuda yeniden hesaplandı. Sayfayı yenileyip tekrar deneyin.");
+  }
+
+  let not = str(body.not);
+  if (kom && kom.fee > 0 && !/Banka komisyonu %4,5/.test(not)) {
+    const line = `Kart ödemesi. Ürün bedeli ₺${finalTotal.toLocaleString("tr-TR")}. Banka komisyonu %4,5: ₺${kom.fee.toLocaleString("tr-TR")}.`;
+    not = not ? `${not}\n${line}` : line;
   }
 
   return {
     ...body,
-    toplam_tl: finalTotal,
-    tutar_kaynagi: "sunucu-kalem",
+    not,
+    toplam_tl: expected,
+    urun_toplam_tl: finalTotal,
+    banka_komisyon_tl: kom ? kom.fee : 0,
+    tutar_kaynagi: kom ? "sunucu-kalem-kart" : "sunucu-kalem",
   };
 }
 

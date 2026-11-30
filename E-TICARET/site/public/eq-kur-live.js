@@ -139,10 +139,8 @@
       fiyat_tl_net: px.fiyat_tl_net,
       kur_eur_try_canli: px.kur_eur_try,
     });
-    var havalePct = Number(row.havale_iskonto_oran);
-    if (havalePct > 0 && px.fiyat_tl > 0) {
-      copy.fiyat_havale_tl = Math.round(px.fiyat_tl * (1 - havalePct / 100));
-    }
+    delete copy.fiyat_havale_tl;
+    delete copy.havale_iskonto_oran;
     return copy;
   }
 

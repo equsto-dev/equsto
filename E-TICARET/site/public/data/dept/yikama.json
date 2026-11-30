@@ -59,8 +59,6 @@
     "iskonto_oran": 46,
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 8231,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -127,8 +125,6 @@
     "iskonto_oran": 46,
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 11317,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -208,8 +204,6 @@
     "iskonto_oran": 46,
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 9602,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -276,8 +270,6 @@
     "iskonto_oran": 46,
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 7544,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -347,8 +339,6 @@
     "senox_pdf_match": "HT10",
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 34292,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -415,8 +405,6 @@
     "senox_pdf_match": "HT12",
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 37721,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -482,8 +470,6 @@
     "senox_pdf_match": "HT15",
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 42865,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -549,8 +535,6 @@
     "iskonto_oran": 46,
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 7544,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -618,8 +602,6 @@
     "senox_pdf_match": "T02",
     "senox_mutbex_match": "",
     "senox_pdf_rejected": false,
-    "fiyat_havale_tl": 8231,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
@@ -710,8 +692,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "NCVR50",
-    "fiyat_havale_tl": 11883,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -826,8 +806,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "LR2DSXPEP",
-    "fiyat_havale_tl": 111316,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -942,8 +920,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "LR2SSPEP",
-    "fiyat_havale_tl": 108299,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1041,8 +1017,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "STR601",
-    "fiyat_havale_tl": 18559,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1140,8 +1114,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT1",
-    "fiyat_havale_tl": 7960,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1239,8 +1211,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT6",
-    "fiyat_havale_tl": 36213,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1338,8 +1308,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT4",
-    "fiyat_havale_tl": 29384,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1437,8 +1405,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT4T",
-    "fiyat_havale_tl": 35269,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1536,8 +1502,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT8",
-    "fiyat_havale_tl": 41531,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1635,8 +1599,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "DRT8SS",
-    "fiyat_havale_tl": 50586,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1734,8 +1696,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "MDNT6B",
-    "fiyat_havale_tl": 41494,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1833,8 +1793,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "SSTR06",
-    "fiyat_havale_tl": 47756,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -1932,8 +1890,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "MDNT4B3S",
-    "fiyat_havale_tl": 49265,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -2275,8 +2231,6 @@
       "derinlik_mm": 623,
       "yukseklik_mm": 830
     },
-    "fiyat_havale_tl": 137496,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "572×623×830 mm",
@@ -2461,8 +2415,6 @@
       "derinlik_mm": 623,
       "yukseklik_mm": 830
     },
-    "fiyat_havale_tl": 129536,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "572×623×830 mm",
@@ -2647,8 +2599,6 @@
       "derinlik_mm": 623,
       "yukseklik_mm": 830
     },
-    "fiyat_havale_tl": 142474,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "572×623×830 mm",
@@ -2926,8 +2876,6 @@
       "derinlik_mm": 550,
       "yukseklik_mm": 700
     },
-    "fiyat_havale_tl": 80801,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "455×550×700 mm",
@@ -3052,8 +3000,6 @@
       "derinlik_mm": 550,
       "yukseklik_mm": 700
     },
-    "fiyat_havale_tl": 101058,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "455×550×700 mm",
@@ -3202,8 +3148,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 97586,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -3352,8 +3296,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 106564,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -3502,8 +3444,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 116334,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -3652,8 +3592,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 115617,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -3802,8 +3740,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 129952,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -3952,8 +3888,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 137231,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4102,8 +4036,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 141645,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4252,8 +4184,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 133158,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4402,8 +4332,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 145606,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4552,8 +4480,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 134856,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4702,8 +4628,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 139420,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4852,8 +4776,6 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 715
     },
-    "fiyat_havale_tl": 134856,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "460×565×715 mm",
@@ -4999,8 +4921,6 @@
       "derinlik_mm": 612,
       "yukseklik_mm": 850
     },
-    "fiyat_havale_tl": 255339,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×612×850 mm",
@@ -5132,8 +5052,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 182422,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5265,8 +5183,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 214598,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5398,8 +5314,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 206942,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5531,8 +5445,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 206036,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5664,8 +5576,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 210299,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5797,8 +5707,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 210299,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -5930,8 +5838,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 268994,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6063,8 +5969,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 223652,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6196,8 +6100,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 210299,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6329,8 +6231,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 232668,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6462,8 +6362,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 231235,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6595,8 +6493,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 221652,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6741,8 +6637,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 215429,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -6887,8 +6781,6 @@
       "derinlik_mm": 615,
       "yukseklik_mm": 820
     },
-    "fiyat_havale_tl": 271220,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×615×820 mm",
@@ -7024,8 +6916,6 @@
       "derinlik_mm": 723,
       "yukseklik_mm": 1477
     },
-    "fiyat_havale_tl": 275596,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "642×723×1477 mm",
@@ -7146,8 +7036,6 @@
       "derinlik_mm": 723,
       "yukseklik_mm": 1477
     },
-    "fiyat_havale_tl": 290006,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "642×723×1477 mm",
@@ -7268,8 +7156,6 @@
       "derinlik_mm": 723,
       "yukseklik_mm": 1477
     },
-    "fiyat_havale_tl": 351303,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "642×723×1477 mm",
@@ -7390,8 +7276,6 @@
       "derinlik_mm": 723,
       "yukseklik_mm": 1477
     },
-    "fiyat_havale_tl": 302566,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "642×723×1477 mm",
@@ -7555,8 +7439,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 394118,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "667×755×1567 mm",
@@ -7715,8 +7597,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 2273
     },
-    "fiyat_havale_tl": 614865,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "667×755×2273 mm",
@@ -7873,8 +7753,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 409243,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "667×755×1567 mm",
@@ -8033,8 +7911,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 2273
     },
-    "fiyat_havale_tl": 493477,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×2273 mm",
@@ -8193,8 +8069,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 2273
     },
-    "fiyat_havale_tl": 518486,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×2273 mm",
@@ -8351,8 +8225,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 391061,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×1567 mm",
@@ -8509,8 +8381,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 420184,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×1567 mm",
@@ -8667,8 +8537,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 347871,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×1567 mm",
@@ -8825,8 +8693,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 341420,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×1567 mm",
@@ -8983,8 +8849,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 350662,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "752×755×1567 mm",
@@ -9282,8 +9146,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 401171,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "667×755×1567 mm",
@@ -9442,8 +9304,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 2273
     },
-    "fiyat_havale_tl": 550549,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "667×755×2273 mm",
@@ -10248,7 +10108,7 @@
     "oem_brand": "Electrolux",
     "name": "Bulaşık Yıkama green&clean hood type Dishwasher",
     "price": "₺199.860,00 KDV dahil",
-    "specs": "Bulaşık Yıkama green&clean hood type Dishwasher\nKaynak: Cafemarkt\nModel: 171.505089\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-505089-giyotin-tip-bulasik-makinesi\nKaynak fiyat (KDV dahil): ₺214.903,00\nEqusto −%7 (KDV dahil): ₺199.860,00\nHavale / EFT: %2 indirim → ₺195.863,00",
+    "specs": "Bulaşık Yıkama green&clean hood type Dishwasher\nKaynak: Cafemarkt\nModel: 171.505089\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-505089-giyotin-tip-bulasik-makinesi\nKaynak fiyat (KDV dahil): ₺214.903,00\nEqusto −%7 (KDV dahil): ₺199.860,00",
     "aciklama": "Endüstriyel giyotin tip bulaşık makinesi, atmosferik boyler-9 kW, parlatıcı dispenseri, 3 programlı, 1440 Tabak/Saat, 3PH - NHT8\n\nIP25 koruma sınıfı; su jetlerine, katı cisimlere ve küçük hayvanlara (6 mm'den büyük) karşı koruma sağlar.\n\nEntegre atmosferik boyler, giriş suyunu minimum 84°C'ye yükselterek sanitizasyon sağlayacak bir durulama suyu elde eder. Harici bir boylere ihtiyaç duyulmaz. Şebeke suyunun basıncından bağımsız olarak tüm durulama çevrimi boyunca 84°C'lik sabit sıcaklık sağlanır.\n\nİleri teknoloji ürünü elektronik kontrol; entegre programlama, servis ve bakım için arıza belirleme, otomatik olarak kendi kendini temizleme programını gerçekleştirir.\n\nEntegre parlatıcı dispenseri, her yıkama progamında otomatik olarak devreye girerek hem mükemmel yıkama sonuçları sağlar hem de servis ve bakım ihtiyacını asgari düzeye indirir.\n\nSaatte 80 sepet veya 1440 parça bulaşık (Yüksek verim modu) ile 63 sepet veya 1.134 parça bulaşık (NSF/ANSI 3 modu) yıkama kapasitesi arasında tek düğmeyle kolay geçiş.\n\nOtomatik kendi kendini temizleme programı ve kendi kendine boşalabilen dikey yıkama pompası ve boyler bakteri oluşumunu engeller.\n\nÇevrim, herhangi bir anda kapak kaldırılarak durdurulabilir.\n\nKontrol panelindeki boyler güç ayar fonksiyonu, teknisyenin toplam kurulu gücü azaltmasını kolaylaştırır ve makinenin açılmasına gerek kalmaz.\n\n45/84/150 saniyelik programlar (Yüksek verim modu); 57/84/150 saniyelik programlar (NSF/ANSI 3 modu).\n\nYumuşak Başlatma \"Soft Start\" özelliği daha hassas malzemeler için ilave bir koruma sağlar.\n\n3 fazlı elektrik bağlantısı montaj sırasında tek fazlıya çevrilebilir.\n\nBirbiriyle bağlantılı sıcaklık sistemi hem yıkama hem de durulama suyunda istenen sıcaklıkları garanti eder.\n\nNSF/ANSI 3 ve DIN 10512 uyumlu.\n\nEğimli yıkama kolları durulama fazının ardından deterjanlı yıkama suyunun bulaşıkların üzerine damlamasına imkan vermez ve ideal yıkama sonuçlarını garanti eder.\n\nHer yıkama çevriminde 2 Litre su tüketir; böylece büyük ölçüde enerji, su, deterjan ve parlatıcı tasarrufu sağlar.\n\nMakine soğuk suyla bağlantılı olabilir**.\n\nÖzel olarak dizayn edilmiş paslanmaz çelik yıkama/durulama kolları ve nozulları üst düzeyde temizlik sağlarlar.\n\nPreslenmiş tank cihazın ön tarfındadır; böylece temizlik işlemi çok kolaylaşmıştır.\n\nHACCP uygulamaları ve Enerji Yönetim aygıtı için ön düzenlemeler fabrikada yapılmıştır.\n\nDüşük su seviyesine karşı rezistans koruması.\n\nAğır hizmete uygun paslanmaz çelik konstruksiyon. İç kabin ve dış paneller 304 paslanmaz çeliktir.\n\nTek cidarlı giyotin kapak 3 adet yayla asılıdır; böylece aşağı yukarı hareketin düzgün olması ve operatörün de emniyetli koşullarda çalışması sağlanır.\n\nBasketlerin alt ve üstündeki paslanmaz çelik döner yıkama/durulama kolları vidalıdır; kolayca sökülerek temizlenebilir.",
     "teknik_ozellikler": [
       "Güç: 9,9 kW",
@@ -10517,8 +10377,6 @@
       "derinlik_mm": 755,
       "yukseklik_mm": 1549
     },
-    "fiyat_havale_tl": 216297,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "746×755×1549 mm",
@@ -10665,8 +10523,6 @@
       "derinlik_mm": 900,
       "yukseklik_mm": 1991
     },
-    "fiyat_havale_tl": 726597,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "876×900×1991 mm",
@@ -10828,8 +10684,6 @@
       "derinlik_mm": 900,
       "yukseklik_mm": 1791
     },
-    "fiyat_havale_tl": 756095,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "876×900×1791 mm",
@@ -11444,8 +11298,6 @@
       "derinlik_mm": 600,
       "yukseklik_mm": 840
     },
-    "fiyat_havale_tl": 194757,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "600×600×840 mm",
@@ -11595,8 +11447,6 @@
       "derinlik_mm": 988,
       "yukseklik_mm": 1567
     },
-    "fiyat_havale_tl": 239609,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "990×988×1567 mm",
@@ -11752,8 +11602,6 @@
       "derinlik_mm": 988,
       "yukseklik_mm": 2273
     },
-    "fiyat_havale_tl": 351001,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "990×988×2273 mm",
@@ -12436,8 +12284,6 @@
       "derinlik_mm": 795,
       "yukseklik_mm": 1362
     },
-    "fiyat_havale_tl": 406528,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "560×795×1362 mm",
@@ -12621,8 +12467,6 @@
     "olculer": {
       "guc_kw": 8.8
     },
-    "fiyat_havale_tl": 694269,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "description": "Endüstriyel tek durulamalı konveyörlü bulaşık makinesi, 100 sepet/saat, elektrikli, dokunmatik ekranlı, izolasyonlu kapılar, yerinde özelleştirilmiş yönlü, 50Hz\nSaatte maksimum kapasite 100 sepet.\nOperatör tarafından kontrol panelinden bir konveyör hızı seçilebilir.\nKarşı dengeli büyük kontrol kapısı, yıkama ve durulama alanına sınırsız çepeçevre erişim sağlar. Kapı enjekte köpük ile yalıtılmıştır. Bu, gücü artırmanın yanı sıra gürültüyü ve ısı kaybını da azaltır\nSezgisel dokunmatik ekran kontrol paneli, makine ile kolayca iletişim kurmak ve makine durumunu izlemek için kullanıcı-dostu bir ekrana sahiptir. Makine ile üç farklı etkileşim seviyesi sağlanır. Her biri operatöre, genel bakım personeline ya da yetkili servis ortağına ilgili mesajları ve bilgileri gösterir.\nTüm iç bileşenler: yıkama ve durulama kolları, tank filtreleri, perdeler temizlik için kolayca çıkarılabilir.\nÜnite, makine kimliği, sayaçlar ve tüketim bilgileri, bileşenler, cihazlar ve alarm kayıtları gibi verilerin okunmasını kolaylaştıran bir USB portu ile donatılmıştır. Makine parametreleri yüklenip indirilebilir ve yazılım güncellenebilir.\nIP25 koruma sınıfı; su jetlerine, katı cisimlere ve küçük hayvanlara (6 mm'den büyük) karşı koruma sağlar.\nDahili stabilize basınç valfi, giriş suyu basıncından bağımsız olarak durulama döngüsü boyunca sabit basınç sağlar.\nStabilize basınç valfli tek durulama, düşük enerji, su, deterjan ve parlatıcı tüketimi sağlamak için giriş suyu basıncından bağımsız olarak 1,5 litre/sepet durulama suyu tüketimini garanti eder.\nBir arıza meydana geldiğinde otomatik yedekleme modu etkinleştirilir. 150 hassas bildirim ve takip etmesi kolay 23 süreç dahil olmak üzere hızlı düzeltmeler için kılavuzlu sorun giderme.\nTüm bölmeler iç borusuzdur, bu sayede gizli kir birikintileri olmaz."
@@ -12797,8 +12641,6 @@
       "derinlik_mm": 925,
       "yukseklik_mm": 1908
     },
-    "fiyat_havale_tl": 1214754,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "1520×925×1908 mm",
@@ -13138,8 +12980,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3387302,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2380×895×2100 mm",
@@ -13314,8 +13154,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3387302,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2380×895×2100 mm",
@@ -13490,8 +13328,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3791566,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2940×895×2100 mm",
@@ -13666,8 +13502,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3753996,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2940×895×2100 mm",
@@ -13842,8 +13676,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3757618,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3270×895×2100 mm",
@@ -14018,8 +13850,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 3757618,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3270×895×2100 mm",
@@ -14194,8 +14024,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 4143436,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3830×895×2100 mm",
@@ -14370,8 +14198,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2100
     },
-    "fiyat_havale_tl": 4143436,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3830×895×2100 mm",
@@ -14501,8 +14327,6 @@
       "derinlik_mm": 825,
       "yukseklik_mm": 2020
     },
-    "fiyat_havale_tl": 533047,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "560×825×2020 mm",
@@ -14632,8 +14456,6 @@
       "derinlik_mm": 825,
       "yukseklik_mm": 2020
     },
-    "fiyat_havale_tl": 770504,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "890×825×2020 mm",
@@ -14760,8 +14582,6 @@
       "derinlik_mm": 825,
       "yukseklik_mm": 1362
     },
-    "fiyat_havale_tl": 466958,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "560×825×1362 mm",
@@ -14948,8 +14768,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2020
     },
-    "fiyat_havale_tl": 2750295,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3200×895×2020 mm",
@@ -15136,8 +14954,6 @@
       "derinlik_mm": 895,
       "yukseklik_mm": 2020
     },
-    "fiyat_havale_tl": 2750295,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "3200×895×2020 mm",
@@ -15316,8 +15132,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "EMR20LEREW",
-    "fiyat_havale_tl": 2857764,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -15503,8 +15317,6 @@
       "derinlik_mm": 925,
       "yukseklik_mm": 1908
     },
-    "fiyat_havale_tl": 1729128,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2080×925×1908 mm",
@@ -15643,8 +15455,6 @@
       "derinlik_mm": 825,
       "yukseklik_mm": 1785
     },
-    "fiyat_havale_tl": 439232,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "890×825×1785 mm",
@@ -15825,8 +15635,6 @@
       "derinlik_mm": 925,
       "yukseklik_mm": 1908
     },
-    "fiyat_havale_tl": 1729128,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "2080×925×1908 mm",
@@ -16001,8 +15809,6 @@
       "derinlik_mm": 925,
       "yukseklik_mm": 1785
     },
-    "fiyat_havale_tl": 1286162,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "1880×925×1785 mm",
@@ -16177,8 +15983,6 @@
       "derinlik_mm": 925,
       "yukseklik_mm": 1785
     },
-    "fiyat_havale_tl": 1286162,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olcu_etiket": "1880×925×1785 mm",
@@ -16256,8 +16060,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "BHHLU12",
-    "fiyat_havale_tl": 25726,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -16356,8 +16158,6 @@
     "fiyat_kaynagi": "electrolux-fiyat-listesi-2026",
     "kaynak_fiyat_listesi": "electrolux-fiyat-listesi-2026",
     "electrolux_liste_model": "BHHPTBH14R",
-    "fiyat_havale_tl": 77444,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "equsto_kar_oran": 0.0388,
     "olculer": {
@@ -16430,8 +16230,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 439005,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2135×790×1880 mm"
   },
@@ -16497,8 +16295,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 439005,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2135×790×1880 mm"
   },
@@ -16564,8 +16360,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 485948,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2985×805×1850 mm"
   },
@@ -16631,8 +16425,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 485948,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2985×805×1850 mm"
   },
@@ -16698,8 +16490,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 883777,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2750×880×1760 mm"
   },
@@ -16765,8 +16555,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 883777,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2750×880×1760 mm",
     "description": "Bulaşık yıkama mak. palet tip, 3000 tb/h"
@@ -16833,8 +16621,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1231660,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3350×880×1760 mm"
   },
@@ -16900,8 +16686,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1231656,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3350×880×1760 mm"
   },
@@ -16967,8 +16751,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1345834,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3700×880×1760 mm",
     "description": "Bulaşık yıkama mak. palet tip 4500 tb/h."
@@ -17035,8 +16817,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1525750,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "4300×880×1760 mm"
   },
@@ -17102,8 +16882,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1525759,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "4300×900×1745 mm"
   },
@@ -17169,8 +16947,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1650499,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "4650×920×2220 mm"
   },
@@ -17236,8 +17012,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1650485,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "4650×920×2220 mm"
   },
@@ -17304,8 +17078,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10278/ıno-BYF300_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 404937,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1700×940×2020 mm"
   },
@@ -17371,8 +17143,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 428376,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2000×940×2020 mm"
   },
@@ -17439,8 +17209,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10278/ıno-BYF300_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 445900,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2000×940×2020 mm"
   },
@@ -17506,8 +17274,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 465456,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2500×920×2020 mm"
   },
@@ -17573,8 +17339,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 444675,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1800×785×1720 mm"
   },
@@ -17639,8 +17403,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 580122,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2250×800×2020 mm",
     "description": "Bulaşık yıkama mak. konveyörlü,kurutmalı"
@@ -17708,8 +17470,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10275/ıno-BYK220_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 662471,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2430×870×2020 mm"
   },
@@ -17774,8 +17534,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 610144,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2450×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
@@ -17842,8 +17600,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 444674,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1800×785×1720 mm",
     "description": "Bulaşık yıkama makinası, konveyörlü 1600"
@@ -17909,8 +17665,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 580121,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2250×800×2020 mm",
     "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
@@ -17978,8 +17732,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10275/ıno-BYK220_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 662489,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2430×870×2020 mm"
   },
@@ -18044,8 +17796,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 610143,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2450×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
@@ -18112,8 +17862,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 610342,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2400×840×1755 mm"
   },
@@ -18178,8 +17926,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 747518,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -18247,8 +17993,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYK270.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 837349,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3030×870×2020 mm"
   },
@@ -18315,8 +18059,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10275/ıno-BYK220_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1062489,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3030×870×2020 mm"
   },
@@ -18383,8 +18125,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYK270.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 970552,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -18450,8 +18190,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 766969,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -18519,8 +18257,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYK270.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 993903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -18587,8 +18323,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 610334,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2400×785×1720 mm"
   },
@@ -18653,8 +18387,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 747511,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -18722,8 +18454,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYK270.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 837365,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3030×870×2020 mm"
   },
@@ -18790,8 +18520,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10275/ıno-BYK220_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1062499,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3030×870×2020 mm"
   },
@@ -18857,8 +18585,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 970546,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -18924,8 +18650,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 766964,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -18992,8 +18716,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 993898,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -19060,8 +18782,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 690535,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2550×785×1720 mm"
   },
@@ -19126,8 +18846,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 824536,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -19194,8 +18912,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 911713,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3180×870×2020 mm"
   },
@@ -19261,8 +18977,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1057000,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3180×870×2020 mm"
   },
@@ -19328,8 +19042,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 965914,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -19395,8 +19107,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 851204,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -19463,8 +19173,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 989143,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -19531,8 +19239,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 690531,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2550×785×1720 mm"
   },
@@ -19597,8 +19303,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 824530,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -19665,8 +19369,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 911725,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3180×870×2020 mm"
   },
@@ -19732,8 +19434,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 1057012,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3180×870×2020 mm"
   },
@@ -19799,8 +19499,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 965910,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -19866,8 +19564,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 851199,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
     "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
@@ -19934,8 +19630,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 989139,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
     "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
@@ -20002,8 +19696,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 64437,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×563×735 mm"
   },
@@ -20069,8 +19761,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 57748,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
     "description": "Bar.yıkam mak,Parlat pompasız600-800 B/h"
@@ -20137,8 +19827,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 60327,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
     "description": "Bardak yıkama makinası, 600-800 Bardak/h"
@@ -20204,8 +19892,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 62376,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
     "description": "Bardak yıkama makinası, 600-800 Bardak/h"
@@ -20271,8 +19957,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 72377,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×560×730 mm",
     "description": "Bardak yıkama makinası, 600-800 Bardak/h"
@@ -20338,8 +20022,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 67390,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm"
   },
@@ -20404,8 +20086,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 72525,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×560×730 mm"
   },
@@ -20471,8 +20151,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 67518,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
     "description": "B.yıka mak.Parlatıcı pompasız600-800 B/h"
@@ -20539,8 +20217,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 75270,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm"
   },
@@ -20608,8 +20284,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 118678,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×650×845 mm"
   },
@@ -20677,8 +20351,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 133863,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×650×845 mm"
   },
@@ -20744,8 +20416,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 71987,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm",
     "description": "B.yıkama mak,Parlatıcı pompasız 500 Tb/h"
@@ -20812,8 +20482,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 65148,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×625×830 mm"
   },
@@ -20879,8 +20547,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 68125,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×625×830 mm"
   },
@@ -20947,8 +20613,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYM052S.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 75530,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×625×830 mm"
   },
@@ -21015,8 +20679,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10272/ıno-bym052_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 76792,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm"
   },
@@ -21082,8 +20744,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 81356,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×600×835 mm"
   },
@@ -21150,8 +20810,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10272/ıno-bym052_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 76509,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm",
     "description": "B.yıkama mak.Parlatıcı pompasız 500 Tb/h"
@@ -21218,8 +20876,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 54657,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×580×865 mm",
     "description": "Kurutma ünitesi, 1000'lik makineler için"
@@ -21286,8 +20942,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 116353,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm"
   },
@@ -21353,8 +21007,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 162843,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×2012 mm"
   },
@@ -21420,8 +21072,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 161248,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "752×820×1540 mm"
   },
@@ -21488,8 +21138,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10273/ıno-bym102_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 122165,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "760×812×1546 mm"
   },
@@ -21555,8 +21203,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 115767,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm",
     "description": "B.yıkama mak,parlatıcı pompasız 1080Tb/h"
@@ -21623,8 +21269,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 101301,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "760×820×1470 mm"
   },
@@ -21690,8 +21334,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 110177,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "760×788×1470 mm"
   },
@@ -21757,8 +21399,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 105918,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "760×820×1470 mm"
   },
@@ -21825,8 +21465,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/BYM102.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 116453,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "760×820×1470 mm"
   },
@@ -21892,8 +21530,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 120386,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm"
   },
@@ -21958,8 +21594,6 @@
     "inoksan_image_source": "local",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 159347,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1970 mm"
   },
@@ -22026,8 +21660,6 @@
     "inoksan_image_url": "https://www.inoksan.com/imagesfolder/products/galeri/10273/ıno-bym102_0.png",
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
-    "fiyat_havale_tl": 116026,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm",
     "description": "B.yıkama mak,Parlatıcı pompasız1080 Tb/h"
@@ -22088,8 +21720,6 @@
     "urun_kodu": "073M.00000.AD",
     "barkod": "8696676482220",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 48973,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22148,8 +21778,6 @@
     "urun_kodu": "073M.11010.AD",
     "barkod": "8696676471385",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 60050,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22208,8 +21836,6 @@
     "urun_kodu": "074M.00000.AD",
     "barkod": "8696676482282",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 56403,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22268,8 +21894,6 @@
     "urun_kodu": "074M.11010.AD",
     "barkod": "8696676476632",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 67436,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22325,8 +21949,6 @@
     "urun_kodu": "075T.00010.AD",
     "barkod": null,
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 58130,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22382,8 +22004,6 @@
     "urun_kodu": "075T.11110.AD",
     "barkod": null,
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 71082,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22439,8 +22059,6 @@
     "urun_kodu": "071T.00000.BB",
     "barkod": null,
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 91347,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22496,8 +22114,6 @@
     "urun_kodu": "071T.11110.BB",
     "barkod": null,
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 122339,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22556,8 +22172,6 @@
     "urun_kodu": "076R.00100.BD",
     "barkod": "8696676481551",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 358040,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22616,8 +22230,6 @@
     "urun_kodu": "076L.00100.BD",
     "barkod": "8696676482510",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 358040,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22676,8 +22288,6 @@
     "urun_kodu": "076R.0010K.BD",
     "barkod": "8696676419752",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 414467,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22736,8 +22346,6 @@
     "urun_kodu": "076L.0010K.BD",
     "barkod": "8696676419745",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 414467,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22796,8 +22404,6 @@
     "urun_kodu": "072R.0010K.BD",
     "barkod": "8696676419714",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 435561,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22856,8 +22462,6 @@
     "urun_kodu": "072L.0010K.BD",
     "barkod": "8696676419691",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 435561,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22916,8 +22520,6 @@
     "urun_kodu": "077R.0010K.BD",
     "barkod": "8696676585709",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 556631,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -22976,8 +22578,6 @@
     "urun_kodu": "077L.0010K.BD",
     "barkod": "8696676585679",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 556631,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23036,8 +22636,6 @@
     "urun_kodu": "07AL.0010K.BF",
     "barkod": "8696676495336",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 1461286,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23096,8 +22694,6 @@
     "urun_kodu": "07AR.0010K.BF",
     "barkod": "8696676495343",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 1461286,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23156,8 +22752,6 @@
     "urun_kodu": "07BL.0010K.BF",
     "barkod": "8696676495398",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 1631905,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23216,8 +22810,6 @@
     "urun_kodu": "07BR.0010K.BF",
     "barkod": "8696676495404",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 1631905,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23276,8 +22868,6 @@
     "urun_kodu": "07CL.0010K.BF",
     "barkod": "8696676495411",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2004323,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23336,8 +22926,6 @@
     "urun_kodu": "07CR.0010K.BF",
     "barkod": "8696676495435",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2002868,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23396,8 +22984,6 @@
     "urun_kodu": "07EL.0010K.BF",
     "barkod": "8696676495473",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2388303,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23456,8 +23042,6 @@
     "urun_kodu": "07ER.0010K.BF",
     "barkod": "8696676495497",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2388303,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23516,8 +23100,6 @@
     "urun_kodu": "07FL.0010K.BF",
     "barkod": "8696676495510",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2736282,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23576,8 +23158,6 @@
     "urun_kodu": "07FR.0010K.BF",
     "barkod": "8696676495527",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 2736282,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23636,8 +23216,6 @@
     "urun_kodu": "078M.11110.BD",
     "barkod": "8696676482558",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 332077,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23696,8 +23274,6 @@
     "urun_kodu": "079M.00000.AD",
     "barkod": "8696676482565",
     "pdf_eslesme": false,
-    "fiyat_havale_tl": 111469,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -23772,8 +23348,6 @@
     "pdf_sayfalar": [
       237
     ],
-    "fiyat_havale_tl": 167970,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Makinenin tamamı paslanmaz çelikten imal edilmiştir.\nYıkama kapasitesi 4-6 kg yapraklı sebzeler, 10-15 kg meyve, sebze ve dondurulmuş gıdadır.\nKolay temizlik ve süzülme için özel tasarım yıkama tankı.\nYıkama pompası kimyasal reaksiyonlara ve korozyona karşı dayanıklı özel plastikten imal edilmiştir.\nAyarlanan süre dolduktan sonra makine otomatik olarak durur.",
     "olcu_etiket": "560×720×1090 mm"
@@ -23843,8 +23417,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 23781,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -23913,8 +23485,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26178,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -23983,8 +23553,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 28419,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -24053,8 +23621,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29453,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -24123,8 +23689,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32750,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -24193,8 +23757,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32838,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -24263,8 +23825,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18332,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -24333,8 +23893,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 19606,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -24403,8 +23961,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20221,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -24473,8 +24029,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 21101,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -24543,8 +24097,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24880,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -24613,8 +24165,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 25979,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -24683,8 +24233,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 16616,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -24753,8 +24301,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18155,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -24826,8 +24372,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20507,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -24896,8 +24440,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 22903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -24966,8 +24508,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26090,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -25036,8 +24576,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29408,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "BULAŞIK MAKİNESİ ALT TABLALI GİRİŞ TEZGAHI (SOL)",
     "olcu_etiket": "1900×750×850 mm"
@@ -25107,8 +24645,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 23871,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -25177,8 +24713,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24749,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -25247,8 +24781,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 28442,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -25317,8 +24849,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29825,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -25387,8 +24917,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32750,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -25457,8 +24985,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32838,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -25527,8 +25053,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18420,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -25597,8 +25121,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 19145,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -25667,8 +25189,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20243,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -25737,8 +25257,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 21452,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -25807,8 +25325,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24880,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -25877,8 +25393,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 25914,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -25947,8 +25461,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 16616,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -26017,8 +25529,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18155,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -26087,8 +25597,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20507,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -26157,8 +25665,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 22903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -26227,8 +25733,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26090,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -26297,8 +25801,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29408,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "BULAŞIK MAKİNESİ ALT TABLALI GİRİŞ TEZGAHI (SAĞ)",
     "olcu_etiket": "1900×750×850 mm"
@@ -26367,8 +25869,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 9582,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×390×230 mm"
   },
@@ -26436,8 +25936,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 10578,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×390×230 mm"
   },
@@ -26505,8 +26003,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 5626,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×390×230 mm"
   },
@@ -26574,8 +26070,6 @@
     "pdf_sayfalar": [
       258
     ],
-    "fiyat_havale_tl": 4945,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×390×290 mm"
   },
@@ -26643,8 +26137,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 5451,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×330×230 mm"
   },
@@ -26712,8 +26204,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 8945,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×330×230 mm"
   },
@@ -26781,8 +26271,6 @@
     "pdf_sayfalar": [
       257
     ],
-    "fiyat_havale_tl": 10112,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nSICAK / SOĞUK DİZDEN KUMANDALI",
     "olcu_etiket": "400×330×230 mm"
@@ -26851,8 +26339,6 @@
     "pdf_sayfalar": [
       258
     ],
-    "fiyat_havale_tl": 1562,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nEĞİMLİ OVAL TİP EL YIKAMA EVYESİ",
     "olcu_etiket": "400×310×140 mm"
@@ -26921,8 +26407,6 @@
     "pdf_sayfalar": [
       258
     ],
-    "fiyat_havale_tl": 2807,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×310×190 mm"
   },
@@ -26995,8 +26479,6 @@
     "pdf_sayfalar": [
       258
     ],
-    "fiyat_havale_tl": 23914,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×700×900 mm"
   },
@@ -27064,8 +26546,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 2905,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "355×405×190 mm"
   },
@@ -27133,8 +26613,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 1995,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "345×375×140 mm"
   },
@@ -27207,8 +26685,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 3111,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×400×250 mm"
   },
@@ -27281,8 +26757,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 3463,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×400×300 mm"
   },
@@ -27355,8 +26829,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 3699,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "450×450×250 mm"
   },
@@ -27429,8 +26901,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 4108,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "450×450×300 mm"
   },
@@ -27503,8 +26973,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 3668,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×500×250 mm"
   },
@@ -27577,8 +27045,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 4108,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "400×500×300 mm"
   },
@@ -27651,8 +27117,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 5165,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "450×600×250 mm"
   },
@@ -27725,8 +27189,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 5458,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "450×600×300 mm"
   },
@@ -27799,8 +27261,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 4285,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×500×250 mm"
   },
@@ -27873,8 +27333,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 4696,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×500×300 mm"
   },
@@ -27947,8 +27405,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 5135,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×600×250 mm"
   },
@@ -28021,8 +27477,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 5399,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×600×300 mm"
   },
@@ -28095,8 +27549,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 6896,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×600×250 mm"
   },
@@ -28169,8 +27621,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 7424,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×600×300 mm"
   },
@@ -28243,8 +27693,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 9773,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×700×250 mm"
   },
@@ -28317,8 +27765,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 9773,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×700×300 mm"
   },
@@ -28386,8 +27832,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 852,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "500×500×250 mm"
   },
@@ -28451,8 +27895,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 1146,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -28515,8 +27957,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 1174,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -28579,8 +28019,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 2465,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -28643,8 +28081,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 2348,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -28707,8 +28143,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 2494,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -28771,8 +28205,6 @@
     "pdf_sayfalar": [
       259
     ],
-    "fiyat_havale_tl": 2113,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "Açıklama:\nKÜRESEL EVYE GÖZÜ YUVARLAK EVYE GÖZÜ"
   },
@@ -28841,8 +28273,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 20551,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×600×850 mm"
   },
@@ -28911,8 +28341,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 27453,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×700×850 mm"
   },
@@ -28977,8 +28405,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 24002,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29046,8 +28472,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 23167,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×600×850 mm"
   },
@@ -29116,8 +28540,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 29761,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1800×600×850 mm"
   },
@@ -29186,8 +28608,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 25430,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×600×850 mm"
   },
@@ -29256,8 +28676,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 27848,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×700×850 mm"
   },
@@ -29322,8 +28740,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 23167,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29387,8 +28803,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 24794,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29452,8 +28866,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 25430,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29517,8 +28929,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 28442,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29586,8 +28996,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 29672,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×600×850 mm"
   },
@@ -29652,8 +29060,6 @@
     "pdf_sayfalar": [
       268
     ],
-    "fiyat_havale_tl": 29672,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -29721,8 +29127,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 16616,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -29791,8 +29195,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18155,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -29864,8 +29266,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20507,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -29934,8 +29334,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 22903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -30004,8 +29402,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26090,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -30074,8 +29470,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29408,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "BULAŞIK MAKİNESİ ALT TABLALI GİRİŞ TEZGAHI (SOL)",
     "olcu_etiket": "1900×750×850 mm"
@@ -30145,8 +29539,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 16616,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -30215,8 +29607,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18155,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -30285,8 +29675,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20507,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -30355,8 +29743,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 22903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -30425,8 +29811,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26090,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -30495,8 +29879,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29408,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "description": "BULAŞIK MAKİNESİ ALT TABLALI GİRİŞ TEZGAHI (SAĞ)",
     "olcu_etiket": "1900×750×850 mm"
@@ -30566,8 +29948,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18420,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -30636,8 +30016,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 19145,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -30706,8 +30084,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20243,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -30776,8 +30152,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 21452,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -30846,8 +30220,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24880,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -30916,8 +30288,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 25914,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -30986,8 +30356,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 18332,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -31056,8 +30424,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 19606,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -31126,8 +30492,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 20221,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -31196,8 +30560,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 21101,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -31266,8 +30628,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24880,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -31336,8 +30696,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 25979,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -31406,8 +30764,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 23781,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -31476,8 +30832,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 26178,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -31546,8 +30900,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 28419,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -31616,8 +30968,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29453,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -31686,8 +31036,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32750,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -31756,8 +31104,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32838,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -31826,8 +31172,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 23871,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "700×750×850 mm"
   },
@@ -31896,8 +31240,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 24749,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "900×750×850 mm"
   },
@@ -31966,8 +31308,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 28442,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1200×750×850 mm"
   },
@@ -32036,8 +31376,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 29825,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1400×750×850 mm"
   },
@@ -32106,8 +31444,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32750,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×750×850 mm"
   },
@@ -32176,8 +31512,6 @@
       238,
       280
     ],
-    "fiyat_havale_tl": 32838,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×750×850 mm"
   },
@@ -32241,8 +31575,6 @@
     "pdf_sayfalar": [
       281
     ],
-    "fiyat_havale_tl": 36860,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -32305,8 +31637,6 @@
     "pdf_sayfalar": [
       281
     ],
-    "fiyat_havale_tl": 40903,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -32369,8 +31699,6 @@
     "pdf_sayfalar": [
       281
     ],
-    "fiyat_havale_tl": 45322,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -32433,8 +31761,6 @@
     "pdf_sayfalar": [
       281
     ],
-    "fiyat_havale_tl": 50927,
-    "havale_iskonto_oran": 2,
     "equsto_site_markup": 0.0388
   },
   {
@@ -53360,7 +52686,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler OBY 40T PDT Touch Panel Tahliye - Parlatıcı - Deterjan Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli",
     "price": "₺59.863,74 KDV dahil",
-    "specs": "Öztiryakiler OBY 40T PDT Touch Panel Tahliye - Parlatıcı - Deterjan Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074T.11010.AD\nCafemarkt: https://www.cafemarkt.com/oztiryakiler-oby-40t-pdt-touch-panel-tahliye-parlatici-deterjan-pompali-bardak-yikama-makinesi-40x40-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺61.085,45\nEqusto Cafemarkt −%2 (KDV dahil): ₺59.863,74\nHavale / EFT: %2 indirim → ₺58.666,47",
+    "specs": "Öztiryakiler OBY 40T PDT Touch Panel Tahliye - Parlatıcı - Deterjan Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074T.11010.AD\nCafemarkt: https://www.cafemarkt.com/oztiryakiler-oby-40t-pdt-touch-panel-tahliye-parlatici-deterjan-pompali-bardak-yikama-makinesi-40x40-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺61.085,45\nEqusto Cafemarkt −%2 (KDV dahil): ₺59.863,74",
     "images": [
       "images/catalog/cafemarkt/c6497a33910fddae.jpg"
     ],
@@ -53436,7 +52762,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler OBY 40T Touch Panel Bardak Yıkama Makinesi, 40x40 cm Sepetli",
     "price": "₺55.128,64 KDV dahil",
-    "specs": "Öztiryakiler OBY 40T Touch Panel Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074T.00000.AD\nCafemarkt: https://www.cafemarkt.com/oztiryakiler-oby-40t-touch-panel-bardak-yikama-makinesi-40x40-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺56.253,71\nEqusto Cafemarkt −%2 (KDV dahil): ₺55.128,64\nHavale / EFT: %2 indirim → ₺54.026,07",
+    "specs": "Öztiryakiler OBY 40T Touch Panel Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074T.00000.AD\nCafemarkt: https://www.cafemarkt.com/oztiryakiler-oby-40t-touch-panel-bardak-yikama-makinesi-40x40-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺56.253,71\nEqusto Cafemarkt −%2 (KDV dahil): ₺55.128,64",
     "images": [
       "images/catalog/cafemarkt/22dc25f0be636e16.jpg"
     ],
@@ -53508,7 +52834,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 35x35 cm Sepetli",
     "price": "₺46.657,29 KDV dahil",
-    "specs": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 35x35 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 073M.10000.AD\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-35x35-cm-oby-500-b\nKaynak fiyat (Cafemarkt KDV dahil): ₺47.609,48\nEqusto Cafemarkt −%2 (KDV dahil): ₺46.657,29\nHavale / EFT: %2 indirim → ₺45.724,14",
+    "specs": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 35x35 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 073M.10000.AD\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-35x35-cm-oby-500-b\nKaynak fiyat (Cafemarkt KDV dahil): ₺47.609,48\nEqusto Cafemarkt −%2 (KDV dahil): ₺46.657,29",
     "images": [
       "images/catalog/cafemarkt/b85ccca493b6bb60.jpg",
       "images/catalog/cafemarkt/bardak-yikama-makinesi-35x35-cm-oby-500-b-plus-bardak-yikama-makineleri-oztiryakiler-27846-23-b.jpg",
@@ -53601,7 +52927,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli",
     "price": "₺53.322,61 KDV dahil",
-    "specs": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074M.10000.AD\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-40x40-cm-oby-500-b\nKaynak fiyat (Cafemarkt KDV dahil): ₺54.410,83\nEqusto Cafemarkt −%2 (KDV dahil): ₺53.322,61\nHavale / EFT: %2 indirim → ₺52.256,16",
+    "specs": "Öztiryakiler Parlatıcı Pompalı Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: 074M.10000.AD\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-40x40-cm-oby-500-b\nKaynak fiyat (Cafemarkt KDV dahil): ₺54.410,83\nEqusto Cafemarkt −%2 (KDV dahil): ₺53.322,61",
     "images": [
       "images/catalog/cafemarkt/60511f25455c6ee1.jpg",
       "images/catalog/cafemarkt/bardak-yikama-makinesi-40x40-cm-oby-500-b-plus-bardak-yikama-makineleri-oztiryakiler-27843-23-b.jpg",
@@ -53689,7 +53015,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler Kazan Yıkama Makinesi",
     "price": "₺290.298,77 KDV dahil",
-    "specs": "Öztiryakiler Kazan Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 0710.000PW.00\nCafemarkt: https://www.cafemarkt.com/kazan-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺296.223,23\nEqusto Cafemarkt −%2 (KDV dahil): ₺290.298,77\nHavale / EFT: %2 indirim → ₺284.492,79",
+    "specs": "Öztiryakiler Kazan Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 0710.000PW.00\nCafemarkt: https://www.cafemarkt.com/kazan-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺296.223,23\nEqusto Cafemarkt −%2 (KDV dahil): ₺290.298,77",
     "images": [
       "images/catalog/cafemarkt/39f70a10851d40dd.jpg",
       "images/catalog/cafemarkt/kazan-yikama-makinesi-kazan-yikama-makineleri-oztiryakiler-13545-23-b.jpg",
@@ -53747,7 +53073,7 @@
     "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "Öztiryakiler Kurutmasız Sebze Yıkama Makinesi",
     "price": "₺92.224,07 KDV dahil",
-    "specs": "Öztiryakiler Kurutmasız Sebze Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 0720.00057.00\nCafemarkt: https://www.cafemarkt.com/sebze-yikama-makinesi-kurutmasiz\nKaynak fiyat (Cafemarkt KDV dahil): ₺94.106,19\nEqusto Cafemarkt −%2 (KDV dahil): ₺92.224,07\nHavale / EFT: %2 indirim → ₺90.379,59",
+    "specs": "Öztiryakiler Kurutmasız Sebze Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 0720.00057.00\nCafemarkt: https://www.cafemarkt.com/sebze-yikama-makinesi-kurutmasiz\nKaynak fiyat (Cafemarkt KDV dahil): ₺94.106,19\nEqusto Cafemarkt −%2 (KDV dahil): ₺92.224,07",
     "images": [
       "images/catalog/cafemarkt/f43cb7c478c43fb0.jpg"
     ],
@@ -53830,7 +53156,7 @@
     "brand": "Empero",
     "name": "Empero EMP 1000 Giyotin Tip Bulaşık Makinesi",
     "price": "₺100.846,16 KDV dahil",
-    "specs": "Empero EMP 1000 Giyotin Tip Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1000\nCafemarkt: https://www.cafemarkt.com/empero-emp-1000-bulasik-makinesi-giyotin-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺102.904,24\nEqusto Cafemarkt −%2 (KDV dahil): ₺100.846,16\nHavale / EFT: %2 indirim → ₺98.829,24",
+    "specs": "Empero EMP 1000 Giyotin Tip Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1000\nCafemarkt: https://www.cafemarkt.com/empero-emp-1000-bulasik-makinesi-giyotin-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺102.904,24\nEqusto Cafemarkt −%2 (KDV dahil): ₺100.846,16",
     "images": [
       "images/catalog/cafemarkt/4796489e97c1dd84.jpg"
     ],
@@ -53900,7 +53226,7 @@
     "brand": "Empero",
     "name": "Empero EMP.500 Set Altı Bulaşık Makinesi",
     "price": "₺54.101,35 KDV dahil",
-    "specs": "Empero EMP.500 Set Altı Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-bulasik-makinesi-set-alti\nKaynak fiyat (Cafemarkt KDV dahil): ₺55.205,46\nEqusto Cafemarkt −%2 (KDV dahil): ₺54.101,35\nHavale / EFT: %2 indirim → ₺53.019,32",
+    "specs": "Empero EMP.500 Set Altı Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-bulasik-makinesi-set-alti\nKaynak fiyat (Cafemarkt KDV dahil): ₺55.205,46\nEqusto Cafemarkt −%2 (KDV dahil): ₺54.101,35",
     "images": [
       "images/catalog/cafemarkt/68d9058c181c9f7f.jpg",
       "images/catalog/cafemarkt/empero-emp-500-bulasik-makinesi-set-alti-set-alti-bulasik-makineleri-empero-62950-14-b.jpg",
@@ -53970,7 +53296,7 @@
     "brand": "Empero",
     "name": "Empero Bardak Yıkama Makinesi, 40x40 cm Sepetli",
     "price": "₺66.633,16 KDV dahil",
-    "specs": "Empero Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1100\nCafemarkt: https://www.cafemarkt.com/empero-emp-1100-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺67.993,02\nEqusto Cafemarkt −%2 (KDV dahil): ₺66.633,16\nHavale / EFT: %2 indirim → ₺65.300,50",
+    "specs": "Empero Bardak Yıkama Makinesi, 40x40 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1100\nCafemarkt: https://www.cafemarkt.com/empero-emp-1100-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺67.993,02\nEqusto Cafemarkt −%2 (KDV dahil): ₺66.633,16",
     "images": [
       "images/catalog/cafemarkt/af78131c151e315b.jpg"
     ],
@@ -54035,7 +53361,7 @@
     "brand": "Empero",
     "name": "Empero Çatal Kaşık Parlatıcı, 560x590x431 mm",
     "price": "₺72.161,03 KDV dahil",
-    "specs": "Empero Çatal Kaşık Parlatıcı, 560x590x431 mm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.CKP.01\nCafemarkt: https://www.cafemarkt.com/empero-catal-kasik-parlatici-560x550x410-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺73.633,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺72.161,03\nHavale / EFT: %2 indirim → ₺70.717,81",
+    "specs": "Empero Çatal Kaşık Parlatıcı, 560x590x431 mm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.CKP.01\nCafemarkt: https://www.cafemarkt.com/empero-catal-kasik-parlatici-560x550x410-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺73.633,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺72.161,03",
     "images": [
       "images/catalog/cafemarkt/88cb3863653fb1bc.jpg"
     ],
@@ -54092,7 +53418,7 @@
     "brand": "Empero",
     "name": "Empero EMP 500-D Çift Cidarlı Set Altı Bulaşık Yıkama Makinesi, Drenaj - Deterjan - Parlatıcı Pompalı",
     "price": "₺91.882,06 KDV dahil",
-    "specs": "Empero EMP 500-D Çift Cidarlı Set Altı Bulaşık Yıkama Makinesi, Drenaj - Deterjan - Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.D\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-d-bulasik-makinesi-set-alti-cift-cidarli-full-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺93.757,20\nEqusto Cafemarkt −%2 (KDV dahil): ₺91.882,06\nHavale / EFT: %2 indirim → ₺90.044,42",
+    "specs": "Empero EMP 500-D Çift Cidarlı Set Altı Bulaşık Yıkama Makinesi, Drenaj - Deterjan - Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.D\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-d-bulasik-makinesi-set-alti-cift-cidarli-full-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺93.757,20\nEqusto Cafemarkt −%2 (KDV dahil): ₺91.882,06",
     "images": [
       "images/catalog/cafemarkt/60c2c7eb3956655c.jpg"
     ],
@@ -54161,7 +53487,7 @@
     "brand": "Empero",
     "name": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Sağdan Giriş",
     "price": "₺502.736,77 KDV dahil",
-    "specs": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Sağdan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.2000.SAG.R\nCafemarkt: https://www.cafemarkt.com/empero-emp-2000-konveyorlu-bulasik-makinesi-sagdan-giris\nKaynak fiyat (Cafemarkt KDV dahil): ₺512.996,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺502.736,77\nHavale / EFT: %2 indirim → ₺492.682,03",
+    "specs": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Sağdan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.2000.SAG.R\nCafemarkt: https://www.cafemarkt.com/empero-emp-2000-konveyorlu-bulasik-makinesi-sagdan-giris\nKaynak fiyat (Cafemarkt KDV dahil): ₺512.996,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺502.736,77",
     "images": [
       "images/catalog/cafemarkt/8e5c87571704c8c7.jpg"
     ],
@@ -54230,7 +53556,7 @@
     "brand": "Empero",
     "name": "Empero Çatal Kaşık Parlatıcı, 660x650x710 mm",
     "price": "₺93.674,88 KDV dahil",
-    "specs": "Empero Çatal Kaşık Parlatıcı, 660x650x710 mm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.CKP.02\nCafemarkt: https://www.cafemarkt.com/empero-catal-kasik-parlatici-660x650x700-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺95.586,61\nEqusto Cafemarkt −%2 (KDV dahil): ₺93.674,88\nHavale / EFT: %2 indirim → ₺91.801,38",
+    "specs": "Empero Çatal Kaşık Parlatıcı, 660x650x710 mm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.CKP.02\nCafemarkt: https://www.cafemarkt.com/empero-catal-kasik-parlatici-660x650x700-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺95.586,61\nEqusto Cafemarkt −%2 (KDV dahil): ₺93.674,88",
     "images": [
       "images/catalog/cafemarkt/0d77e26bd8719335.jpg"
     ],
@@ -54289,7 +53615,7 @@
     "brand": "Empero",
     "name": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Soldan Giriş",
     "price": "₺628.383,60 KDV dahil",
-    "specs": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Soldan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.3000.SOL.L\nCafemarkt: https://www.cafemarkt.com/empero-kurutma-tunelli-konveyorlu-bulasik-makinesi-soldan-giris-3300-saat-tabak\nKaynak fiyat (Cafemarkt KDV dahil): ₺641.207,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺628.383,60\nHavale / EFT: %2 indirim → ₺615.815,93",
+    "specs": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Soldan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.3000.SOL.L\nCafemarkt: https://www.cafemarkt.com/empero-kurutma-tunelli-konveyorlu-bulasik-makinesi-soldan-giris-3300-saat-tabak\nKaynak fiyat (Cafemarkt KDV dahil): ₺641.207,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺628.383,60",
     "images": [
       "images/catalog/cafemarkt/8250b28df5651461.jpg"
     ],
@@ -54358,7 +53684,7 @@
     "brand": "Empero",
     "name": "Empero EMP.1000-D Çift Çidarlı Giyotin Tipi Bulaşık Makinesi",
     "price": "₺132.967,53 KDV dahil",
-    "specs": "Empero EMP.1000-D Çift Çidarlı Giyotin Tipi Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1000.D\nCafemarkt: https://www.cafemarkt.com/empero-emp-1000-d-giyotin-tipi-bulasik-makinesi-cift-cidarli\nKaynak fiyat (Cafemarkt KDV dahil): ₺135.681,15\nEqusto Cafemarkt −%2 (KDV dahil): ₺132.967,53\nHavale / EFT: %2 indirim → ₺130.308,18",
+    "specs": "Empero EMP.1000-D Çift Çidarlı Giyotin Tipi Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: EMP.1000.D\nCafemarkt: https://www.cafemarkt.com/empero-emp-1000-d-giyotin-tipi-bulasik-makinesi-cift-cidarli\nKaynak fiyat (Cafemarkt KDV dahil): ₺135.681,15\nEqusto Cafemarkt −%2 (KDV dahil): ₺132.967,53",
     "images": [
       "images/catalog/cafemarkt/bf55a0c636e29301.jpg"
     ],
@@ -54426,7 +53752,7 @@
     "brand": "Empero",
     "name": "Empero Selfrom Bulaşık Toplama Arabası, Üçlü, 37x53 cm",
     "price": "₺31.673,16 KDV dahil",
-    "specs": "Empero Selfrom Bulaşık Toplama Arabası, Üçlü, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.39\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-uclu-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺32.319,55\nEqusto Cafemarkt −%2 (KDV dahil): ₺31.673,16\nHavale / EFT: %2 indirim → ₺31.039,70",
+    "specs": "Empero Selfrom Bulaşık Toplama Arabası, Üçlü, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.39\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-uclu-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺32.319,55\nEqusto Cafemarkt −%2 (KDV dahil): ₺31.673,16",
     "images": [
       "images/catalog/cafemarkt/0aa7b7f40e9dee83.jpg"
     ],
@@ -54482,7 +53808,7 @@
     "brand": "Empero",
     "name": "Empero Kazan Yıkama Makinesi, 80 L",
     "price": "₺439.838,64 KDV dahil",
-    "specs": "Empero Kazan Yıkama Makinesi, 80 L\nKaynak: Cafemarkt (fiyat)\nStok: EMP.UW.80\nCafemarkt: https://www.cafemarkt.com/empero-kazan-yikama-makinesi-80-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺448.814,94\nEqusto Cafemarkt −%2 (KDV dahil): ₺439.838,64\nHavale / EFT: %2 indirim → ₺431.041,87",
+    "specs": "Empero Kazan Yıkama Makinesi, 80 L\nKaynak: Cafemarkt (fiyat)\nStok: EMP.UW.80\nCafemarkt: https://www.cafemarkt.com/empero-kazan-yikama-makinesi-80-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺448.814,94\nEqusto Cafemarkt −%2 (KDV dahil): ₺439.838,64",
     "images": [
       "images/catalog/cafemarkt/fbea9e843face638.jpg"
     ],
@@ -54548,7 +53874,7 @@
     "brand": "Empero",
     "name": "Empero Selfrom Bulaşık Toplama Arabası, Tekli, 37x53 cm",
     "price": "₺18.077,61 KDV dahil",
-    "specs": "Empero Selfrom Bulaşık Toplama Arabası, Tekli, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.13\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-tekli-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺18.446,54\nEqusto Cafemarkt −%2 (KDV dahil): ₺18.077,61\nHavale / EFT: %2 indirim → ₺17.716,06",
+    "specs": "Empero Selfrom Bulaşık Toplama Arabası, Tekli, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.13\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-tekli-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺18.446,54\nEqusto Cafemarkt −%2 (KDV dahil): ₺18.077,61",
     "images": [
       "images/catalog/cafemarkt/54aab9cf422c8c7b.jpg"
     ],
@@ -54604,7 +53930,7 @@
     "brand": "Empero",
     "name": "Empero Selfrom Bulaşık Toplama Arabası, İkili, 37x53 cm",
     "price": "₺26.593,51 KDV dahil",
-    "specs": "Empero Selfrom Bulaşık Toplama Arabası, İkili, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.26\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-ikili-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺27.136,23\nEqusto Cafemarkt −%2 (KDV dahil): ₺26.593,51\nHavale / EFT: %2 indirim → ₺26.061,64",
+    "specs": "Empero Selfrom Bulaşık Toplama Arabası, İkili, 37x53 cm\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BA.2.3753.26\nCafemarkt: https://www.cafemarkt.com/empero-selfrom-bulasik-toplama-arabasi-ikili-37x53-cm\nKaynak fiyat (Cafemarkt KDV dahil): ₺27.136,23\nEqusto Cafemarkt −%2 (KDV dahil): ₺26.593,51",
     "images": [
       "images/catalog/cafemarkt/8efcf85a5cda9683.jpg"
     ],
@@ -54660,7 +53986,7 @@
     "brand": "Empero",
     "name": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Soldan Giriş",
     "price": "₺502.736,77 KDV dahil",
-    "specs": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Soldan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.2000.SOL.L\nCafemarkt: https://www.cafemarkt.com/empero-emp-2000-konveyorlu-bulasik-makinesi-soldan-giris\nKaynak fiyat (Cafemarkt KDV dahil): ₺512.996,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺502.736,77\nHavale / EFT: %2 indirim → ₺492.682,03",
+    "specs": "Empero EMP.2000 Konveyörlü Bulaşık Makinesi, Soldan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.2000.SOL.L\nCafemarkt: https://www.cafemarkt.com/empero-emp-2000-konveyorlu-bulasik-makinesi-soldan-giris\nKaynak fiyat (Cafemarkt KDV dahil): ₺512.996,70\nEqusto Cafemarkt −%2 (KDV dahil): ₺502.736,77",
     "images": [
       "images/catalog/cafemarkt/ef157f740bfb1d14.jpg"
     ],
@@ -54728,7 +54054,7 @@
     "brand": "Empero",
     "name": "Empero EMP.500 Set Altı Bulaşık Makinesi, 380 V",
     "price": "₺68.874,19 KDV dahil",
-    "specs": "Empero EMP.500 Set Altı Bulaşık Makinesi, 380 V\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.380\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-set-alti-bulasik-makinesi-380-v\nKaynak fiyat (Cafemarkt KDV dahil): ₺70.279,79\nEqusto Cafemarkt −%2 (KDV dahil): ₺68.874,19\nHavale / EFT: %2 indirim → ₺67.496,71",
+    "specs": "Empero EMP.500 Set Altı Bulaşık Makinesi, 380 V\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.380\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-set-alti-bulasik-makinesi-380-v\nKaynak fiyat (Cafemarkt KDV dahil): ₺70.279,79\nEqusto Cafemarkt −%2 (KDV dahil): ₺68.874,19",
     "images": [
       "images/catalog/cafemarkt/39ae7527ce356f5e.jpg"
     ],
@@ -54797,7 +54123,7 @@
     "brand": "Empero",
     "name": "Empero Havuzlu Bulaşık Toplama Arabası, Paslanmaz Çelik",
     "price": "₺20.916,24 KDV dahil",
-    "specs": "Empero Havuzlu Bulaşık Toplama Arabası, Paslanmaz Çelik\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BAH.2.8555.90\nCafemarkt: https://www.cafemarkt.com/empero-havuzlu-bulasik-toplama-arabasi-paslanmaz-celik\nKaynak fiyat (Cafemarkt KDV dahil): ₺21.343,10\nEqusto Cafemarkt −%2 (KDV dahil): ₺20.916,24\nHavale / EFT: %2 indirim → ₺20.497,92",
+    "specs": "Empero Havuzlu Bulaşık Toplama Arabası, Paslanmaz Çelik\nKaynak: Cafemarkt (fiyat)\nStok: EMP.BAH.2.8555.90\nCafemarkt: https://www.cafemarkt.com/empero-havuzlu-bulasik-toplama-arabasi-paslanmaz-celik\nKaynak fiyat (Cafemarkt KDV dahil): ₺21.343,10\nEqusto Cafemarkt −%2 (KDV dahil): ₺20.916,24",
     "images": [
       "images/catalog/cafemarkt/20e9b018294be35f.jpg"
     ],
@@ -54851,7 +54177,7 @@
     "brand": "Empero",
     "name": "Empero EMP.500 Çift Çidarlı Set Altı Bulaşık Makinesi, 380 V",
     "price": "₺91.882,06 KDV dahil",
-    "specs": "Empero EMP.500 Çift Çidarlı Set Altı Bulaşık Makinesi, 380 V\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.D.380\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-set-alti-bulasik-makinesi-cift-cidarli-380-v\nKaynak fiyat (Cafemarkt KDV dahil): ₺93.757,20\nEqusto Cafemarkt −%2 (KDV dahil): ₺91.882,06\nHavale / EFT: %2 indirim → ₺90.044,42",
+    "specs": "Empero EMP.500 Çift Çidarlı Set Altı Bulaşık Makinesi, 380 V\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.D.380\nCafemarkt: https://www.cafemarkt.com/empero-emp-500-set-alti-bulasik-makinesi-cift-cidarli-380-v\nKaynak fiyat (Cafemarkt KDV dahil): ₺93.757,20\nEqusto Cafemarkt −%2 (KDV dahil): ₺91.882,06",
     "images": [
       "images/catalog/cafemarkt/71ba0e3d80da29a8.jpg"
     ],
@@ -54919,7 +54245,7 @@
     "brand": "Empero",
     "name": "Empero Kazan Yıkama Makinesi, 130 L",
     "price": "₺670.216,08 KDV dahil",
-    "specs": "Empero Kazan Yıkama Makinesi, 130 L\nKaynak: Cafemarkt (fiyat)\nStok: EMP.UW.130\nCafemarkt: https://www.cafemarkt.com/empero-kazan-yikama-makinesi-130-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺683.893,96\nEqusto Cafemarkt −%2 (KDV dahil): ₺670.216,08\nHavale / EFT: %2 indirim → ₺656.811,76",
+    "specs": "Empero Kazan Yıkama Makinesi, 130 L\nKaynak: Cafemarkt (fiyat)\nStok: EMP.UW.130\nCafemarkt: https://www.cafemarkt.com/empero-kazan-yikama-makinesi-130-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺683.893,96\nEqusto Cafemarkt −%2 (KDV dahil): ₺670.216,08",
     "images": [
       "images/catalog/cafemarkt/00622b75181674c5.jpg"
     ],
@@ -54985,7 +54311,7 @@
     "brand": "Empero",
     "name": "Empero EMP.SYK.01 Sebze Yıkama ve Kurutma Makinesi, Elektronik",
     "price": "₺199.899,49 KDV dahil",
-    "specs": "Empero EMP.SYK.01 Sebze Yıkama ve Kurutma Makinesi, Elektronik\nKaynak: Cafemarkt (fiyat)\nStok: EMP.SYK.01\nCafemarkt: https://www.cafemarkt.com/empero-emp-syk-01-sebze-yikama-ve-kurutma-makinesi-elektronik\nKaynak fiyat (Cafemarkt KDV dahil): ₺203.979,07\nEqusto Cafemarkt −%2 (KDV dahil): ₺199.899,49\nHavale / EFT: %2 indirim → ₺195.901,50",
+    "specs": "Empero EMP.SYK.01 Sebze Yıkama ve Kurutma Makinesi, Elektronik\nKaynak: Cafemarkt (fiyat)\nStok: EMP.SYK.01\nCafemarkt: https://www.cafemarkt.com/empero-emp-syk-01-sebze-yikama-ve-kurutma-makinesi-elektronik\nKaynak fiyat (Cafemarkt KDV dahil): ₺203.979,07\nEqusto Cafemarkt −%2 (KDV dahil): ₺199.899,49",
     "images": [
       "images/catalog/cafemarkt/77eac1d306e7f09c.jpg"
     ],
@@ -55044,7 +54370,7 @@
     "brand": "Empero",
     "name": "Empero EMP.500-380-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli",
     "price": "₺75.896,07 KDV dahil",
-    "specs": "Empero EMP.500-380-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.380.F\nCafemarkt: https://www.cafemarkt.com/empero-emp500-380-f-drenaj-parlatici-deterjan-pompali-set-alti-bulasik-makinesi-50x50-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺77.444,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺75.896,07\nHavale / EFT: %2 indirim → ₺74.378,15",
+    "specs": "Empero EMP.500-380-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.380.F\nCafemarkt: https://www.cafemarkt.com/empero-emp500-380-f-drenaj-parlatici-deterjan-pompali-set-alti-bulasik-makinesi-50x50-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺77.444,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺75.896,07",
     "images": [
       "images/catalog/cafemarkt/dc0fc2e125a857dd.jpg"
     ],
@@ -55102,7 +54428,7 @@
     "brand": "Empero",
     "name": "Empero EMP.500-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli",
     "price": "₺75.896,07 KDV dahil",
-    "specs": "Empero EMP.500-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.F\nCafemarkt: https://www.cafemarkt.com/empero-emp500-f-drenaj-parlatici-deterjan-pompali-set-alti-bulasik-makinesi-50x50-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺77.444,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺75.896,07\nHavale / EFT: %2 indirim → ₺74.378,15",
+    "specs": "Empero EMP.500-F Drenaj - Parlatıcı - Deterjan Pompalı Set Altı Bulaşık Makinesi, 50x50 cm Sepetli\nKaynak: Cafemarkt (fiyat)\nStok: EMP.500.F\nCafemarkt: https://www.cafemarkt.com/empero-emp500-f-drenaj-parlatici-deterjan-pompali-set-alti-bulasik-makinesi-50x50-cm-sepetli\nKaynak fiyat (Cafemarkt KDV dahil): ₺77.444,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺75.896,07",
     "images": [
       "images/catalog/cafemarkt/2eda416d01c1e3a2.jpg"
     ],
@@ -55160,7 +54486,7 @@
     "brand": "Empero",
     "name": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Sağdan Giriş",
     "price": "₺628.383,60 KDV dahil",
-    "specs": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Sağdan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.3000.SAG.R\nCafemarkt: https://www.cafemarkt.com/empero-kurutma-tunelli-konveyorlu-bulasik-makinesi-sagdan-giris-3300-saat-tabak\nKaynak fiyat (Cafemarkt KDV dahil): ₺641.207,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺628.383,60\nHavale / EFT: %2 indirim → ₺615.815,93",
+    "specs": "Empero Kurutma Tünelli Konveyörlü Bulaşık Makinesi, 3300 Tabak/Saat, Sağdan Giriş\nKaynak: Cafemarkt (fiyat)\nStok: EMP.3000.SAG.R\nCafemarkt: https://www.cafemarkt.com/empero-kurutma-tunelli-konveyorlu-bulasik-makinesi-sagdan-giris-3300-saat-tabak\nKaynak fiyat (Cafemarkt KDV dahil): ₺641.207,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺628.383,60",
     "images": [
       "images/catalog/cafemarkt/bfff0e35025d32a3.jpg"
     ],
@@ -55229,7 +54555,7 @@
     "brand": "Karacasan",
     "name": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli",
     "price": "₺10.997,37 KDV dahil",
-    "specs": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli\nKaynak: Cafemarkt (fiyat)\nStok: KRCS.BSM.10\nCafemarkt: https://www.cafemarkt.com/karacasan-bicak-sterilizator-10-bicakli\nKaynak fiyat (Cafemarkt KDV dahil): ₺11.221,81\nEqusto Cafemarkt −%2 (KDV dahil): ₺10.997,37\nHavale / EFT: %2 indirim → ₺10.777,42",
+    "specs": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli\nKaynak: Cafemarkt (fiyat)\nStok: KRCS.BSM.10\nCafemarkt: https://www.cafemarkt.com/karacasan-bicak-sterilizator-10-bicakli\nKaynak fiyat (Cafemarkt KDV dahil): ₺11.221,81\nEqusto Cafemarkt −%2 (KDV dahil): ₺10.997,37",
     "images": [
       "images/catalog/cafemarkt/ef811502e14ef9c7.jpg"
     ],
@@ -55287,7 +54613,7 @@
     "brand": "Karacasan",
     "name": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli",
     "price": "₺17.261,70 KDV dahil",
-    "specs": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli\nKaynak: Cafemarkt (fiyat)\nStok: KRCS.BSM.20\nCafemarkt: https://www.cafemarkt.com/karacasan-bicak-sterilizator-20-bicakli\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.613,98\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.261,70\nHavale / EFT: %2 indirim → ₺16.916,47",
+    "specs": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli\nKaynak: Cafemarkt (fiyat)\nStok: KRCS.BSM.20\nCafemarkt: https://www.cafemarkt.com/karacasan-bicak-sterilizator-20-bicakli\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.613,98\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.261,70",
     "images": [
       "images/catalog/cafemarkt/87cfbfbd1c16f5d4.jpg"
     ],
@@ -55345,7 +54671,7 @@
     "brand": "By Kitchen",
     "name": "By Kitchen DBM-1000 Giyotin Tip Bulaşık Makinesi, 1000 Tabak Kapasiteli, Drenaj Pompalı",
     "price": "₺104.541,16 KDV dahil",
-    "specs": "By Kitchen DBM-1000 Giyotin Tip Bulaşık Makinesi, 1000 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: DBM.1000\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dbm-1000-giyotin-tip-bulasik-makinesi-1000-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.674,65\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.541,16\nHavale / EFT: %2 indirim → ₺102.450,34",
+    "specs": "By Kitchen DBM-1000 Giyotin Tip Bulaşık Makinesi, 1000 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: DBM.1000\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dbm-1000-giyotin-tip-bulasik-makinesi-1000-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.674,65\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.541,16",
     "images": [
       "images/catalog/cafemarkt/d644d14f21769444.jpg"
     ],
@@ -55404,7 +54730,7 @@
     "brand": "By Kitchen",
     "name": "By Kitchen DBY-500 Set Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı",
     "price": "₺64.286,68 KDV dahil",
-    "specs": "By Kitchen DBY-500 Set Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: DBY.500\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dby-500-set-alti-bulasik-makinesi-500-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺65.598,65\nEqusto Cafemarkt −%2 (KDV dahil): ₺64.286,68\nHavale / EFT: %2 indirim → ₺63.000,95",
+    "specs": "By Kitchen DBY-500 Set Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: DBY.500\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dby-500-set-alti-bulasik-makinesi-500-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺65.598,65\nEqusto Cafemarkt −%2 (KDV dahil): ₺64.286,68",
     "images": [
       "images/catalog/cafemarkt/37be0de14d658ec7.jpg"
     ],
@@ -55463,7 +54789,7 @@
     "brand": "By Kitchen",
     "name": "By Kitchen DJR Blender ve Hazne Yıkama Aparatı",
     "price": "₺5.760,00 KDV dahil",
-    "specs": "By Kitchen DJR Blender ve Hazne Yıkama Aparatı\nKaynak: Cafemarkt (fiyat)\nStok: DJR\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dgr-blender-ve-hazne-yikama-aparati\nEqusto satış (KDV dahil, manuel): ₺5.760,00\nHavale / EFT: %2 indirim → ₺5.645,00\nKaynak fiyat: Equsto manuel (By Kitchen)",
+    "specs": "By Kitchen DJR Blender ve Hazne Yıkama Aparatı\nKaynak: Cafemarkt (fiyat)\nStok: DJR\nCafemarkt: https://www.cafemarkt.com/by-kitchen-dgr-blender-ve-hazne-yikama-aparati\nEqusto satış (KDV dahil, manuel): ₺5.760,00\nKaynak fiyat: Equsto manuel (By Kitchen)",
     "images": [
       "images/catalog/cafemarkt/8ab5b8d4a6792859.jpg",
       "images/catalog/cafemarkt/by-kitchen-dgr-blender-ve-hazne-yikama-aparati-bar-blender-hazne-durulama-aparatlari-by-kitchen-83419-36-b.jpg",
@@ -55507,8 +54833,6 @@
     "image": "images/catalog/cafemarkt/8ab5b8d4a6792859.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 4800,
-    "fiyat_havale_tl": 5645,
-    "havale_iskonto_oran": 2,
     "fiyat_kilit": true,
     "fiyat_guven": true,
     "fiyat_kaynagi": "equsto-manual-tl"
@@ -55518,7 +54842,7 @@
     "brand": "Tribeca",
     "name": "Tribeca Bardak Yıkama Makinesi Basketi, 350x350x150 mm, Gri",
     "price": "₺295,90 KDV dahil",
-    "specs": "Tribeca Bardak Yıkama Makinesi Basketi, 350x350x150 mm, Gri\nKaynak: Cafemarkt (fiyat)\nStok: BMS.35\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-basketi-350x350x150-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺301,94\nEqusto Cafemarkt −%2 (KDV dahil): ₺295,90\nHavale / EFT: %2 indirim → ₺289,98",
+    "specs": "Tribeca Bardak Yıkama Makinesi Basketi, 350x350x150 mm, Gri\nKaynak: Cafemarkt (fiyat)\nStok: BMS.35\nCafemarkt: https://www.cafemarkt.com/bardak-yikama-makinesi-basketi-350x350x150-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺301,94\nEqusto Cafemarkt −%2 (KDV dahil): ₺295,90",
     "images": [
       "images/catalog/cafemarkt/87b610ee2e6374e3.jpg"
     ],
@@ -55576,7 +54900,7 @@
     "brand": "Tribeca",
     "name": "Tribeca Bulaşık Toplama Küveti, 470x390x150 mm, Siyah",
     "price": "₺572,70 KDV dahil",
-    "specs": "Tribeca Bulaşık Toplama Küveti, 470x390x150 mm, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: BTK.01\nCafemarkt: https://www.cafemarkt.com/bulasik-toplama-kuveti-470x390x150-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺584,39\nEqusto Cafemarkt −%2 (KDV dahil): ₺572,70\nHavale / EFT: %2 indirim → ₺561,25",
+    "specs": "Tribeca Bulaşık Toplama Küveti, 470x390x150 mm, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: BTK.01\nCafemarkt: https://www.cafemarkt.com/bulasik-toplama-kuveti-470x390x150-mm\nKaynak fiyat (Cafemarkt KDV dahil): ₺584,39\nEqusto Cafemarkt −%2 (KDV dahil): ₺572,70",
     "images": [
       "images/catalog/cafemarkt/3db4b6278fd4e988.jpg"
     ],
@@ -55630,7 +54954,7 @@
     "brand": "Gtech",
     "name": "Gtech Tezgah Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı",
     "price": "₺52.041,60 KDV dahil",
-    "specs": "Gtech Tezgah Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: GT500TP\nCafemarkt: https://www.cafemarkt.com/gtech-tezgah-alti-bulasik-makinesi-500-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺53.103,67\nEqusto Cafemarkt −%2 (KDV dahil): ₺52.041,60\nHavale / EFT: %2 indirim → ₺51.000,77",
+    "specs": "Gtech Tezgah Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: GT500TP\nCafemarkt: https://www.cafemarkt.com/gtech-tezgah-alti-bulasik-makinesi-500-tabak-kapasiteli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺53.103,67\nEqusto Cafemarkt −%2 (KDV dahil): ₺52.041,60",
     "images": [
       "images/catalog/cafemarkt/f54fd24a18299949.jpg"
     ],
@@ -55694,7 +55018,7 @@
     "brand": "Cancan",
     "name": "Cancan Endüstriyel Tip Kazan Yıkama Makinesi Arabası",
     "price": "₺166.136,11 KDV dahil",
-    "specs": "Cancan Endüstriyel Tip Kazan Yıkama Makinesi Arabası\nKaynak: Cafemarkt (fiyat)\nStok: 1105\nCafemarkt: https://www.cafemarkt.com/cancan-endustriyel-tip-kazan-yikama-makinesi-mobil-araba\nKaynak fiyat (Cafemarkt KDV dahil): ₺169.526,64\nEqusto Cafemarkt −%2 (KDV dahil): ₺166.136,11\nHavale / EFT: %2 indirim → ₺162.813,39",
+    "specs": "Cancan Endüstriyel Tip Kazan Yıkama Makinesi Arabası\nKaynak: Cafemarkt (fiyat)\nStok: 1105\nCafemarkt: https://www.cafemarkt.com/cancan-endustriyel-tip-kazan-yikama-makinesi-mobil-araba\nKaynak fiyat (Cafemarkt KDV dahil): ₺169.526,64\nEqusto Cafemarkt −%2 (KDV dahil): ₺166.136,11",
     "images": [
       "images/catalog/cafemarkt/43ed3b3b1eb96903.jpg"
     ],
@@ -55752,7 +55076,7 @@
     "brand": "Cancan",
     "name": "Cancan 0905 Fırın Tipi Ön Yıkama Duşu, 2 m",
     "price": "₺10.834,97 KDV dahil",
-    "specs": "Cancan 0905 Fırın Tipi Ön Yıkama Duşu, 2 m\nKaynak: Cafemarkt (fiyat)\nStok: 0905\nCafemarkt: https://www.cafemarkt.com/cancan-firin-tipi-on-yikama-dusu-2-m\nKaynak fiyat (Cafemarkt KDV dahil): ₺11.056,09\nEqusto Cafemarkt −%2 (KDV dahil): ₺10.834,97\nHavale / EFT: %2 indirim → ₺10.618,27",
+    "specs": "Cancan 0905 Fırın Tipi Ön Yıkama Duşu, 2 m\nKaynak: Cafemarkt (fiyat)\nStok: 0905\nCafemarkt: https://www.cafemarkt.com/cancan-firin-tipi-on-yikama-dusu-2-m\nKaynak fiyat (Cafemarkt KDV dahil): ₺11.056,09\nEqusto Cafemarkt −%2 (KDV dahil): ₺10.834,97",
     "images": [
       "images/catalog/cafemarkt/e760f25ef8ffd03c.jpg"
     ],
@@ -55810,7 +55134,7 @@
     "brand": "Cancan",
     "name": "Cancan 1001 Endüstriyel Tip Kazan Yıkama Makinesi",
     "price": "₺166.136,11 KDV dahil",
-    "specs": "Cancan 1001 Endüstriyel Tip Kazan Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 1001\nCafemarkt: https://www.cafemarkt.com/cancan-endustriyel-tip-kazan-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺169.526,64\nEqusto Cafemarkt −%2 (KDV dahil): ₺166.136,11\nHavale / EFT: %2 indirim → ₺162.813,39",
+    "specs": "Cancan 1001 Endüstriyel Tip Kazan Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 1001\nCafemarkt: https://www.cafemarkt.com/cancan-endustriyel-tip-kazan-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺169.526,64\nEqusto Cafemarkt −%2 (KDV dahil): ₺166.136,11",
     "images": [
       "images/catalog/cafemarkt/09a226e73fd26118.jpg",
       "images/catalog/cafemarkt/cancan-endustriyel-tip-kazan-yikama-makinesi-kazan-yikama-makineleri-cancan-62971-34-b.jpg",
@@ -55870,7 +55194,7 @@
     "brand": "PORTABIANCO",
     "name": "Portabianco PBW500 Set Altı Bulaşık Yıkama Makinesi",
     "price": "₺60.903,17 KDV dahil",
-    "specs": "Portabianco PBW500 Set Altı Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW500\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw500-set-alti-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺62.146,09\nEqusto Cafemarkt −%2 (KDV dahil): ₺60.903,17\nHavale / EFT: %2 indirim → ₺59.685,11",
+    "specs": "Portabianco PBW500 Set Altı Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW500\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw500-set-alti-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺62.146,09\nEqusto Cafemarkt −%2 (KDV dahil): ₺60.903,17",
     "images": [
       "images/catalog/cafemarkt/bcc8e04c45399854.jpg",
       "images/catalog/cafemarkt/portabianco-pbw500-set-alti-bulasik-yikama-makinesi-set-alti-bulasik-makineleri-portabianco-29088-14-b.jpg",
@@ -55957,7 +55281,7 @@
     "brand": "PORTABIANCO",
     "name": "Portabianco PBW400 Bardak Yıkama Makinesi",
     "price": "₺56.030,91 KDV dahil",
-    "specs": "Portabianco PBW400 Bardak Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW400\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw400-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺57.174,40\nEqusto Cafemarkt −%2 (KDV dahil): ₺56.030,91\nHavale / EFT: %2 indirim → ₺54.910,29",
+    "specs": "Portabianco PBW400 Bardak Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW400\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw400-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺57.174,40\nEqusto Cafemarkt −%2 (KDV dahil): ₺56.030,91",
     "images": [
       "images/catalog/cafemarkt/039ccfac5528aa55.jpg",
       "images/catalog/cafemarkt/portabianco-pbw400-bardak-yikama-makinesi-bardak-yikama-makineleri-portabianco-29091-14-b.jpg",
@@ -56023,7 +55347,7 @@
     "brand": "PORTABIANCO",
     "name": "Portabianco PBW1000 Giyotin Tip Bulaşık Yıkama Makinesi",
     "price": "₺94.486,92 KDV dahil",
-    "specs": "Portabianco PBW1000 Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW1000\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw1000-giyotin-tip-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺96.415,22\nEqusto Cafemarkt −%2 (KDV dahil): ₺94.486,92\nHavale / EFT: %2 indirim → ₺92.597,18",
+    "specs": "Portabianco PBW1000 Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: PBW1000\nCafemarkt: https://www.cafemarkt.com/portabianco-pbw1000-giyotin-tip-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺96.415,22\nEqusto Cafemarkt −%2 (KDV dahil): ₺94.486,92",
     "images": [
       "images/catalog/cafemarkt/3c3d6d78d2143c6a.jpg",
       "images/catalog/cafemarkt/portabianco-pbw1000-giyotin-tip-bulasik-yikama-makinesi-giyotin-tip-bulasik-makineleri-portabianco-29082-14-b.jpg",
@@ -56112,7 +55436,7 @@
     "brand": "Electrolux Professional",
     "name": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg",
     "price": "₺164.728,57 KDV dahil",
-    "specs": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg\nKaynak: Cafemarkt (fiyat)\nStok: 988690003\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-mypro-xl-we-1100p-camasir-yikama-makinesi-12-kg\nKaynak fiyat (Cafemarkt KDV dahil): ₺168.090,38\nEqusto Cafemarkt −%2 (KDV dahil): ₺164.728,57\nHavale / EFT: %2 indirim → ₺161.434,00",
+    "specs": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg\nKaynak: Cafemarkt (fiyat)\nStok: 988690003\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-mypro-xl-we-1100p-camasir-yikama-makinesi-12-kg\nKaynak fiyat (Cafemarkt KDV dahil): ₺168.090,38\nEqusto Cafemarkt −%2 (KDV dahil): ₺164.728,57",
     "images": [
       "images/catalog/cafemarkt/85a40b53bd6e1914.jpg"
     ],
@@ -56173,7 +55497,7 @@
     "brand": "Electrolux Professional",
     "name": "Electrolux Professional 660072 LVA100 Sebze Yıkama ve Kurutma Makinesi, 32 L",
     "price": "₺433.089,20 KDV dahil",
-    "specs": "Electrolux Professional 660072 LVA100 Sebze Yıkama ve Kurutma Makinesi, 32 L\nKaynak: Cafemarkt (fiyat)\nStok: 660072\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-660072-sebze-yikama-ve-kurutma-makinesi-32-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺441.927,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺433.089,20\nHavale / EFT: %2 indirim → ₺424.427,42",
+    "specs": "Electrolux Professional 660072 LVA100 Sebze Yıkama ve Kurutma Makinesi, 32 L\nKaynak: Cafemarkt (fiyat)\nStok: 660072\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-660072-sebze-yikama-ve-kurutma-makinesi-32-l\nKaynak fiyat (Cafemarkt KDV dahil): ₺441.927,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺433.089,20",
     "images": [
       "images/catalog/cafemarkt/0ac7334695cbdc52.jpg"
     ],
@@ -56237,7 +55561,7 @@
     "brand": "Electrolux Professional",
     "name": "Electrolux Professional 402289 Tek Cidarlı 40x40 Bardak Yıkama Makinesi, Parlatıcı ve Drenaj Pompalı",
     "price": "₺79.048,45 KDV dahil",
-    "specs": "Electrolux Professional 402289 Tek Cidarlı 40x40 Bardak Yıkama Makinesi, Parlatıcı ve Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 402289\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-402289-tek-cidarli-40x40-bardak-yikama-makinesi-parlatici-ve-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺80.661,68\nEqusto Cafemarkt −%2 (KDV dahil): ₺79.048,45\nHavale / EFT: %2 indirim → ₺77.467,48",
+    "specs": "Electrolux Professional 402289 Tek Cidarlı 40x40 Bardak Yıkama Makinesi, Parlatıcı ve Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 402289\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-402289-tek-cidarli-40x40-bardak-yikama-makinesi-parlatici-ve-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺80.661,68\nEqusto Cafemarkt −%2 (KDV dahil): ₺79.048,45",
     "images": [
       "images/catalog/cafemarkt/04dbef0f119aa4c9.jpg"
     ],
@@ -56326,7 +55650,7 @@
     "brand": "Electrolux Professional",
     "name": "Electrolux Professional EGWSDP Tek Cidarlı Bardak Yıkama Makinesi, Drenaj Pompalı",
     "price": "₺71.859,47 KDV dahil",
-    "specs": "Electrolux Professional EGWSDP Tek Cidarlı Bardak Yıkama Makinesi, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 402292\nCafemarkt: https://www.cafemarkt.com/electrolux-egwsdp-bardak-yikama-makinesi-tek-cidarli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺73.325,99\nEqusto Cafemarkt −%2 (KDV dahil): ₺71.859,47\nHavale / EFT: %2 indirim → ₺70.422,28",
+    "specs": "Electrolux Professional EGWSDP Tek Cidarlı Bardak Yıkama Makinesi, Drenaj Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 402292\nCafemarkt: https://www.cafemarkt.com/electrolux-egwsdp-bardak-yikama-makinesi-tek-cidarli-drenaj-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺73.325,99\nEqusto Cafemarkt −%2 (KDV dahil): ₺71.859,47",
     "images": [
       "images/catalog/cafemarkt/8830443f1e7a2cf0.jpg"
     ],
@@ -56410,7 +55734,7 @@
     "brand": "Zanussi",
     "name": "Zanussi 505106 Giyotin Tip Bulaşık Yıkama Makinesi, Parlatıcı Pompalı",
     "price": "₺207.508,92 KDV dahil",
-    "specs": "Zanussi 505106 Giyotin Tip Bulaşık Yıkama Makinesi, Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 505106\nCafemarkt: https://www.cafemarkt.com/giyotin-tip-bulasik-makinesi-zht8\nKaynak fiyat (Cafemarkt KDV dahil): ₺211.743,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺207.508,92\nHavale / EFT: %2 indirim → ₺203.358,74",
+    "specs": "Zanussi 505106 Giyotin Tip Bulaşık Yıkama Makinesi, Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 505106\nCafemarkt: https://www.cafemarkt.com/giyotin-tip-bulasik-makinesi-zht8\nKaynak fiyat (Cafemarkt KDV dahil): ₺211.743,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺207.508,92",
     "images": [
       "images/catalog/cafemarkt/0429f72833f3aa95.jpg",
       "images/catalog/cafemarkt/giyotin-tip-bulasik-makinesi-zht8-giyotin-tip-bulasik-makineleri-zanussi-9151-84-b.jpg",
@@ -56476,7 +55800,7 @@
     "brand": "Zanussi",
     "name": "Zanussi Professional 400344 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı",
     "price": "₺116.865,49 KDV dahil",
-    "specs": "Zanussi Professional 400344 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 400344\nCafemarkt: https://www.cafemarkt.com/zanussi-professional-400344-tezgah-alti-bulasik-yikama-makinesi-tahliye-ve-parlatici-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺119.250,50\nEqusto Cafemarkt −%2 (KDV dahil): ₺116.865,49\nHavale / EFT: %2 indirim → ₺114.528,18",
+    "specs": "Zanussi Professional 400344 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 400344\nCafemarkt: https://www.cafemarkt.com/zanussi-professional-400344-tezgah-alti-bulasik-yikama-makinesi-tahliye-ve-parlatici-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺119.250,50\nEqusto Cafemarkt −%2 (KDV dahil): ₺116.865,49",
     "images": [
       "images/catalog/cafemarkt/375f16fcb998e110.jpg"
     ],
@@ -56538,7 +55862,7 @@
     "brand": "Zanussi",
     "name": "Zanussi Professional ZUC1DP Tezgah Altı Bulaşık Makinesi",
     "price": "₺84.064,16 KDV dahil",
-    "specs": "Zanussi Professional ZUC1DP Tezgah Altı Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 400050\nCafemarkt: https://www.cafemarkt.com/tezgah-alti-bulasik-makinesi-zuc1dp\nKaynak fiyat (Cafemarkt KDV dahil): ₺85.779,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺84.064,16\nHavale / EFT: %2 indirim → ₺82.382,88",
+    "specs": "Zanussi Professional ZUC1DP Tezgah Altı Bulaşık Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 400050\nCafemarkt: https://www.cafemarkt.com/tezgah-alti-bulasik-makinesi-zuc1dp\nKaynak fiyat (Cafemarkt KDV dahil): ₺85.779,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺84.064,16",
     "images": [
       "images/catalog/cafemarkt/c47f12d2bfbd507e.jpg"
     ],
@@ -56602,7 +55926,7 @@
     "brand": "Zanussi",
     "name": "Zanussi 400225 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı",
     "price": "₺106.438,20 KDV dahil",
-    "specs": "Zanussi 400225 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 400225\nCafemarkt: https://www.cafemarkt.com/zanussi-400225-tezgah-alti-bulasik-yikama-makinesi-tahliye-ve-parlatici-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺108.610,41\nEqusto Cafemarkt −%2 (KDV dahil): ₺106.438,20\nHavale / EFT: %2 indirim → ₺104.309,44",
+    "specs": "Zanussi 400225 Tezgah Altı Bulaşık Yıkama Makinesi, Tahliye ve Parlatıcı Pompalı\nKaynak: Cafemarkt (fiyat)\nStok: 400225\nCafemarkt: https://www.cafemarkt.com/zanussi-400225-tezgah-alti-bulasik-yikama-makinesi-tahliye-ve-parlatici-pompali\nKaynak fiyat (Cafemarkt KDV dahil): ₺108.610,41\nEqusto Cafemarkt −%2 (KDV dahil): ₺106.438,20",
     "images": [
       "images/catalog/cafemarkt/d71411604f242bc8.jpg"
     ],
@@ -56661,7 +55985,7 @@
     "brand": "Hobart",
     "name": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3960 Tabak/Saat",
     "price": "₺3.553.218,48 KDV dahil",
-    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3960 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CNAS.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-3960-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺3.625.733,14\nEqusto Cafemarkt −%2 (KDV dahil): ₺3.553.218,48\nHavale / EFT: %2 indirim → ₺3.482.154,11",
+    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3960 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CNAS.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-3960-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺3.625.733,14\nEqusto Cafemarkt −%2 (KDV dahil): ₺3.553.218,48",
     "images": [
       "images/catalog/cafemarkt/0664425c421f04a3.jpg"
     ],
@@ -56728,7 +56052,7 @@
     "brand": "Hobart",
     "name": "Hobart 49.01.615-60D Giyotin Tip Bulaşık Yıkama Makinesi",
     "price": "₺160.606,72 KDV dahil",
-    "specs": "Hobart 49.01.615-60D Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.615.60D\nCafemarkt: https://www.cafemarkt.com/hobart-giyotin-tip-bulasik-yikama-makinesi-43588\nKaynak fiyat (Cafemarkt KDV dahil): ₺163.884,41\nEqusto Cafemarkt −%2 (KDV dahil): ₺160.606,72\nHavale / EFT: %2 indirim → ₺157.394,59",
+    "specs": "Hobart 49.01.615-60D Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.615.60D\nCafemarkt: https://www.cafemarkt.com/hobart-giyotin-tip-bulasik-yikama-makinesi-43588\nKaynak fiyat (Cafemarkt KDV dahil): ₺163.884,41\nEqusto Cafemarkt −%2 (KDV dahil): ₺160.606,72",
     "images": [
       "images/catalog/cafemarkt/cfc7732b6e0c177d.jpg"
     ],
@@ -56797,7 +56121,7 @@
     "brand": "Hobart",
     "name": "Hobart 49.01.FX10C Set Altı Bulaşık Yıkama Makinesi, 720 Tabak/Saat",
     "price": "₺209.162,52 KDV dahil",
-    "specs": "Hobart 49.01.FX10C Set Altı Bulaşık Yıkama Makinesi, 720 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.FX10C\nCafemarkt: https://www.cafemarkt.com/hobart-set-alti-bulasik-yikama-makinesi-720-tabak-saat-43587\nKaynak fiyat (Cafemarkt KDV dahil): ₺213.431,14\nEqusto Cafemarkt −%2 (KDV dahil): ₺209.162,52\nHavale / EFT: %2 indirim → ₺204.979,27",
+    "specs": "Hobart 49.01.FX10C Set Altı Bulaşık Yıkama Makinesi, 720 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.FX10C\nCafemarkt: https://www.cafemarkt.com/hobart-set-alti-bulasik-yikama-makinesi-720-tabak-saat-43587\nKaynak fiyat (Cafemarkt KDV dahil): ₺213.431,14\nEqusto Cafemarkt −%2 (KDV dahil): ₺209.162,52",
     "images": [
       "images/catalog/cafemarkt/c58878c99ffefbca.jpg",
       "images/catalog/cafemarkt/hobart-set-alti-bulasik-yikama-makinesi-720-tabak-saat-43587-set-alti-bulasik-makineleri-hobart-85720-43-b.jpg",
@@ -56874,7 +56198,7 @@
     "brand": "Hobart",
     "name": "Hobart 49.01.AMX10B Giyotin Tip Bulaşık Yıkama Makinesi",
     "price": "₺306.273,45 KDV dahil",
-    "specs": "Hobart 49.01.AMX10B Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.AMX10B\nCafemarkt: https://www.cafemarkt.com/hobart-giyotin-tip-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺312.523,93\nEqusto Cafemarkt −%2 (KDV dahil): ₺306.273,45\nHavale / EFT: %2 indirim → ₺300.147,98",
+    "specs": "Hobart 49.01.AMX10B Giyotin Tip Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.AMX10B\nCafemarkt: https://www.cafemarkt.com/hobart-giyotin-tip-bulasik-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺312.523,93\nEqusto Cafemarkt −%2 (KDV dahil): ₺306.273,45",
     "images": [
       "images/catalog/cafemarkt/449c9f1b87e0f853.jpg",
       "images/catalog/cafemarkt/hobart-giyotin-tip-bulasik-yikama-makinesi-giyotin-tip-bulasik-makineleri-hobart-85719-43-b.jpg",
@@ -56941,7 +56265,7 @@
     "brand": "Hobart",
     "name": "Hobart 49.01.504-60B Set Altı Bulaşık Yıkama Makinesi, 1080 Tabak/Saat",
     "price": "₺108.316,42 KDV dahil",
-    "specs": "Hobart 49.01.504-60B Set Altı Bulaşık Yıkama Makinesi, 1080 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.504.60B\nCafemarkt: https://www.cafemarkt.com/hobart-set-alti-bulasik-yikama-makinesi-1080-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺110.526,96\nEqusto Cafemarkt −%2 (KDV dahil): ₺108.316,42\nHavale / EFT: %2 indirim → ₺106.150,09",
+    "specs": "Hobart 49.01.504-60B Set Altı Bulaşık Yıkama Makinesi, 1080 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 49.01.504.60B\nCafemarkt: https://www.cafemarkt.com/hobart-set-alti-bulasik-yikama-makinesi-1080-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺110.526,96\nEqusto Cafemarkt −%2 (KDV dahil): ₺108.316,42",
     "images": [
       "images/catalog/cafemarkt/528bfdcf53c8510a.jpg"
     ],
@@ -57017,7 +56341,7 @@
     "brand": "Hobart",
     "name": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1800 Tabak/Saat",
     "price": "₺2.150.597,23 KDV dahil",
-    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1800 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CSAE.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-1800-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺2.194.486,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺2.150.597,23\nHavale / EFT: %2 indirim → ₺2.107.585,29",
+    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1800 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CSAE.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-1800-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺2.194.486,97\nEqusto Cafemarkt −%2 (KDV dahil): ₺2.150.597,23",
     "images": [
       "images/catalog/cafemarkt/190c0a96a41efb40.jpg"
     ],
@@ -57085,7 +56409,7 @@
     "brand": "Hobart",
     "name": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3240 Tabak/Saat",
     "price": "₺3.181.040,17 KDV dahil",
-    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3240 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CNAL.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-3240-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺3.245.959,36\nEqusto Cafemarkt −%2 (KDV dahil): ₺3.181.040,17\nHavale / EFT: %2 indirim → ₺3.117.419,37",
+    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 3240 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.0CNAL.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-3240-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺3.245.959,36\nEqusto Cafemarkt −%2 (KDV dahil): ₺3.181.040,17",
     "images": [
       "images/catalog/cafemarkt/db8efb9f51c33728.jpg"
     ],
@@ -57153,7 +56477,7 @@
     "brand": "Hobart",
     "name": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1620 Tabak/Saat",
     "price": "₺1.760.476,66 KDV dahil",
-    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1620 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.00CSA.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-1620-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺1.796.404,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺1.760.476,66\nHavale / EFT: %2 indirim → ₺1.725.267,13",
+    "specs": "Hobart Konveyörlü Otomatik Bulaşık Yıkama Makinesi, Kurutma Dahil, 1620 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: 9710.00CSA.00\nCafemarkt: https://www.cafemarkt.com/hobart-konveyorlu-otomatik-bulasik-yikama-makinesi-kurutma-dahil-1620-tabak-saat\nKaynak fiyat (Cafemarkt KDV dahil): ₺1.796.404,76\nEqusto Cafemarkt −%2 (KDV dahil): ₺1.760.476,66",
     "images": [
       "images/catalog/cafemarkt/3a7754fe15c142c7.jpg"
     ],
@@ -57220,7 +56544,7 @@
     "brand": "Himaksan",
     "name": "Maksan DW-500 Set Altı Bulaşık Yıkama Makinesi",
     "price": "₺72.561,78 KDV dahil",
-    "specs": "Maksan DW-500 Set Altı Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: DW.500\nCafemarkt: https://www.cafemarkt.com/maksan-dw-500-bulasik-yikama-makinesi-set-alti-304\nKaynak fiyat (Cafemarkt KDV dahil): ₺74.042,63\nEqusto Cafemarkt −%2 (KDV dahil): ₺72.561,78\nHavale / EFT: %2 indirim → ₺71.110,54",
+    "specs": "Maksan DW-500 Set Altı Bulaşık Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: DW.500\nCafemarkt: https://www.cafemarkt.com/maksan-dw-500-bulasik-yikama-makinesi-set-alti-304\nKaynak fiyat (Cafemarkt KDV dahil): ₺74.042,63\nEqusto Cafemarkt −%2 (KDV dahil): ₺72.561,78",
     "images": [
       "images/catalog/cafemarkt/a34e2fc4fbed1803.jpg",
       "images/catalog/cafemarkt/maksan-dw-500-bulasik-yikama-makinesi-set-alti-304-set-alti-bulasik-makineleri-maksan-46069-13-b.jpg",
@@ -57305,7 +56629,7 @@
     "brand": "Himaksan",
     "name": "Maksan GW 535 Bardak Yıkama Makinesi",
     "price": "₺63.742,26 KDV dahil",
-    "specs": "Maksan GW 535 Bardak Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: GW.535\nCafemarkt: https://www.cafemarkt.com/maksan-gw-535-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺65.043,12\nEqusto Cafemarkt −%2 (KDV dahil): ₺63.742,26\nHavale / EFT: %2 indirim → ₺62.467,41",
+    "specs": "Maksan GW 535 Bardak Yıkama Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: GW.535\nCafemarkt: https://www.cafemarkt.com/maksan-gw-535-bardak-yikama-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺65.043,12\nEqusto Cafemarkt −%2 (KDV dahil): ₺63.742,26",
     "images": [
       "images/catalog/cafemarkt/323f81bc4f00bfde.jpg",
       "images/catalog/cafemarkt/maksan-gw-535-bardak-yikama-makinesi-bardak-yikama-makineleri-maksan-46067-13-b.jpg",
@@ -57388,7 +56712,7 @@
     "brand": "Himaksan",
     "name": "Maksan DW-1000 Giyotin Tip Bulaşık Yıkama Makinesi, 1080 Tabak/Saat",
     "price": "₺107.885,61 KDV dahil",
-    "specs": "Maksan DW-1000 Giyotin Tip Bulaşık Yıkama Makinesi, 1080 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: DW.1000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-1000-bulasik-yikama-makinesi-giyotin-tip-304\nKaynak fiyat (Cafemarkt KDV dahil): ₺110.087,36\nEqusto Cafemarkt −%2 (KDV dahil): ₺107.885,61\nHavale / EFT: %2 indirim → ₺105.727,90",
+    "specs": "Maksan DW-1000 Giyotin Tip Bulaşık Yıkama Makinesi, 1080 Tabak/Saat\nKaynak: Cafemarkt (fiyat)\nStok: DW.1000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-1000-bulasik-yikama-makinesi-giyotin-tip-304\nKaynak fiyat (Cafemarkt KDV dahil): ₺110.087,36\nEqusto Cafemarkt −%2 (KDV dahil): ₺107.885,61",
     "images": [
       "images/catalog/cafemarkt/9bc620585365db02.jpg",
       "images/catalog/cafemarkt/maksan-dw-1000-bulasik-yikama-makinesi-giyotin-tip-304-giyotin-tip-bulasik-makineleri-maksan-46073-13-b.jpg",
@@ -57474,7 +56798,7 @@
     "brand": "Himaksan",
     "name": "Maksan DW 2000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı",
     "price": "₺441.983,00 KDV dahil",
-    "specs": "Maksan DW 2000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı\nKaynak: Cafemarkt (fiyat)\nStok: DW.2000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-2000-bulasik-yikama-makinesi-konveyorlu-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺451.003,06\nEqusto Cafemarkt −%2 (KDV dahil): ₺441.983,00\nHavale / EFT: %2 indirim → ₺433.143,34",
+    "specs": "Maksan DW 2000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı\nKaynak: Cafemarkt (fiyat)\nStok: DW.2000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-2000-bulasik-yikama-makinesi-konveyorlu-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺451.003,06\nEqusto Cafemarkt −%2 (KDV dahil): ₺441.983,00",
     "images": [
       "images/catalog/cafemarkt/8948d41975ca7d2f.jpg"
     ],
@@ -57558,7 +56882,7 @@
     "brand": "Himaksan",
     "name": "Maksan DW 3000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı",
     "price": "₺487.225,35 KDV dahil",
-    "specs": "Maksan DW 3000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı\nKaynak: Cafemarkt (fiyat)\nStok: DW.3000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-3000-bulasik-yikama-makinesi-konveyorlu-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺497.168,72\nEqusto Cafemarkt −%2 (KDV dahil): ₺487.225,35\nHavale / EFT: %2 indirim → ₺477.480,84",
+    "specs": "Maksan DW 3000 Konveyörlü Tip Bulaşık Yıkama Makinesi, Kurutmalı\nKaynak: Cafemarkt (fiyat)\nStok: DW.3000\nCafemarkt: https://www.cafemarkt.com/maksan-dw-3000-bulasik-yikama-makinesi-konveyorlu-tip\nKaynak fiyat (Cafemarkt KDV dahil): ₺497.168,72\nEqusto Cafemarkt −%2 (KDV dahil): ₺487.225,35",
     "images": [
       "images/catalog/cafemarkt/6db329bc1c82ef81.jpg"
     ],
@@ -57642,7 +56966,7 @@
     "brand": "Cambro",
     "name": "Cambro Cambox Bulaşık Taşıma Kutusu, 4 Bölmeli, Polietilen",
     "price": "₺1.942,34 KDV dahil",
-    "specs": "Cambro Cambox Bulaşık Taşıma Kutusu, 4 Bölmeli, Polietilen\nKaynak: Cafemarkt (fiyat)\nStok: 1120CBP\nCafemarkt: https://www.cafemarkt.com/cambro-cambox-bulasik-tasima-kutusu-4-bolmeli-polietilen\nKaynak fiyat (Cafemarkt KDV dahil): ₺1.981,98\nEqusto Cafemarkt −%2 (KDV dahil): ₺1.942,34\nHavale / EFT: %2 indirim → ₺1.903,49",
+    "specs": "Cambro Cambox Bulaşık Taşıma Kutusu, 4 Bölmeli, Polietilen\nKaynak: Cafemarkt (fiyat)\nStok: 1120CBP\nCafemarkt: https://www.cafemarkt.com/cambro-cambox-bulasik-tasima-kutusu-4-bolmeli-polietilen\nKaynak fiyat (Cafemarkt KDV dahil): ₺1.981,98\nEqusto Cafemarkt −%2 (KDV dahil): ₺1.942,34",
     "images": [
       "images/catalog/cambro/1120CBP-269c4e7c98.webp"
     ],
@@ -65378,10 +64702,9 @@
     "marka_urun_kodu": "DDB.02",
     "price": "₺7.810,00 KDV dahil",
     "fiyat_tl": 7810,
-    "fiyat_havale_tl": 7654,
     "images": [],
     "image": "",
-    "specs": "Ön Yıkama Duş Bataryası\n\nÜrün kodu: DDB-02\nListe fiyatı (EUR): 210\n%45 iskonto → satış EUR: 115.5\nKur (EUR/TRY): 56.3432\nEqusto satış (KDV hariç): ₺6.508,00\nEqusto satış (KDV dahil): ₺7.810,00\nHavale / EFT: %2 indirim → ₺7.654,00\nKaynak: BYKITCHEN 2027 katalog s.85",
+    "specs": "Ön Yıkama Duş Bataryası\n\nÜrün kodu: DDB-02\nListe fiyatı (EUR): 210\n%45 iskonto → satış EUR: 115.5\nKur (EUR/TRY): 56.3432\nEqusto satış (KDV hariç): ₺6.508,00\nEqusto satış (KDV dahil): ₺7.810,00\nKaynak: BYKITCHEN 2027 katalog s.85",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 210,
@@ -65400,10 +64723,9 @@
     "marka_urun_kodu": "DBY.500D",
     "price": "₺65.076,00 KDV dahil",
     "fiyat_tl": 65076,
-    "fiyat_havale_tl": 63774,
     "images": [],
     "image": "",
-    "specs": "Tezgah Altı Bulaşık Makinesi\n\nÜrün kodu: DBY-500D\nListe fiyatı (EUR): 1750\n%45 iskonto → satış EUR: 962.5\nKur (EUR/TRY): 56.3432\nEqusto satış (KDV hariç): ₺54.230,00\nEqusto satış (KDV dahil): ₺65.076,00\nHavale / EFT: %2 indirim → ₺63.774,00\nKaynak: BYKITCHEN 2027 katalog s.87",
+    "specs": "Tezgah Altı Bulaşık Makinesi\n\nÜrün kodu: DBY-500D\nListe fiyatı (EUR): 1750\n%45 iskonto → satış EUR: 962.5\nKur (EUR/TRY): 56.3432\nEqusto satış (KDV hariç): ₺54.230,00\nEqusto satış (KDV dahil): ₺65.076,00\nKaynak: BYKITCHEN 2027 katalog s.87",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1750,

@@ -28,6 +28,21 @@ function dec(v: Prisma.Decimal | null | undefined): number {
   return Number(v);
 }
 
+export const KART_KOMISYON_ORAN = 0.045;
+
+export function cardCommissionTl(urunToplam: number): { fee: number; pay: number } {
+  const g = Math.round(Number(urunToplam) * 100) / 100;
+  if (!(g > 0)) return { fee: 0, pay: 0 };
+  const fee = Math.round(g * KART_KOMISYON_ORAN * 100) / 100;
+  return { fee, pay: Math.round((g + fee) * 100) / 100 };
+}
+
+export function isCardCheckout(body: Record<string, unknown>): boolean {
+  const kaynak = String(body.kaynak || "");
+  const yontem = String(body.odeme_yontemi || "");
+  return kaynak.includes("kart") || yontem === "kart";
+}
+
 /** İstemci tutarına güvenme — kalemlerden yeniden hesapla */
 export function recomputeToplamTl(
   kalemler: unknown[],
@@ -84,14 +99,22 @@ export async function initTepeplatformCheckout(
   const clientIndirim = Number(body.indirim_tl ?? 0) || 0;
   const { finalTotal, lineMinors } = recomputeToplamTl(kalemler, clientIndirim);
   if (finalTotal < 1) throw new Error("Ödeme tutarı geçersiz (min 1 TL)");
+  const kom = cardCommissionTl(finalTotal);
+  const payTotal = kom.pay;
+  lineMinors.push({
+    sku: "KOMISYON",
+    name: "Banka komisyonu %4,5",
+    qty: 1,
+    grossMinor: tlToMinor(kom.fee),
+  });
 
-  const amountMinor = tlToMinor(finalTotal);
+  const amountMinor = tlToMinor(payTotal);
   if (amountMinor < 100) throw new Error("Ödeme tutarı geçersiz (min 1 TL)");
 
   // Sunucu tutarını kullan — istemci toplam_tl yok sayılır
   const orderBody: Record<string, unknown> = {
     ...body,
-    toplam_tl: finalTotal,
+    toplam_tl: payTotal,
     kaynak: String(body.kaynak || "web-sepet-kart"),
     durum: "beklemede",
   };
@@ -161,7 +184,7 @@ export async function initTepeplatformCheckout(
     data: {
       odemePaymentId: init.sessionId || null,
       odemeConversationId: orderRef,
-      odemePaidTl: finalTotal,
+      odemePaidTl: payTotal,
       odemePayload: {
         init,
         amountMinor,

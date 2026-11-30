@@ -17,7 +17,6 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT_DIR = path.join(ROOT, "public/data/dept");
 const DRY = process.argv.includes("--dry-run");
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
-const HAVALE_ISKONTO = 0.02;
 
 const ALLOW_FALLBACK = process.argv.includes("--allow-fallback");
 const kurMeta = await fetchTcmbEurRate();
@@ -66,19 +65,19 @@ function netEurFromRow(row) {
   return Math.round(liste * (1 - isk / 100) * 100) / 100;
 }
 
-function patchSpecs(specs, kurVal, kdvDahil, havaleTl) {
-  let s = String(specs || "");
+function stripHavaleSpecs(specs) {
+  return String(specs || "")
+    .replace(/\r?\nHavale\s*\/\s*EFT:[^\n]*/gi, "")
+    .replace(/Havale\s*\/\s*EFT:[^\n]*/gi, "");
+}
+
+function patchSpecs(specs, kurVal, kdvDahil) {
+  let s = stripHavaleSpecs(specs);
   if (!s) return s;
   s = s.replace(
     /Kur: 1 EUR = [\d.]+ TRY(?: \(KDV %\d+\))?/g,
     `Kur: 1 EUR = ${kurVal} TRY (KDV %${KDV})`,
   );
-  if (havaleTl > 0 && /Havale\s*\/\s*EFT:/i.test(s)) {
-    s = s.replace(
-      /Havale\s*\/\s*EFT:[^\n]*/i,
-      `Havale / EFT: %${Math.round(HAVALE_ISKONTO * 100)} indirim → ${fmtTry(havaleTl)}`,
-    );
-  }
   if (kdvDahil > 0 && /KDV dahil:?\s*₺/i.test(s)) {
     s = s.replace(/KDV dahil:?\s*₺[\d.\s]+(?:,\d+)?/i, `KDV dahil: ${fmtTry(kdvDahil)}`);
   }
@@ -92,12 +91,6 @@ function repriceRow(row) {
 
   const fiyat_tl_net = Math.round(netEur * kur);
   const fiyat_tl = Math.round(fiyat_tl_net * (1 + KDV / 100));
-  const hadHavale =
-    Number(row.fiyat_havale_tl) > 0 ||
-    /Havale\s*\/\s*EFT:/i.test(String(row.specs || ""));
-  const fiyat_havale_tl = hadHavale
-    ? Math.round(fiyat_tl * (1 - HAVALE_ISKONTO))
-    : null;
 
   const oldTl = Number(row.fiyat_tl) || 0;
   const oldKur = Number(row.kur_eur_try) || 0;
@@ -120,9 +113,10 @@ function repriceRow(row) {
     fiyat_tl,
     kdv_oran: Number(row.kdv_oran) > 0 ? Number(row.kdv_oran) : KDV,
     price,
-    specs: patchSpecs(row.specs, kur, fiyat_tl, fiyat_havale_tl || 0),
+    specs: patchSpecs(row.specs, kur, fiyat_tl),
   };
-  if (fiyat_havale_tl != null) next.fiyat_havale_tl = fiyat_havale_tl;
+  delete next.fiyat_havale_tl;
+  delete next.havale_iskonto_oran;
   return { next, oldTl, oldKur, netEur };
 }
 
@@ -140,6 +134,22 @@ function serializeDeptJson(rawText, rows) {
   return body;
 }
 
+function dropHavale(row) {
+  if (!row || typeof row !== "object") return false;
+  let changed = false;
+  if ("fiyat_havale_tl" in row || "havale_iskonto_oran" in row) {
+    delete row.fiyat_havale_tl;
+    delete row.havale_iskonto_oran;
+    changed = true;
+  }
+  const specs = String(row.specs || "");
+  if (/Havale\s*\/\s*EFT:/i.test(specs)) {
+    row.specs = stripHavaleSpecs(specs);
+    changed = true;
+  }
+  return changed;
+}
+
 for (const file of files) {
   const fp = path.join(DEPT_DIR, file);
   const raw = await fsp.readFile(fp, "utf8");
@@ -149,6 +159,7 @@ for (const file of files) {
   for (let i = 0; i < rows.length; i++) {
     const result = repriceRow(rows[i]);
     if (!result) {
+      if (dropHavale(rows[i])) fileChanged = true;
       skipped++;
       continue;
     }

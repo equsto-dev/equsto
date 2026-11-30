@@ -192,7 +192,6 @@ function priceBlock(row, px) {
     `Kur (EUR/TRY): ${px.kur}`,
     `Equsto satış (KDV hariç): ${fmtTry(px.netTl)}`,
     `Equsto satış (KDV dahil): ${fmtTry(px.fiyatTl)}`,
-    `Havale / EFT: %2 indirim → ${fmtTry(px.havale)}`,
     "Kaynak: BOSFOR CATALOG 2025-1",
   ].join("\n");
 }
@@ -228,8 +227,7 @@ for (const file of fs.readdirSync(DEPT)) {
     const satisEur = round2(hit.liste * SATIS_ORAN);
     const netTl = Math.round(satisEur * kur);
     const fiyatTl = Math.round(netTl * (1 + KDV / 100));
-    const havale = Math.round(fiyatTl * 0.98);
-    const px = { liste: hit.liste, satisEur, kur, netTl, fiyatTl, havale };
+    const px = { liste: hit.liste, satisEur, kur, netTl, fiyatTl };
     const old = Number(row.fiyat_tl) || 0;
     row.liste_fiyati_eur = hit.liste;
     row.satis_fiyati_eur = satisEur;
@@ -240,8 +238,8 @@ for (const file of fs.readdirSync(DEPT)) {
     row.kdv_oran = KDV;
     row.fiyat_tl_net = netTl;
     row.fiyat_tl = fiyatTl;
-    row.fiyat_havale_tl = havale;
-    row.havale_iskonto_oran = 2;
+    delete row.fiyat_havale_tl;
+    delete row.havale_iskonto_oran;
     row.price = `${fmtTry(fiyatTl)} KDV dahil`;
     row.para_birimi = "EUR";
     row.fiyat_kaynak = "bosfor-catalog-2025-1";

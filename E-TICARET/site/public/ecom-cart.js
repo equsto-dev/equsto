@@ -1315,8 +1315,26 @@
     return { net: net, kdv: kdv, gross: g };
   }
 
-  function summaryVatRows(gross, extraHtml) {
+  var KART_KOMISYON_ORAN = 0.045;
+
+  function cardPaySelected() {
+    var kart = document.getElementById('eq-odeme-kart');
+    var wrap = document.getElementById('eq-odeme-kart-label');
+    return !!(kart && kart.checked && wrap && !wrap.hidden);
+  }
+
+  function cardCommission(gross) {
+    var g = Math.round(Number(gross) * 100) / 100;
+    if (!(g > 0)) return { fee: 0, pay: 0 };
+    var fee = Math.round(g * KART_KOMISYON_ORAN * 100) / 100;
+    return { fee: fee, pay: Math.round((g + fee) * 100) / 100 };
+  }
+
+  function summaryVatRows(gross, extraHtml, withCard) {
     var s = splitKdvDahil(gross);
+    var kom = withCard ? cardCommission(s.gross) : null;
+    var totalLabel = kom ? 'Ödenecek' : __cartT('cart.inc_vat', 'KDV dahil');
+    var totalAmt = kom ? kom.pay : s.gross;
     return (
       '<li><span>' +
       escHtml(__cartT('cart.ex_vat', 'KDV hariç')) +
@@ -1329,10 +1347,19 @@
       escHtml(formatMoneyTL(s.kdv)) +
       '</span></li>' +
       (extraHtml || '') +
+      (kom
+        ? '<li><span>' +
+          escHtml(__cartT('cart.inc_vat', 'KDV dahil')) +
+          '</span><span>₺' +
+          escHtml(formatMoneyTL(s.gross)) +
+          '</span></li><li><span>Banka komisyonu (%4,5)</span><span>₺' +
+          escHtml(formatMoneyTL(kom.fee)) +
+          '</span></li>'
+        : '') +
       '<li class="eq-cart-summary-rows__total"><span>' +
-      escHtml(__cartT('cart.inc_vat', 'KDV dahil')) +
+      escHtml(totalLabel) +
       '</span><span>₺' +
-      escHtml(formatMoneyTL(s.gross)) +
+      escHtml(formatMoneyTL(totalAmt)) +
       '</span></li>'
     );
   }
@@ -1725,7 +1752,7 @@
     }
     nodes.forEach(function (rowsEl) {
       if (rowsEl.id === 'equsto-checkout-summary-rows' && arr.length && !cartIsQuoteOnly(arr)) {
-        rowsEl.innerHTML = summaryVatRows(cartSubtotal(arr));
+        rowsEl.innerHTML = summaryVatRows(cartSubtotal(arr), '', cardPaySelected());
         return;
       }
       rowsEl.innerHTML = html;
@@ -2810,6 +2837,7 @@
   function updatePlaceLabel() {
     var btn = document.getElementById('equsto-checkout-place');
     if (btn && !btn.disabled) btn.textContent = placeButtonLabel();
+    renderSummaryRows();
   }
 
   function showCheckoutStep(step) {
@@ -3013,13 +3041,19 @@
         ara_toplam_tl: birim * adet,
       };
     });
+    var urun = Math.round(Number(finalToplam) * 100) / 100;
+    var kart = String(kaynak || '').indexOf('kart') >= 0;
+    var kom = kart ? cardCommission(urun) : null;
     var payload = {
       musteri: { ad: contact.ad, telefon: contact.tel, eposta: contact.eposta },
       not: contact.not || '',
       kalemler: kalemler,
       toplam_kalem: kalemler.length,
       toplam_adet: totalQty(arr),
-      toplam_tl: finalToplam,
+      toplam_tl: kom ? kom.pay : urun,
+      urun_toplam_tl: urun,
+      odeme_yontemi: kart ? 'kart' : 'havale',
+      banka_komisyon_tl: kom ? kom.fee : 0,
       kaynak: kaynak,
       sozlesme_onay: true,
       istek_id: checkoutRequestId(),

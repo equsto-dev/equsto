@@ -22,8 +22,9 @@ export default function OnBilgilendirmePage() {
         <DistanceSaleSeller />
         <h2>Teslimat ve bedel</h2>
         <p>
-          Ürün bedeli sipariş özetinde KDV hariç, KDV ve KDV dahil olarak yazılır. Sipariş tutarına kargo bedeli
-          eklenmez. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce
+          Ürün bedeli sipariş özetinde KDV hariç, KDV ve KDV dahil olarak yazılır. Havale ile ödeme bu KDV dahil
+          fiyattır. Kart ile ödemede aynı fiyata %4,5 banka komisyonu eklenir; komisyon tutarı ödeme adımında ayrıca
+          gösterilir. Sipariş tutarına kargo bedeli eklenmez. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce
           yazılan teklif süresidir. Süre ayrıca kararlaştırılmamışsa teslim 30 günü aşmaz.
         </p>
         <h2>Cayma</h2>
