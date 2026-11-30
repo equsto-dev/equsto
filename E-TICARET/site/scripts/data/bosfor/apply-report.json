@@ -1,0 +1,994 @@
+{
+  "at": "2026-11-30T16:55:38.576Z",
+  "kur": {
+    "rate": 55.5174,
+    "tcmbDate": "30.11.2026",
+    "fallback": false
+  },
+  "updated": [
+    {
+      "sku": "UPS.25",
+      "file": "hazirlik.json",
+      "liste": 2585,
+      "satisEur": 1163.25,
+      "old": 83472.84,
+      "fiyatTl": 77497,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.35",
+      "file": "hazirlik.json",
+      "liste": 2926,
+      "satisEur": 1316.7,
+      "old": 94340.93,
+      "fiyatTl": 87720,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.190.C",
+      "file": "hazirlik.json",
+      "liste": 450,
+      "satisEur": 202.5,
+      "old": 13585.09,
+      "fiyatTl": 13490,
+      "alias": ""
+    },
+    {
+      "sku": "USO",
+      "file": "hazirlik.json",
+      "liste": 815,
+      "satisEur": 366.75,
+      "old": 19622.91,
+      "fiyatTl": 24433,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.10",
+      "file": "hazirlik.json",
+      "liste": 2024,
+      "satisEur": 910.8,
+      "old": 62121.23,
+      "fiyatTl": 60678,
+      "alias": ""
+    },
+    {
+      "sku": "USD",
+      "file": "hazirlik.json",
+      "liste": 605,
+      "satisEur": 272.25,
+      "old": 19622.91,
+      "fiyatTl": 18138,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.250.C",
+      "file": "hazirlik.json",
+      "liste": 570,
+      "satisEur": 256.5,
+      "old": 17207.78,
+      "fiyatTl": 17088,
+      "alias": ""
+    },
+    {
+      "sku": "USH.10T",
+      "file": "hazirlik.json",
+      "liste": 2783,
+      "satisEur": 1252.35,
+      "old": 82499.62,
+      "fiyatTl": 83432,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.25M",
+      "file": "hazirlik.json",
+      "liste": 1738,
+      "satisEur": 782.1,
+      "old": 53585.65,
+      "fiyatTl": 52104,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.12P",
+      "file": "hazirlik.json",
+      "liste": 1679,
+      "satisEur": 755.55,
+      "old": 55849.83,
+      "fiyatTl": 50335,
+      "alias": ""
+    },
+    {
+      "sku": "UHA.30",
+      "file": "hazirlik.json",
+      "liste": 1397,
+      "satisEur": 628.65,
+      "old": 42264.73,
+      "fiyatTl": 41881,
+      "alias": ""
+    },
+    {
+      "sku": "USD.01",
+      "file": "hazirlik.json",
+      "liste": 1463,
+      "satisEur": 658.35,
+      "old": 47547.83,
+      "fiyatTl": 43860,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.15M",
+      "file": "hazirlik.json",
+      "liste": 1254,
+      "satisEur": 564.3,
+      "old": 40000.55,
+      "fiyatTl": 37594,
+      "alias": ""
+    },
+    {
+      "sku": "UZK.02",
+      "file": "hazirlik.json",
+      "liste": 2376,
+      "satisEur": 1069.2,
+      "old": 76982.19,
+      "fiyatTl": 71231,
+      "alias": ""
+    },
+    {
+      "sku": "UHA.40",
+      "file": "hazirlik.json",
+      "liste": 1606,
+      "satisEur": 722.7,
+      "old": 48302.55,
+      "fiyatTl": 48146,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.10F",
+      "file": "hazirlik.json",
+      "liste": 2585,
+      "satisEur": 1163.25,
+      "old": 83472.84,
+      "fiyatTl": 77497,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.35F",
+      "file": "hazirlik.json",
+      "liste": 3487,
+      "satisEur": 1569.15,
+      "old": 112454.37,
+      "fiyatTl": 104538,
+      "alias": ""
+    },
+    {
+      "sku": "UZK.01",
+      "file": "hazirlik.json",
+      "liste": 2783,
+      "satisEur": 1252.35,
+      "old": 89812.56,
+      "fiyatTl": 83432,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.60M",
+      "file": "hazirlik.json",
+      "liste": 6446,
+      "satisEur": 2900.7,
+      "old": 209059.48,
+      "fiyatTl": 193247,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.25F",
+      "file": "hazirlik.json",
+      "liste": 3201,
+      "satisEur": 1440.45,
+      "old": 103397.65,
+      "fiyatTl": 95964,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.35T",
+      "file": "hazirlik.json",
+      "liste": 1606,
+      "satisEur": 722.7,
+      "old": 52830.92,
+      "fiyatTl": 48146,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.40T.3",
+      "file": "hazirlik.json",
+      "liste": 5401,
+      "satisEur": 2430.45,
+      "old": 175096.75,
+      "fiyatTl": 161918,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.30M",
+      "file": "hazirlik.json",
+      "liste": 5016,
+      "satisEur": 2257.2,
+      "old": 162266.38,
+      "fiyatTl": 150377,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.40M",
+      "file": "hazirlik.json",
+      "liste": 6094,
+      "satisEur": 2742.3,
+      "old": 197738.57,
+      "fiyatTl": 182694,
+      "alias": ""
+    },
+    {
+      "sku": "USD.02",
+      "file": "hazirlik.json",
+      "liste": 1639,
+      "satisEur": 737.55,
+      "old": 52830.92,
+      "fiyatTl": 49136,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.60T.3",
+      "file": "hazirlik.json",
+      "liste": 5709,
+      "satisEur": 2569.05,
+      "old": 185662.93,
+      "fiyatTl": 171152,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.10T",
+      "file": "hazirlik.json",
+      "liste": 1045,
+      "satisEur": 470.25,
+      "old": 34717.46,
+      "fiyatTl": 31328,
+      "alias": ""
+    },
+    {
+      "sku": "UEK.01",
+      "file": "hazirlik.json",
+      "liste": 2024,
+      "satisEur": 910.8,
+      "old": 75472.74,
+      "fiyatTl": 60678,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.10M",
+      "file": "hazirlik.json",
+      "liste": 1045,
+      "satisEur": 470.25,
+      "old": 34717.46,
+      "fiyatTl": 31328,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.5M",
+      "file": "hazirlik.json",
+      "liste": 869,
+      "satisEur": 391.05,
+      "old": 28679.64,
+      "fiyatTl": 26052,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.50M",
+      "file": "hazirlik.json",
+      "liste": 2508,
+      "satisEur": 1128.6,
+      "old": 86793.65,
+      "fiyatTl": 75188,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.25M",
+      "file": "hazirlik.json",
+      "liste": 1408,
+      "satisEur": 633.6,
+      "old": 46793.1,
+      "fiyatTl": 42211,
+      "alias": ""
+    },
+    {
+      "sku": "USH.25T",
+      "file": "hazirlik.json",
+      "liste": 6270,
+      "satisEur": 2821.5,
+      "old": 203776.39,
+      "fiyatTl": 187970,
+      "alias": ""
+    },
+    {
+      "sku": "USH.50T",
+      "file": "hazirlik.json",
+      "liste": 12177,
+      "satisEur": 5479.65,
+      "old": 377363.68,
+      "fiyatTl": 365059,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.15T",
+      "file": "hazirlik.json",
+      "liste": 1254,
+      "satisEur": 564.3,
+      "old": 40000.55,
+      "fiyatTl": 37594,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.5M",
+      "file": "hazirlik.json",
+      "liste": 1045,
+      "satisEur": 470.25,
+      "old": 33962.73,
+      "fiyatTl": 31328,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.100M",
+      "file": "hazirlik.json",
+      "liste": 3663,
+      "satisEur": 1648.35,
+      "old": 116982.74,
+      "fiyatTl": 109814,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.100M",
+      "file": "hazirlik.json",
+      "liste": 4268,
+      "satisEur": 1920.6,
+      "old": 134341.47,
+      "fiyatTl": 127952,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.50T",
+      "file": "hazirlik.json",
+      "liste": 2508,
+      "satisEur": 1128.6,
+      "old": 86793.65,
+      "fiyatTl": 75188,
+      "alias": ""
+    },
+    {
+      "sku": "UEK.02T",
+      "file": "hazirlik.json",
+      "liste": 2442,
+      "satisEur": 1098.9,
+      "old": 81510.56,
+      "fiyatTl": 73210,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.25T",
+      "file": "hazirlik.json",
+      "liste": 1408,
+      "satisEur": 633.6,
+      "old": 46793.1,
+      "fiyatTl": 42211,
+      "alias": ""
+    },
+    {
+      "sku": "UHA.40Y",
+      "file": "hazirlik.json",
+      "liste": 1606,
+      "satisEur": 722.7,
+      "old": 48302.55,
+      "fiyatTl": 48146,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.42PTA",
+      "file": "hazirlik.json",
+      "liste": 7866,
+      "satisEur": 3539.7,
+      "old": 247550.58,
+      "fiyatTl": 235818,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.20M",
+      "file": "hazirlik.json",
+      "liste": 4180,
+      "satisEur": 1881,
+      "old": 135850.92,
+      "fiyatTl": 125314,
+      "alias": ""
+    },
+    {
+      "sku": "UHA.30Y",
+      "file": "hazirlik.json",
+      "liste": 1397,
+      "satisEur": 628.65,
+      "old": 42264.73,
+      "fiyatTl": 41881,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.20T.2",
+      "file": "hazirlik.json",
+      "liste": 3487,
+      "satisEur": 1569.15,
+      "old": 108680.75,
+      "fiyatTl": 104538,
+      "alias": ""
+    },
+    {
+      "sku": "UPM.30T.2",
+      "file": "hazirlik.json",
+      "liste": 4323,
+      "satisEur": 1945.35,
+      "old": 135850.92,
+      "fiyatTl": 129601,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.22T",
+      "file": "hazirlik.json",
+      "liste": 1679,
+      "satisEur": 755.55,
+      "old": 55849.83,
+      "fiyatTl": 50335,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.32T",
+      "file": "hazirlik.json",
+      "liste": 1955,
+      "satisEur": 879.75,
+      "old": 64906.56,
+      "fiyatTl": 58609,
+      "alias": ""
+    },
+    {
+      "sku": "USH.15T",
+      "file": "hazirlik.json",
+      "liste": 3311,
+      "satisEur": 1489.95,
+      "old": 99624.02,
+      "fiyatTl": 99262,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.10M",
+      "file": "hazirlik.json",
+      "liste": 1254,
+      "satisEur": 564.3,
+      "old": 40000.55,
+      "fiyatTl": 37594,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.10T",
+      "file": "hazirlik.json",
+      "liste": 1254,
+      "satisEur": 564.3,
+      "old": 40000.55,
+      "fiyatTl": 37594,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.22PT",
+      "file": "hazirlik.json",
+      "liste": 2484,
+      "satisEur": 1117.8,
+      "old": 85284.2,
+      "fiyatTl": 74468,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.42PT",
+      "file": "hazirlik.json",
+      "liste": 7279,
+      "satisEur": 3275.55,
+      "old": 232456.03,
+      "fiyatTl": 218220,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.32PM",
+      "file": "hazirlik.json",
+      "liste": 2840,
+      "satisEur": 1278,
+      "old": 104907.11,
+      "fiyatTl": 85141,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.130PT",
+      "file": "hazirlik.json",
+      "liste": 20010,
+      "satisEur": 9004.5,
+      "old": 739632.82,
+      "fiyatTl": 599887,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.42PTS",
+      "file": "hazirlik.json",
+      "liste": 12696,
+      "satisEur": 5713.2,
+      "old": 392458.23,
+      "fiyatTl": 380618,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.35M",
+      "file": "hazirlik.json",
+      "liste": 1606,
+      "satisEur": 722.7,
+      "old": 52830.92,
+      "fiyatTl": 48146,
+      "alias": ""
+    },
+    {
+      "sku": "USH.100T",
+      "file": "hazirlik.json",
+      "liste": 19426,
+      "satisEur": 8741.7,
+      "old": 597744.07,
+      "fiyatTl": 582379,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.15M",
+      "file": "hazirlik.json",
+      "liste": 1540,
+      "satisEur": 693,
+      "old": 47547.83,
+      "fiyatTl": 46169,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.25T",
+      "file": "hazirlik.json",
+      "liste": 1738,
+      "satisEur": 782.1,
+      "old": 53585.65,
+      "fiyatTl": 52104,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.35M",
+      "file": "hazirlik.json",
+      "liste": 2002,
+      "satisEur": 900.9,
+      "old": 61887.65,
+      "fiyatTl": 60019,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.50T",
+      "file": "hazirlik.json",
+      "liste": 2970,
+      "satisEur": 1336.5,
+      "old": 104605.21,
+      "fiyatTl": 89039,
+      "alias": ""
+    },
+    {
+      "sku": "UHM.100T",
+      "file": "hazirlik.json",
+      "liste": 3663,
+      "satisEur": 1648.35,
+      "old": 116982.74,
+      "fiyatTl": 109814,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.32PT",
+      "file": "hazirlik.json",
+      "liste": 2840,
+      "satisEur": 1278,
+      "old": 97359.83,
+      "fiyatTl": 85141,
+      "alias": ""
+    },
+    {
+      "sku": "USH.35T",
+      "file": "hazirlik.json",
+      "liste": 6611,
+      "satisEur": 2974.95,
+      "old": 221135.12,
+      "fiyatTl": 198193,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.35T",
+      "file": "hazirlik.json",
+      "liste": 2002,
+      "satisEur": 900.9,
+      "old": 61887.65,
+      "fiyatTl": 60019,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.50M",
+      "file": "hazirlik.json",
+      "liste": 2970,
+      "satisEur": 1336.5,
+      "old": 104605.21,
+      "fiyatTl": 89039,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.250",
+      "file": "hazirlik.json",
+      "liste": 370,
+      "satisEur": 166.5,
+      "old": 11169.96,
+      "fiyatTl": 11093,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.190",
+      "file": "hazirlik.json",
+      "liste": 280,
+      "satisEur": 126,
+      "old": 8452.95,
+      "fiyatTl": 8394,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.400.C",
+      "file": "hazirlik.json",
+      "liste": 720,
+      "satisEur": 324,
+      "old": 21736.15,
+      "fiyatTl": 21586,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.500",
+      "file": "hazirlik.json",
+      "liste": 560,
+      "satisEur": 252,
+      "old": 16905.89,
+      "fiyatTl": 16788,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.400",
+      "file": "hazirlik.json",
+      "liste": 520,
+      "satisEur": 234,
+      "old": 15698.33,
+      "fiyatTl": 15589,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.12",
+      "file": "hazirlik.json",
+      "liste": 1253,
+      "satisEur": 563.85,
+      "old": 41510.01,
+      "fiyatTl": 37564,
+      "alias": ""
+    },
+    {
+      "sku": "UBL.600",
+      "file": "hazirlik.json",
+      "liste": 600,
+      "satisEur": 270,
+      "old": 18113.46,
+      "fiyatTl": 17988,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.32M",
+      "file": "hazirlik.json",
+      "liste": 1955,
+      "satisEur": 879.75,
+      "old": 72453.83,
+      "fiyatTl": 58609,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.22M",
+      "file": "hazirlik.json",
+      "liste": 1679,
+      "satisEur": 755.55,
+      "old": 60378.19,
+      "fiyatTl": 50335,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.22PM",
+      "file": "hazirlik.json",
+      "liste": 2484,
+      "satisEur": 1117.8,
+      "old": 89812.56,
+      "fiyatTl": 74468,
+      "alias": ""
+    },
+    {
+      "sku": "UKM.32PTS",
+      "file": "hazirlik.json",
+      "liste": 7935,
+      "satisEur": 3570.75,
+      "old": 268682.94,
+      "fiyatTl": 237887,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.100T",
+      "file": "hazirlik.json",
+      "liste": 4268,
+      "satisEur": 1920.6,
+      "old": 134341.47,
+      "fiyatTl": 127952,
+      "alias": ""
+    },
+    {
+      "sku": "UHMK.15T",
+      "file": "hazirlik.json",
+      "liste": 1540,
+      "satisEur": 693,
+      "old": 47547.83,
+      "fiyatTl": 46169,
+      "alias": ""
+    },
+    {
+      "sku": "UKMO.32.PM",
+      "file": "hazirlik.json",
+      "liste": 2047,
+      "satisEur": 921.15,
+      "old": 61887.65,
+      "fiyatTl": 61368,
+      "alias": "UKMO32PM"
+    },
+    {
+      "sku": "UPS.50T",
+      "file": "hazirlik.json",
+      "liste": 5709,
+      "satisEur": 2569.05,
+      "old": 175096.75,
+      "fiyatTl": 171152,
+      "alias": ""
+    },
+    {
+      "sku": "UKMO.32M",
+      "file": "hazirlik.json",
+      "liste": 1541,
+      "satisEur": 693.45,
+      "old": 59588.43,
+      "fiyatTl": 46199,
+      "alias": "UKMO32M"
+    },
+    {
+      "sku": "UPS.50FT",
+      "file": "hazirlik.json",
+      "liste": 6402,
+      "satisEur": 2880.9,
+      "old": 190191.3,
+      "fiyatTl": 191928,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.25T",
+      "file": "hazirlik.json",
+      "liste": 2585,
+      "satisEur": 1163.25,
+      "old": 83472.84,
+      "fiyatTl": 77497,
+      "alias": ""
+    },
+    {
+      "sku": "UPS.10T",
+      "file": "hazirlik.json",
+      "liste": 2024,
+      "satisEur": 910.8,
+      "old": 65359.39,
+      "fiyatTl": 60678,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22M",
+      "file": "sogutma.json",
+      "liste": 2507,
+      "satisEur": 1128.15,
+      "old": 87548.38,
+      "fiyatTl": 75158,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22PMY",
+      "file": "sogutma.json",
+      "liste": 4209,
+      "satisEur": 1894.05,
+      "old": 142643.47,
+      "fiyatTl": 126184,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22PT",
+      "file": "sogutma.json",
+      "liste": 3208,
+      "satisEur": 1443.6,
+      "old": 102642.93,
+      "fiyatTl": 96174,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32PM",
+      "file": "sogutma.json",
+      "liste": 3565,
+      "satisEur": 1604.25,
+      "old": 127397.98,
+      "fiyatTl": 106877,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22PTY",
+      "file": "sogutma.json",
+      "liste": 4209,
+      "satisEur": 1894.05,
+      "old": 139624.56,
+      "fiyatTl": 126184,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22PM",
+      "file": "sogutma.json",
+      "liste": 3208,
+      "satisEur": 1443.6,
+      "old": 107171.29,
+      "fiyatTl": 96174,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.42PT",
+      "file": "sogutma.json",
+      "liste": 8004,
+      "satisEur": 3601.8,
+      "old": 259626.22,
+      "fiyatTl": 239956,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32PT",
+      "file": "sogutma.json",
+      "liste": 3565,
+      "satisEur": 1604.25,
+      "old": 119850.71,
+      "fiyatTl": 106877,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32PTY",
+      "file": "sogutma.json",
+      "liste": 4565,
+      "satisEur": 2054.25,
+      "old": 150039.8,
+      "fiyatTl": 136856,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32M",
+      "file": "sogutma.json",
+      "liste": 2898,
+      "satisEur": 1304.1,
+      "old": 103397.65,
+      "fiyatTl": 86880,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.42PTA",
+      "file": "sogutma.json",
+      "liste": 8729,
+      "satisEur": 3928.05,
+      "old": 274720.76,
+      "fiyatTl": 261690,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32PMY",
+      "file": "sogutma.json",
+      "liste": 4565,
+      "satisEur": 2054.25,
+      "old": 157587.08,
+      "fiyatTl": 136856,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.22T",
+      "file": "sogutma.json",
+      "liste": 2507,
+      "satisEur": 1128.15,
+      "old": 83020.01,
+      "fiyatTl": 75158,
+      "alias": ""
+    },
+    {
+      "sku": "UKMS.32T",
+      "file": "sogutma.json",
+      "liste": 2898,
+      "satisEur": 1304.1,
+      "old": 95850.38,
+      "fiyatTl": 86880,
+      "alias": ""
+    }
+  ],
+  "skipped": [
+    {
+      "sku": "UKM.130PTD",
+      "name": "Bosfor No:130 Donuk Et Çekme Makinesi, Paslanmaz Kafa, Trifaze",
+      "file": "hazirlik.json",
+      "fiyat_tl": 100997.64
+    },
+    {
+      "sku": "UKMS.130PTS",
+      "name": "Bosfor Et Kıyma Makinesi, No:130, Sinir Ayıklamalı, Trifaze",
+      "file": "hazirlik.json",
+      "fiyat_tl": 920507.89
+    },
+    {
+      "sku": "UPM.30T.3",
+      "name": "Bosfor Planet Mikser, 3 Devirli, 30 L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 17294.12
+    },
+    {
+      "sku": "USD.01Y",
+      "name": "Bosfor Yeni Model Sebze Doğrama Makinesi, Setüstü",
+      "file": "hazirlik.json",
+      "fiyat_tl": 47547.83
+    },
+    {
+      "sku": "USD.02Y",
+      "name": "Bosfor Yeni Model Sebze Doğrama Makinesi, Ayaklı",
+      "file": "hazirlik.json",
+      "fiyat_tl": 52830.92
+    },
+    {
+      "sku": "UHM.5T",
+      "name": "Bosfor Hamur Yoğurma Makinesi, Trifaze, 5 kg, 16 L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 28679.64
+    },
+    {
+      "sku": "UHMK.5T",
+      "name": "Bosfor Hamur Yoğurma Makinesi, Trifaze, Kafesli, 5 kg, 16 L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 33962.73
+    },
+    {
+      "sku": "UKMS.130PTD",
+      "name": "Bosfor UKM-130PTD Donuk Et Çekme Makinesi, Paslanmaz Kafa, Soğutmalı",
+      "file": "hazirlik.json",
+      "fiyat_tl": 110682.36
+    },
+    {
+      "sku": "UKMS.22TY",
+      "name": "Bosfor No:22 Yeni Model Et Kıyma Makinesi, Soğutmalı, Sfero Döküm Kafa, Trifaze",
+      "file": "sogutma.json",
+      "fiyat_tl": 76563.98
+    },
+    {
+      "sku": "UKMS.22MY",
+      "name": "Bosfor No:22 Yeni Model Et Kıyma Makinesi, Sfero Döküm Kafa, Soğutmalı",
+      "file": "sogutma.json",
+      "fiyat_tl": 76563.98
+    },
+    {
+      "sku": "UKMS.32TY",
+      "name": "Bosfor No:32 Yeni Model Et Kıyma Makinesi, Soğutmalı, Sfero Döküm Kafa, Trifaze",
+      "file": "sogutma.json",
+      "fiyat_tl": 88261.26
+    },
+    {
+      "sku": "UKMS.32MY",
+      "name": "Bosfor No:32 Yeni Model Et Kıyma Makinesi, Sfero Döküm Kafa, Soğutmalı",
+      "file": "sogutma.json",
+      "fiyat_tl": 88261.26
+    }
+  ],
+  "locked": []
+}

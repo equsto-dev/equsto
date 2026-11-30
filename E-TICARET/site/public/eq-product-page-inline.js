@@ -4824,14 +4824,7 @@ window.searchFilter = window.searchFilter || function () {};
             )
           ) +
           "</p>"
-        : '<p class="eq-cmf-quote-note eq-cmf-quote-note--process">' +
-          esc(
-            __pdpT(
-              "pdp.quote_process",
-              "Teklif için: model/ölçü, adet ve teslim şehri yeterli. WhatsApp veya telefon ile yazın; Satış Mühendisliği dönüş yapar."
-            )
-          ) +
-          "</p>";
+        : "";
       var primaryHtml = parts.quoteOnly
         ? epdpQuoteWaButtonHtml(waMsg, true)
         : epdpCartAddButtonHtml(cartU) +
