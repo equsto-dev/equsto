@@ -1,6 +1,8 @@
 /**
  * YÜKSEL YERLİ 2025 PDF → dept/*.json + ekipmanlar.json
- * Liste fiyatı üzerinden %55 iskonto (müşteri liste fiyatının %45'ini öder).
+ *
+ * Sayfa 29–109 (soğutucu + dondurucu): liste × 0.40 × 1.067 × 1.10 (%60 isk + %6.7 ÖTV + %10 kar)
+ * Diğer: liste × 0.40 × 1.10 (satış %40 + %10 kar)
  *
  *   npm run catalog:yuksel:yerli:import
  */
@@ -15,8 +17,12 @@ const YUKSEL_SRC = path.join(ROOT, "public/data/fiyat-listeleri/yuksel/2025-yerl
 const IMG_MAP = path.join(ROOT, "public/data/fiyat-listeleri/yuksel/2025-yerli/_pdf-images-map.json");
 const DEPT_DIR = path.join(ROOT, "public/data/dept");
 
-const ISKONTO = Number(process.env.EQUSTO_YUKSEL_ISKONTO || "0.55");
-const NET_MULT = Math.max(0, Math.min(1, 1 - ISKONTO));
+const PAY_FACTOR = Number(process.env.EQUSTO_YUKSEL_PAY_FACTOR || "0.40");
+const KAR = Number(process.env.EQUSTO_YUKSEL_KAR || "0.10");
+const OTV = Number(process.env.EQUSTO_YUKSEL_OTV || "0.067");
+const PAGE_OTV_MIN = 29;
+const PAGE_OTV_MAX = 109;
+const ISKONTO = 1 - PAY_FACTOR; // 0.60
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
 const BRAND = "Yüksel Endüstriyel";
 const BRAND_PORTABIANCO = "PORTABIANCO";
@@ -51,14 +57,25 @@ function fmtTry(n) {
   return `${int},${parts[1]}`;
 }
 
-function priceFromEuro(listEur) {
-  const netEur = Math.round(listEur * NET_MULT * 100) / 100;
+function pageUsesOtv(page) {
+  const p = Number(page);
+  return Number.isFinite(p) && p >= PAGE_OTV_MIN && p <= PAGE_OTV_MAX;
+}
+
+function priceFromEuro(listEur, page) {
+  const withOtv = pageUsesOtv(page);
+  let netEur = Number(listEur) * PAY_FACTOR;
+  if (withOtv) netEur *= 1 + OTV;
+  netEur *= 1 + KAR;
+  netEur = Math.round(netEur * 100) / 100;
   const netTry = netEur * EUR_TRY;
   const kdvDahil = netTry * (1 + KDV / 100);
   return {
     netEur,
-    price: `₺${fmtTry(netTry)} + KDV\nKDV Dahil ₺${fmtTry(kdvDahil)}`,
-    fiyat_tl: Math.round(netTry),
+    withOtv,
+    price: `₺${fmtTry(Math.round(kdvDahil))} KDV dahil`,
+    fiyat_tl_net: Math.round(netTry),
+    fiyat_tl: Math.round(kdvDahil),
   };
 }
 
@@ -221,7 +238,10 @@ function buildName(item, brand) {
   return `Yüksel ${sub} ${model}`.replace(/\s+/g, " ").trim();
 }
 
-function buildSpecs(item, listEur, netEur, name) {
+function buildSpecs(item, listEur, netEur, name, withOtv) {
+  const netLine = withOtv
+    ? `Equsto net (%${Math.round(ISKONTO * 100)} iskonto + %${(OTV * 100).toFixed(1)} ÖTV + %${Math.round(KAR * 100)} kar, EUR): ${netEur.toFixed(2)}`
+    : `Equsto net (satış %${Math.round(PAY_FACTOR * 100)} + %${Math.round(KAR * 100)} kar, EUR): ${netEur.toFixed(2)}`;
   return [
     name,
     "",
@@ -232,9 +252,7 @@ function buildSpecs(item, listEur, netEur, name) {
     item.guc_kw ? `Güç: ${item.guc_kw}` : "",
     item.voltaj ? `Voltaj: ${item.voltaj}` : "",
     listEur != null ? `Liste fiyatı (EUR): ${listEur}` : "",
-    netEur != null
-      ? `Equsto net (%${Math.round(ISKONTO * 100)} iskonto, EUR): ${netEur.toFixed(2)}`
-      : "",
+    netEur != null ? netLine : "",
     `Kur: 1 EUR = ${EUR_TRY} TRY (KDV %${KDV})`,
   ]
     .filter(Boolean)
@@ -309,32 +327,38 @@ function isYukselYerliShopExcluded(item) {
 
 function buildRow(item, imgMap) {
   const listEur = Number(item.fiyat_euro);
-  const { netEur, price, fiyat_tl } = priceFromEuro(listEur);
+  const { netEur, price, fiyat_tl, fiyat_tl_net, withOtv } = priceFromEuro(listEur, item.page);
   const category = mapCategory(item);
   const deptFile = mapDeptFile(item, category);
   const brand = brandFor(item, category, deptFile);
   const name = buildName(item, brand);
   const model = String(item.model || "").trim();
 
-  return {
+  const row = {
     category,
     brand,
     name,
     price,
-    specs: buildSpecs(item, listEur, netEur, name),
+    specs: buildSpecs(item, listEur, netEur, name, withOtv),
     images: resolveImage(item, imgMap),
     sku: String(item.sku || normModel(model)),
     model,
     fiyat_tl,
+    fiyat_tl_net,
     liste_fiyati_eur: listEur,
     satis_eur_net: netEur,
+    satis_eur_indirimli: netEur,
     iskonto_oran: Math.round(ISKONTO * 100),
+    kar_oran: Math.round(KAR * 100),
     kaynak_fiyat_listesi: item.kaynak || KAYNAK,
+    fiyat_kaynak: KAYNAK,
     dept: deptFile,
     page: item.page,
     id: slugId(model),
     pdf_page: item.page,
   };
+  if (withOtv) row.otv_oran = OTV * 100;
+  return row;
 }
 
 function main() {
@@ -384,7 +408,8 @@ function main() {
 
   const withImg = rows.filter((r) => r.images.length > 0).length;
   console.log(
-    `[yuksel-yerli] İskonto %${Math.round(ISKONTO * 100)} → net çarpan ${NET_MULT}, EUR→TRY ${EUR_TRY}`,
+    `[yuksel-yerli] satış %${Math.round(PAY_FACTOR * 100)} + kar %${Math.round(KAR * 100)}` +
+      ` | sayfa ${PAGE_OTV_MIN}–${PAGE_OTV_MAX}: +ÖTV %${(OTV * 100).toFixed(1)} | EUR→TRY ${EUR_TRY}`,
   );
   console.log(`[yuksel-yerli] ${mergedTotal} ürün, ${withImg} görsel, ${skipped} atlanan, ${excluded} vitrin dışı`);
 
