@@ -6,7 +6,7 @@
 ;(function () {
   "use strict";
 
-  var CATALOG_V = "20261130-bosfor-5";
+  var CATALOG_V = "20261201-bosfor-55";
   var __fullMem = null;
   var __fullInflight = null;
   var __deptMem = Object.create(null);

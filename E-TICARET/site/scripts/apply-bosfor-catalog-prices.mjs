@@ -1,8 +1,8 @@
 /**
  * BOSFOR CATALOG 2025-1 → mevcut Bosfor satırları.
  *
- * Kullanıcı: %55 iskonto (satış = listenin %45'i), sonra bu tutara %5 iskonto.
- * Liste EURO, kur TCMB efektif satış, üzerine KDV %20. Havale indirimi yok.
+ * Kullanıcı: satış = listenin %55'i, üzerine KDV %20. Ekstra %5 yok.
+ * Liste EURO, kur TCMB efektif satış. Havale indirimi yok.
  *
  * Katalogda olmayan kodlara fiyat uydurulmaz.
  *
@@ -16,8 +16,7 @@ import { fetchTcmbEurRate } from "./fetch-tcmb-kur.mjs";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT = path.join(ROOT, "public/data/dept");
 const KDV = 20;
-const SATIS_ORAN = 0.45;
-const EKSTRA_ISKONTO = 0.05;
+const SATIS_ORAN = 0.55;
 
 /** Katalog liste EURO. Anahtar: sku/model, nokta ve tire yok. */
 const LISTE = {
@@ -189,8 +188,7 @@ function priceBlock(row, px) {
     "",
     `Ürün kodu: ${row.sku || row.model}`,
     `Liste fiyatı (EUR): ${px.liste}`,
-    `%55 iskonto → ${px.bayiEur} EUR (listenin %45'i)`,
-    `%5 iskonto → satış EUR: ${px.satisEur}`,
+    `Satış EUR: listenin %55'i → ${px.satisEur}`,
     `Kur (EUR/TRY): ${px.kur}`,
     `Equsto satış (KDV hariç): ${fmtTry(px.netTl)}`,
     `Equsto satış (KDV dahil): ${fmtTry(px.fiyatTl)}`,
@@ -226,18 +224,17 @@ for (const file of fs.readdirSync(DEPT)) {
       report.locked.push({ sku: row.sku, file });
       continue;
     }
-    const bayiEur = round2(hit.liste * SATIS_ORAN);
-    const satisEur = round2(bayiEur * (1 - EKSTRA_ISKONTO));
+    const satisEur = round2(hit.liste * SATIS_ORAN);
     const netTl = Math.round(satisEur * kur);
     const fiyatTl = Math.round(netTl * (1 + KDV / 100));
-    const px = { liste: hit.liste, bayiEur, satisEur, kur, netTl, fiyatTl };
+    const px = { liste: hit.liste, satisEur, kur, netTl, fiyatTl };
     const old = Number(row.fiyat_tl) || 0;
     row.liste_fiyati_eur = hit.liste;
     row.satis_fiyati_eur = satisEur;
     row.satis_eur_indirimli = satisEur;
-    row.iskonto_oran = 55;
-    row.ekstra_iskonto_oran = 5;
-    row.satis_oran = SATIS_ORAN * (1 - EKSTRA_ISKONTO);
+    row.iskonto_oran = 45;
+    delete row.ekstra_iskonto_oran;
+    row.satis_oran = SATIS_ORAN;
     row.kur_eur_try = kur;
     row.kdv_oran = KDV;
     row.fiyat_tl_net = netTl;
