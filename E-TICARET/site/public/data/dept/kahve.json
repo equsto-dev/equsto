@@ -11773,8 +11773,8 @@
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120 Filtre Kahve Makinesi, Siyah",
-    "price": "₺15.274,12 KDV dahil",
-    "specs": "KEF Filtro FLT120 Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺15.585,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺15.274,12",
+    "price": "₺13.158,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 395 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120 Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺15.585,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺15.274,12",
     "images": [
       "images/catalog/cafemarkt/0694bd05e543ee0f.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85898-43-b.jpg",
@@ -11785,9 +11785,9 @@
     ],
     "sku": "FLT120.BL",
     "model": "FLT120.BL",
-    "fiyat_tl": 15274.12,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 13158,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 15585.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 15274.12,
     "cafemarkt_indirim_oran": 0.02,
@@ -11833,14 +11833,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 440
     },
-    "olcu_etiket": "190×370×440 mm"
+    "olcu_etiket": "190×370×440 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Gri",
-    "price": "₺28.614,82 KDV dahil",
-    "specs": "KEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺29.198,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺28.614,82",
+    "price": "₺24.650,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 740 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺29.198,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺28.614,82",
     "images": [
       "images/catalog/cafemarkt/eaae46d7dc55294b.jpg",
       "images/catalog/cafemarkt/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85870-43-b.jpg",
@@ -11848,9 +11849,9 @@
     ],
     "sku": "FLC.120.GRI",
     "model": "FLC.120.GRI",
-    "fiyat_tl": 28614.82,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 24650,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 29198.8,
     "cafemarkt_fiyat_equsto_kdv_dahil": 28614.82,
     "cafemarkt_indirim_oran": 0.02,
@@ -11897,14 +11898,15 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 485
     },
-    "olcu_etiket": "205×400×485 mm"
+    "olcu_etiket": "205×400×485 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT250 Filtre Kahve Makinesi, Gri",
-    "price": "₺38.668,68 KDV dahil",
-    "specs": "KEF Filtro FLT250 Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT250.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt250-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
+    "price": "₺33.310,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT250 Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT250.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt250-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
     "images": [
       "images/catalog/cafemarkt/283285f6e7c1d5ce.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt250-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85919-43-b.jpg",
@@ -11915,9 +11917,9 @@
     ],
     "sku": "FLT250.GRI",
     "model": "FLT250.GRI",
-    "fiyat_tl": 38668.68,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 33310,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 39457.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 38668.68,
     "cafemarkt_indirim_oran": 0.02,
@@ -11964,14 +11966,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 680
     },
-    "olcu_etiket": "190×370×680 mm"
+    "olcu_etiket": "190×370×680 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120 Filtre Kahve Makinesi, Gri",
-    "price": "₺15.274,12 KDV dahil",
-    "specs": "KEF Filtro FLT120 Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺15.585,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺15.274,12",
+    "price": "₺13.158,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 395 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120 Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺15.585,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺15.274,12",
     "images": [
       "images/catalog/cafemarkt/ee05c6db499ee03f.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85903-43-b.jpg",
@@ -11982,9 +11985,9 @@
     ],
     "sku": "FLT120.GRI",
     "model": "FLT120.GRI",
-    "fiyat_tl": 15274.12,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 13158,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 15585.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 15274.12,
     "cafemarkt_indirim_oran": 0.02,
@@ -12030,22 +12033,23 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 440
     },
-    "olcu_etiket": "190×370×440 mm"
+    "olcu_etiket": "190×370×440 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Gri",
-    "price": "₺38.668,68 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.AP.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-ap-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
+    "price": "₺33.310,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.AP.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-ap-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
     "images": [
       "images/catalog/cafemarkt/e9987dee4b383299.jpg"
     ],
     "sku": "FLC.120.AP.GRI",
     "model": "FLC.120.AP.GRI",
-    "fiyat_tl": 38668.68,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 33310,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 39457.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 38668.68,
     "cafemarkt_indirim_oran": 0.02,
@@ -12092,14 +12096,15 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 620
     },
-    "olcu_etiket": "205×400×620 mm"
+    "olcu_etiket": "205×400×620 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Siyah",
-    "price": "₺58.003,02 KDV dahil",
-    "specs": "KEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.250.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-250-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
+    "price": "₺49.966,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.250.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-250-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
     "images": [
       "images/catalog/cafemarkt/2dd7e748c7c2cfd5.jpg",
       "images/catalog/cafemarkt/kef-filtronic-flc-250-programlanabilir-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85874-43-b.jpg",
@@ -12107,9 +12112,9 @@
     ],
     "sku": "FLC.250.BL",
     "model": "FLC.250.BL",
-    "fiyat_tl": 58003.02,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 49966,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 59186.75,
     "cafemarkt_fiyat_equsto_kdv_dahil": 58003.02,
     "cafemarkt_indirim_oran": 0.02,
@@ -12156,22 +12161,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 720
     },
-    "olcu_etiket": "205×400×720 mm"
+    "olcu_etiket": "205×400×720 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-2.5 SHORT Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺104.405,44 KDV dahil",
-    "specs": "KEF Filtronist FLS-2.5 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.2.5.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-25-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
+    "price": "₺79.945,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-2.5 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.2.5.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-25-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
     "images": [
       "images/catalog/cafemarkt/0cd21f4ecffca19e.jpg"
     ],
     "sku": "FLS.2.5.SHORT",
     "model": "FLS.2.5.SHORT",
-    "fiyat_tl": 104405.44,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 79945,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 106536.16,
     "cafemarkt_fiyat_equsto_kdv_dahil": 104405.44,
     "cafemarkt_indirim_oran": 0.02,
@@ -12220,14 +12226,15 @@
       "derinlik_mm": 477,
       "yukseklik_mm": 693
     },
-    "olcu_etiket": "220×477×693 mm"
+    "olcu_etiket": "220×477×693 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Gri",
-    "price": "₺16.240,84 KDV dahil",
-    "specs": "KEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.2.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺16.572,29\nEqusto Cafemarkt −%2 (KDV dahil): ₺16.240,84",
+    "price": "₺13.990,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 420 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.2.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺16.572,29\nEqusto Cafemarkt −%2 (KDV dahil): ₺16.240,84",
     "images": [
       "images/catalog/cafemarkt/734bbd9c8e90a4b4.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85889-43-b.jpg",
@@ -12236,9 +12243,9 @@
     ],
     "sku": "FLT120.2.GRI",
     "model": "FLT120.2.GRI",
-    "fiyat_tl": 16240.84,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 13990,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 16572.29,
     "cafemarkt_fiyat_equsto_kdv_dahil": 16240.84,
     "cafemarkt_indirim_oran": 0.02,
@@ -12284,14 +12291,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 502
     },
-    "olcu_etiket": "190×370×502 mm"
+    "olcu_etiket": "190×370×502 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-AP Filtre Kahve Makinesi, Siyah",
-    "price": "₺19.334,34 KDV dahil",
-    "specs": "KEF Filtro FLT120-AP Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.AP.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-ap-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺19.728,92\nEqusto Cafemarkt −%2 (KDV dahil): ₺19.334,34",
+    "price": "₺16.655,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-AP Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.AP.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-ap-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺19.728,92\nEqusto Cafemarkt −%2 (KDV dahil): ₺19.334,34",
     "images": [
       "images/catalog/cafemarkt/3cd19657693142fe.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-ap-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85892-43-b.jpg",
@@ -12302,9 +12310,9 @@
     ],
     "sku": "FLT120.AP.BL",
     "model": "FLT120.AP.BL",
-    "fiyat_tl": 19334.34,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 16655,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 19728.92,
     "cafemarkt_fiyat_equsto_kdv_dahil": 19334.34,
     "cafemarkt_indirim_oran": 0.02,
@@ -12351,14 +12359,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 580
     },
-    "olcu_etiket": "190×370×580 mm"
+    "olcu_etiket": "190×370×580 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-T Filtre Kahve Makinesi, Siyah",
-    "price": "₺17.400,91 KDV dahil",
-    "specs": "KEF Filtro FLT120-T Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.T.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-t-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.756,03\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.400,91",
+    "price": "₺14.990,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-T Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.T.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-t-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.756,03\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.400,91",
     "images": [
       "images/catalog/cafemarkt/66b2224496740585.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-t-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85908-43-b.jpg",
@@ -12367,9 +12376,9 @@
     ],
     "sku": "FLT120.T.BL",
     "model": "FLT120.T.BL",
-    "fiyat_tl": 17400.91,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 14990,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 17756.03,
     "cafemarkt_fiyat_equsto_kdv_dahil": 17400.91,
     "cafemarkt_indirim_oran": 0.02,
@@ -12416,14 +12425,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 440
     },
-    "olcu_etiket": "190×370×440 mm"
+    "olcu_etiket": "190×370×440 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-T Filtre Kahve Makinesi, Gri",
-    "price": "₺17.400,91 KDV dahil",
-    "specs": "KEF Filtro FLT120-T Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.T.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-t-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.756,03\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.400,91",
+    "price": "₺14.990,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-T Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.T.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-t-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺17.756,03\nEqusto Cafemarkt −%2 (KDV dahil): ₺17.400,91",
     "images": [
       "images/catalog/cafemarkt/ce94a418cc5e4745.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-t-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85911-43-b.jpg",
@@ -12432,9 +12442,9 @@
     ],
     "sku": "FLT120.T.GRI",
     "model": "FLT120.T.GRI",
-    "fiyat_tl": 17400.91,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 14990,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 17756.03,
     "cafemarkt_fiyat_equsto_kdv_dahil": 17400.91,
     "cafemarkt_indirim_oran": 0.02,
@@ -12481,14 +12491,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 440
     },
-    "olcu_etiket": "190×370×440 mm"
+    "olcu_etiket": "190×370×440 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT250 Filtre Kahve Makinesi, Siyah",
-    "price": "₺38.668,68 KDV dahil",
-    "specs": "KEF Filtro FLT250 Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT250.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt250-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
+    "price": "₺33.310,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT250 Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT250.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt250-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
     "images": [
       "images/catalog/cafemarkt/9b7be87327d0dff5.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt250-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85914-43-b.jpg",
@@ -12499,9 +12510,9 @@
     ],
     "sku": "FLT250.BL",
     "model": "FLT250.BL",
-    "fiyat_tl": 38668.68,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 33310,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 39457.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 38668.68,
     "cafemarkt_indirim_oran": 0.02,
@@ -12548,14 +12559,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 680
     },
-    "olcu_etiket": "190×370×680 mm"
+    "olcu_etiket": "190×370×680 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Gri",
-    "price": "₺30.548,26 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.2.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺31.171,69\nEqusto Cafemarkt −%2 (KDV dahil): ₺30.548,26",
+    "price": "₺26.315,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 790 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.2.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺31.171,69\nEqusto Cafemarkt −%2 (KDV dahil): ₺30.548,26",
     "images": [
       "images/catalog/cafemarkt/a0e7dcc1ce3808a2.jpg",
       "images/catalog/cafemarkt/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-gri-filtre-kahve-makineleri-kef-85864-43-b.jpg",
@@ -12563,9 +12575,9 @@
     ],
     "sku": "FLC.120.2.GRI",
     "model": "FLC.120.2.GRI",
-    "fiyat_tl": 30548.26,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 26315,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 31171.69,
     "cafemarkt_fiyat_equsto_kdv_dahil": 30548.26,
     "cafemarkt_indirim_oran": 0.02,
@@ -12612,22 +12624,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 502
     },
-    "olcu_etiket": "205×400×502 mm"
+    "olcu_etiket": "205×400×502 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Beyaz",
-    "price": "₺104.405,44 KDV dahil",
-    "specs": "KEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Beyaz\nKaynak: Cafemarkt (fiyat)\nStok: HC.880.LAB.WH\nCafemarkt: https://www.cafemarkt.com/kef-hc-880-lab-on-demand-kahve-degirmeni-84-mm-beyaz\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
+    "price": "₺89.938,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2700 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Beyaz\nKaynak: Cafemarkt (fiyat)\nStok: HC.880.LAB.WH\nCafemarkt: https://www.cafemarkt.com/kef-hc-880-lab-on-demand-kahve-degirmeni-84-mm-beyaz\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
     "images": [
       "images/catalog/cafemarkt/528c9c5a66a60d03.jpg"
     ],
     "sku": "HC.880.LAB.WH",
     "model": "HC.880.LAB.WH",
-    "fiyat_tl": 104405.44,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 89938,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 106536.16,
     "cafemarkt_fiyat_equsto_kdv_dahil": 104405.44,
     "cafemarkt_indirim_oran": 0.02,
@@ -12676,22 +12689,23 @@
       "derinlik_mm": 180,
       "yukseklik_mm": 685
     },
-    "olcu_etiket": "450×180×685 mm"
+    "olcu_etiket": "450×180×685 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-5.7 SHORT Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺123.739,77 KDV dahil",
-    "specs": "KEF Filtronist FLS-5.7 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.5.7.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-57-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺126.265,07\nEqusto Cafemarkt −%2 (KDV dahil): ₺123.739,77",
+    "price": "₺106.593,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-5.7 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.5.7.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-57-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺126.265,07\nEqusto Cafemarkt −%2 (KDV dahil): ₺123.739,77",
     "images": [
       "images/catalog/cafemarkt/36c2de6d5d391519.jpg"
     ],
     "sku": "FLS.5.7.SHORT",
     "model": "FLS.5.7.SHORT",
-    "fiyat_tl": 123739.77,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 106593,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 126265.07,
     "cafemarkt_fiyat_equsto_kdv_dahil": 123739.77,
     "cafemarkt_indirim_oran": 0.02,
@@ -12740,22 +12754,23 @@
       "derinlik_mm": 590,
       "yukseklik_mm": 791
     },
-    "olcu_etiket": "250×590×791 mm"
+    "olcu_etiket": "250×590×791 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Siyah",
-    "price": "₺38.668,68 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.AP.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-ap-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
+    "price": "₺33.310,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-AP Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.AP.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-ap-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺39.457,84\nEqusto Cafemarkt −%2 (KDV dahil): ₺38.668,68",
     "images": [
       "images/catalog/cafemarkt/1ce55507ed6da343.jpg"
     ],
     "sku": "FLC.120.AP.BL",
     "model": "FLC.120.AP.BL",
-    "fiyat_tl": 38668.68,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 33310,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 39457.84,
     "cafemarkt_fiyat_equsto_kdv_dahil": 38668.68,
     "cafemarkt_indirim_oran": 0.02,
@@ -12802,22 +12817,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 620
     },
-    "olcu_etiket": "205×400×620 mm"
+    "olcu_etiket": "205×400×620 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-AP Filtre Kahve Makinesi, Gri",
-    "price": "₺19.334,34 KDV dahil",
-    "specs": "KEF Filtro FLT120-AP Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.AP.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-ap-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺19.728,92\nEqusto Cafemarkt −%2 (KDV dahil): ₺19.334,34",
+    "price": "₺16.655,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-AP Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.AP.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-ap-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺19.728,92\nEqusto Cafemarkt −%2 (KDV dahil): ₺19.334,34",
     "images": [
       "images/catalog/cafemarkt/641ee2a1e718ee08.jpg"
     ],
     "sku": "FLT120.AP.GRI",
     "model": "FLT120.AP.GRI",
-    "fiyat_tl": 19334.34,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 16655,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 19728.92,
     "cafemarkt_fiyat_equsto_kdv_dahil": 19334.34,
     "cafemarkt_indirim_oran": 0.02,
@@ -12864,14 +12880,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 580
     },
-    "olcu_etiket": "190×370×580 mm"
+    "olcu_etiket": "190×370×580 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Siyah",
-    "price": "₺16.240,84 KDV dahil",
-    "specs": "KEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.2.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺16.572,29\nEqusto Cafemarkt −%2 (KDV dahil): ₺16.240,84",
+    "price": "₺13.990,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 420 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtro FLT120-2 Çift Potlu Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLT120.2.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺16.572,29\nEqusto Cafemarkt −%2 (KDV dahil): ₺16.240,84",
     "images": [
       "images/catalog/cafemarkt/bd63549fa2efb861.jpg",
       "images/catalog/cafemarkt/kef-filtro-flt120-2-cift-potlu-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85885-43-b.jpg",
@@ -12881,9 +12898,9 @@
     ],
     "sku": "FLT120.2.BL",
     "model": "FLT120.2.BL",
-    "fiyat_tl": 16240.84,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 13990,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 16572.29,
     "cafemarkt_fiyat_equsto_kdv_dahil": 16240.84,
     "cafemarkt_indirim_oran": 0.02,
@@ -12929,14 +12946,15 @@
       "derinlik_mm": 370,
       "yukseklik_mm": 502
     },
-    "olcu_etiket": "190×370×502 mm"
+    "olcu_etiket": "190×370×502 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-5.7 Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺135.340,37 KDV dahil",
-    "specs": "KEF Filtronist FLS-5.7 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.5.7\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-57-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺138.102,42\nEqusto Cafemarkt −%2 (KDV dahil): ₺135.340,37",
+    "price": "₺109.924,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-5.7 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.5.7\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-57-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺138.102,42\nEqusto Cafemarkt −%2 (KDV dahil): ₺135.340,37",
     "images": [
       "images/catalog/cafemarkt/6ff79d87d2eba3f6.jpg",
       "images/catalog/cafemarkt/kef-filtronist-fls-57-programlanabilir-filtre-kahve-makinesi-filtre-kahve-makineleri-kef-85881-43-b.jpg",
@@ -12944,9 +12962,9 @@
     ],
     "sku": "FLS.5.7",
     "model": "FLS.5.7",
-    "fiyat_tl": 135340.37,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 109924,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 138102.42,
     "cafemarkt_fiyat_equsto_kdv_dahil": 135340.37,
     "cafemarkt_indirim_oran": 0.02,
@@ -12995,14 +13013,15 @@
       "derinlik_mm": 590,
       "yukseklik_mm": 991
     },
-    "olcu_etiket": "250×590×991 mm"
+    "olcu_etiket": "250×590×991 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Siyah",
-    "price": "₺30.548,26 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.2.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺31.171,69\nEqusto Cafemarkt −%2 (KDV dahil): ₺30.548,26",
+    "price": "₺26.315,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 790 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-2 Çift Potlu Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.2.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺31.171,69\nEqusto Cafemarkt −%2 (KDV dahil): ₺30.548,26",
     "images": [
       "images/catalog/cafemarkt/2907c9e19e26a27f.jpg",
       "images/catalog/cafemarkt/kef-filtronic-flc-120-2-cift-potlu-programlanabilir-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85862-43-b.jpg",
@@ -13010,9 +13029,9 @@
     ],
     "sku": "FLC.120.2.BL",
     "model": "FLC.120.2.BL",
-    "fiyat_tl": 30548.26,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 26315,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 31171.69,
     "cafemarkt_fiyat_equsto_kdv_dahil": 30548.26,
     "cafemarkt_indirim_oran": 0.02,
@@ -13059,14 +13078,15 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 502
     },
-    "olcu_etiket": "205×400×502 mm"
+    "olcu_etiket": "205×400×502 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-6 Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺133.406,94 KDV dahil",
-    "specs": "KEF Filtronist FLS-6 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.6\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-6-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺136.129,53\nEqusto Cafemarkt −%2 (KDV dahil): ₺133.406,94",
+    "price": "₺114.921,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-6 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.6\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-6-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺136.129,53\nEqusto Cafemarkt −%2 (KDV dahil): ₺133.406,94",
     "images": [
       "images/catalog/cafemarkt/6f8e6ace1a1247a4.jpg",
       "images/catalog/cafemarkt/kef-filtronist-fls-6-programlanabilir-filtre-kahve-makinesi-filtre-kahve-makineleri-kef-85883-43-b.jpg",
@@ -13074,9 +13094,9 @@
     ],
     "sku": "FLS.6",
     "model": "FLS.6",
-    "fiyat_tl": 133406.94,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 114921,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 136129.53,
     "cafemarkt_fiyat_equsto_kdv_dahil": 133406.94,
     "cafemarkt_indirim_oran": 0.02,
@@ -13125,22 +13145,23 @@
       "derinlik_mm": 590,
       "yukseklik_mm": 991
     },
-    "olcu_etiket": "250×590×991 mm"
+    "olcu_etiket": "250×590×991 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-3.8 SHORT Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺104.405,44 KDV dahil",
-    "specs": "KEF Filtronist FLS-3.8 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.3.8.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-38-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
+    "price": "₺89.938,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2700 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-3.8 SHORT Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.3.8.SHORT\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-38-short-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
     "images": [
       "images/catalog/cafemarkt/ae888f09038ffff5.jpg"
     ],
     "sku": "FLS.3.8.SHORT",
     "model": "FLS.3.8.SHORT",
-    "fiyat_tl": 104405.44,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 89938,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 106536.16,
     "cafemarkt_fiyat_equsto_kdv_dahil": 104405.44,
     "cafemarkt_indirim_oran": 0.02,
@@ -13189,22 +13210,23 @@
       "derinlik_mm": 477,
       "yukseklik_mm": 633
     },
-    "olcu_etiket": "220×477×633 mm"
+    "olcu_etiket": "220×477×633 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Gri",
-    "price": "₺33.641,75 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.T.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-t-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺34.328,32\nEqusto Cafemarkt −%2 (KDV dahil): ₺33.641,75",
+    "price": "₺28.980,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 870 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.T.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-t-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺34.328,32\nEqusto Cafemarkt −%2 (KDV dahil): ₺33.641,75",
     "images": [
       "images/catalog/cafemarkt/6d2990fdfd3a8367.jpg"
     ],
     "sku": "FLC.120.T.GRI",
     "model": "FLC.120.T.GRI",
-    "fiyat_tl": 33641.75,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 28980,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 34328.32,
     "cafemarkt_fiyat_equsto_kdv_dahil": 33641.75,
     "cafemarkt_indirim_oran": 0.02,
@@ -13248,22 +13270,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 485
     },
-    "olcu_etiket": "205×400×485 mm"
+    "olcu_etiket": "205×400×485 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Siyah",
-    "price": "₺33.641,75 KDV dahil",
-    "specs": "KEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.T.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-t-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺34.328,32\nEqusto Cafemarkt −%2 (KDV dahil): ₺33.641,75",
+    "price": "₺28.980,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 870 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120-T Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.T.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-t-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺34.328,32\nEqusto Cafemarkt −%2 (KDV dahil): ₺33.641,75",
     "images": [
       "images/catalog/cafemarkt/df40e577f51d41a6.jpg"
     ],
     "sku": "FLC.120.T.BL",
     "model": "FLC.120.T.BL",
-    "fiyat_tl": 33641.75,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 28980,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 34328.32,
     "cafemarkt_fiyat_equsto_kdv_dahil": 33641.75,
     "cafemarkt_indirim_oran": 0.02,
@@ -13310,14 +13333,15 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 485
     },
-    "olcu_etiket": "205×400×485 mm"
+    "olcu_etiket": "205×400×485 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Siyah",
-    "price": "₺28.614,82 KDV dahil",
-    "specs": "KEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺29.198,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺28.614,82",
+    "price": "₺24.650,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 740 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 120 Programlanabilir Filtre Kahve Makinesi, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: FLC.120.BL\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺29.198,80\nEqusto Cafemarkt −%2 (KDV dahil): ₺28.614,82",
     "images": [
       "images/catalog/cafemarkt/52bfc9aa2d8c2647.jpg",
       "images/catalog/cafemarkt/kef-filtronic-flc-120-programlanabilir-filtre-kahve-makinesi-siyah-filtre-kahve-makineleri-kef-85868-43-b.jpg",
@@ -13325,9 +13349,9 @@
     ],
     "sku": "FLC.120.BL",
     "model": "FLC.120.BL",
-    "fiyat_tl": 28614.82,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 24650,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 29198.8,
     "cafemarkt_fiyat_equsto_kdv_dahil": 28614.82,
     "cafemarkt_indirim_oran": 0.02,
@@ -13374,22 +13398,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 485
     },
-    "olcu_etiket": "205×400×485 mm"
+    "olcu_etiket": "205×400×485 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Siyah",
-    "price": "₺104.405,44 KDV dahil",
-    "specs": "KEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: HC.880.LAB.BL\nCafemarkt: https://www.cafemarkt.com/kef-hc-880-lab-on-demand-kahve-degirmeni-84-mm-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
+    "price": "₺89.938,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2700 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF HC-880 LAB On Demand Kahve Değirmeni, 84 mm, Siyah\nKaynak: Cafemarkt (fiyat)\nStok: HC.880.LAB.BL\nCafemarkt: https://www.cafemarkt.com/kef-hc-880-lab-on-demand-kahve-degirmeni-84-mm-siyah\nKaynak fiyat (Cafemarkt KDV dahil): ₺106.536,16\nEqusto Cafemarkt −%2 (KDV dahil): ₺104.405,44",
     "images": [
       "images/catalog/cafemarkt/f6829b6f59874293.jpg"
     ],
     "sku": "HC.880.LAB.BL",
     "model": "HC.880.LAB.BL",
-    "fiyat_tl": 104405.44,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 89938,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 106536.16,
     "cafemarkt_fiyat_equsto_kdv_dahil": 104405.44,
     "cafemarkt_indirim_oran": 0.02,
@@ -13438,22 +13463,23 @@
       "derinlik_mm": 180,
       "yukseklik_mm": 685
     },
-    "olcu_etiket": "450×180×685 mm"
+    "olcu_etiket": "450×180×685 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronist FLS-2.5 Programlanabilir Filtre Kahve Makinesi",
-    "price": "₺96.671,70 KDV dahil",
-    "specs": "KEF Filtronist FLS-2.5 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.2.5\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-25-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺98.644,59\nEqusto Cafemarkt −%2 (KDV dahil): ₺96.671,70",
+    "price": "₺83.276,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronist FLS-2.5 Programlanabilir Filtre Kahve Makinesi\nKaynak: Cafemarkt (fiyat)\nStok: FLS.2.5\nCafemarkt: https://www.cafemarkt.com/kef-filtronist-fls-25-programlanabilir-filtre-kahve-makinesi\nKaynak fiyat (Cafemarkt KDV dahil): ₺98.644,59\nEqusto Cafemarkt −%2 (KDV dahil): ₺96.671,70",
     "images": [
       "images/catalog/cafemarkt/7611a637350a25e2.jpg"
     ],
     "sku": "FLS.2.5",
     "model": "FLS.2.5",
-    "fiyat_tl": 96671.7,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 83276,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 98644.59,
     "cafemarkt_fiyat_equsto_kdv_dahil": 96671.7,
     "cafemarkt_indirim_oran": 0.02,
@@ -13502,22 +13528,23 @@
       "derinlik_mm": 477,
       "yukseklik_mm": 793
     },
-    "olcu_etiket": "220×477×793 mm"
+    "olcu_etiket": "220×477×793 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Gri",
-    "price": "₺58.003,02 KDV dahil",
-    "specs": "KEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.250.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-250-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
+    "price": "₺49.966,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF Filtronic FLC 250 Programlanabilir Filtre Kahve Makinesi, Gri\nKaynak: Cafemarkt (fiyat)\nStok: FLC.250.GRI\nCafemarkt: https://www.cafemarkt.com/kef-filtronic-flc-250-programlanabilir-filtre-kahve-makinesi-gri\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
     "images": [
       "images/catalog/cafemarkt/743b92a2709c48a7.jpg"
     ],
     "sku": "FLC.250.GRI",
     "model": "FLC.250.GRI",
-    "fiyat_tl": 58003.02,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 49966,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 59186.75,
     "cafemarkt_fiyat_equsto_kdv_dahil": 58003.02,
     "cafemarkt_indirim_oran": 0.02,
@@ -13564,22 +13591,23 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 720
     },
-    "olcu_etiket": "205×400×720 mm"
+    "olcu_etiket": "205×400×720 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
     "brand": "KEF",
     "name": "KEF H1 On Demand Kahve Değirmeni, 64 mm, Gümüş",
-    "price": "₺58.003,02 KDV dahil",
-    "specs": "KEF H1 On Demand Kahve Değirmeni, 64 mm, Gümüş\nKaynak: Cafemarkt (fiyat)\nStok: H1\nCafemarkt: https://www.cafemarkt.com/kef-h1-on-demand-kahve-degirmeni-64-mm-gumus\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
+    "price": "₺43.304,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)\nKEF H1 On Demand Kahve Değirmeni, 64 mm, Gümüş\nKaynak: Cafemarkt (fiyat)\nStok: H1\nCafemarkt: https://www.cafemarkt.com/kef-h1-on-demand-kahve-degirmeni-64-mm-gumus\nKaynak fiyat (Cafemarkt KDV dahil): ₺59.186,75\nEqusto Cafemarkt −%2 (KDV dahil): ₺58.003,02",
     "images": [
       "images/catalog/cafemarkt/47591354eec5b182.jpg"
     ],
     "sku": "H1",
     "model": "H1",
-    "fiyat_tl": 58003.02,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 43304,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
     "cafemarkt_fiyat_kdv_dahil": 59186.75,
     "cafemarkt_fiyat_equsto_kdv_dahil": 58003.02,
     "cafemarkt_indirim_oran": 0.02,
@@ -13628,7 +13656,8 @@
       "derinlik_mm": 138,
       "yukseklik_mm": 470
     },
-    "olcu_etiket": "230×138×470 mm"
+    "olcu_etiket": "230×138×470 mm",
+    "fiyat_kilit": true
   },
   {
     "category": "kahve-makineleri",
@@ -59877,5 +59906,2645 @@
     "gastrotech_model": "M4",
     "fiyat_bekleniyor": false,
     "specs": "Tamper Makinesi (Fiorenzato F64 & F83)\nÜrün kodu: M4\nListe fiyatı (EUR): 900\nPuqpress liste=satış\nEqusto satış (EUR): 900\nKur: 1 EUR = 56.065 TRY (KDV %20)\nEqusto satış (TL, KDV dahil): ₺60.551,00\nKaynak: Gastrotech 2025-2027 katalog s.238"
+  },
+  {
+    "id": "kefkat__bwt__kit-20",
+    "dept": "kahve",
+    "category": "kahve-makineleri",
+    "brand": "BWT",
+    "name": "BWT KIT 20",
+    "price": "₺11.659,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-BWT-KIT-20",
+    "model": "KIT 20",
+    "fiyat_tl": 11659,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "BWT",
+    "equsto_kod": "KEF25-BWT-KIT-20",
+    "marka_kodu": "BWT",
+    "marka_urun_kodu": "KIT 20",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "BWT",
+      "KIT 20",
+      "BWT KIT 20"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__bwt__kit-25",
+    "dept": "kahve",
+    "category": "kahve-makineleri",
+    "brand": "BWT",
+    "name": "BWT KIT 25",
+    "price": "₺13.990,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 420 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-BWT-KIT-25",
+    "model": "KIT 25",
+    "fiyat_tl": 13990,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "BWT",
+    "equsto_kod": "KEF25-BWT-KIT-25",
+    "marka_kodu": "BWT",
+    "marka_urun_kodu": "KIT 25",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "BWT",
+      "KIT 25",
+      "BWT KIT 25"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__bwt__kit-30",
+    "dept": "kahve",
+    "category": "kahve-makineleri",
+    "brand": "BWT",
+    "name": "BWT KIT 30",
+    "price": "₺17.655,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 530 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-BWT-KIT-30",
+    "model": "KIT 30",
+    "fiyat_tl": 17655,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "BWT",
+    "equsto_kod": "KEF25-BWT-KIT-30",
+    "marka_kodu": "BWT",
+    "marka_urun_kodu": "KIT 30",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "BWT",
+      "KIT 30",
+      "BWT KIT 30"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__bwt__kit-35",
+    "dept": "kahve",
+    "category": "kahve-makineleri",
+    "brand": "BWT",
+    "name": "BWT KIT 35",
+    "price": "₺20.652,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 620 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-BWT-KIT-35",
+    "model": "KIT 35",
+    "fiyat_tl": 20652,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "BWT",
+    "equsto_kod": "KEF25-BWT-KIT-35",
+    "marka_kodu": "BWT",
+    "marka_urun_kodu": "KIT 35",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "BWT",
+      "KIT 35",
+      "BWT KIT 35"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__zero-2-classic-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ZERO 2 CLASSIC GR",
+    "price": "₺799.451,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 24000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ZERO-2-CLASSIC-GR",
+    "model": "ZERO 2 CLASSIC GR",
+    "fiyat_tl": 799451,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-2-CLASSIC-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ZERO 2 CLASSIC GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ZERO 2 CLASSIC GR",
+      "Dalla Corte ZERO 2 CLASSIC GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__zero-2-barista-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ZERO 2 BARISTA GR",
+    "price": "₺886.058,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 26600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ZERO-2-BARISTA-GR",
+    "model": "ZERO 2 BARISTA GR",
+    "fiyat_tl": 886058,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-2-BARISTA-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ZERO 2 BARISTA GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ZERO 2 BARISTA GR",
+      "Dalla Corte ZERO 2 BARISTA GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__zero-3-classic-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ZERO 3 CLASSIC GR",
+    "price": "₺932.692,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ZERO-3-CLASSIC-GR",
+    "model": "ZERO 3 CLASSIC GR",
+    "fiyat_tl": 932692,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-3-CLASSIC-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ZERO 3 CLASSIC GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ZERO 3 CLASSIC GR",
+      "Dalla Corte ZERO 3 CLASSIC GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__zero-3-barista-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ZERO 3 BARISTA GR",
+    "price": "₺1.062.603,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 31900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ZERO-3-BARISTA-GR",
+    "model": "ZERO 3 BARISTA GR",
+    "fiyat_tl": 1062603,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-3-BARISTA-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ZERO 3 BARISTA GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ZERO 3 BARISTA GR",
+      "Dalla Corte ZERO 3 BARISTA GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__xt-barista-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte XT BARISTA 2 GR",
+    "price": "₺659.547,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 19800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-XT-BARISTA-2-GR",
+    "model": "XT BARISTA 2 GR",
+    "fiyat_tl": 659547,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-XT-BARISTA-2-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "XT BARISTA 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "XT BARISTA 2 GR",
+      "Dalla Corte XT BARISTA 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__xt-classic-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte XT CLASSIC 2 GR",
+    "price": "₺592.926,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 17800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-2-GR",
+    "model": "XT CLASSIC 2 GR",
+    "fiyat_tl": 592926,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-XT-CLASSIC-2-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "XT CLASSIC 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "XT CLASSIC 2 GR",
+      "Dalla Corte XT CLASSIC 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__xt-barista-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte XT BARISTA 3 GR",
+    "price": "₺766.140,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-XT-BARISTA-3-GR",
+    "model": "XT BARISTA 3 GR",
+    "fiyat_tl": 766140,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-XT-BARISTA-3-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "XT BARISTA 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "XT BARISTA 3 GR",
+      "Dalla Corte XT BARISTA 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__xt-classic-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte XT CLASSIC 3 GR",
+    "price": "₺699.519,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-3-GR",
+    "model": "XT CLASSIC 3 GR",
+    "fiyat_tl": 699519,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-XT-CLASSIC-3-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "XT CLASSIC 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "XT CLASSIC 3 GR",
+      "Dalla Corte XT CLASSIC 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__evo-hv-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte EVO HV 2 GR",
+    "price": "₺413.049,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 12400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-EVO-HV-2-GR",
+    "model": "EVO HV 2 GR",
+    "fiyat_tl": 413049,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-EVO-HV-2-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "EVO HV 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "EVO HV 2 GR",
+      "Dalla Corte EVO HV 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__icon-hv-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ICON HV 2 GR",
+    "price": "₺592.926,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 17800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ICON-HV-2-GR",
+    "model": "ICON HV 2 GR",
+    "fiyat_tl": 592926,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ICON-HV-2-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ICON HV 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ICON HV 2 GR",
+      "Dalla Corte ICON HV 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__evo-hv-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte EVO HV 3 GR",
+    "price": "₺479.670,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 14400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-EVO-HV-3-GR",
+    "model": "EVO HV 3 GR",
+    "fiyat_tl": 479670,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-EVO-HV-3-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "EVO HV 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "EVO HV 3 GR",
+      "Dalla Corte EVO HV 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__icon-hv-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte ICON HV 3 GR",
+    "price": "₺699.519,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-ICON-HV-3-GR",
+    "model": "ICON HV 3 GR",
+    "fiyat_tl": 699519,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-ICON-HV-3-GR",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "ICON HV 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "ICON HV 3 GR",
+      "Dalla Corte ICON HV 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__mina",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte MINA",
+    "price": "₺393.063,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 11800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-MINA",
+    "model": "MINA",
+    "fiyat_tl": 393063,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-MINA",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "MINA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "MINA",
+      "Dalla Corte MINA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dalla-corte__studio-aqua",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dalla Corte",
+    "name": "Dalla Corte STUDIO AQUA",
+    "price": "₺219.849,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DALLA-CORTE-STUDIO-AQUA",
+    "model": "STUDIO AQUA",
+    "fiyat_tl": 219849,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dalla Corte",
+    "equsto_kod": "KEF25-DALLA-CORTE-STUDIO-AQUA",
+    "marka_kodu": "DALLA CORTE",
+    "marka_urun_kodu": "STUDIO AQUA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dalla Corte",
+      "STUDIO AQUA",
+      "Dalla Corte STUDIO AQUA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__atom",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka ATOM",
+    "price": "₺83.276,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-ATOM",
+    "model": "ATOM",
+    "fiyat_tl": 83276,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-ATOM",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "ATOM",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "ATOM",
+      "Eureka ATOM"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__helios-75",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka HELIOS 75",
+    "price": "₺69.952,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-HELIOS-75",
+    "model": "HELIOS 75",
+    "fiyat_tl": 69952,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-HELIOS-75",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "HELIOS 75",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "HELIOS 75",
+      "Eureka HELIOS 75"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__atom-specialty-75",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka ATOM SPECIALTY 75",
+    "price": "₺65.955,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1980 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-ATOM-SPECIALTY-75",
+    "model": "ATOM SPECIALTY 75",
+    "fiyat_tl": 65955,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-ATOM-SPECIALTY-75",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "ATOM SPECIALTY 75",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "ATOM SPECIALTY 75",
+      "Eureka ATOM SPECIALTY 75"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__helios-65",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka HELIOS 65",
+    "price": "₺53.297,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-HELIOS-65",
+    "model": "HELIOS 65",
+    "fiyat_tl": 53297,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-HELIOS-65",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "HELIOS 65",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "HELIOS 65",
+      "Eureka HELIOS 65"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__zenith-65-neo",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka ZENITH 65 NEO",
+    "price": "₺44.969,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-ZENITH-65-NEO",
+    "model": "ZENITH 65 NEO",
+    "fiyat_tl": 44969,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-ZENITH-65-NEO",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "ZENITH 65 NEO",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "ZENITH 65 NEO",
+      "Eureka ZENITH 65 NEO"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__easy",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka EASY",
+    "price": "₺11.659,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-EASY",
+    "model": "EASY",
+    "fiyat_tl": 11659,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-EASY",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "EASY",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "EASY",
+      "Eureka EASY"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__mcd4-drogheria",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka MCD4 DROGHERIA",
+    "price": "₺76.614,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-MCD4-DROGHERIA",
+    "model": "MCD4 DROGHERIA",
+    "fiyat_tl": 76614,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-MCD4-DROGHERIA",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "MCD4 DROGHERIA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "MCD4 DROGHERIA",
+      "Eureka MCD4 DROGHERIA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__mignon-specialita",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka MIGNON SPECIALITA",
+    "price": "₺24.983,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-MIGNON-SPECIALITA",
+    "model": "MIGNON SPECIALITA",
+    "fiyat_tl": 24983,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-MIGNON-SPECIALITA",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "MIGNON SPECIALITA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "MIGNON SPECIALITA",
+      "Eureka MIGNON SPECIALITA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__atom-pro",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka ATOM PRO",
+    "price": "₺81.611,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-ATOM-PRO",
+    "model": "ATOM PRO",
+    "fiyat_tl": 81611,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-ATOM-PRO",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "ATOM PRO",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "ATOM PRO",
+      "Eureka ATOM PRO"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__mignon-perfetto",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka MIGNON PERFETTO",
+    "price": "₺26.648,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-MIGNON-PERFETTO",
+    "model": "MIGNON PERFETTO",
+    "fiyat_tl": 26648,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-MIGNON-PERFETTO",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "MIGNON PERFETTO",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "MIGNON PERFETTO",
+      "Eureka MIGNON PERFETTO"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__eureka__sg-85-barista",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "Eureka",
+    "name": "Eureka SG 85 BARISTA",
+    "price": "₺83.276,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-EUREKA-SG-85-BARISTA",
+    "model": "SG 85 BARISTA",
+    "fiyat_tl": 83276,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Eureka",
+    "equsto_kod": "KEF25-EUREKA-SG-85-BARISTA",
+    "marka_kodu": "EUREKA",
+    "marka_urun_kodu": "SG 85 BARISTA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "Eureka",
+      "SG 85 BARISTA",
+      "Eureka SG 85 BARISTA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a300-ms-ec-1g-h2-w3",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A300 MS EC 1G H2 W3",
+    "price": "₺317.303,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8700 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A300-MS-EC-1G-H2-W3",
+    "model": "A300 MS EC 1G H2 W3",
+    "fiyat_tl": 317303,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A300-MS-EC-1G-H2-W3",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A300 MS EC 1G H2 W3",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A300 MS EC 1G H2 W3",
+      "Franke A300 MS EC 1G H2 W3"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a300-w3-fm-ec-1p-1g-h2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A300 W3 FM EC 1P 1G H2",
+    "price": "₺361.069,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 9900 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A300-W3-FM-EC-1P-1G-H2",
+    "model": "A300 W3 FM EC 1P 1G H2",
+    "fiyat_tl": 361069,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A300-W3-FM-EC-1P-1G-H2",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A300 W3 FM EC 1P 1G H2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A300 W3 FM EC 1P 1G H2",
+      "Franke A300 W3 FM EC 1P 1G H2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a400-ms-ec-1g-h1",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A400 MS EC 1G H1",
+    "price": "₺384.776,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10550 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1",
+    "model": "A400 MS EC 1G H1",
+    "fiyat_tl": 384776,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A400-MS-EC-1G-H1",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A400 MS EC 1G H1",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A400 MS EC 1G H1",
+      "Franke A400 MS EC 1G H1"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a400-ms-ec-1g-h1-1p",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A400 MS EC 1G H1 1P",
+    "price": "₺442.584,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 12135 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1-1P",
+    "model": "A400 MS EC 1G H1 1P",
+    "fiyat_tl": 442584,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A400-MS-EC-1G-H1-1P",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A400 MS EC 1G H1 1P",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A400 MS EC 1G H1 1P",
+      "Franke A400 MS EC 1G H1 1P"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a600-fm-ec-1g-1p-h1",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A600 FM EC 1G 1P H1",
+    "price": "₺638.254,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 17500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A600-FM-EC-1G-1P-H1",
+    "model": "A600 FM EC 1G 1P H1",
+    "fiyat_tl": 638254,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A600-FM-EC-1G-1P-H1",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A600 FM EC 1G 1P H1",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A600 FM EC 1G 1P H1",
+      "Franke A600 FM EC 1G 1P H1"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a800-fm-ec-1g-1p-h1",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A800 FM EC 1G 1P H1",
+    "price": "₺857.084,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 23500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A800-FM-EC-1G-1P-H1",
+    "model": "A800 FM EC 1G 1P H1",
+    "fiyat_tl": 857084,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A800-FM-EC-1G-1P-H1",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A800 FM EC 1G 1P H1",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A800 FM EC 1G 1P H1",
+      "Franke A800 FM EC 1G 1P H1"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__s700-2g-h1-s2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke S700 2G H1 S2",
+    "price": "₺802.377,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 22000 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-S700-2G-H1-S2",
+    "model": "S700 2G H1 S2",
+    "fiyat_tl": 802377,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-S700-2G-H1-S2",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "S700 2G H1 S2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "S700 2G H1 S2",
+      "Franke S700 2G H1 S2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__a1000-fm-cm-1g-h1-1p",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke A1000 FM CM 1G H1 1P",
+    "price": "₺930.027,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 25500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-A1000-FM-CM-1G-H1-1P",
+    "model": "A1000 FM CM 1G H1 1P",
+    "fiyat_tl": 930027,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-A1000-FM-CM-1G-H1-1P",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "A1000 FM CM 1G H1 1P",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "A1000 FM CM 1G H1 1P",
+      "Franke A1000 FM CM 1G H1 1P"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__k200c",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke K200C",
+    "price": "₺65.649,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1800 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-K200C",
+    "model": "K200C",
+    "fiyat_tl": 65649,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-K200C",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "K200C",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "K200C",
+      "Franke K200C"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__su05-ec",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke SU05 EC",
+    "price": "₺127.651,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-SU05-EC",
+    "model": "SU05 EC",
+    "fiyat_tl": 127651,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-SU05-EC",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "SU05 EC",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "SU05 EC",
+      "Franke SU05 EC"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__fs30",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke FS30",
+    "price": "₺229.771,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6300 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-FS30",
+    "model": "FS30",
+    "fiyat_tl": 229771,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-FS30",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "FS30",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "FS30",
+      "Franke FS30"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__fs60",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke FS60",
+    "price": "₺286.303,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 7850 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-FS60",
+    "model": "FS60",
+    "fiyat_tl": 286303,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-FS60",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "FS60",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "FS60",
+      "Franke FS60"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__franke__567-0000-001-brematron",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Franke",
+    "name": "Franke 567.0000.001 Brematron",
+    "price": "₺26.807,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 735 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FRANKE-567-0000-001-BREMATRON",
+    "model": "567.0000.001 Brematron",
+    "fiyat_tl": 26807,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Franke",
+    "equsto_kod": "KEF25-FRANKE-567-0000-001-BREMATRON",
+    "marka_kodu": "FRANKE",
+    "marka_urun_kodu": "567.0000.001 Brematron",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Franke",
+      "567.0000.001 Brematron",
+      "Franke 567.0000.001 Brematron"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__fls-3-8",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLS-3.8",
+    "price": "₺93.269,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLS-3-8",
+    "model": "FLS-3.8",
+    "fiyat_tl": 93269,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLS-3-8",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLS-3.8",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLS-3.8",
+      "KEF FLS-3.8"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__fls-6-short",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLS-6 SHORT",
+    "price": "₺111.590,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLS-6-SHORT",
+    "model": "FLS-6 SHORT",
+    "fiyat_tl": 111590,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLS-6-SHORT",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLS-6 SHORT",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLS-6 SHORT",
+      "KEF FLS-6 SHORT"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-g1",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120 (G1)",
+    "price": "₺16.322,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-G1",
+    "model": "FLT120 (G1)",
+    "fiyat_tl": 16322,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-G1",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120 (G1)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120 (G1)",
+      "KEF FLT120 (G1)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-2-g1",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120-2 (G1)",
+    "price": "₺17.321,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-2-G1",
+    "model": "FLT120-2 (G1)",
+    "fiyat_tl": 17321,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-2-G1",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120-2 (G1)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120-2 (G1)",
+      "KEF FLT120-2 (G1)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-g2",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120 (G2)",
+    "price": "₺16.322,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-G2",
+    "model": "FLT120 (G2)",
+    "fiyat_tl": 16322,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-G2",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120 (G2)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120 (G2)",
+      "KEF FLT120 (G2)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-2-g2",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120-2 (G2)",
+    "price": "₺17.321,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-2-G2",
+    "model": "FLT120-2 (G2)",
+    "fiyat_tl": 17321,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-2-G2",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120-2 (G2)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120-2 (G2)",
+      "KEF FLT120-2 (G2)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-g3",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120 (G3)",
+    "price": "₺16.322,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-G3",
+    "model": "FLT120 (G3)",
+    "fiyat_tl": 16322,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-G3",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120 (G3)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120 (G3)",
+      "KEF FLT120 (G3)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__flt120-2-g3",
+    "dept": "kahve",
+    "category": "filtre-kahve",
+    "brand": "KEF",
+    "name": "KEF FLT120-2 (G3)",
+    "price": "₺17.321,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-FLT120-2-G3",
+    "model": "FLT120-2 (G3)",
+    "fiyat_tl": 17321,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-FLT120-2-G3",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "FLT120-2 (G3)",
+    "kategori_yolu": [
+      "Kahve",
+      "Filtre kahve / sıcak su"
+    ],
+    "keywords": [
+      "KEF",
+      "FLT120-2 (G3)",
+      "KEF FLT120-2 (G3)"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__dr-coffee__m12-big-plus",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee M12 Big Plus",
+    "price": "₺137.395,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 4500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-DR-COFFEE-M12-BIG-PLUS",
+    "model": "M12 Big Plus",
+    "fiyat_tl": 137395,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Dr Coffee",
+    "equsto_kod": "KEF25-DR-COFFEE-M12-BIG-PLUS",
+    "marka_kodu": "DR COFFEE",
+    "marka_urun_kodu": "M12 Big Plus",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Dr Coffee",
+      "M12 Big Plus",
+      "Dr Coffee M12 Big Plus"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__v650",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "KEF",
+    "name": "KEF V650",
+    "price": "₺15.266,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-V650",
+    "model": "V650",
+    "fiyat_tl": 15266,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-V650",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "V650",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "KEF",
+      "V650",
+      "KEF V650"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__kef__hc-600",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "KEF",
+    "name": "KEF HC-600",
+    "price": "₺36.641,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-KEF-HC-600",
+    "model": "HC-600",
+    "fiyat_tl": 36641,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "KEF",
+    "equsto_kod": "KEF25-KEF-HC-600",
+    "marka_kodu": "KEF",
+    "marka_urun_kodu": "HC-600",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "KEF",
+      "HC-600",
+      "KEF HC-600"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__roest__l100-plus",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "ROEST",
+    "name": "ROEST L100 Plus",
+    "price": "₺1.998.626,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 60000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-ROEST-L100-PLUS",
+    "model": "L100 Plus",
+    "fiyat_tl": 1998626,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "ROEST",
+    "equsto_kod": "KEF25-ROEST-L100-PLUS",
+    "marka_kodu": "ROEST",
+    "marka_urun_kodu": "L100 Plus",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "ROEST",
+      "L100 Plus",
+      "ROEST L100 Plus"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__roest__sg-85-barista",
+    "dept": "kahve",
+    "category": "kahve-degirmeni",
+    "brand": "ROEST",
+    "name": "ROEST SG 85 BARISTA",
+    "price": "₺1.998.626,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 60000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-ROEST-SG-85-BARISTA",
+    "model": "SG 85 BARISTA",
+    "fiyat_tl": 1998626,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "ROEST",
+    "equsto_kod": "KEF25-ROEST-SG-85-BARISTA",
+    "marka_kodu": "ROEST",
+    "marka_urun_kodu": "SG 85 BARISTA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve değirmeni ve barista"
+    ],
+    "keywords": [
+      "ROEST",
+      "SG 85 BARISTA",
+      "ROEST SG 85 BARISTA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saep-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEP 2 GR",
+    "price": "₺732.830,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 22000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEP-2-GR",
+    "model": "SAEP 2 GR",
+    "fiyat_tl": 732830,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEP-2-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEP 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEP 2 GR",
+      "Tempesta SAEP 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saep-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEP 3 GR",
+    "price": "₺899.382,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 27000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEP-3-GR",
+    "model": "SAEP 3 GR",
+    "fiyat_tl": 899382,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEP-3-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEP 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEP 3 GR",
+      "Tempesta SAEP 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saep-gara-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEP GARA 2 GR",
+    "price": "₺766.140,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEP-GARA-2-GR",
+    "model": "SAEP GARA 2 GR",
+    "fiyat_tl": 766140,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEP-GARA-2-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEP GARA 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEP GARA 2 GR",
+      "Tempesta SAEP GARA 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saef-2-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEF 2 GR",
+    "price": "₺832.761,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 25000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEF-2-GR",
+    "model": "SAEF 2 GR",
+    "fiyat_tl": 832761,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEF-2-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEF 2 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEF 2 GR",
+      "Tempesta SAEF 2 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saep-gara-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEP GARA 3 GR",
+    "price": "₺932.692,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEP-GARA-3-GR",
+    "model": "SAEP GARA 3 GR",
+    "fiyat_tl": 932692,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEP-GARA-3-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEP GARA 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEP GARA 3 GR",
+      "Tempesta SAEP GARA 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__tempesta__saef-3-gr",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Tempesta",
+    "name": "Tempesta SAEF 3 GR",
+    "price": "₺966.003,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 29000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-TEMPESTA-SAEF-3-GR",
+    "model": "SAEF 3 GR",
+    "fiyat_tl": 966003,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Tempesta",
+    "equsto_kod": "KEF25-TEMPESTA-SAEF-3-GR",
+    "marka_kodu": "TEMPESTA",
+    "marka_urun_kodu": "SAEF 3 GR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Tempesta",
+      "SAEF 3 GR",
+      "Tempesta SAEF 3 GR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__urban-evd2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega URBAN EVD2",
+    "price": "₺566.277,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 17000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-URBAN-EVD2",
+    "model": "URBAN EVD2",
+    "fiyat_tl": 566277,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-URBAN-EVD2",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "URBAN EVD2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "URBAN EVD2",
+      "Wega URBAN EVD2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__myconcept-2-gr-230-400-240-415",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega MyCONCEPT 2 GR 230-400 240-415",
+    "price": "₺766.140,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-MYCONCEPT-2-GR-230-400-240-415",
+    "model": "MyCONCEPT 2 GR 230-400 240-415",
+    "fiyat_tl": 766140,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-MYCONCEPT-2-GR-230-400-240-415",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "MyCONCEPT 2 GR 230-400 240-415",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "MyCONCEPT 2 GR 230-400 240-415",
+      "Wega MyCONCEPT 2 GR 230-400 240-415"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__urban-evd3",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega URBAN EVD3",
+    "price": "₺699.519,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-URBAN-EVD3",
+    "model": "URBAN EVD3",
+    "fiyat_tl": 699519,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-URBAN-EVD3",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "URBAN EVD3",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "URBAN EVD3",
+      "Wega URBAN EVD3"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__myconcept-3-gr-230-400-240-415",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega MyCONCEPT 3 GR 230-400 240-415",
+    "price": "₺932.692,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-MYCONCEPT-3-GR-230-400-240-415",
+    "model": "MyCONCEPT 3 GR 230-400 240-415",
+    "fiyat_tl": 932692,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-MYCONCEPT-3-GR-230-400-240-415",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "MyCONCEPT 3 GR 230-400 240-415",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "MyCONCEPT 3 GR 230-400 240-415",
+      "Wega MyCONCEPT 3 GR 230-400 240-415"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__urban-evd4",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega URBAN EVD4",
+    "price": "₺866.071,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 26000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-URBAN-EVD4",
+    "model": "URBAN EVD4",
+    "fiyat_tl": 866071,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-URBAN-EVD4",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "URBAN EVD4",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "URBAN EVD4",
+      "Wega URBAN EVD4"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__nova-evd2-220-400-v-1n-3n-4",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega NOVA EVD2 220/400 V- 1N/3N 4",
+    "price": "₺449.691,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
+    "model": "NOVA EVD2 220/400 V- 1N/3N 4",
+    "fiyat_tl": 449691,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "NOVA EVD2 220/400 V- 1N/3N 4",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "NOVA EVD2 220/400 V- 1N/3N 4",
+      "Wega NOVA EVD2 220/400 V- 1N/3N 4"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__nova-evd3-220-400-v-1n-3n-5-7",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega NOVA EVD3 220/400 V- 1N/3N 5,7",
+    "price": "₺582.933,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 17500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
+    "model": "NOVA EVD3 220/400 V- 1N/3N 5,7",
+    "fiyat_tl": 582933,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "NOVA EVD3 220/400 V- 1N/3N 5,7",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "NOVA EVD3 220/400 V- 1N/3N 5,7",
+      "Wega NOVA EVD3 220/400 V- 1N/3N 5,7"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd2-wbar",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD2 WBAR",
+    "price": "₺364.749,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD2-WBAR",
+    "model": "EVD2 WBAR",
+    "fiyat_tl": 364749,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD2-WBAR",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD2 WBAR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD2 WBAR",
+      "Wega EVD2 WBAR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd3-wbar",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD3 WBAR",
+    "price": "₺449.691,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD3-WBAR",
+    "model": "EVD3 WBAR",
+    "fiyat_tl": 449691,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD3-WBAR",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD3 WBAR",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD3 WBAR",
+      "Wega EVD3 WBAR"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__polaris-evd2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega POLARIS EVD2",
+    "price": "₺364.749,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-POLARIS-EVD2",
+    "model": "POLARIS EVD2",
+    "fiyat_tl": 364749,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-POLARIS-EVD2",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "POLARIS EVD2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "POLARIS EVD2",
+      "Wega POLARIS EVD2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__polaris-evd3",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega POLARIS EVD3",
+    "price": "₺449.691,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-POLARIS-EVD3",
+    "model": "POLARIS EVD3",
+    "fiyat_tl": 449691,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-POLARIS-EVD3",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "POLARIS EVD3",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "POLARIS EVD3",
+      "Wega POLARIS EVD3"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd2-io",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD2 IO",
+    "price": "₺219.849,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD2-IO",
+    "model": "EVD2 IO",
+    "fiyat_tl": 219849,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD2-IO",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD2 IO",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD2 IO",
+      "Wega EVD2 IO"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd2-cio-220v-1n-50-2-7",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD2 CIO 220V 1N 50 2,7",
+    "price": "₺199.863,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD2-CIO-220V-1N-50-2-7",
+    "model": "EVD2 CIO 220V 1N 50 2,7",
+    "fiyat_tl": 199863,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD2-CIO-220V-1N-50-2-7",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD2 CIO 220V 1N 50 2,7",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD2 CIO 220V 1N 50 2,7",
+      "Wega EVD2 CIO 220V 1N 50 2,7"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd1-io-220v-1n-50-2-7",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD1 IO 220V 1N 50 2,7",
+    "price": "₺166.552,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 5000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD1-IO-220V-1N-50-2-7",
+    "model": "EVD1 IO 220V 1N 50 2,7",
+    "fiyat_tl": 166552,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD1-IO-220V-1N-50-2-7",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD1 IO 220V 1N 50 2,7",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD1 IO 220V 1N 50 2,7",
+      "Wega EVD1 IO 220V 1N 50 2,7"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__lunna-epu2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega LUNNA EPU2",
+    "price": "₺129.911,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-LUNNA-EPU2",
+    "model": "LUNNA EPU2",
+    "fiyat_tl": 129911,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-LUNNA-EPU2",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "LUNNA EPU2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "LUNNA EPU2",
+      "Wega LUNNA EPU2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__pegaso-epu-3-220-400-v-1n-3n-5-3",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega PEGASO EPU 3 220/400 V- 1N/3N 5,3",
+    "price": "₺249.828,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 7500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
+    "model": "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
+    "fiyat_tl": 249828,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
+      "Wega PEGASO EPU 3 220/400 V- 1N/3N 5,3"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__lunna-evd2-tc",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega LUNNA EVD2 TC",
+    "price": "₺141.569,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 4250 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-LUNNA-EVD2-TC",
+    "model": "LUNNA EVD2 TC",
+    "fiyat_tl": 141569,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-LUNNA-EVD2-TC",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "LUNNA EVD2 TC",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "LUNNA EVD2 TC",
+      "Wega LUNNA EVD2 TC"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__rower-evd2-tc",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega ROWER EVD2 TC",
+    "price": "₺163.221,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 4900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-ROWER-EVD2-TC",
+    "model": "ROWER EVD2 TC",
+    "fiyat_tl": 163221,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-ROWER-EVD2-TC",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "ROWER EVD2 TC",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "ROWER EVD2 TC",
+      "Wega ROWER EVD2 TC"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__evd3-pegaso-tc",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega EVD3 PEGASO TC",
+    "price": "₺266.484,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-EVD3-PEGASO-TC",
+    "model": "EVD3 PEGASO TC",
+    "fiyat_tl": 266484,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-EVD3-PEGASO-TC",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "EVD3 PEGASO TC",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "EVD3 PEGASO TC",
+      "Wega EVD3 PEGASO TC"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__ale2-vela",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega ALE2 VELA",
+    "price": "₺273.146,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-ALE2-VELA",
+    "model": "ALE2 VELA",
+    "fiyat_tl": 273146,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-ALE2-VELA",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "ALE2 VELA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "ALE2 VELA",
+      "Wega ALE2 VELA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__ale3-vela",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega ALE3 VELA",
+    "price": "₺316.449,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 9500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-ALE3-VELA",
+    "model": "ALE3 VELA",
+    "fiyat_tl": 316449,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-ALE3-VELA",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "ALE3 VELA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "ALE3 VELA",
+      "Wega ALE3 VELA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__minic-ema1",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega MINIC EMA1",
+    "price": "₺126.580,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-MINIC-EMA1",
+    "model": "MINIC EMA1",
+    "fiyat_tl": 126580,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-MINIC-EMA1",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "MINIC EMA1",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "MINIC EMA1",
+      "Wega MINIC EMA1"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__ale4-vela",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega ALE4 VELA",
+    "price": "₺383.070,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 11500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-ALE4-VELA",
+    "model": "ALE4 VELA",
+    "fiyat_tl": 383070,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-ALE4-VELA",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "ALE4 VELA",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "ALE4 VELA",
+      "Wega ALE4 VELA"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__minic-ema2",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega MINIC EMA2",
+    "price": "₺183.207,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 5500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-MINIC-EMA2",
+    "model": "MINIC EMA2",
+    "fiyat_tl": 183207,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-MINIC-EMA2",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "MINIC EMA2",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "MINIC EMA2",
+      "Wega MINIC EMA2"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__stainless-steel",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega Stainless Steel",
+    "price": "₺103.262,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-STAINLESS-STEEL",
+    "model": "Stainless Steel",
+    "fiyat_tl": 103262,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-STAINLESS-STEEL",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "Stainless Steel",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "Stainless Steel",
+      "Wega Stainless Steel"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__matt-black",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega Matt Black",
+    "price": "₺106.593,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-MATT-BLACK",
+    "model": "Matt Black",
+    "fiyat_tl": 106593,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-MATT-BLACK",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "Matt Black",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "Matt Black",
+      "Wega Matt Black"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__wega__personalized",
+    "dept": "kahve",
+    "category": "espresso-makinesi",
+    "brand": "Wega",
+    "name": "Wega Personalized",
+    "price": "₺109.924,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 3300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-WEGA-PERSONALIZED",
+    "model": "Personalized",
+    "fiyat_tl": 109924,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Wega",
+    "equsto_kod": "KEF25-WEGA-PERSONALIZED",
+    "marka_kodu": "WEGA",
+    "marka_urun_kodu": "Personalized",
+    "kategori_yolu": [
+      "Kahve",
+      "Kahve makineleri"
+    ],
+    "keywords": [
+      "Wega",
+      "Personalized",
+      "Wega Personalized"
+    ],
+    "fiyat_bekleniyor": false
   }
 ]

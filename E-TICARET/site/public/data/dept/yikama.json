@@ -64732,5 +64732,695 @@
     "bykitchen_currency": "EUR",
     "bykitchen_page": 87,
     "bykitchen_satis_oran": 0.55
+  },
+  {
+    "id": "kefkat__fagor__co-350",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CO-350",
+    "price": "₺61.957,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1860 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CO-350",
+    "model": "CO-350",
+    "fiyat_tl": 61957,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CO-350",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CO-350",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CO-350",
+      "Fagor CO-350"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__co-110",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CO-110",
+    "price": "₺164.887,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 4950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CO-110",
+    "model": "CO-110",
+    "fiyat_tl": 164887,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CO-110",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CO-110",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CO-110",
+      "Fagor CO-110"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__co-400-c",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CO-400 C",
+    "price": "₺71.951,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2160 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CO-400-C",
+    "model": "CO-400 C",
+    "fiyat_tl": 71951,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CO-400-C",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CO-400 C",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CO-400 C",
+      "Fagor CO-400 C"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__cco-160-l-d-hw",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CCO-160 L/D+HW",
+    "price": "₺564.612,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 16950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CCO-160-L-D-HW",
+    "model": "CCO-160 L/D+HW",
+    "fiyat_tl": 564612,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CCO-160-L-D-HW",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CCO-160 L/D+HW",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CCO-160 L/D+HW",
+      "Fagor CCO-160 L/D+HW"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__cdt-600-kurutma-tuneli",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CDT-600 kurutma tüneli",
+    "price": "₺164.887,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 4950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CDT-600-KURUTMA-TUNELI",
+    "model": "CDT-600 kurutma tüneli",
+    "fiyat_tl": 164887,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CDT-600-KURUTMA-TUNELI",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CDT-600 kurutma tüneli",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CDT-600 kurutma tüneli",
+      "Fagor CDT-600 kurutma tüneli"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__co-500",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CO-500",
+    "price": "₺89.439,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2685 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CO-500",
+    "model": "CO-500",
+    "fiyat_tl": 89439,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CO-500",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CO-500",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CO-500",
+      "Fagor CO-500"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__co-500-b",
+    "dept": "yikama",
+    "category": "bulasik-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor CO-500 B",
+    "price": "₺94.435,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2835 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-CO-500-B",
+    "model": "CO-500 B",
+    "fiyat_tl": 94435,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-CO-500-B",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "CO-500 B",
+    "kategori_yolu": [
+      "Yıkama",
+      "Bulaşık makineleri"
+    ],
+    "keywords": [
+      "Fagor",
+      "CO-500 B",
+      "Fagor CO-500 B"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__la-11-tp-2e-11-6-5",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LA-11 TP 2E 11 6,5",
+    "price": "₺327.775,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 9840 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LA-11-TP-2E-11-6-5",
+    "model": "LA-11 TP 2E 11 6,5",
+    "fiyat_tl": 327775,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LA-11-TP-2E-11-6-5",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LA-11 TP 2E 11 6,5",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LA-11 TP 2E 11 6,5",
+      "Fagor LA-11 TP 2E 11 6,5"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__sr-11-mp-e-10-21-kg-h-12-55",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor SR-11 MP E 10 21 kg/h 12,55",
+    "price": "₺219.849,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
+    "model": "SR-11 MP E 10 21 kg/h 12,55",
+    "fiyat_tl": 219849,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "SR-11 MP E 10 21 kg/h 12,55",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "SR-11 MP E 10 21 kg/h 12,55",
+      "Fagor SR-11 MP E 10 21 kg/h 12,55"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__la-14-tp-2e-14-9-5",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LA-14 TP 2E 14 9,5",
+    "price": "₺456.020,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 13690 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LA-14-TP-2E-14-9-5",
+    "model": "LA-14 TP 2E 14 9,5",
+    "fiyat_tl": 456020,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LA-14-TP-2E-14-9-5",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LA-14 TP 2E 14 9,5",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LA-14 TP 2E 14 9,5",
+      "Fagor LA-14 TP 2E 14 9,5"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__la-18-tp-2e-18-12-75",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LA-18 TP 2E 18 12,75",
+    "price": "₺562.280,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 16880 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LA-18-TP-2E-18-12-75",
+    "model": "LA-18 TP 2E 18 12,75",
+    "fiyat_tl": 562280,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LA-18-TP-2E-18-12-75",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LA-18 TP 2E 18 12,75",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LA-18 TP 2E 18 12,75",
+      "Fagor LA-18 TP 2E 18 12,75"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__sr-23-mp-e-21-46-kg-h-24-97",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor SR-23 MP E 21 46 kg/h 24,97",
+    "price": "₺266.484,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
+    "model": "SR-23 MP E 21 46 kg/h 24,97",
+    "fiyat_tl": 266484,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "SR-23 MP E 21 46 kg/h 24,97",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "SR-23 MP E 21 46 kg/h 24,97",
+      "Fagor SR-23 MP E 21 46 kg/h 24,97"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__sr-28-mp-e-25-55-kg-h-31-15",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor SR-28 MP E 25 55 kg/h 31,15",
+    "price": "₺286.470,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
+    "model": "SR-28 MP E 25 55 kg/h 31,15",
+    "fiyat_tl": 286470,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "SR-28 MP E 25 55 kg/h 31,15",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "SR-28 MP E 25 55 kg/h 31,15",
+      "Fagor SR-28 MP E 25 55 kg/h 31,15"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__lr-11-tp-2e-11-6-25",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LR-11 TP 2E 11 6,25",
+    "price": "₺286.803,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8610 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LR-11-TP-2E-11-6-25",
+    "model": "LR-11 TP 2E 11 6,25",
+    "fiyat_tl": 286803,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LR-11-TP-2E-11-6-25",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LR-11 TP 2E 11 6,25",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LR-11 TP 2E 11 6,25",
+      "Fagor LR-11 TP 2E 11 6,25"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__lr-14-tp-2e-14-9-5",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LR-14 TP 2E 14 9,5",
+    "price": "₺351.425,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10550 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LR-14-TP-2E-14-9-5",
+    "model": "LR-14 TP 2E 14 9,5",
+    "fiyat_tl": 351425,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LR-14-TP-2E-14-9-5",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LR-14 TP 2E 14 9,5",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LR-14 TP 2E 14 9,5",
+      "Fagor LR-14 TP 2E 14 9,5"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__lr-18-tp-2e-18-12-75",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LR-18 TP 2E 18 12,75",
+    "price": "₺407.720,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 12240 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LR-18-TP-2E-18-12-75",
+    "model": "LR-18 TP 2E 18 12,75",
+    "fiyat_tl": 407720,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LR-18-TP-2E-18-12-75",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LR-18 TP 2E 18 12,75",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LR-18 TP 2E 18 12,75",
+      "Fagor LR-18 TP 2E 18 12,75"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__lr-25-tp-2e-25-19",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LR-25 TP 2E 25 19",
+    "price": "₺507.651,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 15240 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LR-25-TP-2E-25-19",
+    "model": "LR-25 TP 2E 25 19",
+    "fiyat_tl": 507651,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LR-25-TP-2E-25-19",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LR-25 TP 2E 25 19",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LR-25 TP 2E 25 19",
+      "Fagor LR-25 TP 2E 25 19"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__mrp-a-c-6-65",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor MRP-A-C 6,65",
+    "price": "₺199.863,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 6000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-MRP-A-C-6-65",
+    "model": "MRP-A-C 6,65",
+    "fiyat_tl": 199863,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-MRP-A-C-6-65",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "MRP-A-C 6,65",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "MRP-A-C 6,65",
+      "Fagor MRP-A-C 6,65"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__ln-11-tp-2e-11-6-25",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LN-11 TP 2E 11 6,25",
+    "price": "₺250.828,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 7530 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LN-11-TP-2E-11-6-25",
+    "model": "LN-11 TP 2E 11 6,25",
+    "fiyat_tl": 250828,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LN-11-TP-2E-11-6-25",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LN-11 TP 2E 11 6,25",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LN-11 TP 2E 11 6,25",
+      "Fagor LN-11 TP 2E 11 6,25"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__pu-88-c-12",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor PU-88 C 12",
+    "price": "₺866.071,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 26000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-PU-88-C-12",
+    "model": "PU-88 C 12",
+    "fiyat_tl": 866071,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-PU-88-C-12",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "PU-88 C 12",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "PU-88 C 12",
+      "Fagor PU-88 C 12"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__ln-14-tp-2e-14-9-5",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LN-14 TP 2E 14 9,5",
+    "price": "₺293.132,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LN-14-TP-2E-14-9-5",
+    "model": "LN-14 TP 2E 14 9,5",
+    "fiyat_tl": 293132,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LN-14-TP-2E-14-9-5",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LN-14 TP 2E 14 9,5",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LN-14 TP 2E 14 9,5",
+      "Fagor LN-14 TP 2E 14 9,5"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__ln-18-tp-2e-18-12-75",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LN-18 TP 2E 18 12,75",
+    "price": "₺349.760,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LN-18-TP-2E-18-12-75",
+    "model": "LN-18 TP 2E 18 12,75",
+    "fiyat_tl": 349760,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LN-18-TP-2E-18-12-75",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LN-18 TP 2E 18 12,75",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LN-18 TP 2E 18 12,75",
+      "Fagor LN-18 TP 2E 18 12,75"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__fagor__ln-25-tp-2e-25-19",
+    "dept": "yikama",
+    "category": "camasir-makineleri",
+    "brand": "Fagor",
+    "name": "Fagor LN-25 TP 2E 25 19",
+    "price": "₺416.381,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 12500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-FAGOR-LN-25-TP-2E-25-19",
+    "model": "LN-25 TP 2E 25 19",
+    "fiyat_tl": 416381,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Fagor",
+    "equsto_kod": "KEF25-FAGOR-LN-25-TP-2E-25-19",
+    "marka_kodu": "FAGOR",
+    "marka_urun_kodu": "LN-25 TP 2E 25 19",
+    "kategori_yolu": [
+      "Yıkama",
+      "Çamaşırhane"
+    ],
+    "keywords": [
+      "Fagor",
+      "LN-25 TP 2E 25 19",
+      "Fagor LN-25 TP 2E 25 19"
+    ],
+    "fiyat_bekleniyor": false
   }
 ]

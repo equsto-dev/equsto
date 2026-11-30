@@ -38307,5 +38307,395 @@
     "fiyat_bekleniyor": false,
     "selale_seri": "black-flamingo-elektrikli",
     "selale_demlik": 6
+  },
+  {
+    "id": "kefkat__zummo__z1",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Zummo",
+    "name": "Zummo Z1",
+    "price": "₺183.207,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 5500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-ZUMMO-Z1",
+    "model": "Z1",
+    "fiyat_tl": 183207,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Zummo",
+    "equsto_kod": "KEF25-ZUMMO-Z1",
+    "marka_kodu": "ZUMMO",
+    "marka_urun_kodu": "Z1",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Zummo",
+      "Z1",
+      "Zummo Z1"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__zummo__z06",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Zummo",
+    "name": "Zummo Z06",
+    "price": "₺283.139,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 8500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-ZUMMO-Z06",
+    "model": "Z06",
+    "fiyat_tl": 283139,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Zummo",
+    "equsto_kod": "KEF25-ZUMMO-Z06",
+    "marka_kodu": "ZUMMO",
+    "marka_urun_kodu": "Z06",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Zummo",
+      "Z06",
+      "Zummo Z06"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__zummo__z14",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Zummo",
+    "name": "Zummo Z14",
+    "price": "₺349.760,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 10500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-ZUMMO-Z14",
+    "model": "Z14",
+    "fiyat_tl": 349760,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Zummo",
+    "equsto_kod": "KEF25-ZUMMO-Z14",
+    "marka_kodu": "ZUMMO",
+    "marka_urun_kodu": "Z14",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Zummo",
+      "Z14",
+      "Zummo Z14"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__juice-master",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher JUICE MASTER",
+    "price": "₺24.983,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-JUICE-MASTER",
+    "model": "JUICE MASTER",
+    "fiyat_tl": 24983,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-JUICE-MASTER",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "JUICE MASTER",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "JUICE MASTER",
+      "Harscher JUICE MASTER"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no33",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO33",
+    "price": "₺21.652,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO33",
+    "model": "NO33",
+    "fiyat_tl": 21652,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO33",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO33",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO33",
+      "Harscher NO33"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no11",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO11",
+    "price": "₺20.652,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 620 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO11",
+    "model": "NO11",
+    "fiyat_tl": 20652,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO11",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO11",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO11",
+      "Harscher NO11"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no62",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO62",
+    "price": "₺96.600,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO62",
+    "model": "NO62",
+    "fiyat_tl": 96600,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO62",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO62",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO62",
+      "Harscher NO62"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no50",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO50",
+    "price": "₺79.945,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 2400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO50",
+    "model": "NO50",
+    "fiyat_tl": 79945,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO50",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO50",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO50",
+      "Harscher NO50"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no54",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO54",
+    "price": "₺34.476,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1035 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO54",
+    "model": "NO54",
+    "fiyat_tl": 34476,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO54",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO54",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO54",
+      "Harscher NO54"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no28",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO28",
+    "price": "₺173.214,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 5200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO28",
+    "model": "NO28",
+    "fiyat_tl": 173214,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO28",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO28",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO28",
+      "Harscher NO28"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__harscher__no53",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Harscher",
+    "name": "Harscher NO53",
+    "price": "₺64.955,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-HARSCHER-NO53",
+    "model": "NO53",
+    "fiyat_tl": 64955,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Harscher",
+    "equsto_kod": "KEF25-HARSCHER-NO53",
+    "marka_kodu": "HARSCHER",
+    "marka_urun_kodu": "NO53",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Harscher",
+      "NO53",
+      "Harscher NO53"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__samixir__sc-05",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Samixir",
+    "name": "Samixir SC.05",
+    "price": "₺25.649,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 770 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-SAMIXIR-SC-05",
+    "model": "SC.05",
+    "fiyat_tl": 25649,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Samixir",
+    "equsto_kod": "KEF25-SAMIXIR-SC-05",
+    "marka_kodu": "SAMIXIR",
+    "marka_urun_kodu": "SC.05",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Samixir",
+      "SC.05",
+      "Samixir SC.05"
+    ],
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "kefkat__samixir__m22",
+    "dept": "icecek",
+    "category": "icecek",
+    "brand": "Samixir",
+    "name": "Samixir M22",
+    "price": "₺36.308,00 KDV dahil",
+    "specs": "KEF Katalog 2025 · liste 1090 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
+    "images": [],
+    "sku": "KEF25-SAMIXIR-M22",
+    "model": "M22",
+    "fiyat_tl": 36308,
+    "kaynak_fiyat_listesi": "kef-katalog-2025",
+    "fiyat_kaynak": "kef-katalog-2025",
+    "fiyat_kilit": true,
+    "oem_brand": "Samixir",
+    "equsto_kod": "KEF25-SAMIXIR-M22",
+    "marka_kodu": "SAMIXIR",
+    "marka_urun_kodu": "M22",
+    "kategori_yolu": [
+      "İçecek",
+      "Bar ekipmanları"
+    ],
+    "keywords": [
+      "Samixir",
+      "M22",
+      "Samixir M22"
+    ],
+    "fiyat_bekleniyor": false
   }
 ]

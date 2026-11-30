@@ -1,30 +1,30 @@
 {
-  "version": "2026-11-30T16-55-43",
-  "rebuiltAt": "2026-11-30T16:55:43.037Z",
-  "ekipmanlar": 16212,
+  "version": "2026-11-30T22-17-10",
+  "rebuiltAt": "2026-11-30T22:17:10.217Z",
+  "ekipmanlar": 16621,
   "withImage": 16095,
-  "brands": 121,
+  "brands": 134,
   "deptCounts": {
     "araba": 92,
     "davlumbaz": 228,
     "dolap": 793,
-    "hazirlik": 2147,
+    "hazirlik": 2187,
     "unknown": 68,
-    "icecek": 552,
-    "istif": 276,
-    "kahve": 925,
+    "icecek": 565,
+    "istif": 284,
+    "kahve": 1013,
     "market-reyon": 767,
-    "pisirme": 4426,
+    "pisirme": 4604,
     "servis": 520,
     "set-ustu-mutfak": 1510,
-    "sogutma": 2284,
+    "sogutma": 2342,
     "tasima": 173,
-    "tezgah": 565,
-    "yikama": 886
+    "tezgah": 566,
+    "yikama": 909
   },
   "inoksanComDescriptions": 947,
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 553
+  "productsEnStale": 962
 }
