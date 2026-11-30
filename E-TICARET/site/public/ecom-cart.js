@@ -2295,8 +2295,6 @@
       ilce: faturaField('eq-teslimat-ilce'),
       adres: faturaField('eq-teslimat-adres'),
       baslik: faturaField('eq-teslimat-baslik'),
-      semt: faturaField('eq-teslimat-semt'),
-      posta: faturaField('eq-teslimat-posta'),
     };
   }
 
@@ -2769,7 +2767,7 @@
     persistFaturaForm();
     var ad = fatura.tip === 'kurumsal' ? fatura.unvan : d.ad;
     var note = formatFaturaNote(fatura);
-    var ship = [d.adres, d.semt, d.ilce, d.il, d.posta].filter(Boolean).join(', ');
+    var ship = [d.adres, d.ilce, d.il].filter(Boolean).join(', ');
     if (d.baslik) note = 'Adres: ' + d.baslik + (note ? '\n' + note : '');
     if (ship) note = 'Teslimat: ' + ship + (note ? '\n' + note : '');
     return {

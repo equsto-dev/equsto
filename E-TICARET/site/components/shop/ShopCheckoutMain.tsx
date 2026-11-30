@@ -67,14 +67,6 @@ export default function ShopCheckoutMain() {
                         <option value="">Önce il</option>
                       </select>
                     </label>
-                    <label className="eq-pay-field" htmlFor="eq-teslimat-semt">
-                      Semt
-                      <input id="eq-teslimat-semt" autoComplete="address-level3" />
-                    </label>
-                    <label className="eq-pay-field" htmlFor="eq-teslimat-posta">
-                      Posta kodu
-                      <input id="eq-teslimat-posta" inputMode="numeric" autoComplete="postal-code" maxLength={5} />
-                    </label>
                     <label className="eq-pay-field eq-pay-field--full" htmlFor="eq-teslimat-adres">
                       Açık adres
                       <textarea
