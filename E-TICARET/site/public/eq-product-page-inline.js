@@ -4886,7 +4886,7 @@ window.searchFilter = window.searchFilter || function () {};
           : '<div class="eq-cmf-pay-panel" hidden>' +
             "<ul>" +
             "<li>" +
-            esc(__pdpT("pdp.pay_card", "Kredi kartı — ödeme sayfasında %4,5 banka komisyonu eklenir")) +
+            esc(__pdpT("pdp.pay_card", "Kredi Kartı/ Banka Kartı — ödeme sayfasında %4,5 banka komisyonu eklenir")) +
             "</li>" +
             "<li>" +
             esc(__pdpT("pdp.pay_wire", "Havale / EFT — sitedeki fiyat")) +

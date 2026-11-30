@@ -157,13 +157,6 @@ export default function ShopCheckoutMain() {
                 <article className="eq-pay-card">
                   <h2>Nasıl ödeyeceksiniz</h2>
                   <div className="eq-checkout-pay">
-                    <label className="eq-checkout-pay__opt" id="eq-odeme-kart-label" hidden>
-                      <input type="radio" name="eq-odeme-yontem" id="eq-odeme-kart" value="kart" />
-                      <span>
-                        <strong>Kart</strong>
-                        <small>3D Secure. Sitedeki fiyata %4,5 banka komisyonu eklenir.</small>
-                      </span>
-                    </label>
                     <label className="eq-checkout-pay__opt">
                       <input type="radio" name="eq-odeme-yontem" id="eq-odeme-havale" value="havale" defaultChecked />
                       <span>
@@ -171,18 +164,25 @@ export default function ShopCheckoutMain() {
                         <small>Sitedeki fiyat. Komisyon yok.</small>
                       </span>
                     </label>
+                    <label className="eq-checkout-pay__opt" id="eq-odeme-kart-label" hidden>
+                      <input type="radio" name="eq-odeme-yontem" id="eq-odeme-kart" value="kart" />
+                      <span>
+                        <strong>Kredi Kartı/ Banka Kartı</strong>
+                        <small>3D Secure. Sitedeki fiyata %4,5 banka komisyonu eklenir.</small>
+                      </span>
+                    </label>
                   </div>
                 </article>
                 <div className="eq-pay-diff">
                   <input type="checkbox" id="eq-sozlesme" />
                   <span>
-                    <a href="/on-bilgilendirme" target="_blank" rel="noreferrer">
+                    <button type="button" className="eq-pay-doc" data-eq-sozlesme="/on-bilgilendirme">
                       Ön bilgilendirme formunu
-                    </a>{" "}
+                    </button>{" "}
                     ve{" "}
-                    <a href="/mesafeli-satis-sozlesmesi" target="_blank" rel="noreferrer">
+                    <button type="button" className="eq-pay-doc" data-eq-sozlesme="/mesafeli-satis-sozlesmesi">
                       mesafeli satış sözleşmesini
-                    </a>{" "}
+                    </button>{" "}
                     okudum, onaylıyorum.
                   </span>
                 </div>
@@ -203,6 +203,15 @@ export default function ShopCheckoutMain() {
           </div>
         </div>
       </main>
+      <dialog id="eq-sozlesme-dialog" className="eq-sozlesme-dialog" aria-labelledby="eq-sozlesme-dialog-title">
+        <div className="eq-sozlesme-dialog__bar">
+          <h2 id="eq-sozlesme-dialog-title">Sözleşme</h2>
+          <button type="button" className="eq-sozlesme-dialog__close" id="eq-sozlesme-dialog-close">
+            Kapat
+          </button>
+        </div>
+        <div id="eq-sozlesme-dialog-body" className="eq-sozlesme-dialog__body" />
+      </dialog>
     </>
   );
 }

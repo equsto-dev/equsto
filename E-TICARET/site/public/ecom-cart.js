@@ -2593,6 +2593,80 @@
     });
   }
 
+  function sozlesmePending(value) {
+    var v = String(value || '').trim();
+    return v || 'sipariş formunda girilecek';
+  }
+
+  function checkoutAliciRows() {
+    var d = readDeliveryForm();
+    var f = readFaturaForm();
+    var foreign = document.getElementById('eq-fatura-foreign');
+    var teslimat = [d.adres, d.ilce, d.il].filter(Boolean).join(', ');
+    if (d.baslik) teslimat = teslimat ? teslimat + ' · ' + d.baslik : d.baslik;
+    var fatura = '';
+    if (f.tip === 'kurumsal') {
+      fatura = ['Kurumsal', f.unvan, f.vergi_dairesi ? 'VD ' + f.vergi_dairesi : '', f.vkn ? 'VN ' + f.vkn : '']
+        .filter(Boolean)
+        .join(', ');
+    } else if (foreign && foreign.checked) {
+      fatura = 'Bireysel, T.C. vatandaşı değil';
+    } else if (f.tckn) {
+      fatura = 'Bireysel, T.C. kimlik no ' + f.tckn;
+    }
+    if (!faturaSameAsDelivery()) {
+      var fa = [f.ad, f.adres, f.ilce, f.il].filter(Boolean).join(', ');
+      if (fa) fatura = fatura ? fatura + '. Adres: ' + fa : fa;
+    } else if (fatura) {
+      fatura += '. Adres teslimat adresiyle aynı';
+    }
+    return [
+      ['Ad soyad', d.ad],
+      ['Telefon', d.telefon],
+      ['E-posta', d.eposta],
+      ['Teslimat', teslimat],
+      ['Fatura', fatura],
+    ];
+  }
+
+  function fillSozlesmeAlici(root) {
+    var list = root.querySelector('#eq-sozlesme-alici-list');
+    if (!list) return;
+    list.innerHTML = checkoutAliciRows()
+      .map(function (row) {
+        return '<li><strong>' + escHtml(row[0]) + ':</strong> ' + escHtml(sozlesmePending(row[1])) + '</li>';
+      })
+      .join('');
+  }
+
+  function openSozlesme(path) {
+    var dlg = document.getElementById('eq-sozlesme-dialog');
+    var body = document.getElementById('eq-sozlesme-dialog-body');
+    var title = document.getElementById('eq-sozlesme-dialog-title');
+    if (!dlg || !body) return;
+    body.innerHTML = '<p>Yükleniyor…</p>';
+    if (typeof dlg.showModal === 'function' && !dlg.open) dlg.showModal();
+    fetch(path, { credentials: 'same-origin' })
+      .then(function (r) {
+        return r.text();
+      })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        var main = doc.querySelector('.hk-main');
+        if (!main) {
+          body.textContent = 'Metin açılamadı.';
+          return;
+        }
+        if (String(path).indexOf('mesafeli') >= 0) fillSozlesmeAlici(main);
+        var h = main.querySelector('h1');
+        if (title && h) title.textContent = h.textContent || 'Sözleşme';
+        body.innerHTML = main.innerHTML;
+      })
+      .catch(function () {
+        body.textContent = 'Metin açılamadı. Sayfayı yenileyip tekrar deneyin.';
+      });
+  }
+
   function bindCheckoutUi() {
     var root = document.getElementById('equsto-checkout-page');
     if (!root || root.dataset.eqFaturaBound === '1') return;
@@ -2647,6 +2721,23 @@
     if (soz) {
       soz.addEventListener('change', function () {
         if (soz.checked) faturaError('');
+      });
+    }
+    root.querySelectorAll('[data-eq-sozlesme]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openSozlesme(btn.getAttribute('data-eq-sozlesme'));
+      });
+    });
+    var dlg = document.getElementById('eq-sozlesme-dialog');
+    var dlgClose = document.getElementById('eq-sozlesme-dialog-close');
+    if (dlgClose && dlg) {
+      dlgClose.addEventListener('click', function () {
+        if (typeof dlg.close === 'function') dlg.close();
+      });
+    }
+    if (dlg) {
+      dlg.addEventListener('click', function (ev) {
+        if (ev.target === dlg && typeof dlg.close === 'function') dlg.close();
       });
     }
     root.querySelectorAll('input, textarea, select').forEach(function (el) {

@@ -1290,10 +1290,85 @@ a.eq-cart-line__media {
   font-size: 14px;
 }
 
-.eq-pay-diff a {
+.eq-pay-diff a,
+.eq-pay-doc {
   color: var(--eq-topnav-dept-bg, #001e50);
   font-weight: 600;
   text-decoration: underline;
+}
+
+.eq-pay-doc {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.eq-sozlesme-dialog {
+  width: min(720px, calc(100vw - 24px));
+  max-height: min(82vh, 780px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  color: var(--eq-text, #0f172a);
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+}
+
+.eq-sozlesme-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.48);
+}
+
+.eq-sozlesme-dialog__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.eq-sozlesme-dialog__bar h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.eq-sozlesme-dialog__close {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eq-sozlesme-dialog__body {
+  overflow: auto;
+  max-height: calc(82vh - 64px);
+  padding: 8px 18px 22px;
+  line-height: 1.6;
+}
+
+.eq-sozlesme-dialog__body h1 {
+  font-size: 22px;
+  margin: 8px 0 12px;
+}
+
+.eq-sozlesme-dialog__body h2 {
+  font-size: 16px;
+  margin: 18px 0 8px;
+}
+
+.eq-sozlesme-alici {
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+}
+
+.eq-sozlesme-alici li {
+  margin: 0 0 4px;
 }
 
 .eq-pay-line {

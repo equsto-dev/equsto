@@ -20,10 +20,26 @@ export default function MesafeliSatisSozlesmesiPage() {
           Fevzi Çakmak Cad. No: 67/B Kağıthane / İstanbul. Telefon: 0212 909 43 12. Vergi dairesi: Kağıthane. Vergi no:
           8391096745. E-posta: info@equsto.com. Satış kanalı: equsto.com.
         </p>
-        <p>
-          <strong>1.2 Alıcı.</strong> Ad, telefon, e-posta, teslimat ve fatura bilgileri sipariş formunda alıcının
-          yazdığı bilgilerdir.
+        <p id="eq-sozlesme-alici">
+          <strong>1.2 Alıcı.</strong> Aşağıdaki bilgiler, alıcının sipariş formuna yazdığı veya yazacağı bilgilerdir.
         </p>
+        <ul id="eq-sozlesme-alici-list">
+          <li>
+            <strong>Ad soyad:</strong> sipariş formunda girilecek
+          </li>
+          <li>
+            <strong>Telefon:</strong> sipariş formunda girilecek
+          </li>
+          <li>
+            <strong>E-posta:</strong> sipariş formunda girilecek
+          </li>
+          <li>
+            <strong>Teslimat:</strong> sipariş formunda girilecek
+          </li>
+          <li>
+            <strong>Fatura:</strong> sipariş formunda girilecek
+          </li>
+        </ul>
         <h2>Madde 2 — Konu</h2>
         <p>
           Alıcının equsto.com üzerinden sipariş verdiği ürünün satışı ve teslimi, 6502 sayılı Tüketicinin Korunması
@@ -33,7 +49,7 @@ export default function MesafeliSatisSozlesmesiPage() {
         <h2>Madde 3 — Sözleşme konusu ürün</h2>
         <p>
           Ürünün cinsi, markası, modeli, adedi, KDV hariç bedeli, KDV tutarı, KDV dahil bedeli ve ödeme şekli sipariş
-          özetinde yazar. Havale bedeli sitedeki KDV dahil fiyattır. Kart ile ödemede bu fiyata %4,5 banka komisyonu
+          özetinde yazar. Havale bedeli sitedeki KDV dahil fiyattır. Kredi Kartı/ Banka Kartı ile ödemede bu fiyata %4,5 banka komisyonu
           eklenir ve tutar ödeme adımında ayrıca gösterilir. Sipariş tutarına kargo bedeli eklenmez.
         </p>
         <h2>Madde 4 — Genel hükümler</h2>

@@ -23,7 +23,7 @@ export default function OnBilgilendirmePage() {
         <h2>Teslimat ve bedel</h2>
         <p>
           Ürün bedeli sipariş özetinde KDV hariç, KDV ve KDV dahil olarak yazılır. Havale ile ödeme bu KDV dahil
-          fiyattır. Kart ile ödemede aynı fiyata %4,5 banka komisyonu eklenir; komisyon tutarı ödeme adımında ayrıca
+          fiyattır. Kredi Kartı/ Banka Kartı ile ödemede aynı fiyata %4,5 banka komisyonu eklenir; komisyon tutarı ödeme adımında ayrıca
           gösterilir. Sipariş tutarına kargo bedeli eklenmez. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce
           yazılan teklif süresidir. Süre ayrıca kararlaştırılmamışsa teslim 30 günü aşmaz.
         </p>
