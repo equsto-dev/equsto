@@ -76,7 +76,7 @@ export const ADMIN_SCRIPTS = [`/admin-app.js?v=${v}`];
 export const PRODUCT_SCRIPTS = [
   `/eq-price-display.js?v=${ecomV}`,
   `/eq-display-terminology.js?v=${v}`,
-  `/eq-shop-catalog-bootstrap.js?v=${v}`,
+  `/eq-shop-catalog-bootstrap.js?v=${ecomV}`,
   `/eq-filter-column.js?v=${v}`,
   `/eq-category-shell.js?v=${ecomV}&m=20261111-quote-wa-cta`,
 ];

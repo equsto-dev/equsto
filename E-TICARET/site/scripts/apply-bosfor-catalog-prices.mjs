@@ -1,8 +1,8 @@
 /**
  * BOSFOR CATALOG 2025-1 → mevcut Bosfor satırları.
  *
- * Kullanıcı: %55 iskonto, yani satış = listenin %45'i + KDV %20.
- * Liste EURO, kur TCMB efektif satış.
+ * Kullanıcı: %55 iskonto (satış = listenin %45'i), sonra bu tutara %5 iskonto.
+ * Liste EURO, kur TCMB efektif satış, üzerine KDV %20. Havale indirimi yok.
  *
  * Katalogda olmayan kodlara fiyat uydurulmaz.
  *
@@ -17,6 +17,7 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT = path.join(ROOT, "public/data/dept");
 const KDV = 20;
 const SATIS_ORAN = 0.45;
+const EKSTRA_ISKONTO = 0.05;
 
 /** Katalog liste EURO. Anahtar: sku/model, nokta ve tire yok. */
 const LISTE = {
@@ -188,7 +189,8 @@ function priceBlock(row, px) {
     "",
     `Ürün kodu: ${row.sku || row.model}`,
     `Liste fiyatı (EUR): ${px.liste}`,
-    `%55 iskonto → satış EUR: ${px.satisEur} (listenin %45'i)`,
+    `%55 iskonto → ${px.bayiEur} EUR (listenin %45'i)`,
+    `%5 iskonto → satış EUR: ${px.satisEur}`,
     `Kur (EUR/TRY): ${px.kur}`,
     `Equsto satış (KDV hariç): ${fmtTry(px.netTl)}`,
     `Equsto satış (KDV dahil): ${fmtTry(px.fiyatTl)}`,
@@ -224,16 +226,18 @@ for (const file of fs.readdirSync(DEPT)) {
       report.locked.push({ sku: row.sku, file });
       continue;
     }
-    const satisEur = round2(hit.liste * SATIS_ORAN);
+    const bayiEur = round2(hit.liste * SATIS_ORAN);
+    const satisEur = round2(bayiEur * (1 - EKSTRA_ISKONTO));
     const netTl = Math.round(satisEur * kur);
     const fiyatTl = Math.round(netTl * (1 + KDV / 100));
-    const px = { liste: hit.liste, satisEur, kur, netTl, fiyatTl };
+    const px = { liste: hit.liste, bayiEur, satisEur, kur, netTl, fiyatTl };
     const old = Number(row.fiyat_tl) || 0;
     row.liste_fiyati_eur = hit.liste;
     row.satis_fiyati_eur = satisEur;
     row.satis_eur_indirimli = satisEur;
     row.iskonto_oran = 55;
-    row.satis_oran = SATIS_ORAN;
+    row.ekstra_iskonto_oran = 5;
+    row.satis_oran = SATIS_ORAN * (1 - EKSTRA_ISKONTO);
     row.kur_eur_try = kur;
     row.kdv_oran = KDV;
     row.fiyat_tl_net = netTl;
@@ -258,7 +262,10 @@ for (const file of fs.readdirSync(DEPT)) {
     });
   }
   if (dirty) {
-    fs.writeFileSync(fp, `${JSON.stringify(rows)}\n`);
+    const raw = fs.readFileSync(fp, "utf8").replace(/^\uFEFF/, "");
+    const pretty = raw.startsWith("[\n") || raw.startsWith("[\r\n");
+    const body = pretty ? `${JSON.stringify(rows, null, 2)}\n` : `${JSON.stringify(rows)}\n`;
+    fs.writeFileSync(fp, body);
   }
 }
 
