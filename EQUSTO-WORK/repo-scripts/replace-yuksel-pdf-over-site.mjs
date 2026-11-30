@@ -17,7 +17,10 @@ const ITHAL_IMG = join(root, 'public', 'data', 'fiyat-listeleri', 'yuksel', '202
 const BACKUP = join(root, 'public', 'data', `ekipmanlar.backup-yuksel-replace-${Date.now()}.json`);
 
 const ISKONTO_YERLI = Number(process.env.EQUSTO_YUKSEL_ISKONTO || '0.55');
-const ISKONTO_ITHAL = Number(process.env.EQUSTO_YUKSEL_ITHAL_ISKONTO ?? '0.35');
+const PAY_ITHAL = Number(process.env.EQUSTO_YUKSEL_ITHAL_PAY_FACTOR ?? '0.55');
+const KAR_ITHAL = Number(process.env.EQUSTO_YUKSEL_ITHAL_KAR ?? '0.10');
+const ISKONTO_ITHAL = 1 - PAY_ITHAL; // display only
+const NET_ITHAL = PAY_ITHAL * (1 + KAR_ITHAL);
 const EUR_TRY = Number(process.env.EQUSTO_EUR_TRY || '58.5');
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || '20');
 const BRAND_YERLI = 'Yüksel Endüstriyel';
@@ -134,7 +137,9 @@ function buildIthalRow(item, listEur, netEur, images) {
     item.model ? `Referans: ${item.model}` : '',
     item.page ? `Sayfa: ${item.page}` : '',
     listEur != null ? `Liste fiyatı (EUR): ${listEur}` : '',
-    netEur != null ? `Equsto net (%${Math.round(ISKONTO_ITHAL * 100)} iskonto, EUR): ${netEur.toFixed(2)}` : '',
+    netEur != null
+      ? `Equsto net (satış %${Math.round(PAY_ITHAL * 100)} + %${Math.round(KAR_ITHAL * 100)} kar, EUR): ${netEur.toFixed(2)}`
+      : '',
     `Kur: 1 EUR = ${EUR_TRY} TRY (KDV %${KDV})`,
   ]
     .filter(Boolean)
@@ -150,7 +155,7 @@ function buildIthalRow(item, listEur, netEur, images) {
     category: cat,
     brand,
     name: displayName,
-    price: priceFromEuro(listEur, 1 - ISKONTO_ITHAL),
+    price: priceFromEuro(listEur, NET_ITHAL),
     specs,
     images: images.length ? images : [],
     sku: String(item.sku || normKey(item.model)),
@@ -158,6 +163,7 @@ function buildIthalRow(item, listEur, netEur, images) {
     liste_fiyati_eur: listEur,
     satis_eur_net: netEur,
     iskonto_oran: Math.round(ISKONTO_ITHAL * 100),
+    kar_oran: Math.round(KAR_ITHAL * 100),
     kaynak_fiyat_listesi: item.kaynak || 'yuksel-2025-ithal-pdf',
     dept: item.dept,
     page: item.page,
@@ -233,7 +239,7 @@ function main() {
     const key = normKey(item.sku || item.model);
     if (!key) continue;
 
-    const netMult = source === 'yerli' ? 1 - ISKONTO_YERLI : 1 - ISKONTO_ITHAL;
+    const netMult = source === 'yerli' ? 1 - ISKONTO_YERLI : NET_ITHAL;
     const netEur = Math.round(listEur * netMult * 100) / 100;
     const images = pdfImage(
       item,

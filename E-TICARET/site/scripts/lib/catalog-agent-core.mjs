@@ -33,7 +33,9 @@ const RATIONAL_COMPARE = path.join(ROOT, "scripts/data/rational-multi-market-kar
 const KDV = 20;
 const TOL = 2;
 const SENOX_SATIS = 0.5;
-const YUKSEL_ISK = 0.35;
+const YUKSEL_ITHAL_PAY = 0.55;
+const YUKSEL_ITHAL_KAR = 0.1;
+const YUKSEL_ITHAL_NET = YUKSEL_ITHAL_PAY * (1 + YUKSEL_ITHAL_KAR); // 0.605
 const CM_DISCOUNT = Number(process.env.EQUSTO_CAFE_DISCOUNT || "0.07");
 const CM_MULT = 1 - CM_DISCOUNT;
 const YUKSEL_ISKONTO = Number(process.env.EQUSTO_YUKSEL_ISKONTO || "0.55");
@@ -333,7 +335,7 @@ export async function auditYukselIthal(kur) {
       continue;
     }
 
-    const exp = priceFromListe(liste, kur, 1 - YUKSEL_ISK);
+    const exp = priceFromListe(liste, kur, YUKSEL_ITHAL_NET);
     const cur = Number(p.fiyat_tl) || 0;
     const diff = cur - exp.kdvDahil;
     if (Math.abs(diff) <= TOL) {

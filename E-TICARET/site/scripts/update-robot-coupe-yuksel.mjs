@@ -1,8 +1,10 @@
 /**
- * YÜKSEL İTHAL 2025 → yalnızca Robot Coupe fiyatları (%35 iskonto = satış liste×0,65)
+ * YÜKSEL İTHAL 2025 → yalnızca Robot Coupe fiyatları
+ * (satış liste×0,55 + %10 kar = liste×0,605)
  *
  *   node scripts/import-yuksel-ithal-2025-pdf.py "c:\D Disk\FİYAT LİSTELERİ\YÜKSEL İTHAL - 2025.pdf" --no-ocr
  *   node scripts/update-robot-coupe-yuksel.mjs
+ *   node scripts/reprice-yuksel-ithal-2025.mjs   # tercih edilen toplu yol
  */
 import { readFileSync, writeFileSync, copyFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -26,8 +28,10 @@ const YUKSEL_SRC = join(
   "tum-urunler.json"
 );
 
-const ISKONTO = 0.35;
-const NET_MULT = 1 - ISKONTO;
+const PAY_FACTOR = 0.55;
+const KAR = 0.1;
+const ISKONTO = 1 - PAY_FACTOR; // 0.45
+const NET_MULT = PAY_FACTOR * (1 + KAR); // 0.605
 const KDV = 20;
 const LISTE = "YÜKSEL İTHAL - 2025";
 const KAYNAK = "yuksel-2025-ithal-pdf";
@@ -83,8 +87,8 @@ function buildSpecs(p, listEur, netEur, yukselRef, eurTry) {
     `Yüksel referans: ${yukselRef}`,
     p.sku ? `Distribütör kodu: ${p.sku}` : "",
     `Liste fiyatı (EUR): ${listEur}`,
-    `Equsto satış (%${Math.round(ISKONTO * 100)} iskonto, EUR): ${netEur.toFixed(2)}`,
-    `Formül: liste × ${NET_MULT} (liste fiyatının %65'i)`,
+    `Equsto satış (satış %${Math.round(PAY_FACTOR * 100)} + %${Math.round(KAR * 100)} kar, EUR): ${netEur.toFixed(2)}`,
+    `Formül: liste × ${PAY_FACTOR} × ${1 + KAR} (satış %${Math.round(PAY_FACTOR * 100)} + %${Math.round(KAR * 100)} kar)`,
     `Kur: 1 EUR = ${eurTry} TRY (KDV %${KDV})`,
   ];
   if (p.aciklama) lines.push("", p.aciklama.split("\n")[0]);
@@ -147,6 +151,7 @@ async function main() {
       satis_eur_indirimli: netEur,
       satis_eur_net: netEur,
       iskonto_oran: Math.round(ISKONTO * 100),
+      kar_oran: Math.round(KAR * 100),
       bayi_iskonto: undefined,
       kar_marji: undefined,
       satis_fiyati_eur: undefined,

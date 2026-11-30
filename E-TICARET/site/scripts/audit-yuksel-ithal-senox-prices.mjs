@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * YÜKSEL İTHAL 2025 + SENOX 2026-1 fiyat denetimi
- * Formül: liste × (1−iskonto) × kur × 1,20 KDV → fiyat_tl (KDV dahil, kârsız)
- *   Yuksel İthal: %35 iskonto (×0,65) | Senox: ×0,50
+ * Formül:
+ *   Yuksel İthal: liste × 0,55 × 1,10 × kur × 1,20 (satış %55 + %10 kar + KDV)
+ *   Senox: liste × 0,50 × kur × 1,20
  *
  *   node scripts/audit-yuksel-ithal-senox-prices.mjs
  */
@@ -27,7 +28,9 @@ const YUKSEL_ITHAL = [
 ].find((p) => fs.existsSync(p));
 
 const KDV = 20;
-const YUKSEL_ISK = 0.35;
+const YUKSEL_PAY = 0.55;
+const YUKSEL_KAR = 0.1;
+const YUKSEL_NET = YUKSEL_PAY * (1 + YUKSEL_KAR); // 0.605
 const SENOX_SATIS = 0.5;
 const TOL = 2;
 
@@ -106,7 +109,7 @@ async function auditYukselIthal(catalog, kur) {
       rows.push({ sku, name: p.name, status: "pdf-yok", yRef });
       continue;
     }
-    const exp = priceFromListe(liste, kur, 1 - YUKSEL_ISK);
+    const exp = priceFromListe(liste, kur, YUKSEL_NET);
     const cur = Number(p.fiyat_tl) || 0;
     const diff = cur - exp.kdvDahil;
     const pct = cur > 0 ? ((diff / cur) * 100).toFixed(1) : "—";
@@ -230,8 +233,10 @@ async function main() {
         kur,
         formula: "liste × net çarpan × kur × 1,20 KDV → fiyat_tl (kârsız)",
         yuksel: {
-          iskonto: YUKSEL_ISK,
-          netMult: 1 - YUKSEL_ISK,
+          iskonto: 1 - YUKSEL_PAY,
+          netMult: YUKSEL_NET,
+          payFactor: YUKSEL_PAY,
+          kar: YUKSEL_KAR,
           pdf: YUKSEL_ITHAL,
           pdfTotal: yuksel.pdfCount,
           ...sy,

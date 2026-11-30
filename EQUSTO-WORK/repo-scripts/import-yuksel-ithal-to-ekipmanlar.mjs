@@ -1,8 +1,8 @@
 /**
- * YÜKSEL İTHAL 2025 → ekipmanlar.json (%35 iskonto, EUR→TRY)
+ * YÜKSEL İTHAL 2025 → ekipmanlar.json (satış %55 + %10 kar, EUR→TRY)
  *
  *   npm run import:yuksel-ithal-ekipmanlar
- *   EQUSTO_YUKSEL_ITHAL_ISKONTO=0.35 EQUSTO_EUR_TRY=58.5 npm run import:yuksel-ithal-ekipmanlar
+ *   EQUSTO_YUKSEL_ITHAL_PAY_FACTOR=0.55 EQUSTO_YUKSEL_ITHAL_KAR=0.10 EQUSTO_EUR_TRY=58.5 npm run import:yuksel-ithal-ekipmanlar
  */
 import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -14,9 +14,11 @@ const SRC = join(root, 'public', 'data', 'fiyat-listeleri', 'yuksel', '2025-itha
 const EKIPMANLAR = join(root, 'public', 'data', 'ekipmanlar.json');
 const BACKUP = join(root, 'public', 'data', `ekipmanlar.backup-yuksel-ithal-${Date.now()}.json`);
 
-/** İthal liste: varsayılan %35 (yerli %55 ile karışmasın — EQUSTO_YUKSEL_ISKONTO kullanılmaz) */
-const ISKONTO = Number(process.env.EQUSTO_YUKSEL_ITHAL_ISKONTO ?? '0.35');
-const NET_MULT = Math.max(0, Math.min(1, 1 - ISKONTO));
+/** İthal: satış %55 + %10 kar (yerli formülüyle karışmasın) */
+const PAY_FACTOR = Number(process.env.EQUSTO_YUKSEL_ITHAL_PAY_FACTOR ?? '0.55');
+const KAR = Number(process.env.EQUSTO_YUKSEL_ITHAL_KAR ?? '0.10');
+const ISKONTO = 1 - PAY_FACTOR;
+const NET_MULT = PAY_FACTOR * (1 + KAR);
 const EUR_TRY = Number(process.env.EQUSTO_EUR_TRY || '58.5');
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || '20');
 
@@ -55,7 +57,9 @@ function buildSpecs(item, listEur, netEur) {
     item.model ? `Referans: ${item.model}` : '',
     item.page ? `Sayfa: ${item.page}` : '',
     listEur != null ? `Liste fiyatı (EUR): ${listEur}` : '',
-    netEur != null ? `Equsto net (%${Math.round(ISKONTO * 100)} iskonto, EUR): ${netEur.toFixed(2)}` : '',
+    netEur != null
+      ? `Equsto net (satış %${Math.round(PAY_FACTOR * 100)} + %${Math.round(KAR * 100)} kar, EUR): ${netEur.toFixed(2)}`
+      : '',
     `Kur: 1 EUR = ${EUR_TRY} TRY (KDV %${KDV})`,
   ];
   return lines.filter(Boolean).join('\r\n');
