@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teslimat · Equsto</title>
+  <style>
+    :root {
+      --navy: #001e50;
+      --ink: #14181f;
+      --muted: #5e6874;
+      --line: #e4e7ec;
+      --bg: #f2f4f7;
+      --card: #fff;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { letter-spacing: .18em; font-weight: 700; color: var(--navy); font-size: 15px; }
+    .steps { display: flex; gap: 22px; font-size: 13px; color: var(--muted); }
+    .steps b { color: var(--navy); font-weight: 650; }
+    .local { font-size: 12px; color: var(--muted); }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 28px;
+      align-items: start;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; font-weight: 650; letter-spacing: -0.02em; }
+    .lead { margin: 0 0 22px; color: var(--muted); font-size: 14px; }
+    .lead a { color: var(--navy); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 22px 8px;
+      margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 16px; font-size: 16px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+    .full { grid-column: 1 / -1; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 650; color: var(--muted); }
+    input, select, textarea {
+      font: inherit;
+      font-size: 14px;
+      font-weight: 450;
+      color: var(--ink);
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+    }
+    textarea { min-height: 76px; resize: vertical; }
+    .types { display: flex; gap: 8px; margin-bottom: 14px; }
+    .types button {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .types button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .next {
+      margin-top: 6px;
+      width: 100%;
+      border: 0;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    aside {
+      position: sticky;
+      top: 16px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 8px 28px rgba(0, 30, 80, .05);
+    }
+    .item { display: grid; grid-template-columns: 72px 1fr; gap: 12px; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .item img { width: 72px; height: 72px; object-fit: contain; background: #f6f7f9; border-radius: 10px; }
+    .item p { margin: 0; font-size: 13px; font-weight: 650; }
+    .item small { color: var(--muted); }
+    .rows { list-style: none; margin: 14px 0 0; padding: 0; }
+    .rows li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; font-size: 14px; color: var(--muted); }
+    .rows strong { color: var(--ink); font-weight: 650; }
+    .rows .sum { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--ink); font-size: 16px; }
+    .pay-opt { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; display: flex; gap: 10px; align-items: flex-start; }
+    .pay-opt strong { display: block; }
+    .pay-opt small { color: var(--muted); }
+    .iban { margin: 0 0 8px; padding: 14px 16px; border-radius: 12px; background: #f4f7fb; font-size: 14px; line-height: 1.5; }
+    .iban strong { display: block; }
+    .iban span { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+    .agree { display: flex; align-items: flex-start; gap: 10px; margin: 4px 0 14px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+    .agree input { margin-top: 3px; flex: none; }
+    .agree a { color: var(--navy); font-weight: 650; text-decoration: underline; }
+    .doc { display: block; max-width: 760px; }
+    .paper { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px 32px 36px; }
+    .paper h1 { font-size: 22px; }
+    .paper h2 { font-size: 15px; margin: 22px 0 8px; }
+    .paper p, .paper li { font-size: 14px; line-height: 1.55; }
+    .paper table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 12px; }
+    .paper th, .paper td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+    .back { background: none; border: 0; color: var(--navy); font: inherit; font-weight: 650; padding: 0 0 14px; cursor: pointer; }
+    @media (max-width: 860px) {
+      main { grid-template-columns: 1fr; }
+      aside { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">EQUSTO</div>
+    <div class="steps"><b>1 Teslimat</b><span id="step2">2 Ödeme</span></div>
+    <div class="local">Yerel önizleme</div>
+  </header>
+
+  <main id="view-adres">
+    <section>
+      <h1>Teslimat</h1>
+      <p class="lead">Hesap açmadan devam ediyorsunuz. Sipariş özeti e-postanıza gelir. <a href="#">Hesabım varsa giriş yaparım</a></p>
+
+      <article class="card">
+        <h2>İletişim</h2>
+        <div class="grid">
+          <label class="full">E-posta<input type="email" placeholder="ornek@firma.com" /></label>
+          <label>Cep telefonu<input type="tel" placeholder="5xx xxx xx xx" /></label>
+          <label>Ad soyad<input placeholder="Ad soyad" /></label>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Nereye teslim edelim</h2>
+        <div class="grid">
+          <label>Adres başlığı<input value="Ev" /></label>
+          <label>Posta kodu<input value="34403" /></label>
+          <label>İl<select><option>İstanbul</option></select></label>
+          <label>İlçe<select><option>Kağıthane</option></select></label>
+          <label class="full">Açık adres<textarea>Çağlayan Mah. Fevziçakmak Cad. No: 69/1</textarea></label>
+          <label class="full">Teslimat notu<input placeholder="Şantiye, depo, servis girişi" /></label>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Fatura</h2>
+        <div class="types">
+          <button type="button" class="on" id="bireysel">Bireysel</button>
+          <button type="button" id="kurumsal">Kurumsal</button>
+        </div>
+        <div class="grid" id="f-bireysel">
+          <label class="full">T.C. kimlik no<input inputmode="numeric" maxlength="11" placeholder="11 hane" /></label>
+        </div>
+        <div class="grid" id="f-kurumsal" hidden>
+          <label class="full">Firma ünvanı<input /></label>
+          <label>Vergi dairesi<input /></label>
+          <label>Vergi no<input maxlength="10" /></label>
+        </div>
+      </article>
+      <button class="next" id="to-pay" type="button">Ödemeye devam et</button>
+    </section>
+
+    <aside>
+      <div class="item">
+        <img src="/images/catalog/cafemarkt/7d193ae774c17095.jpg" alt="" />
+        <div>
+          <p>Bosfor patates soyma, filtreli, 50 kg</p>
+          <small>UPS.50FT · 1 adet</small>
+        </div>
+      </div>
+      <ul class="rows">
+        <li><span>Ürün</span><strong>₺159.940,00</strong></li>
+        <li><span>KDV</span><strong>₺31.988,00</strong></li>
+        <li class="sum"><span>Toplam</span><strong>₺191.928,00</strong></li>
+      </ul>
+    </aside>
+  </main>
+
+  <main id="view-odeme" hidden>
+    <section>
+      <h1>Ödeme</h1>
+      <p class="lead">Nakliye bu adımda eklenir. Üye girişi istenmez.</p>
+      <article class="card">
+        <h2>Nasıl ödeyeceksiniz</h2>
+        <label class="pay-opt"><input type="radio" name="pay" id="pay-havale" value="havale" checked /><span><strong>EFT ve havale</strong><small>Komisyon yok. Tutar aşağıdaki hesaba gönderilir.</small></span></label>
+        <div class="iban" id="iban">
+          <strong>QNB Finansbank · TL</strong>
+          Tepe Endüstriyel Dağcılık ve Cam Alüminyum Ltd. Şti.<br />
+          <span>TR22 0011 1000 0000 0099 8200 96</span><br />
+          Açıklamaya sipariş numaranızı yazın.
+        </div>
+        <label class="pay-opt"><input type="radio" name="pay" id="pay-kart" value="kart" /><span><strong>Kart</strong><small>3D Secure. Komisyon fiyata eklenmez; tutar yukarıdaki toplamdır.</small></span></label>
+      </article>
+      <div class="agree">
+        <input type="checkbox" id="soz-onay" />
+        <label for="soz-onay"><a href="#" id="open-on">Ön bilgilendirme formu</a> ve <a href="#" id="open-soz">mesafeli satış sözleşmesi</a>ni okudum, onaylıyorum.</label>
+      </div>
+      <button class="next" type="button">Siparişi gönder</button>
+    </section>
+    <aside>
+      <div class="item">
+        <img src="/images/catalog/cafemarkt/7d193ae774c17095.jpg" alt="" />
+        <div>
+          <p>Bosfor patates soyma, filtreli, 50 kg</p>
+          <small>UPS.50FT · 1 adet</small>
+        </div>
+      </div>
+      <ul class="rows">
+        <li><span>Ürün</span><strong>₺159.940,00</strong></li>
+        <li><span>KDV</span><strong>₺31.988,00</strong></li>
+        <li><span>Nakliye bedeli</span><strong>₺5.000,00</strong></li>
+        <li class="sum"><span>Ödenecek</span><strong>₺196.928,00</strong></li>
+      </ul>
+    </aside>
+  </main>
+
+  <main class="doc" id="view-on" hidden>
+    <button class="back" type="button" data-back>Ödemeye dön</button>
+    <article class="paper">
+      <h1>Ön bilgilendirme formu</h1>
+      <p>Bu form, sipariş onayından önce 6502 sayılı Kanun ve Mesafeli Sözleşmeler Yönetmeliği uyarınca alıcıya sunulur. Satış equsto.com üzerinden yapılır. Satıcı, aşağıda yazılı cari firmadır.</p>
+      <h2>Satıcı</h2>
+      <p>
+        Ünvan: Tepe Endüstriyel Dağcılık ve Cam Alüminyum Ltd. Şti.<br />
+        Adres: Çağlayan Mah. Fevzi Çakmak Cad. No: 67/B Kağıthane / İstanbul<br />
+        Telefon: 0212 909 43 12<br />
+        Vergi dairesi: Kağıthane<br />
+        Vergi no: 8391096745<br />
+        E-posta: info@equsto.com
+      </p>
+      <h2>Teslimat ve bedel</h2>
+      <p>Ürün bedeli sipariş özetinde KDV dahil yazılır. Nakliye bedeli ödeme adımında ayrıca eklenir ve alıcıya aittir. Stoktaki ürünler 4–8 iş günü içinde yola çıkar. Üretim veya ithal kalemlerde süre, siparişten önce yazılan teklif süresidir. Süre ayrıca kararlaştırılmamışsa teslim 30 günü aşmaz.</p>
+      <h2>Cayma</h2>
+      <p>Tüketici, teslimattan itibaren 14 gün içinde info@equsto.com adresine yazarak cayabilir. Ürün kullanılmamış ve yeniden satılabilir olmalıdır. Cayma nakliyesini satıcı karşılar. Bedel, ürün satıcıya ulaştıktan sonra 14 gün içinde aynı ödeme yoluna iade edilir. Özel üretim, montajı yapılmış ve hijyen nedeniyle geri alınamayacak ekipmanda cayma hakkı yoktur.</p>
+    </article>
+  </main>
+
+  <main class="doc" id="view-soz" hidden>
+    <button class="back" type="button" data-back>Ödemeye dön</button>
+    <article class="paper">
+      <h1>Mesafeli satış sözleşmesi</h1>
+      <h2>Madde 1 — Taraflar</h2>
+      <p><strong>1.1 Satıcı.</strong> Ünvan: Tepe Endüstriyel Dağcılık ve Cam Alüminyum Ltd. Şti. Adres: Çağlayan Mah. Fevzi Çakmak Cad. No: 67/B Kağıthane / İstanbul. Telefon: 0212 909 43 12. Vergi dairesi: Kağıthane. Vergi no: 8391096745. E-posta: info@equsto.com. Satış kanalı: equsto.com.</p>
+      <p><strong>1.2 Alıcı.</strong> Ad, telefon, e-posta, teslimat ve fatura bilgileri sipariş formunda alıcının yazdığı bilgilerdir.</p>
+      <h2>Madde 2 — Konu</h2>
+      <p>Alıcının equsto.com üzerinden sipariş verdiği ürünün satışı ve teslimi, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği çerçevesinde düzenlenir. Tacir veya ticari amaçla alımda ayrıca yazılı teklif şartları uygulanır.</p>
+      <h2>Madde 3 — Sözleşme konusu ürün</h2>
+      <p>Ürünün cinsi, markası, modeli, adedi, KDV dahil bedeli, nakliye bedeli ve ödeme şekli sipariş özetinde yazar. Nakliye bedeli ürün fiyatının içinde değildir.</p>
+      <h2>Madde 4 — Genel hükümler</h2>
+      <p>4.1 Alıcı, ürünün temel niteliklerini, satış fiyatını, ödeme şeklini, nakliye bedelini ve teslim süresini ön bilgilendirmede okuduğunu ve elektronik ortamda onayladığını kabul eder.</p>
+      <p>4.2 Ürün, ön bilgilendirmede yazılan süre içinde alıcının gösterdiği adrese teslim edilir. Süre kararlaştırılmamışsa teslim 30 günü aşmaz.</p>
+      <p>4.3 Ürün alıcıdan başka bir kişiye teslim edilecekse, o kişinin teslimi haklı bir sebep olmaksızın reddetmesinden satıcı sorumlu değildir.</p>
+      <p>4.4 Satıcı, ürünü sağlam, eksiksiz, siparişteki niteliğe uygun ve varsa garanti belgesi ile kullanım kılavuzuyla teslim eder.</p>
+      <p>4.5 Bedel seçilen ödeme yolu ile tahsil edilmeden teslim yükümlülüğü doğmaz. Ödeme bankaca iptal edilirse satıcı teslimden kurtulur ve tahsil edilmiş tutarı iade eder.</p>
+      <p>4.6 Teslimden sonra kartın, alıcının kusuru olmaksızın yetkisiz kullanımı nedeniyle banka bedeli satıcıya ödemezse, ürün alıcıya teslim edilmiş olmak kaydıyla 14 gün içinde satıcıya gönderilir. Bu gönderinin gideri alıcıya aittir.</p>
+      <p>4.7 Mücbir sebep veya ulaşımın kesilmesi yüzünden süre tutulamazsa satıcı alıcıya bildirir. Alıcı siparişi iptal edebilir. İptalde tahsil edilen tutar 14 gün içinde iade edilir.</p>
+      <p>4.8 Ayıplı üründe bildirim info@equsto.com adresine yapılır. Ayıp giderinin nakliyesi satıcıya aittir.</p>
+      <h2>Madde 5 — Cayma hakkı</h2>
+      <p>Alıcı, teslimattan itibaren 14 gün içinde cayma hakkını info@equsto.com adresine yazılı bildirerek kullanabilir. Ürün kullanılmamış ve Madde 6’ya aykırı düşmemiş olmalıdır. Bedel, ürün satıcıya ulaştıktan sonra 14 gün içinde aynı ödeme aracına iade edilir. Cayma nakliyesini satıcı karşılar.</p>
+      <h2>Madde 6 — Cayma hakkının istisnaları</h2>
+      <p>Alıcının isteğine göre hazırlanan, teslimden sonra ambalajı açılmış ve hijyen açısından iadeye uygun olmayan, montajı yapılmış ve söküldüğünde yeniden satılamayacak ürünlerde cayma hakkı kullanılamaz. Bu istisna siparişten önce ön bilgilendirmede yazılır.</p>
+      <h2>Madde 7 — Yetkili merci</h2>
+      <p>Tüketici işleminde, başvuru tarihindeki parasal sınırlara göre tüketici hakem heyetleri ile İstanbul tüketici mahkemeleri yetkilidir. Siparişin onaylanması, alıcının ön bilgilendirmeyi ve bu sözleşmeyi kabul ettiği anlamına gelir.</p>
+      <p><strong>Satıcı</strong><br />Tepe Endüstriyel Dağcılık ve Cam Alüminyum Ltd. Şti.</p>
+    </article>
+  </main>
+
+  <script>
+    var bireysel = document.getElementById("bireysel");
+    var kurumsal = document.getElementById("kurumsal");
+    bireysel.onclick = function () {
+      bireysel.classList.add("on");
+      kurumsal.classList.remove("on");
+      document.getElementById("f-bireysel").hidden = false;
+      document.getElementById("f-kurumsal").hidden = true;
+    };
+    kurumsal.onclick = function () {
+      kurumsal.classList.add("on");
+      bireysel.classList.remove("on");
+      document.getElementById("f-bireysel").hidden = true;
+      document.getElementById("f-kurumsal").hidden = false;
+    };
+    function showPay() {
+      document.getElementById("view-adres").hidden = true;
+      document.getElementById("view-on").hidden = true;
+      document.getElementById("view-soz").hidden = true;
+      document.getElementById("view-odeme").hidden = false;
+      document.getElementById("step2").innerHTML = "<b>2 Ödeme</b>";
+      window.scrollTo(0, 0);
+    }
+    document.getElementById("to-pay").onclick = showPay;
+    function openDoc(e, id) {
+      e.preventDefault();
+      e.stopPropagation();
+      document.getElementById("view-odeme").hidden = true;
+      document.getElementById(id).hidden = false;
+      window.scrollTo(0, 0);
+    }
+    document.getElementById("open-on").onclick = function (e) { openDoc(e, "view-on"); };
+    document.getElementById("open-soz").onclick = function (e) { openDoc(e, "view-soz"); };
+    function toggleIban() {
+      document.getElementById("iban").hidden = !document.getElementById("pay-havale").checked;
+    }
+    document.getElementById("pay-havale").onchange = toggleIban;
+    document.getElementById("pay-kart").onchange = toggleIban;
+    document.querySelectorAll("[data-back]").forEach(function (b) { b.onclick = showPay; });
+  </script>
+</body>
+</html>
