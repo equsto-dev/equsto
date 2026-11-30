@@ -1,7 +1,7 @@
 /**
  * BOSFOR CATALOG 2025-1 → mevcut Bosfor satırları.
  *
- * Kullanıcı: satış = listenin %55'i, üzerine KDV %20. Ekstra %5 yok.
+ * Kullanıcı: satış = listenin %45'i, üzerine KDV %20. Ekstra %5 yok.
  * Liste EURO, kur TCMB efektif satış. Havale indirimi yok.
  *
  * Katalogda olmayan kodlara fiyat uydurulmaz.
@@ -16,7 +16,7 @@ import { fetchTcmbEurRate } from "./fetch-tcmb-kur.mjs";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT = path.join(ROOT, "public/data/dept");
 const KDV = 20;
-const SATIS_ORAN = 0.55;
+const SATIS_ORAN = 0.45;
 
 /** Katalog liste EURO. Anahtar: sku/model, nokta ve tire yok. */
 const LISTE = {
@@ -188,7 +188,7 @@ function priceBlock(row, px) {
     "",
     `Ürün kodu: ${row.sku || row.model}`,
     `Liste fiyatı (EUR): ${px.liste}`,
-    `Satış EUR: listenin %55'i → ${px.satisEur}`,
+    `Satış EUR: listenin %45'i → ${px.satisEur}`,
     `Kur (EUR/TRY): ${px.kur}`,
     `Equsto satış (KDV hariç): ${fmtTry(px.netTl)}`,
     `Equsto satış (KDV dahil): ${fmtTry(px.fiyatTl)}`,
@@ -232,7 +232,7 @@ for (const file of fs.readdirSync(DEPT)) {
     row.liste_fiyati_eur = hit.liste;
     row.satis_fiyati_eur = satisEur;
     row.satis_eur_indirimli = satisEur;
-    row.iskonto_oran = 45;
+    row.iskonto_oran = 55;
     delete row.ekstra_iskonto_oran;
     row.satis_oran = SATIS_ORAN;
     row.kur_eur_try = kur;
