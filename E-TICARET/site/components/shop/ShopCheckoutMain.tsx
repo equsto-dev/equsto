@@ -164,6 +164,12 @@ export default function ShopCheckoutMain() {
                         <small>Sitedeki fiyat. Komisyon yok.</small>
                       </span>
                     </label>
+                    <div id="eq-havale-hesap" className="eq-havale-hesap" hidden>
+                      <strong>QNB Finansbank · TL</strong>
+                      <span>TEPE ENDÜSTRİYEL DAĞCILIK VE CAM ALÜMİNYUM LTD. ŞTİ.</span>
+                      <span className="eq-havale-hesap__iban">TR22 0011 1000 0000 0099 8200 96</span>
+                      <small>Tutar bu hesaba gönderilir. Sipariş talebi, alttaki onaydan sonra iletilir.</small>
+                    </div>
                     <label className="eq-checkout-pay__opt" id="eq-odeme-kart-label" hidden>
                       <input type="radio" name="eq-odeme-yontem" id="eq-odeme-kart" value="kart" />
                       <span>

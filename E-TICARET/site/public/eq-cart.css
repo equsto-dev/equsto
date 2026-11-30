@@ -880,6 +880,30 @@ a.eq-cart-line__media {
   color: var(--eq-text-muted, #64748b);
 }
 
+.eq-havale-hesap {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+  background: #f8fafc;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.eq-havale-hesap[hidden] {
+  display: none !important;
+}
+
+.eq-havale-hesap__iban {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.eq-havale-hesap small {
+  color: var(--eq-text-muted, #64748b);
+}
+
 .eq-checkout-lines .eq-cart-line {
   padding: 12px 0;
 }

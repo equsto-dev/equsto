@@ -2715,7 +2715,11 @@
       });
     }
     root.querySelectorAll('input[name="eq-odeme-yontem"]').forEach(function (inp) {
-      inp.addEventListener('change', updatePlaceLabel);
+      inp.addEventListener('change', function () {
+        var place = document.getElementById('equsto-checkout-place');
+        if (place) delete place.dataset.eqHavaleAck;
+        updatePlaceLabel();
+      });
     });
     var soz = document.getElementById('eq-sozlesme');
     if (soz) {
@@ -2918,16 +2922,31 @@
     return payload;
   }
 
-  function placeButtonLabel() {
+  function havaleSelected() {
     var kart = document.getElementById('eq-odeme-kart');
     var wrap = document.getElementById('eq-odeme-kart-label');
-    if (kart && kart.checked && wrap && !wrap.hidden) return 'Ödemeye geç';
-    return 'Sipariş talebini gönder';
+    if (kart && kart.checked && wrap && !wrap.hidden) return false;
+    var havale = document.getElementById('eq-odeme-havale');
+    return !havale || havale.checked;
+  }
+
+  function syncHavaleHesap() {
+    var hesap = document.getElementById('eq-havale-hesap');
+    if (!hesap) return;
+    hesap.hidden = !havaleSelected();
+  }
+
+  function placeButtonLabel() {
+    if (!havaleSelected()) return 'Ödemeye geç';
+    var btn = document.getElementById('equsto-checkout-place');
+    if (btn && btn.dataset.eqHavaleAck === '1') return 'Sipariş talebini gönder';
+    return 'Havale ile öde';
   }
 
   function updatePlaceLabel() {
     var btn = document.getElementById('equsto-checkout-place');
     if (btn && !btn.disabled) btn.textContent = placeButtonLabel();
+    syncHavaleHesap();
     renderSummaryRows();
   }
 
@@ -2944,6 +2963,7 @@
       else url.searchParams.delete('adim');
       history.replaceState({}, '', url.pathname + url.search + url.hash);
     } catch (e) {}
+    if (step === 'odeme') updatePlaceLabel();
   }
 
   function saveAddressAndContinue() {
@@ -2975,8 +2995,26 @@
     }
     var kart = document.getElementById('eq-odeme-kart');
     var wrap = document.getElementById('eq-odeme-kart-label');
-    if (kart && kart.checked && wrap && !wrap.hidden) submitPayOrder();
-    else submitOrder();
+    if (kart && kart.checked && wrap && !wrap.hidden) {
+      submitPayOrder();
+      return;
+    }
+    var place = document.getElementById('equsto-checkout-place');
+    syncHavaleHesap();
+    if (!place || place.dataset.eqHavaleAck !== '1') {
+      if (place) {
+        place.dataset.eqHavaleAck = '1';
+        place.textContent = 'Sipariş talebini gönder';
+      }
+      var hesap = document.getElementById('eq-havale-hesap');
+      if (hesap && hesap.scrollIntoView) {
+        try {
+          hesap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } catch (e) {}
+      }
+      return;
+    }
+    submitOrder();
   }
 
   function bindCheckoutPage() {
