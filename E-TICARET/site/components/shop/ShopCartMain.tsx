@@ -23,7 +23,6 @@ export default function ShopCartMain() {
               <div className="eq-cart-summary">
                 <h2 className="eq-cart-summary__title">Sipariş özeti</h2>
                 <ul id="equsto-cart-summary-rows" className="eq-cart-summary-rows" />
-                <p className="eq-cart-summary__vat">KDV faturada ayrıca eklenir.</p>
                 <button
                   type="button"
                   id="equsto-cart-checkout"

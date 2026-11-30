@@ -200,7 +200,6 @@ export default function ShopCheckoutMain() {
                 <h2 className="eq-cart-summary__title">Siparişiniz</h2>
                 <div id="equsto-checkout-lines" className="eq-pay-lines" />
                 <ul id="equsto-checkout-summary-rows" className="eq-cart-summary-rows" />
-                <p className="eq-cart-summary__vat">KDV faturada ayrıca eklenir.</p>
               </div>
             </aside>
           </div>

@@ -134,15 +134,10 @@ export default function IadePolitikasiPage() {
           <li data-i18n="returns.delivery_transit">Nakliye (kargo taşıma): 2–4 iş günü</li>
         </ul>
 
-        <h2 data-i18n="returns.outbound_h2">9. Giden kargo ücretleri (TRY)</h2>
-        <p data-i18n="returns.outbound_p">Sipariş tutarına göre standart kargo ücretleri (KDV hariç / dahil teklifte belirtilir):</p>
-        <ul>
-          <li data-i18n="returns.outbound_t1">₺0,01 – ₺20.000,00: ₺400,00</li>
-          <li data-i18n="returns.outbound_t2">₺20.000,01 – ₺25.000,00: ₺500,00</li>
-          <li data-i18n="returns.outbound_t3">
-            ₺25.000,01 ve üzeri: Proje lojistiği — teklif / sipariş onayında ayrıca belirtilir
-          </li>
-        </ul>
+        <h2 data-i18n="returns.outbound_h2">9. Nakliye</h2>
+        <p data-i18n="returns.outbound_p">
+          Alışveriş siparişine kargo bedeli eklenmez. Nakliye ürün bazında ayrıca belirlenir.
+        </p>
 
         <h2 data-i18n="returns.process_h2">10. İade süreci</h2>
         <ol>

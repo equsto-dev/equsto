@@ -1306,6 +1306,37 @@
     return s;
   }
 
+  /** Vitrin tutarı KDV dahildir. Hariç = dahil / 1,20; kuruş farkı KDV satırında kalır. */
+  function splitKdvDahil(gross) {
+    var g = Math.round(Number(gross) * 100) / 100;
+    if (!(g > 0)) return { net: 0, kdv: 0, gross: 0 };
+    var net = Math.round((g * 100) / 1.2) / 100;
+    var kdv = Math.round((g - net) * 100) / 100;
+    return { net: net, kdv: kdv, gross: g };
+  }
+
+  function summaryVatRows(gross, extraHtml) {
+    var s = splitKdvDahil(gross);
+    return (
+      '<li><span>' +
+      escHtml(__cartT('cart.ex_vat', 'KDV hariç')) +
+      '</span><span>₺' +
+      escHtml(formatMoneyTL(s.net)) +
+      '</span></li>' +
+      '<li><span>' +
+      escHtml(__cartT('cart.vat_line', 'KDV (%20)')) +
+      '</span><span>₺' +
+      escHtml(formatMoneyTL(s.kdv)) +
+      '</span></li>' +
+      (extraHtml || '') +
+      '<li class="eq-cart-summary-rows__total"><span>' +
+      escHtml(__cartT('cart.inc_vat', 'KDV dahil')) +
+      '</span><span>₺' +
+      escHtml(formatMoneyTL(s.gross)) +
+      '</span></li>'
+    );
+  }
+
   function cartImgSrc(img) {
     if (!img) return '';
     if (typeof window.eqProductImgSrc === 'function') return window.eqProductImgSrc(img);
@@ -1682,34 +1713,19 @@
           escHtml(String(arr.length)) +
           '</span></li>';
       } else {
-        html =
+        html = summaryVatRows(
+          sub,
           '<li><span>' +
-          escHtml(__cartT('cart.subtotal_n', 'Ara toplam ({n} kalem)', { n: arr.length })) +
-          '</span><span>₺' +
-          escHtml(formatMoneyTL(sub)) +
-          '</span></li>' +
-          '<li><span>' +
-          escHtml(__cartT('cart.total_qty_label', 'Toplam adet')) +
-          '</span><span>' +
-          escHtml(String(totalQty(arr))) +
-          '</span></li>' +
-          '<li class="eq-cart-summary-rows__total"><span>' +
-          escHtml(__cartT('cart.grand_total', 'Genel toplam')) +
-          '</span><span>₺' +
-          escHtml(formatMoneyTL(sub)) +
-          '</span></li>';
+            escHtml(__cartT('cart.total_qty_label', 'Toplam adet')) +
+            '</span><span>' +
+            escHtml(String(totalQty(arr))) +
+            '</span></li>'
+        );
       }
     }
     nodes.forEach(function (rowsEl) {
       if (rowsEl.id === 'equsto-checkout-summary-rows' && arr.length && !cartIsQuoteOnly(arr)) {
-        var sum = cartSubtotal(arr);
-        rowsEl.innerHTML =
-          '<li><span>Ara toplam</span><span>₺' +
-          escHtml(formatMoneyTL(sum)) +
-          '</span></li>' +
-          '<li class="eq-cart-summary-rows__total"><span>Genel toplam</span><span>₺' +
-          escHtml(formatMoneyTL(sum)) +
-          '</span></li>';
+        rowsEl.innerHTML = summaryVatRows(cartSubtotal(arr));
         return;
       }
       rowsEl.innerHTML = html;
