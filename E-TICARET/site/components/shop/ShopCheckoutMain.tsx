@@ -173,13 +173,19 @@ export default function ShopCheckoutMain() {
                     </label>
                   </div>
                 </article>
-                <label className="eq-pay-diff">
+                <div className="eq-pay-diff">
                   <input type="checkbox" id="eq-sozlesme" />
                   <span>
-                    <a href="/sartlar" target="_blank" rel="noreferrer">Şartlar ve koşulları</a> okudum,
-                    mesafeli satış kapsamında siparişi onaylıyorum.
+                    <a href="/on-bilgilendirme" target="_blank" rel="noreferrer">
+                      Ön bilgilendirme formunu
+                    </a>{" "}
+                    ve{" "}
+                    <a href="/mesafeli-satis-sozlesmesi" target="_blank" rel="noreferrer">
+                      mesafeli satış sözleşmesini
+                    </a>{" "}
+                    okudum, onaylıyorum.
                   </span>
-                </label>
+                </div>
                 <p className="eq-cart-fatura__error" id="equsto-checkout-pay-error" hidden />
                 <button type="button" id="equsto-checkout-place" className="eq-cart-btn eq-cart-btn--primary eq-pay-next">
                   Siparişi gönder

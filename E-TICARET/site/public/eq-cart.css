@@ -1290,6 +1290,12 @@ a.eq-cart-line__media {
   font-size: 14px;
 }
 
+.eq-pay-diff a {
+  color: var(--eq-topnav-dept-bg, #001e50);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 .eq-pay-line {
   display: grid;
   grid-template-columns: 56px minmax(0, 1fr);

@@ -2616,6 +2616,12 @@
     root.querySelectorAll('input[name="eq-odeme-yontem"]').forEach(function (inp) {
       inp.addEventListener('change', updatePlaceLabel);
     });
+    var soz = document.getElementById('eq-sozlesme');
+    if (soz) {
+      soz.addEventListener('change', function () {
+        if (soz.checked) faturaError('');
+      });
+    }
     root.querySelectorAll('input, textarea, select').forEach(function (el) {
       el.addEventListener('change', persistFaturaForm);
       if (el.tagName !== 'SELECT') el.addEventListener('input', persistFaturaForm);
@@ -2844,7 +2850,7 @@
     }
     var soz = document.getElementById('eq-sozlesme');
     if (soz && !soz.checked) {
-      faturaError('Sipariş için şartlar ve koşullar onayı gerekli.');
+      faturaError('Sipariş için ön bilgilendirme ve mesafeli satış sözleşmesi onayı gerekli.');
       showCheckoutStep('odeme');
       return;
     }
