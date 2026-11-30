@@ -3165,6 +3165,7 @@
         kategori: x.c || '',
         marka: x.b || '',
         ad: x.n || '',
+        href: String(x.href || '').trim(),
         birim_fiyat_tl: birim,
         adet: adet,
         ara_toplam_tl: birim * adet,

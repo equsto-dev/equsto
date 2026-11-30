@@ -9,6 +9,7 @@ import { parseSiparisNot } from "@/lib/isletme/parse-siparis-not";
 import { siparisNotBolumleri } from "@/lib/isletme/siparis-not-alanlari";
 import { loadWaGirisState, markWaYazildi, waGirisMetni, type WaGirisState } from "@/lib/isletme/wa-giris";
 import { fetchMusteriler, type MusteriAdminRow } from "@/lib/pro-admin-client";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 import {
   extractSayfaUrlFromWhatsAppText,
   normalizeSayfaHref,
@@ -88,6 +89,7 @@ function mesajFormu(
   const call = telHref(tel);
   const mailTo = mailHref(mail, "Equsto dönüş");
   const href = resolveSayfaHref(row);
+  const productPath = href ? shopProductPath(href) : null;
   const body = messageBody(row);
   const parsed = parseSiparisNot(body);
   const gonderen: AlanSection = {
@@ -102,12 +104,19 @@ function mesajFormu(
         label: "Kaynak",
         value: KAYNAK_LABEL[String(row.kaynak || "web").trim()] || row.kaynak || "—",
       },
+      ...(productPath
+        ? [{ label: "Ürün", value: productPath, copyText: `https://equsto.com${productPath}` }]
+        : []),
     ],
     actions: [
       ...(wa ? [{ label: "WhatsApp'ta yanıtla", href: wa, tone: "wa" as const, onClick: onWa }] : []),
       ...(call ? [{ label: "Ara", href: call, tone: "call" as const }] : []),
       ...(mailTo ? [{ label: "E-posta yaz", href: mailTo, tone: "mail" as const }] : []),
-      ...(href ? [{ label: "Sayfayı aç", href, tone: "map" as const }] : []),
+      ...(productPath
+        ? [{ label: "Ürünü aç", href: `https://equsto.com${productPath}`, tone: "map" as const }]
+        : href
+          ? [{ label: "Sayfayı aç", href, tone: "map" as const }]
+          : []),
     ],
   };
   return [gonderen, ...siparisNotBolumleri(parsed, { mesajBaslik: "Mesaj" })];
@@ -260,6 +269,19 @@ export default function IsletmeMesajlarPanel() {
             width: 220,
             render: (_, r) => {
               const href = resolveSayfaHref(r);
+              const productPath = href ? shopProductPath(href) : null;
+              if (productPath) {
+                return (
+                  <Typography.Link
+                    href={productPath}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    {sayfaLabel(productPath)}
+                  </Typography.Link>
+                );
+              }
               if (href) {
                 return (
                   <Typography.Link

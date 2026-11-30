@@ -14,6 +14,7 @@ import {
   siparisToAdmin,
 } from "@/lib/siparis";
 import { checkRateLimit, clientIpFromRequest } from "@/lib/rate-limit";
+import { withKalemUrunLinks } from "@/lib/isletme/resolve-urun-href";
 import { sameSiteBrowserError } from "@/lib/same-site";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +35,7 @@ export async function GET(req: NextRequest, ctx: Ctx) {
     try {
       const row = await db.siparis.findUnique({ where: { id: segments[0] } });
       if (!row) return adminErr("Sipariş bulunamadı", 404);
-      return adminOk({ data: siparisToAdmin(row) });
+      return adminOk({ data: await withKalemUrunLinks(siparisToAdmin(row)) });
     } catch (e) {
       const msg = e instanceof Error ? e.message : "Detay alınamadı";
       return adminErr(msg, 503);
@@ -73,11 +74,11 @@ export async function POST(req: NextRequest, ctx: Ctx) {
     try {
       if (action === "capture") {
         const row = await captureSiparisOdeme(id, { ip });
-        return adminOk({ data: row });
+        return adminOk({ data: await withKalemUrunLinks(row) });
       }
       if (action === "void") {
         const row = await voidSiparisOdeme(id, { ip, setIptal: true });
-        return adminOk({ data: row });
+        return adminOk({ data: await withKalemUrunLinks(row) });
       }
       return adminErr("Geçersiz ödeme işlemi (capture|void)", 400);
     } catch (e) {
@@ -140,14 +141,14 @@ export async function PATCH(req: NextRequest, ctx: Ctx) {
     if (durum === "iptal" && existing.odemeDurum === "provizyon") {
       const ip = clientIpFromHeaders(req.headers);
       const row = await voidSiparisOdeme(id, { ip, setIptal: true });
-      return adminOk({ data: row });
+      return adminOk({ data: await withKalemUrunLinks(row) });
     }
 
     const row = await db.siparis.update({
       where: { id },
       data: { durum },
     });
-    return adminOk({ data: siparisToAdmin(row) });
+    return adminOk({ data: await withKalemUrunLinks(siparisToAdmin(row)) });
   } catch (e) {
     const msg = e instanceof Error ? e.message : "Güncellenemedi";
     return adminErr(msg, 400);

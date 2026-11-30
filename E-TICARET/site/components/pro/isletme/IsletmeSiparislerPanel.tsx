@@ -5,6 +5,7 @@ import { App, Button, Drawer, Select, Space, Table, Tag, Typography } from "antd
 import { useCallback, useEffect, useState } from "react";
 import AdminAlanFormu, { type AlanSection } from "@/components/pro/isletme/AdminAlanFormu";
 import { mailHref, telHref, waHref } from "@/lib/isletme/iletisim-link";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 import { parseSiparisNot } from "@/lib/isletme/parse-siparis-not";
 import { siparisNotBolumleri } from "@/lib/isletme/siparis-not-alanlari";
 import {
@@ -273,14 +274,24 @@ export default function IsletmeSiparislerPanel() {
                   {
                     title: "Ürün",
                     dataIndex: "ad",
-                    render: (ad, row) => (
-                      <span>
-                        {String(ad ?? "—")}
-                        {row.marka ? (
-                          <Typography.Text type="secondary"> · {String(row.marka)}</Typography.Text>
-                        ) : null}
-                      </span>
-                    ),
+                    render: (ad, row) => {
+                      const href = shopProductPath(row.href);
+                      const name = String(ad ?? "—");
+                      return (
+                        <span>
+                          {href ? (
+                            <Typography.Link href={href} target="_blank" rel="noreferrer">
+                              {name}
+                            </Typography.Link>
+                          ) : (
+                            name
+                          )}
+                          {row.marka ? (
+                            <Typography.Text type="secondary"> · {String(row.marka)}</Typography.Text>
+                          ) : null}
+                        </span>
+                      );
+                    },
                   },
                   {
                     title: "Adet",

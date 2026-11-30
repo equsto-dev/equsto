@@ -306,6 +306,35 @@ export async function catalogSearchByBrand(
   };
 }
 
+/** Sipariş kalemi → vitrin. Ada (ve varsa markaya) birebir bakar. */
+export async function findCatalogHitByExactName(
+  name: string,
+  brand?: string,
+): Promise<CatalogSearchHit | null> {
+  const want = foldTr(name).replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+  if (want.length < 4) return null;
+  const wantBrand = foldTr(brand || "").replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+  const rows = await loadCatalogRows();
+  let nameHit: CatalogSearchHit | null = null;
+  for (const row of rows) {
+    const rowName = foldTr(String(row.name || ""))
+      .replace(/[^a-z0-9]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (rowName !== want) continue;
+    const hit = rowToHitFromRow(row);
+    if (!hit) continue;
+    if (!wantBrand) return hit;
+    const rowBrand = foldTr(String(row.brand || ""))
+      .replace(/[^a-z0-9]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (rowBrand === wantBrand) return hit;
+    if (!nameHit) nameHit = hit;
+  }
+  return nameHit;
+}
+
 /** Meilisearch yokken veya hibrit tamamlamada — katalog JSON üzerinde arama */
 export async function fallbackCatalogSearch(
   q: string,
