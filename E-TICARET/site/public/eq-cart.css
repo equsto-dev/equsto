@@ -380,8 +380,12 @@
 
 .eq-cart-btn--outline {
   background: var(--eq-surface, #fff);
-  color: var(--eq-text);
-  border-color: var(--eq-border);
+  color: var(--eq-text, #0f172a);
+  border-color: var(--eq-border, #e2e8f0);
+}
+
+.eq-cart-btn--outline:hover {
+  background: var(--eq-surface-2, #f8fafc);
 }
 
 .eq-cart-btn--muted {

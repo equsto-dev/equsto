@@ -872,6 +872,7 @@ const EN = {
     empty_title: "Your cart is empty",
     empty_text: "Add products from the catalogue to create a quote or order request.",
     start_shopping: "Start shopping",
+    continue_shopping: "Continue shopping",
     confirm_clear: "Remove all items from the cart?",
     quote_line_label: "Quote line",
     subtotal_n: "Subtotal ({n} lines)",

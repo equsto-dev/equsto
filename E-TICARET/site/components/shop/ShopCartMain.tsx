@@ -30,6 +30,9 @@ export default function ShopCartMain() {
                 >
                   Alışverişi tamamla
                 </button>
+                <a href="/" className="eq-cart-btn eq-cart-btn--outline" data-i18n="cart.continue_shopping">
+                  Alışverişe devam et
+                </a>
                 <button type="button" id="equsto-cart-wa" className="eq-cart-btn eq-cart-btn--wa">
                   WhatsApp ile gönder
                 </button>

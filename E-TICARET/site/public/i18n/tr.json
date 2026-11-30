@@ -1050,6 +1050,7 @@
     "empty_title": "Sepetiniz boş",
     "empty_text": "Katalogdan ürün ekleyerek teklif veya sipariş talebi oluşturabilirsiniz.",
     "start_shopping": "Alışverişe başla",
+    "continue_shopping": "Alışverişe devam et",
     "confirm_clear": "Sepetteki tüm ürünleri kaldırmak istiyor musunuz?",
     "quote_line_label": "Teklif kalemi",
     "subtotal_n": "Ara toplam ({n} kalem)",
