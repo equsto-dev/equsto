@@ -379,13 +379,13 @@
 }
 
 .eq-cart-btn--outline {
-  background: var(--eq-surface, #fff);
+  background: #eceef2;
   color: var(--eq-text, #0f172a);
-  border-color: var(--eq-border, #e2e8f0);
+  border-color: #cfd6e4;
 }
 
 .eq-cart-btn--outline:hover {
-  background: var(--eq-surface-2, #f8fafc);
+  background: #e0e4eb;
 }
 
 .eq-cart-btn--muted {
