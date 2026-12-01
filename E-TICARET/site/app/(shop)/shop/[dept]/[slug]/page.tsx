@@ -61,6 +61,7 @@ export default async function ShopProductPage({
 }) {
   const { dept, slug } = await params;
   if (!isShopDeptSlug(dept) || !slug) notFound();
+  if (/^kef25(-|$)/i.test(slug)) notFound();
 
   if (/^urban-bar__/i.test(slug)) {
     const ub = await findBesosUrbanBarProductByEqustoId(slug.replace(/_/g, "-"));

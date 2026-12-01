@@ -88,6 +88,7 @@ export async function findProductForPdp(
   pathSlug: string,
 ): Promise<{ row: CatalogRow; dept: ShopDeptSlug } | null> {
   if (!isShopDeptSlug(urlDept) || !pathSlug?.trim()) return null;
+  if (/^kef25(-|$)/i.test(pathSlug.trim())) return null;
   const slugCandidates = pdpSlugAliases(pathSlug);
 
   const deptRows = await loadDeptCatalogRows(urlDept);

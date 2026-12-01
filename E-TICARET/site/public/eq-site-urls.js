@@ -354,24 +354,8 @@
 
   window.eqFindCatalogRowByPathSlug = function (all, pathSlug) {
     if (!all || !all.length || !pathSlug) return null;
+    if (/^kef25(-|$)/i.test(String(pathSlug))) return null;
     var aliases = eqPdpSlugAliases(pathSlug);
-    for (var ei = 0; ei < aliases.length; ei++) {
-      var exact = aliases[ei];
-      for (var ej = 0; ej < all.length; ej++) {
-        var er = all[ej];
-        if (!er) continue;
-        if (window.eqProductSlug(er) === exact) return er;
-        var rawSku = String(er.sku || er.model || er.urun_kodu || er.stok_no || "").trim();
-        if (rawSku) {
-          var rawSl = eqFoldTrSlug(rawSku)
-            .replace(/\./g, "-")
-            .replace(/[^a-z0-9+\-]+/g, "-")
-            .replace(/-+/g, "-")
-            .replace(/^-+|-+$/g, "");
-          if (rawSl === exact) return er;
-        }
-      }
-    }
     for (var ai = 0; ai < aliases.length; ai++) {
       var ps = aliases[ai];
       for (var i = 0; i < all.length; i++) {

@@ -154,12 +154,12 @@ function matchCatalogRowByPathSlugOne(
   if (!ps) return false;
 
   const skuSl = skuPathSlug(
-    String(row.sku || row.model || row.urun_kodu || row.stok_no || ""),
+    publicCatalogCode(String(row.sku || row.model || row.urun_kodu || row.stok_no || "")),
   );
   if (skuSl && normPathSlug(skuSl) === normPathSlug(ps)) return true;
 
   const brokenSkuSl = legacyBrokenSkuPathSlug(
-    String(row.sku || row.model || row.urun_kodu || row.stok_no || ""),
+    publicCatalogCode(String(row.sku || row.model || row.urun_kodu || row.stok_no || "")),
   );
   if (brokenSkuSl && normPathSlug(brokenSkuSl) === normPathSlug(ps)) return true;
 
@@ -193,15 +193,12 @@ function matchCatalogRowByPathSlugOne(
   return false;
 }
 
-/** Tam adres: yeni slug veya eski stok slug'ı. Kısa model kuyruğu başka ürüne kaymasın. */
+/** Yalnızca güncel ürün adresi. Eski iç kod adresi eşleşmez. */
 export function isExactCatalogSlug(
   row: Record<string, unknown>,
   pathSlug: string,
 ): boolean {
   const ps = normPathSlug(pathSlug);
-  if (!ps) return false;
-  if (normPathSlug(catalogUrlSlug(row)) === ps) return true;
-  const raw = String(row.sku || row.model || row.urun_kodu || row.stok_no || "").trim();
-  if (raw && normPathSlug(skuPathSlug(raw)) === ps) return true;
-  return false;
+  if (!ps || /^kef25(-|$)/i.test(ps)) return false;
+  return normPathSlug(catalogUrlSlug(row)) === ps;
 }
