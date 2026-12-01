@@ -55435,19 +55435,20 @@
     "category": "bulasik-makineleri",
     "brand": "Electrolux Professional",
     "name": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg",
-    "price": "₺164.728,57 KDV dahil",
-    "specs": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg\nKaynak: Cafemarkt (fiyat)\nStok: 988690003\nCafemarkt: https://www.cafemarkt.com/electrolux-professional-mypro-xl-we-1100p-camasir-yikama-makinesi-12-kg\nKaynak fiyat (Cafemarkt KDV dahil): ₺168.090,38\nEqusto Cafemarkt −%2 (KDV dahil): ₺164.728,57",
+    "price": "₺193.200,00 KDV dahil",
+    "specs": "Electrolux Professional myPRO XL WE 1100P Çamaşır Yıkama Makinesi, 12 kg\nStok: 988690003\nEqusto satış: 2900 EUR + KDV\nKur: 1 EUR = 55.5174 TRY (KDV %20)",
     "images": [
       "images/catalog/cafemarkt/85a40b53bd6e1914.jpg"
     ],
     "sku": "988690003",
     "model": "988690003",
-    "fiyat_tl": 164728.57,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "cafemarkt_fiyat_kdv_dahil": 168090.38,
-    "cafemarkt_fiyat_equsto_kdv_dahil": 164728.57,
-    "cafemarkt_indirim_oran": 0.02,
+    "fiyat_tl": 193200,
+    "fiyat_tl_net": 161000,
+    "kur_eur_try": 55.5174,
+    "kdv_oran": 20,
+    "satis_fiyati_eur": 2900,
+    "kaynak_fiyat_listesi": "manuel-eur",
+    "fiyat_kaynak": "eur-net",
     "cafemarkt_id": "42745",
     "cafemarkt_url": "https://www.cafemarkt.com/electrolux-professional-mypro-xl-we-1100p-camasir-yikama-makinesi-12-kg",
     "oem_brand": "Electrolux Professional",
@@ -64744,14 +64745,14 @@
     "images": [
       "images/catalog/kef/web/fagor-co-350.jpg"
     ],
-    "sku": "KEF25-FAGOR-CO-350",
+    "sku": "FAGOR-CO-350",
     "model": "CO-350",
     "fiyat_tl": 61957,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CO-350",
+    "equsto_kod": "FAGOR-CO-350",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CO-350",
     "kategori_yolu": [
@@ -64777,14 +64778,14 @@
     "images": [
       "images/catalog/kef/web/fagor-co-110.jpg"
     ],
-    "sku": "KEF25-FAGOR-CO-110",
+    "sku": "FAGOR-CO-110",
     "model": "CO-110",
     "fiyat_tl": 164887,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CO-110",
+    "equsto_kod": "FAGOR-CO-110",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CO-110",
     "kategori_yolu": [
@@ -64810,14 +64811,14 @@
     "images": [
       "images/catalog/kef/web/fagor-co-400-c.jpg"
     ],
-    "sku": "KEF25-FAGOR-CO-400-C",
+    "sku": "FAGOR-CO-400-C",
     "model": "CO-400 C",
     "fiyat_tl": 71951,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CO-400-C",
+    "equsto_kod": "FAGOR-CO-400-C",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CO-400 C",
     "kategori_yolu": [
@@ -64843,14 +64844,14 @@
     "images": [
       "images/catalog/kef/p75-980-508.jpg"
     ],
-    "sku": "KEF25-FAGOR-CCO-160-L-D-HW",
+    "sku": "FAGOR-CCO-160-L-D-HW",
     "model": "CCO-160 L/D+HW",
     "fiyat_tl": 564612,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CCO-160-L-D-HW",
+    "equsto_kod": "FAGOR-CCO-160-L-D-HW",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CCO-160 L/D+HW",
     "kategori_yolu": [
@@ -64876,14 +64877,14 @@
     "images": [
       "images/catalog/kef/p75-980-508.jpg"
     ],
-    "sku": "KEF25-FAGOR-CDT-600-KURUTMA-TUNELI",
+    "sku": "FAGOR-CDT-600-KURUTMA-TUNELI",
     "model": "CDT-600 kurutma tüneli",
     "fiyat_tl": 164887,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CDT-600-KURUTMA-TUNELI",
+    "equsto_kod": "FAGOR-CDT-600-KURUTMA-TUNELI",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CDT-600 kurutma tüneli",
     "kategori_yolu": [
@@ -64909,14 +64910,14 @@
     "images": [
       "images/catalog/kef/web/fagor-co-500.jpg"
     ],
-    "sku": "KEF25-FAGOR-CO-500",
+    "sku": "FAGOR-CO-500",
     "model": "CO-500",
     "fiyat_tl": 89439,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CO-500",
+    "equsto_kod": "FAGOR-CO-500",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CO-500",
     "kategori_yolu": [
@@ -64942,14 +64943,14 @@
     "images": [
       "images/catalog/kef/web/fagor-co-500-b.jpg"
     ],
-    "sku": "KEF25-FAGOR-CO-500-B",
+    "sku": "FAGOR-CO-500-B",
     "model": "CO-500 B",
     "fiyat_tl": 94435,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-CO-500-B",
+    "equsto_kod": "FAGOR-CO-500-B",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "CO-500 B",
     "kategori_yolu": [
@@ -64975,14 +64976,14 @@
     "images": [
       "images/catalog/kef/web/fagor-la-11-tp-2e.jpg"
     ],
-    "sku": "KEF25-FAGOR-LA-11-TP-2E-11-6-5",
+    "sku": "FAGOR-LA-11-TP-2E-11-6-5",
     "model": "LA-11 TP 2E 11 6,5",
     "fiyat_tl": 327775,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LA-11-TP-2E-11-6-5",
+    "equsto_kod": "FAGOR-LA-11-TP-2E-11-6-5",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LA-11 TP 2E 11 6,5",
     "kategori_yolu": [
@@ -65008,14 +65009,14 @@
     "images": [
       "images/catalog/kef/web/fagor-sr-11-mp-e.jpg"
     ],
-    "sku": "KEF25-FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
+    "sku": "FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
     "model": "SR-11 MP E 10 21 kg/h 12,55",
     "fiyat_tl": 219849,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
+    "equsto_kod": "FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "SR-11 MP E 10 21 kg/h 12,55",
     "kategori_yolu": [
@@ -65041,14 +65042,14 @@
     "images": [
       "images/catalog/kef/web/fagor-la-14-tp-2e.jpg"
     ],
-    "sku": "KEF25-FAGOR-LA-14-TP-2E-14-9-5",
+    "sku": "FAGOR-LA-14-TP-2E-14-9-5",
     "model": "LA-14 TP 2E 14 9,5",
     "fiyat_tl": 456020,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LA-14-TP-2E-14-9-5",
+    "equsto_kod": "FAGOR-LA-14-TP-2E-14-9-5",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LA-14 TP 2E 14 9,5",
     "kategori_yolu": [
@@ -65074,14 +65075,14 @@
     "images": [
       "images/catalog/kef/web/fagor-la-18-tp-2e.jpg"
     ],
-    "sku": "KEF25-FAGOR-LA-18-TP-2E-18-12-75",
+    "sku": "FAGOR-LA-18-TP-2E-18-12-75",
     "model": "LA-18 TP 2E 18 12,75",
     "fiyat_tl": 562280,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LA-18-TP-2E-18-12-75",
+    "equsto_kod": "FAGOR-LA-18-TP-2E-18-12-75",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LA-18 TP 2E 18 12,75",
     "kategori_yolu": [
@@ -65107,14 +65108,14 @@
     "images": [
       "images/catalog/kef/web/fagor-sr-23-mp-e.jpg"
     ],
-    "sku": "KEF25-FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
+    "sku": "FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
     "model": "SR-23 MP E 21 46 kg/h 24,97",
     "fiyat_tl": 266484,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
+    "equsto_kod": "FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "SR-23 MP E 21 46 kg/h 24,97",
     "kategori_yolu": [
@@ -65140,14 +65141,14 @@
     "images": [
       "images/catalog/kef/p98-980-150.jpg"
     ],
-    "sku": "KEF25-FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
+    "sku": "FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
     "model": "SR-28 MP E 25 55 kg/h 31,15",
     "fiyat_tl": 286470,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
+    "equsto_kod": "FAGOR-SR-28-MP-E-25-55-KG-H-31-15",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "SR-28 MP E 25 55 kg/h 31,15",
     "kategori_yolu": [
@@ -65173,14 +65174,14 @@
     "images": [
       "images/catalog/kef/p98-57-393.jpg"
     ],
-    "sku": "KEF25-FAGOR-LR-11-TP-2E-11-6-25",
+    "sku": "FAGOR-LR-11-TP-2E-11-6-25",
     "model": "LR-11 TP 2E 11 6,25",
     "fiyat_tl": 286803,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LR-11-TP-2E-11-6-25",
+    "equsto_kod": "FAGOR-LR-11-TP-2E-11-6-25",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LR-11 TP 2E 11 6,25",
     "kategori_yolu": [
@@ -65206,14 +65207,14 @@
     "images": [
       "images/catalog/kef/p98-57-393.jpg"
     ],
-    "sku": "KEF25-FAGOR-LR-14-TP-2E-14-9-5",
+    "sku": "FAGOR-LR-14-TP-2E-14-9-5",
     "model": "LR-14 TP 2E 14 9,5",
     "fiyat_tl": 351425,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LR-14-TP-2E-14-9-5",
+    "equsto_kod": "FAGOR-LR-14-TP-2E-14-9-5",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LR-14 TP 2E 14 9,5",
     "kategori_yolu": [
@@ -65239,14 +65240,14 @@
     "images": [
       "images/catalog/kef/p98-57-393.jpg"
     ],
-    "sku": "KEF25-FAGOR-LR-18-TP-2E-18-12-75",
+    "sku": "FAGOR-LR-18-TP-2E-18-12-75",
     "model": "LR-18 TP 2E 18 12,75",
     "fiyat_tl": 407720,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LR-18-TP-2E-18-12-75",
+    "equsto_kod": "FAGOR-LR-18-TP-2E-18-12-75",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LR-18 TP 2E 18 12,75",
     "kategori_yolu": [
@@ -65272,14 +65273,14 @@
     "images": [
       "images/catalog/kef/p98-57-393.jpg"
     ],
-    "sku": "KEF25-FAGOR-LR-25-TP-2E-25-19",
+    "sku": "FAGOR-LR-25-TP-2E-25-19",
     "model": "LR-25 TP 2E 25 19",
     "fiyat_tl": 507651,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LR-25-TP-2E-25-19",
+    "equsto_kod": "FAGOR-LR-25-TP-2E-25-19",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LR-25 TP 2E 25 19",
     "kategori_yolu": [
@@ -65305,14 +65306,14 @@
     "images": [
       "images/catalog/kef/p98-973-392.jpg"
     ],
-    "sku": "KEF25-FAGOR-MRP-A-C-6-65",
+    "sku": "FAGOR-MRP-A-C-6-65",
     "model": "MRP-A-C 6,65",
     "fiyat_tl": 199863,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-MRP-A-C-6-65",
+    "equsto_kod": "FAGOR-MRP-A-C-6-65",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "MRP-A-C 6,65",
     "kategori_yolu": [
@@ -65338,14 +65339,14 @@
     "images": [
       "images/catalog/kef/p98-57-641.jpg"
     ],
-    "sku": "KEF25-FAGOR-LN-11-TP-2E-11-6-25",
+    "sku": "FAGOR-LN-11-TP-2E-11-6-25",
     "model": "LN-11 TP 2E 11 6,25",
     "fiyat_tl": 250828,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LN-11-TP-2E-11-6-25",
+    "equsto_kod": "FAGOR-LN-11-TP-2E-11-6-25",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LN-11 TP 2E 11 6,25",
     "kategori_yolu": [
@@ -65371,14 +65372,14 @@
     "images": [
       "images/catalog/kef/p98-993-606.jpg"
     ],
-    "sku": "KEF25-FAGOR-PU-88-C-12",
+    "sku": "FAGOR-PU-88-C-12",
     "model": "PU-88 C 12",
     "fiyat_tl": 866071,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-PU-88-C-12",
+    "equsto_kod": "FAGOR-PU-88-C-12",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "PU-88 C 12",
     "kategori_yolu": [
@@ -65404,14 +65405,14 @@
     "images": [
       "images/catalog/kef/p98-57-641.jpg"
     ],
-    "sku": "KEF25-FAGOR-LN-14-TP-2E-14-9-5",
+    "sku": "FAGOR-LN-14-TP-2E-14-9-5",
     "model": "LN-14 TP 2E 14 9,5",
     "fiyat_tl": 293132,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LN-14-TP-2E-14-9-5",
+    "equsto_kod": "FAGOR-LN-14-TP-2E-14-9-5",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LN-14 TP 2E 14 9,5",
     "kategori_yolu": [
@@ -65437,14 +65438,14 @@
     "images": [
       "images/catalog/kef/p98-57-641.jpg"
     ],
-    "sku": "KEF25-FAGOR-LN-18-TP-2E-18-12-75",
+    "sku": "FAGOR-LN-18-TP-2E-18-12-75",
     "model": "LN-18 TP 2E 18 12,75",
     "fiyat_tl": 349760,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LN-18-TP-2E-18-12-75",
+    "equsto_kod": "FAGOR-LN-18-TP-2E-18-12-75",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LN-18 TP 2E 18 12,75",
     "kategori_yolu": [
@@ -65470,14 +65471,14 @@
     "images": [
       "images/catalog/kef/p98-57-641.jpg"
     ],
-    "sku": "KEF25-FAGOR-LN-25-TP-2E-25-19",
+    "sku": "FAGOR-LN-25-TP-2E-25-19",
     "model": "LN-25 TP 2E 25 19",
     "fiyat_tl": 416381,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Fagor",
-    "equsto_kod": "KEF25-FAGOR-LN-25-TP-2E-25-19",
+    "equsto_kod": "FAGOR-LN-25-TP-2E-25-19",
     "marka_kodu": "FAGOR",
     "marka_urun_kodu": "LN-25 TP 2E 25 19",
     "kategori_yolu": [

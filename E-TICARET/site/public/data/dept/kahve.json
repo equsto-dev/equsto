@@ -59918,14 +59918,14 @@
     "images": [
       "images/catalog/kef/p30-124-128.jpg"
     ],
-    "sku": "KEF25-BWT-KIT-20",
+    "sku": "BWT-KIT-20",
     "model": "KIT 20",
     "fiyat_tl": 11659,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "BWT",
-    "equsto_kod": "KEF25-BWT-KIT-20",
+    "equsto_kod": "BWT-KIT-20",
     "marka_kodu": "BWT",
     "marka_urun_kodu": "KIT 20",
     "kategori_yolu": [
@@ -59951,14 +59951,14 @@
     "images": [
       "images/catalog/kef/p30-124-128.jpg"
     ],
-    "sku": "KEF25-BWT-KIT-25",
+    "sku": "BWT-KIT-25",
     "model": "KIT 25",
     "fiyat_tl": 13990,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "BWT",
-    "equsto_kod": "KEF25-BWT-KIT-25",
+    "equsto_kod": "BWT-KIT-25",
     "marka_kodu": "BWT",
     "marka_urun_kodu": "KIT 25",
     "kategori_yolu": [
@@ -59984,14 +59984,14 @@
     "images": [
       "images/catalog/kef/p30-124-128.jpg"
     ],
-    "sku": "KEF25-BWT-KIT-30",
+    "sku": "BWT-KIT-30",
     "model": "KIT 30",
     "fiyat_tl": 17655,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "BWT",
-    "equsto_kod": "KEF25-BWT-KIT-30",
+    "equsto_kod": "BWT-KIT-30",
     "marka_kodu": "BWT",
     "marka_urun_kodu": "KIT 30",
     "kategori_yolu": [
@@ -60017,14 +60017,14 @@
     "images": [
       "images/catalog/kef/p30-124-128.jpg"
     ],
-    "sku": "KEF25-BWT-KIT-35",
+    "sku": "BWT-KIT-35",
     "model": "KIT 35",
     "fiyat_tl": 20652,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "BWT",
-    "equsto_kod": "KEF25-BWT-KIT-35",
+    "equsto_kod": "BWT-KIT-35",
     "marka_kodu": "BWT",
     "marka_urun_kodu": "KIT 35",
     "kategori_yolu": [
@@ -60050,14 +60050,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-zero-classic-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-ZERO-2-CLASSIC-GR",
+    "sku": "DALLA-CORTE-ZERO-2-CLASSIC-GR",
     "model": "ZERO 2 CLASSIC GR",
     "fiyat_tl": 799451,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-2-CLASSIC-GR",
+    "equsto_kod": "DALLA-CORTE-ZERO-2-CLASSIC-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ZERO 2 CLASSIC GR",
     "kategori_yolu": [
@@ -60083,14 +60083,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-zero-barista-evd2-evd3.png"
     ],
-    "sku": "KEF25-DALLA-CORTE-ZERO-2-BARISTA-GR",
+    "sku": "DALLA-CORTE-ZERO-2-BARISTA-GR",
     "model": "ZERO 2 BARISTA GR",
     "fiyat_tl": 886058,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-2-BARISTA-GR",
+    "equsto_kod": "DALLA-CORTE-ZERO-2-BARISTA-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ZERO 2 BARISTA GR",
     "kategori_yolu": [
@@ -60116,14 +60116,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-zero-classic-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-ZERO-3-CLASSIC-GR",
+    "sku": "DALLA-CORTE-ZERO-3-CLASSIC-GR",
     "model": "ZERO 3 CLASSIC GR",
     "fiyat_tl": 932692,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-3-CLASSIC-GR",
+    "equsto_kod": "DALLA-CORTE-ZERO-3-CLASSIC-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ZERO 3 CLASSIC GR",
     "kategori_yolu": [
@@ -60149,14 +60149,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-zero-barista-evd2-evd3.png"
     ],
-    "sku": "KEF25-DALLA-CORTE-ZERO-3-BARISTA-GR",
+    "sku": "DALLA-CORTE-ZERO-3-BARISTA-GR",
     "model": "ZERO 3 BARISTA GR",
     "fiyat_tl": 1062603,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ZERO-3-BARISTA-GR",
+    "equsto_kod": "DALLA-CORTE-ZERO-3-BARISTA-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ZERO 3 BARISTA GR",
     "kategori_yolu": [
@@ -60182,14 +60182,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-xt-barista-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-XT-BARISTA-2-GR",
+    "sku": "DALLA-CORTE-XT-BARISTA-2-GR",
     "model": "XT BARISTA 2 GR",
     "fiyat_tl": 659547,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-XT-BARISTA-2-GR",
+    "equsto_kod": "DALLA-CORTE-XT-BARISTA-2-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "XT BARISTA 2 GR",
     "kategori_yolu": [
@@ -60215,14 +60215,14 @@
     "images": [
       "images/catalog/kef/web/dalla-xt-classic.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-2-GR",
+    "sku": "DALLA-CORTE-XT-CLASSIC-2-GR",
     "model": "XT CLASSIC 2 GR",
     "fiyat_tl": 592926,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-XT-CLASSIC-2-GR",
+    "equsto_kod": "DALLA-CORTE-XT-CLASSIC-2-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "XT CLASSIC 2 GR",
     "kategori_yolu": [
@@ -60248,14 +60248,14 @@
     "images": [
       "images/catalog/kef/web/dalla-corte-xt-barista-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-XT-BARISTA-3-GR",
+    "sku": "DALLA-CORTE-XT-BARISTA-3-GR",
     "model": "XT BARISTA 3 GR",
     "fiyat_tl": 766140,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-XT-BARISTA-3-GR",
+    "equsto_kod": "DALLA-CORTE-XT-BARISTA-3-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "XT BARISTA 3 GR",
     "kategori_yolu": [
@@ -60281,14 +60281,14 @@
     "images": [
       "images/catalog/kef/web/dalla-xt-classic.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-3-GR",
+    "sku": "DALLA-CORTE-XT-CLASSIC-3-GR",
     "model": "XT CLASSIC 3 GR",
     "fiyat_tl": 699519,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-XT-CLASSIC-3-GR",
+    "equsto_kod": "DALLA-CORTE-XT-CLASSIC-3-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "XT CLASSIC 3 GR",
     "kategori_yolu": [
@@ -60314,14 +60314,14 @@
     "images": [
       "images/catalog/kef/p13-971-632.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-EVO-HV-2-GR",
+    "sku": "DALLA-CORTE-EVO-HV-2-GR",
     "model": "EVO HV 2 GR",
     "fiyat_tl": 413049,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-EVO-HV-2-GR",
+    "equsto_kod": "DALLA-CORTE-EVO-HV-2-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "EVO HV 2 GR",
     "kategori_yolu": [
@@ -60347,14 +60347,14 @@
     "images": [
       "images/catalog/kef/web/dalla-icon.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-ICON-HV-2-GR",
+    "sku": "DALLA-CORTE-ICON-HV-2-GR",
     "model": "ICON HV 2 GR",
     "fiyat_tl": 592926,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ICON-HV-2-GR",
+    "equsto_kod": "DALLA-CORTE-ICON-HV-2-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ICON HV 2 GR",
     "kategori_yolu": [
@@ -60378,16 +60378,16 @@
     "price": "₺479.670,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 14400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p13-971-632.jpg"
+      "images/catalog/kef/web/dalla-evo2.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-EVO-HV-3-GR",
+    "sku": "DALLA-CORTE-EVO-HV-3-GR",
     "model": "EVO HV 3 GR",
     "fiyat_tl": 479670,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-EVO-HV-3-GR",
+    "equsto_kod": "DALLA-CORTE-EVO-HV-3-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "EVO HV 3 GR",
     "kategori_yolu": [
@@ -60400,7 +60400,7 @@
       "Dalla Corte EVO HV 3 GR"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p13-971-632.jpg"
+    "image": "images/catalog/kef/web/dalla-evo2.jpg"
   },
   {
     "id": "kefkat__dalla-corte__icon-hv-3-gr",
@@ -60413,14 +60413,14 @@
     "images": [
       "images/catalog/kef/web/dalla-icon.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-ICON-HV-3-GR",
+    "sku": "DALLA-CORTE-ICON-HV-3-GR",
     "model": "ICON HV 3 GR",
     "fiyat_tl": 699519,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-ICON-HV-3-GR",
+    "equsto_kod": "DALLA-CORTE-ICON-HV-3-GR",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "ICON HV 3 GR",
     "kategori_yolu": [
@@ -60446,14 +60446,14 @@
     "images": [
       "images/catalog/kef/web/dalla-mina.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-MINA",
+    "sku": "DALLA-CORTE-MINA",
     "model": "MINA",
     "fiyat_tl": 393063,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-MINA",
+    "equsto_kod": "DALLA-CORTE-MINA",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "MINA",
     "kategori_yolu": [
@@ -60479,14 +60479,14 @@
     "images": [
       "images/catalog/kef/p14-63-625.jpg"
     ],
-    "sku": "KEF25-DALLA-CORTE-STUDIO-AQUA",
+    "sku": "DALLA-CORTE-STUDIO-AQUA",
     "model": "STUDIO AQUA",
     "fiyat_tl": 219849,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dalla Corte",
-    "equsto_kod": "KEF25-DALLA-CORTE-STUDIO-AQUA",
+    "equsto_kod": "DALLA-CORTE-STUDIO-AQUA",
     "marka_kodu": "DALLA CORTE",
     "marka_urun_kodu": "STUDIO AQUA",
     "kategori_yolu": [
@@ -60512,14 +60512,14 @@
     "images": [
       "images/catalog/kef/web/eureka-atom.jpg"
     ],
-    "sku": "KEF25-EUREKA-ATOM",
+    "sku": "EUREKA-ATOM",
     "model": "ATOM",
     "fiyat_tl": 83276,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-ATOM",
+    "equsto_kod": "EUREKA-ATOM",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "ATOM",
     "kategori_yolu": [
@@ -60545,14 +60545,14 @@
     "images": [
       "images/catalog/kef/p34-70-295.jpg"
     ],
-    "sku": "KEF25-EUREKA-HELIOS-75",
+    "sku": "EUREKA-HELIOS-75",
     "model": "HELIOS 75",
     "fiyat_tl": 69952,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-HELIOS-75",
+    "equsto_kod": "EUREKA-HELIOS-75",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "HELIOS 75",
     "kategori_yolu": [
@@ -60578,14 +60578,14 @@
     "images": [
       "images/catalog/kef/web/eureka-atom-specialty-75.jpg"
     ],
-    "sku": "KEF25-EUREKA-ATOM-SPECIALTY-75",
+    "sku": "EUREKA-ATOM-SPECIALTY-75",
     "model": "ATOM SPECIALTY 75",
     "fiyat_tl": 65955,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-ATOM-SPECIALTY-75",
+    "equsto_kod": "EUREKA-ATOM-SPECIALTY-75",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "ATOM SPECIALTY 75",
     "kategori_yolu": [
@@ -60611,14 +60611,14 @@
     "images": [
       "images/catalog/kef/web/eureka-helios-65.jpg"
     ],
-    "sku": "KEF25-EUREKA-HELIOS-65",
+    "sku": "EUREKA-HELIOS-65",
     "model": "HELIOS 65",
     "fiyat_tl": 53297,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-HELIOS-65",
+    "equsto_kod": "EUREKA-HELIOS-65",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "HELIOS 65",
     "kategori_yolu": [
@@ -60644,14 +60644,14 @@
     "images": [
       "images/catalog/kef/p34-962-559.jpg"
     ],
-    "sku": "KEF25-EUREKA-ZENITH-65-NEO",
+    "sku": "EUREKA-ZENITH-65-NEO",
     "model": "ZENITH 65 NEO",
     "fiyat_tl": 44969,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-ZENITH-65-NEO",
+    "equsto_kod": "EUREKA-ZENITH-65-NEO",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "ZENITH 65 NEO",
     "kategori_yolu": [
@@ -60677,14 +60677,14 @@
     "images": [
       "images/catalog/kef/p35-986-83.jpg"
     ],
-    "sku": "KEF25-EUREKA-EASY",
+    "sku": "EUREKA-EASY",
     "model": "EASY",
     "fiyat_tl": 11659,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-EASY",
+    "equsto_kod": "EUREKA-EASY",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "EASY",
     "kategori_yolu": [
@@ -60710,14 +60710,14 @@
     "images": [
       "images/catalog/kef/web/eureka-drogheria-mcd4.jpg"
     ],
-    "sku": "KEF25-EUREKA-MCD4-DROGHERIA",
+    "sku": "EUREKA-MCD4-DROGHERIA",
     "model": "MCD4 DROGHERIA",
     "fiyat_tl": 76614,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-MCD4-DROGHERIA",
+    "equsto_kod": "EUREKA-MCD4-DROGHERIA",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "MCD4 DROGHERIA",
     "kategori_yolu": [
@@ -60743,14 +60743,14 @@
     "images": [
       "images/catalog/kef/web/eureka-mignon-specialita.jpg"
     ],
-    "sku": "KEF25-EUREKA-MIGNON-SPECIALITA",
+    "sku": "EUREKA-MIGNON-SPECIALITA",
     "model": "MIGNON SPECIALITA",
     "fiyat_tl": 24983,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-MIGNON-SPECIALITA",
+    "equsto_kod": "EUREKA-MIGNON-SPECIALITA",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "MIGNON SPECIALITA",
     "kategori_yolu": [
@@ -60776,14 +60776,14 @@
     "images": [
       "images/catalog/kef/web/eureka-atom-pro.jpg"
     ],
-    "sku": "KEF25-EUREKA-ATOM-PRO",
+    "sku": "EUREKA-ATOM-PRO",
     "model": "ATOM PRO",
     "fiyat_tl": 81611,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-ATOM-PRO",
+    "equsto_kod": "EUREKA-ATOM-PRO",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "ATOM PRO",
     "kategori_yolu": [
@@ -60809,14 +60809,14 @@
     "images": [
       "images/catalog/kef/web/eureka-mignon-perfetto.jpg"
     ],
-    "sku": "KEF25-EUREKA-MIGNON-PERFETTO",
+    "sku": "EUREKA-MIGNON-PERFETTO",
     "model": "MIGNON PERFETTO",
     "fiyat_tl": 26648,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-MIGNON-PERFETTO",
+    "equsto_kod": "EUREKA-MIGNON-PERFETTO",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "MIGNON PERFETTO",
     "kategori_yolu": [
@@ -60842,14 +60842,14 @@
     "images": [
       "images/catalog/kef/p35-62-585.jpg"
     ],
-    "sku": "KEF25-EUREKA-SG-85-BARISTA",
+    "sku": "EUREKA-SG-85-BARISTA",
     "model": "SG 85 BARISTA",
     "fiyat_tl": 83276,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Eureka",
-    "equsto_kod": "KEF25-EUREKA-SG-85-BARISTA",
+    "equsto_kod": "EUREKA-SG-85-BARISTA",
     "marka_kodu": "EUREKA",
     "marka_urun_kodu": "SG 85 BARISTA",
     "kategori_yolu": [
@@ -60875,14 +60875,14 @@
     "images": [
       "images/catalog/kef/web/franke-a300.jpg"
     ],
-    "sku": "KEF25-FRANKE-A300-MS-EC-1G-H2-W3",
+    "sku": "FRANKE-A300-MS-EC-1G-H2-W3",
     "model": "A300 MS EC 1G H2 W3",
     "fiyat_tl": 317303,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A300-MS-EC-1G-H2-W3",
+    "equsto_kod": "FRANKE-A300-MS-EC-1G-H2-W3",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A300 MS EC 1G H2 W3",
     "kategori_yolu": [
@@ -60908,14 +60908,14 @@
     "images": [
       "images/catalog/kef/web/franke-a300.jpg"
     ],
-    "sku": "KEF25-FRANKE-A300-W3-FM-EC-1P-1G-H2",
+    "sku": "FRANKE-A300-W3-FM-EC-1P-1G-H2",
     "model": "A300 W3 FM EC 1P 1G H2",
     "fiyat_tl": 361069,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A300-W3-FM-EC-1P-1G-H2",
+    "equsto_kod": "FRANKE-A300-W3-FM-EC-1P-1G-H2",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A300 W3 FM EC 1P 1G H2",
     "kategori_yolu": [
@@ -60941,14 +60941,14 @@
     "images": [
       "images/catalog/kef/web/franke-a400.jpg"
     ],
-    "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1",
+    "sku": "FRANKE-A400-MS-EC-1G-H1",
     "model": "A400 MS EC 1G H1",
     "fiyat_tl": 384776,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A400-MS-EC-1G-H1",
+    "equsto_kod": "FRANKE-A400-MS-EC-1G-H1",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A400 MS EC 1G H1",
     "kategori_yolu": [
@@ -60974,14 +60974,14 @@
     "images": [
       "images/catalog/kef/web/franke-a400.jpg"
     ],
-    "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1-1P",
+    "sku": "FRANKE-A400-MS-EC-1G-H1-1P",
     "model": "A400 MS EC 1G H1 1P",
     "fiyat_tl": 442584,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A400-MS-EC-1G-H1-1P",
+    "equsto_kod": "FRANKE-A400-MS-EC-1G-H1-1P",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A400 MS EC 1G H1 1P",
     "kategori_yolu": [
@@ -61007,14 +61007,14 @@
     "images": [
       "images/catalog/kef/web/franke-a600.jpg"
     ],
-    "sku": "KEF25-FRANKE-A600-FM-EC-1G-1P-H1",
+    "sku": "FRANKE-A600-FM-EC-1G-1P-H1",
     "model": "A600 FM EC 1G 1P H1",
     "fiyat_tl": 638254,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A600-FM-EC-1G-1P-H1",
+    "equsto_kod": "FRANKE-A600-FM-EC-1G-1P-H1",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A600 FM EC 1G 1P H1",
     "kategori_yolu": [
@@ -61040,14 +61040,14 @@
     "images": [
       "images/catalog/kef/web/franke-a800.jpg"
     ],
-    "sku": "KEF25-FRANKE-A800-FM-EC-1G-1P-H1",
+    "sku": "FRANKE-A800-FM-EC-1G-1P-H1",
     "model": "A800 FM EC 1G 1P H1",
     "fiyat_tl": 857084,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A800-FM-EC-1G-1P-H1",
+    "equsto_kod": "FRANKE-A800-FM-EC-1G-1P-H1",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A800 FM EC 1G 1P H1",
     "kategori_yolu": [
@@ -61073,14 +61073,14 @@
     "images": [
       "images/catalog/kef/web/franke-s700.jpg"
     ],
-    "sku": "KEF25-FRANKE-S700-2G-H1-S2",
+    "sku": "FRANKE-S700-2G-H1-S2",
     "model": "S700 2G H1 S2",
     "fiyat_tl": 802377,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-S700-2G-H1-S2",
+    "equsto_kod": "FRANKE-S700-2G-H1-S2",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "S700 2G H1 S2",
     "kategori_yolu": [
@@ -61106,14 +61106,14 @@
     "images": [
       "images/catalog/kef/web/franke-a1000.jpg"
     ],
-    "sku": "KEF25-FRANKE-A1000-FM-CM-1G-H1-1P",
+    "sku": "FRANKE-A1000-FM-CM-1G-H1-1P",
     "model": "A1000 FM CM 1G H1 1P",
     "fiyat_tl": 930027,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-A1000-FM-CM-1G-H1-1P",
+    "equsto_kod": "FRANKE-A1000-FM-CM-1G-H1-1P",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "A1000 FM CM 1G H1 1P",
     "kategori_yolu": [
@@ -61139,14 +61139,14 @@
     "images": [
       "images/catalog/kef/p28-96-101.jpg"
     ],
-    "sku": "KEF25-FRANKE-K200C",
+    "sku": "FRANKE-K200C",
     "model": "K200C",
     "fiyat_tl": 65649,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-K200C",
+    "equsto_kod": "FRANKE-K200C",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "K200C",
     "kategori_yolu": [
@@ -61172,14 +61172,14 @@
     "images": [
       "images/catalog/kef/p28-135-284.jpg"
     ],
-    "sku": "KEF25-FRANKE-SU05-EC",
+    "sku": "FRANKE-SU05-EC",
     "model": "SU05 EC",
     "fiyat_tl": 127651,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-SU05-EC",
+    "equsto_kod": "FRANKE-SU05-EC",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "SU05 EC",
     "kategori_yolu": [
@@ -61205,14 +61205,14 @@
     "images": [
       "images/catalog/kef/p28-135-284.jpg"
     ],
-    "sku": "KEF25-FRANKE-FS30",
+    "sku": "FRANKE-FS30",
     "model": "FS30",
     "fiyat_tl": 229771,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-FS30",
+    "equsto_kod": "FRANKE-FS30",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "FS30",
     "kategori_yolu": [
@@ -61238,14 +61238,14 @@
     "images": [
       "images/catalog/kef/p28-135-284.jpg"
     ],
-    "sku": "KEF25-FRANKE-FS60",
+    "sku": "FRANKE-FS60",
     "model": "FS60",
     "fiyat_tl": 286303,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-FS60",
+    "equsto_kod": "FRANKE-FS60",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "FS60",
     "kategori_yolu": [
@@ -61271,14 +61271,14 @@
     "images": [
       "images/catalog/kef/p28-135-284.jpg"
     ],
-    "sku": "KEF25-FRANKE-567-0000-001-BREMATRON",
+    "sku": "FRANKE-567-0000-001-BREMATRON",
     "model": "567.0000.001 Brematron",
     "fiyat_tl": 26807,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Franke",
-    "equsto_kod": "KEF25-FRANKE-567-0000-001-BREMATRON",
+    "equsto_kod": "FRANKE-567-0000-001-BREMATRON",
     "marka_kodu": "FRANKE",
     "marka_urun_kodu": "567.0000.001 Brematron",
     "kategori_yolu": [
@@ -61304,14 +61304,14 @@
     "images": [
       "images/catalog/kef/p7-957-107.jpg"
     ],
-    "sku": "KEF25-KEF-FLS-3-8",
+    "sku": "KEF-FLS-3-8",
     "model": "FLS-3.8",
     "fiyat_tl": 93269,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLS-3-8",
+    "equsto_kod": "KEF-FLS-3-8",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLS-3.8",
     "kategori_yolu": [
@@ -61337,14 +61337,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtronist-fls-6.jpg"
     ],
-    "sku": "KEF25-KEF-FLS-6-SHORT",
+    "sku": "KEF-FLS-6-SHORT",
     "model": "FLS-6 SHORT",
     "fiyat_tl": 111590,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLS-6-SHORT",
+    "equsto_kod": "KEF-FLS-6-SHORT",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLS-6 SHORT",
     "kategori_yolu": [
@@ -61370,14 +61370,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-G1",
+    "sku": "KEF-FLT120-G1",
     "model": "FLT120 (G1)",
     "fiyat_tl": 16322,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-G1",
+    "equsto_kod": "KEF-FLT120-G1",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120 (G1)",
     "kategori_yolu": [
@@ -61403,14 +61403,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-2-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-2-G1",
+    "sku": "KEF-FLT120-2-G1",
     "model": "FLT120-2 (G1)",
     "fiyat_tl": 17321,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-2-G1",
+    "equsto_kod": "KEF-FLT120-2-G1",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120-2 (G1)",
     "kategori_yolu": [
@@ -61436,14 +61436,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-G2",
+    "sku": "KEF-FLT120-G2",
     "model": "FLT120 (G2)",
     "fiyat_tl": 16322,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-G2",
+    "equsto_kod": "KEF-FLT120-G2",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120 (G2)",
     "kategori_yolu": [
@@ -61469,14 +61469,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-2-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-2-G2",
+    "sku": "KEF-FLT120-2-G2",
     "model": "FLT120-2 (G2)",
     "fiyat_tl": 17321,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-2-G2",
+    "equsto_kod": "KEF-FLT120-2-G2",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120-2 (G2)",
     "kategori_yolu": [
@@ -61502,14 +61502,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-G3",
+    "sku": "KEF-FLT120-G3",
     "model": "FLT120 (G3)",
     "fiyat_tl": 16322,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-G3",
+    "equsto_kod": "KEF-FLT120-G3",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120 (G3)",
     "kategori_yolu": [
@@ -61535,14 +61535,14 @@
     "images": [
       "images/catalog/kef/web/kef-filtro-flt120-2-filtre-kahve-makinesi.jpg"
     ],
-    "sku": "KEF25-KEF-FLT120-2-G3",
+    "sku": "KEF-FLT120-2-G3",
     "model": "FLT120-2 (G3)",
     "fiyat_tl": 17321,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-FLT120-2-G3",
+    "equsto_kod": "KEF-FLT120-2-G3",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "FLT120-2 (G3)",
     "kategori_yolu": [
@@ -61568,14 +61568,14 @@
     "images": [
       "images/catalog/kef/p29-978-158.jpg"
     ],
-    "sku": "KEF25-DR-COFFEE-M12-BIG-PLUS",
+    "sku": "DR-COFFEE-M12-BIG-PLUS",
     "model": "M12 Big Plus",
     "fiyat_tl": 137395,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Dr Coffee",
-    "equsto_kod": "KEF25-DR-COFFEE-M12-BIG-PLUS",
+    "equsto_kod": "DR-COFFEE-M12-BIG-PLUS",
     "marka_kodu": "DR COFFEE",
     "marka_urun_kodu": "M12 Big Plus",
     "kategori_yolu": [
@@ -61601,14 +61601,14 @@
     "images": [
       "images/catalog/kef/p29-1005-604.jpg"
     ],
-    "sku": "KEF25-KEF-V650",
+    "sku": "KEF-V650",
     "model": "V650",
     "fiyat_tl": 15266,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-V650",
+    "equsto_kod": "KEF-V650",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "V650",
     "kategori_yolu": [
@@ -61634,14 +61634,14 @@
     "images": [
       "images/catalog/kef/p32-992-321.jpg"
     ],
-    "sku": "KEF25-KEF-HC-600",
+    "sku": "KEF-HC-600",
     "model": "HC-600",
     "fiyat_tl": 36641,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-HC-600",
+    "equsto_kod": "KEF-HC-600",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "HC-600",
     "kategori_yolu": [
@@ -61667,14 +61667,14 @@
     "images": [
       "images/catalog/kef/p37-964-323.jpg"
     ],
-    "sku": "KEF25-ROEST-L100-PLUS",
+    "sku": "ROEST-L100-PLUS",
     "model": "L100 Plus",
     "fiyat_tl": 1998626,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "ROEST",
-    "equsto_kod": "KEF25-ROEST-L100-PLUS",
+    "equsto_kod": "ROEST-L100-PLUS",
     "marka_kodu": "ROEST",
     "marka_urun_kodu": "L100 Plus",
     "kategori_yolu": [
@@ -61700,14 +61700,14 @@
     "images": [
       "images/catalog/kef/p37-959-553.jpg"
     ],
-    "sku": "KEF25-ROEST-SG-85-BARISTA",
+    "sku": "ROEST-SG-85-BARISTA",
     "model": "SG 85 BARISTA",
     "fiyat_tl": 1998626,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "ROEST",
-    "equsto_kod": "KEF25-ROEST-SG-85-BARISTA",
+    "equsto_kod": "ROEST-SG-85-BARISTA",
     "marka_kodu": "ROEST",
     "marka_urun_kodu": "SG 85 BARISTA",
     "kategori_yolu": [
@@ -61733,14 +61733,14 @@
     "images": [
       "images/catalog/kef/web/tempesta-saep-64.jpg"
     ],
-    "sku": "KEF25-TEMPESTA-SAEP-2-GR",
+    "sku": "TEMPESTA-SAEP-2-GR",
     "model": "SAEP 2 GR",
     "fiyat_tl": 732830,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEP-2-GR",
+    "equsto_kod": "TEMPESTA-SAEP-2-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEP 2 GR",
     "kategori_yolu": [
@@ -61766,14 +61766,14 @@
     "images": [
       "images/catalog/kef/web/tempesta-saep-64.jpg"
     ],
-    "sku": "KEF25-TEMPESTA-SAEP-3-GR",
+    "sku": "TEMPESTA-SAEP-3-GR",
     "model": "SAEP 3 GR",
     "fiyat_tl": 899382,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEP-3-GR",
+    "equsto_kod": "TEMPESTA-SAEP-3-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEP 3 GR",
     "kategori_yolu": [
@@ -61799,14 +61799,14 @@
     "images": [
       "images/catalog/kef/web/tempesta-gara-70.webp"
     ],
-    "sku": "KEF25-TEMPESTA-SAEP-GARA-2-GR",
+    "sku": "TEMPESTA-SAEP-GARA-2-GR",
     "model": "SAEP GARA 2 GR",
     "fiyat_tl": 766140,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEP-GARA-2-GR",
+    "equsto_kod": "TEMPESTA-SAEP-GARA-2-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEP GARA 2 GR",
     "kategori_yolu": [
@@ -61832,14 +61832,14 @@
     "images": [
       "images/catalog/kef/p15-973-665.jpg"
     ],
-    "sku": "KEF25-TEMPESTA-SAEF-2-GR",
+    "sku": "TEMPESTA-SAEF-2-GR",
     "model": "SAEF 2 GR",
     "fiyat_tl": 832761,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEF-2-GR",
+    "equsto_kod": "TEMPESTA-SAEF-2-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEF 2 GR",
     "kategori_yolu": [
@@ -61865,14 +61865,14 @@
     "images": [
       "images/catalog/kef/web/tempesta-gara-70.webp"
     ],
-    "sku": "KEF25-TEMPESTA-SAEP-GARA-3-GR",
+    "sku": "TEMPESTA-SAEP-GARA-3-GR",
     "model": "SAEP GARA 3 GR",
     "fiyat_tl": 932692,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEP-GARA-3-GR",
+    "equsto_kod": "TEMPESTA-SAEP-GARA-3-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEP GARA 3 GR",
     "kategori_yolu": [
@@ -61898,14 +61898,14 @@
     "images": [
       "images/catalog/kef/p15-973-665.jpg"
     ],
-    "sku": "KEF25-TEMPESTA-SAEF-3-GR",
+    "sku": "TEMPESTA-SAEF-3-GR",
     "model": "SAEF 3 GR",
     "fiyat_tl": 966003,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Tempesta",
-    "equsto_kod": "KEF25-TEMPESTA-SAEF-3-GR",
+    "equsto_kod": "TEMPESTA-SAEF-3-GR",
     "marka_kodu": "TEMPESTA",
     "marka_urun_kodu": "SAEF 3 GR",
     "kategori_yolu": [
@@ -61931,14 +61931,14 @@
     "images": [
       "images/catalog/kef/web/wega-urban-evd.jpg"
     ],
-    "sku": "KEF25-WEGA-URBAN-EVD2",
+    "sku": "WEGA-URBAN-EVD2",
     "model": "URBAN EVD2",
     "fiyat_tl": 566277,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-URBAN-EVD2",
+    "equsto_kod": "WEGA-URBAN-EVD2",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "URBAN EVD2",
     "kategori_yolu": [
@@ -61964,14 +61964,14 @@
     "images": [
       "images/catalog/kef/p16-52-656.jpg"
     ],
-    "sku": "KEF25-WEGA-MYCONCEPT-2-GR-230-400-240-415",
+    "sku": "WEGA-MYCONCEPT-2-GR-230-400-240-415",
     "model": "MyCONCEPT 2 GR 230-400 240-415",
     "fiyat_tl": 766140,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-MYCONCEPT-2-GR-230-400-240-415",
+    "equsto_kod": "WEGA-MYCONCEPT-2-GR-230-400-240-415",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "MyCONCEPT 2 GR 230-400 240-415",
     "kategori_yolu": [
@@ -61997,14 +61997,14 @@
     "images": [
       "images/catalog/kef/web/wega-urban-evd.jpg"
     ],
-    "sku": "KEF25-WEGA-URBAN-EVD3",
+    "sku": "WEGA-URBAN-EVD3",
     "model": "URBAN EVD3",
     "fiyat_tl": 699519,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-URBAN-EVD3",
+    "equsto_kod": "WEGA-URBAN-EVD3",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "URBAN EVD3",
     "kategori_yolu": [
@@ -62030,14 +62030,14 @@
     "images": [
       "images/catalog/kef/p16-52-656.jpg"
     ],
-    "sku": "KEF25-WEGA-MYCONCEPT-3-GR-230-400-240-415",
+    "sku": "WEGA-MYCONCEPT-3-GR-230-400-240-415",
     "model": "MyCONCEPT 3 GR 230-400 240-415",
     "fiyat_tl": 932692,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-MYCONCEPT-3-GR-230-400-240-415",
+    "equsto_kod": "WEGA-MYCONCEPT-3-GR-230-400-240-415",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "MyCONCEPT 3 GR 230-400 240-415",
     "kategori_yolu": [
@@ -62063,14 +62063,14 @@
     "images": [
       "images/catalog/kef/web/wega-urban-evd.jpg"
     ],
-    "sku": "KEF25-WEGA-URBAN-EVD4",
+    "sku": "WEGA-URBAN-EVD4",
     "model": "URBAN EVD4",
     "fiyat_tl": 866071,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-URBAN-EVD4",
+    "equsto_kod": "WEGA-URBAN-EVD4",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "URBAN EVD4",
     "kategori_yolu": [
@@ -62096,14 +62096,14 @@
     "images": [
       "images/catalog/kef/web/wega-nova-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
+    "sku": "WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
     "model": "NOVA EVD2 220/400 V- 1N/3N 4",
     "fiyat_tl": 449691,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
+    "equsto_kod": "WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "NOVA EVD2 220/400 V- 1N/3N 4",
     "kategori_yolu": [
@@ -62129,14 +62129,14 @@
     "images": [
       "images/catalog/kef/web/wega-nova-evd2-evd3.jpg"
     ],
-    "sku": "KEF25-WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
+    "sku": "WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
     "model": "NOVA EVD3 220/400 V- 1N/3N 5,7",
     "fiyat_tl": 582933,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
+    "equsto_kod": "WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "NOVA EVD3 220/400 V- 1N/3N 5,7",
     "kategori_yolu": [
@@ -62162,14 +62162,14 @@
     "images": [
       "images/catalog/kef/p18-48-610.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD2-WBAR",
+    "sku": "WEGA-EVD2-WBAR",
     "model": "EVD2 WBAR",
     "fiyat_tl": 364749,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD2-WBAR",
+    "equsto_kod": "WEGA-EVD2-WBAR",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD2 WBAR",
     "kategori_yolu": [
@@ -62195,14 +62195,14 @@
     "images": [
       "images/catalog/kef/p18-48-610.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD3-WBAR",
+    "sku": "WEGA-EVD3-WBAR",
     "model": "EVD3 WBAR",
     "fiyat_tl": 449691,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD3-WBAR",
+    "equsto_kod": "WEGA-EVD3-WBAR",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD3 WBAR",
     "kategori_yolu": [
@@ -62228,14 +62228,14 @@
     "images": [
       "images/catalog/kef/web/wega-polaris-evd.png"
     ],
-    "sku": "KEF25-WEGA-POLARIS-EVD2",
+    "sku": "WEGA-POLARIS-EVD2",
     "model": "POLARIS EVD2",
     "fiyat_tl": 364749,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-POLARIS-EVD2",
+    "equsto_kod": "WEGA-POLARIS-EVD2",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "POLARIS EVD2",
     "kategori_yolu": [
@@ -62261,14 +62261,14 @@
     "images": [
       "images/catalog/kef/web/wega-polaris-evd.png"
     ],
-    "sku": "KEF25-WEGA-POLARIS-EVD3",
+    "sku": "WEGA-POLARIS-EVD3",
     "model": "POLARIS EVD3",
     "fiyat_tl": 449691,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-POLARIS-EVD3",
+    "equsto_kod": "WEGA-POLARIS-EVD3",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "POLARIS EVD3",
     "kategori_yolu": [
@@ -62294,14 +62294,14 @@
     "images": [
       "images/catalog/kef/web/wega-io-evd2.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD2-IO",
+    "sku": "WEGA-EVD2-IO",
     "model": "EVD2 IO",
     "fiyat_tl": 219849,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD2-IO",
+    "equsto_kod": "WEGA-EVD2-IO",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD2 IO",
     "kategori_yolu": [
@@ -62327,14 +62327,14 @@
     "images": [
       "images/catalog/kef/web/wega-cio-evd2.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD2-CIO-220V-1N-50-2-7",
+    "sku": "WEGA-EVD2-CIO-220V-1N-50-2-7",
     "model": "EVD2 CIO 220V 1N 50 2,7",
     "fiyat_tl": 199863,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD2-CIO-220V-1N-50-2-7",
+    "equsto_kod": "WEGA-EVD2-CIO-220V-1N-50-2-7",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD2 CIO 220V 1N 50 2,7",
     "kategori_yolu": [
@@ -62360,14 +62360,14 @@
     "images": [
       "images/catalog/kef/web/wega-io-evd2.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD1-IO-220V-1N-50-2-7",
+    "sku": "WEGA-EVD1-IO-220V-1N-50-2-7",
     "model": "EVD1 IO 220V 1N 50 2,7",
     "fiyat_tl": 166552,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD1-IO-220V-1N-50-2-7",
+    "equsto_kod": "WEGA-EVD1-IO-220V-1N-50-2-7",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD1 IO 220V 1N 50 2,7",
     "kategori_yolu": [
@@ -62393,14 +62393,14 @@
     "images": [
       "images/catalog/kef/web/wega-lunna-epu-2.jpg"
     ],
-    "sku": "KEF25-WEGA-LUNNA-EPU2",
+    "sku": "WEGA-LUNNA-EPU2",
     "model": "LUNNA EPU2",
     "fiyat_tl": 129911,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-LUNNA-EPU2",
+    "equsto_kod": "WEGA-LUNNA-EPU2",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "LUNNA EPU2",
     "kategori_yolu": [
@@ -62426,14 +62426,14 @@
     "images": [
       "images/catalog/kef/web/wega-pegaso-epu-3.jpg"
     ],
-    "sku": "KEF25-WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
+    "sku": "WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
     "model": "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
     "fiyat_tl": 249828,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
+    "equsto_kod": "WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
     "kategori_yolu": [
@@ -62459,14 +62459,14 @@
     "images": [
       "images/catalog/kef/web/wega-lunna-evd2-tc.jpg"
     ],
-    "sku": "KEF25-WEGA-LUNNA-EVD2-TC",
+    "sku": "WEGA-LUNNA-EVD2-TC",
     "model": "LUNNA EVD2 TC",
     "fiyat_tl": 141569,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-LUNNA-EVD2-TC",
+    "equsto_kod": "WEGA-LUNNA-EVD2-TC",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "LUNNA EVD2 TC",
     "kategori_yolu": [
@@ -62492,14 +62492,14 @@
     "images": [
       "images/catalog/kef/p21-48-636.jpg"
     ],
-    "sku": "KEF25-WEGA-ROWER-EVD2-TC",
+    "sku": "WEGA-ROWER-EVD2-TC",
     "model": "ROWER EVD2 TC",
     "fiyat_tl": 163221,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-ROWER-EVD2-TC",
+    "equsto_kod": "WEGA-ROWER-EVD2-TC",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "ROWER EVD2 TC",
     "kategori_yolu": [
@@ -62525,14 +62525,14 @@
     "images": [
       "images/catalog/kef/web/wega-pegaso-evd3-tc.jpg"
     ],
-    "sku": "KEF25-WEGA-EVD3-PEGASO-TC",
+    "sku": "WEGA-EVD3-PEGASO-TC",
     "model": "EVD3 PEGASO TC",
     "fiyat_tl": 266484,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-EVD3-PEGASO-TC",
+    "equsto_kod": "WEGA-EVD3-PEGASO-TC",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "EVD3 PEGASO TC",
     "kategori_yolu": [
@@ -62558,14 +62558,14 @@
     "images": [
       "images/catalog/kef/p22-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-ALE2-VELA",
+    "sku": "WEGA-ALE2-VELA",
     "model": "ALE2 VELA",
     "fiyat_tl": 273146,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-ALE2-VELA",
+    "equsto_kod": "WEGA-ALE2-VELA",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "ALE2 VELA",
     "kategori_yolu": [
@@ -62591,14 +62591,14 @@
     "images": [
       "images/catalog/kef/p22-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-ALE3-VELA",
+    "sku": "WEGA-ALE3-VELA",
     "model": "ALE3 VELA",
     "fiyat_tl": 316449,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-ALE3-VELA",
+    "equsto_kod": "WEGA-ALE3-VELA",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "ALE3 VELA",
     "kategori_yolu": [
@@ -62624,14 +62624,14 @@
     "images": [
       "images/catalog/kef/p22-46-420.jpg"
     ],
-    "sku": "KEF25-WEGA-MINIC-EMA1",
+    "sku": "WEGA-MINIC-EMA1",
     "model": "MINIC EMA1",
     "fiyat_tl": 126580,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-MINIC-EMA1",
+    "equsto_kod": "WEGA-MINIC-EMA1",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "MINIC EMA1",
     "kategori_yolu": [
@@ -62657,14 +62657,14 @@
     "images": [
       "images/catalog/kef/p22-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-ALE4-VELA",
+    "sku": "WEGA-ALE4-VELA",
     "model": "ALE4 VELA",
     "fiyat_tl": 383070,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-ALE4-VELA",
+    "equsto_kod": "WEGA-ALE4-VELA",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "ALE4 VELA",
     "kategori_yolu": [
@@ -62690,14 +62690,14 @@
     "images": [
       "images/catalog/kef/p22-46-420.jpg"
     ],
-    "sku": "KEF25-WEGA-MINIC-EMA2",
+    "sku": "WEGA-MINIC-EMA2",
     "model": "MINIC EMA2",
     "fiyat_tl": 183207,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-MINIC-EMA2",
+    "equsto_kod": "WEGA-MINIC-EMA2",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "MINIC EMA2",
     "kategori_yolu": [
@@ -62723,14 +62723,14 @@
     "images": [
       "images/catalog/kef/p23-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-STAINLESS-STEEL",
+    "sku": "WEGA-STAINLESS-STEEL",
     "model": "Stainless Steel",
     "fiyat_tl": 103262,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-STAINLESS-STEEL",
+    "equsto_kod": "WEGA-STAINLESS-STEEL",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "Stainless Steel",
     "kategori_yolu": [
@@ -62756,14 +62756,14 @@
     "images": [
       "images/catalog/kef/p23-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-MATT-BLACK",
+    "sku": "WEGA-MATT-BLACK",
     "model": "Matt Black",
     "fiyat_tl": 106593,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-MATT-BLACK",
+    "equsto_kod": "WEGA-MATT-BLACK",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "Matt Black",
     "kategori_yolu": [
@@ -62789,14 +62789,14 @@
     "images": [
       "images/catalog/kef/p23-972-415.jpg"
     ],
-    "sku": "KEF25-WEGA-PERSONALIZED",
+    "sku": "WEGA-PERSONALIZED",
     "model": "Personalized",
     "fiyat_tl": 109924,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Wega",
-    "equsto_kod": "KEF25-WEGA-PERSONALIZED",
+    "equsto_kod": "WEGA-PERSONALIZED",
     "marka_kodu": "WEGA",
     "marka_urun_kodu": "Personalized",
     "kategori_yolu": [

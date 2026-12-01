@@ -38319,14 +38319,14 @@
     "images": [
       "images/catalog/kef/p46-972-59.jpg"
     ],
-    "sku": "KEF25-ZUMMO-Z1",
+    "sku": "ZUMMO-Z1",
     "model": "Z1",
     "fiyat_tl": 183207,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Zummo",
-    "equsto_kod": "KEF25-ZUMMO-Z1",
+    "equsto_kod": "ZUMMO-Z1",
     "marka_kodu": "ZUMMO",
     "marka_urun_kodu": "Z1",
     "kategori_yolu": [
@@ -38352,14 +38352,14 @@
     "images": [
       "images/catalog/kef/p46-972-312.jpg"
     ],
-    "sku": "KEF25-ZUMMO-Z06",
+    "sku": "ZUMMO-Z06",
     "model": "Z06",
     "fiyat_tl": 283139,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Zummo",
-    "equsto_kod": "KEF25-ZUMMO-Z06",
+    "equsto_kod": "ZUMMO-Z06",
     "marka_kodu": "ZUMMO",
     "marka_urun_kodu": "Z06",
     "kategori_yolu": [
@@ -38385,14 +38385,14 @@
     "images": [
       "images/catalog/kef/p46-972-561.jpg"
     ],
-    "sku": "KEF25-ZUMMO-Z14",
+    "sku": "ZUMMO-Z14",
     "model": "Z14",
     "fiyat_tl": 349760,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Zummo",
-    "equsto_kod": "KEF25-ZUMMO-Z14",
+    "equsto_kod": "ZUMMO-Z14",
     "marka_kodu": "ZUMMO",
     "marka_urun_kodu": "Z14",
     "kategori_yolu": [
@@ -38418,14 +38418,14 @@
     "images": [
       "images/catalog/kef/p43-972-573.jpg"
     ],
-    "sku": "KEF25-HARSCHER-JUICE-MASTER",
+    "sku": "HARSCHER-JUICE-MASTER",
     "model": "JUICE MASTER",
     "fiyat_tl": 24983,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-JUICE-MASTER",
+    "equsto_kod": "HARSCHER-JUICE-MASTER",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "JUICE MASTER",
     "kategori_yolu": [
@@ -38451,14 +38451,14 @@
     "images": [
       "images/catalog/kef/web/santos-no33.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO33",
+    "sku": "HARSCHER-NO33",
     "model": "NO33",
     "fiyat_tl": 21652,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO33",
+    "equsto_kod": "HARSCHER-NO33",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO33",
     "kategori_yolu": [
@@ -38484,14 +38484,14 @@
     "images": [
       "images/catalog/kef/web/santos-no11.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO11",
+    "sku": "HARSCHER-NO11",
     "model": "NO11",
     "fiyat_tl": 20652,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO11",
+    "equsto_kod": "HARSCHER-NO11",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO11",
     "kategori_yolu": [
@@ -38517,14 +38517,14 @@
     "images": [
       "images/catalog/kef/web/santos-no62.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO62",
+    "sku": "HARSCHER-NO62",
     "model": "NO62",
     "fiyat_tl": 96600,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO62",
+    "equsto_kod": "HARSCHER-NO62",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO62",
     "kategori_yolu": [
@@ -38550,14 +38550,14 @@
     "images": [
       "images/catalog/kef/web/santos-no50.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO50",
+    "sku": "HARSCHER-NO50",
     "model": "NO50",
     "fiyat_tl": 79945,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO50",
+    "equsto_kod": "HARSCHER-NO50",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO50",
     "kategori_yolu": [
@@ -38583,14 +38583,14 @@
     "images": [
       "images/catalog/kef/web/santos-no54.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO54",
+    "sku": "HARSCHER-NO54",
     "model": "NO54",
     "fiyat_tl": 34476,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO54",
+    "equsto_kod": "HARSCHER-NO54",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO54",
     "kategori_yolu": [
@@ -38616,14 +38616,14 @@
     "images": [
       "images/catalog/kef/web/santos-no28.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO28",
+    "sku": "HARSCHER-NO28",
     "model": "NO28",
     "fiyat_tl": 173214,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO28",
+    "equsto_kod": "HARSCHER-NO28",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO28",
     "kategori_yolu": [
@@ -38649,14 +38649,14 @@
     "images": [
       "images/catalog/kef/web/santos-no53.jpg"
     ],
-    "sku": "KEF25-HARSCHER-NO53",
+    "sku": "HARSCHER-NO53",
     "model": "NO53",
     "fiyat_tl": 64955,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Harscher",
-    "equsto_kod": "KEF25-HARSCHER-NO53",
+    "equsto_kod": "HARSCHER-NO53",
     "marka_kodu": "HARSCHER",
     "marka_urun_kodu": "NO53",
     "kategori_yolu": [
@@ -38682,14 +38682,14 @@
     "images": [
       "images/catalog/kef/p45-55-572.jpg"
     ],
-    "sku": "KEF25-SAMIXIR-SC-05",
+    "sku": "SAMIXIR-SC-05",
     "model": "SC.05",
     "fiyat_tl": 25649,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Samixir",
-    "equsto_kod": "KEF25-SAMIXIR-SC-05",
+    "equsto_kod": "SAMIXIR-SC-05",
     "marka_kodu": "SAMIXIR",
     "marka_urun_kodu": "SC.05",
     "kategori_yolu": [
@@ -38715,14 +38715,14 @@
     "images": [
       "images/catalog/kef/p45-979-571.jpg"
     ],
-    "sku": "KEF25-SAMIXIR-M22",
+    "sku": "SAMIXIR-M22",
     "model": "M22",
     "fiyat_tl": 36308,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "Samixir",
-    "equsto_kod": "KEF25-SAMIXIR-M22",
+    "equsto_kod": "SAMIXIR-M22",
     "marka_kodu": "SAMIXIR",
     "marka_urun_kodu": "M22",
     "kategori_yolu": [

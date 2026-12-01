@@ -38523,14 +38523,14 @@
     "images": [
       "images/catalog/kef/p95-46-634.jpg"
     ],
-    "sku": "KEF25-KEF-EY-54",
+    "sku": "KEF-EY-54",
     "model": "EY-54",
     "fiyat_tl": 9993,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
     "fiyat_kilit": true,
     "oem_brand": "KEF",
-    "equsto_kod": "KEF25-KEF-EY-54",
+    "equsto_kod": "KEF-EY-54",
     "marka_kodu": "KEF",
     "marka_urun_kodu": "EY-54",
     "kategori_yolu": [
