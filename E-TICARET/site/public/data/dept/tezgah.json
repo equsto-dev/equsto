@@ -16916,8 +16916,7 @@
     "images": [
       "images/catalog/inoksan/galeri/11863/1.jpg",
       "images/catalog/inoksan/galeri/11863/2.jpg",
-      "images/catalog/inoksan/galeri/11863/3.jpg",
-      "images/catalog/inoksan/galeri/11863/4.jpg"
+      "images/catalog/inoksan/galeri/11863/3.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16994,8 +16993,7 @@
     "images": [
       "images/catalog/inoksan/galeri/11864/1.jpg",
       "images/catalog/inoksan/galeri/11864/2.jpg",
-      "images/catalog/inoksan/galeri/11864/3.jpg",
-      "images/catalog/inoksan/galeri/11864/4.jpg"
+      "images/catalog/inoksan/galeri/11864/3.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17072,8 +17070,7 @@
     "images": [
       "images/catalog/inoksan/galeri/11865/1.jpg",
       "images/catalog/inoksan/galeri/11865/2.jpg",
-      "images/catalog/inoksan/galeri/11865/3.jpg",
-      "images/catalog/inoksan/galeri/11865/4.jpg"
+      "images/catalog/inoksan/galeri/11865/3.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17226,7 +17223,6 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-gh4",
     "images": [
-      "images/catalog/inoksan/galeri/11867/1.jpg",
       "images/catalog/inoksan/galeri/11867/2.jpg",
       "images/catalog/inoksan/galeri/11867/3.jpg",
       "images/catalog/inoksan/galeri/11867/4.jpg"
@@ -17289,7 +17285,7 @@
     "inoksan_description_at": "2026-06-14",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1600×800×1450 mm",
-    "image": "images/catalog/inoksan/galeri/11867/1.jpg"
+    "image": "images/catalog/inoksan/galeri/11867/2.jpg"
   },
   {
     "category": "sicak-servis-uniteleri",
@@ -17304,7 +17300,6 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-gh5",
     "images": [
-      "images/catalog/inoksan/galeri/11868/1.jpg",
       "images/catalog/inoksan/galeri/11868/2.jpg",
       "images/catalog/inoksan/galeri/11868/3.jpg",
       "images/catalog/inoksan/galeri/11868/4.jpg"
@@ -17367,7 +17362,7 @@
     "inoksan_description_at": "2026-06-14",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1900×800×1450 mm",
-    "image": "images/catalog/inoksan/galeri/11868/1.jpg"
+    "image": "images/catalog/inoksan/galeri/11868/2.jpg"
   },
   {
     "category": "kuver-uniteleri",

@@ -8,6 +8,7 @@ import fs from "node:fs";
 import fsp from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import sharp from "sharp";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT = path.join(ROOT, "public/data/dept");
@@ -57,8 +58,16 @@ async function download(url, dest) {
   if (!res.ok) return false;
   const buf = Buffer.from(await res.arrayBuffer());
   if (buf.length < 2500) return false;
+  const jpg = await sharp(buf, { failOn: "none" })
+    .rotate()
+    .flatten({ background: { r: 255, g: 255, b: 255 } })
+    .resize({ width: 1400, height: 1400, fit: "inside", withoutEnlargement: true })
+    .jpeg({ quality: 82, mozjpeg: true })
+    .toBuffer();
+  if (jpg.length < 2500) return false;
   await fsp.mkdir(path.dirname(dest), { recursive: true });
-  await fsp.writeFile(dest, buf);
+  const jpgDest = dest.replace(/\.png$/i, ".jpg");
+  await fsp.writeFile(jpgDest, jpg);
   return true;
 }
 
@@ -153,7 +162,7 @@ for (const job of jobs) {
   if (urls.length < 2) continue;
   const rels = [];
   for (let i = 0; i < urls.length; i++) {
-    const rel = `images/catalog/inoksan/galeri/${id}/${i + 1}.${extOf(urls[i])}`;
+    const rel = `images/catalog/inoksan/galeri/${id}/${i + 1}.jpg`;
     const dest = path.join(ROOT, "public", rel);
     if (!fs.existsSync(dest) || fs.statSync(dest).size < 2500) {
       const ok = await download(urls[i], dest);
