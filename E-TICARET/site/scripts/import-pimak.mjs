@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * PFOS/veri/pimak → public/data/dept/*.json + görseller
- * Fiyat: liste × 0,45 (satış listenin %45'i) → EUR; TCMB ile TL + KDV %20
+ * Fiyat: liste × 0,55 (satış listenin %55'i) → EUR; TCMB ile TL + KDV %20
  * Liste fiyatı yoksa fiyat_bekleniyor (Pimak sitesi "İletişim" döner).
  *
  *   node scripts/import-pimak.mjs
@@ -34,8 +34,8 @@ const MANIFEST = path.join(ROOT, "public/data/pimak/manifest.json");
 const BRAND = "Pimak";
 const BRAND_ID = "pimak";
 const KAYNAK = "pimak";
-const BAYI_ISKONTO = 0.55;
-const ODEME_CARPANI = 0.45;
+const BAYI_ISKONTO = 0.45;
+const ODEME_CARPANI = 0.55;
 const KAR_ORAN = 0;
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
 const dryRun = process.argv.includes("--dry-run");
@@ -439,7 +439,7 @@ function formatSpecs(d, px, kod) {
     lines.push(
       "",
       `Liste fiyatı (EUR): ${px.liste_fiyati_eur}`,
-      `Satış: listenin %45'i → ${px.satis_fiyati_eur} EUR`,
+      `Satış: listenin %55'i → ${px.satis_fiyati_eur} EUR`,
       `Kur: 1 EUR = ${px.kur_eur_try} TRY (KDV %${KDV})`,
     );
     if (px.fiyat_tl_override != null) {

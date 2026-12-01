@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Pimak 27-27-030426 liste EUR → satış = listenin %45'i + KDV %20.
+"""Pimak 27-27-030426 liste EUR → satış = listenin %55'i + KDV %20.
 
 Boğaziçi, Dampak ve Gastrolley ayrı marka. Ürün adında Pimak yazılmaz.
 Katalogda olup sitede olmayan kodlar scripts/data/pimak-eksik.json dosyasına yazılır.
@@ -23,7 +23,7 @@ EN_PATH = ROOT / "public/data/i18n/products-en-by-id.json"
 IMG_DIR = ROOT / "public/images/catalog/pimak/web"
 REPORT = ROOT / "scripts/data/pimak-eksik.json"
 KDV = Decimal("1.20")
-SATIS = Decimal("0.45")
+SATIS = Decimal("0.55")
 UA = "Mozilla/5.0 (compatible; EqustoCatalog/1.0)"
 CTX = ssl.create_default_context()
 
@@ -256,7 +256,7 @@ def patch_specs(row: dict, name: str, px: dict) -> str:
         "",
         f"Ürün kodu: {row.get('sku') or row.get('model') or ''}",
         f"Liste fiyatı (EUR): {px['liste']}",
-        f"Satış: listenin %45'i → {px['satis']} EUR",
+        f"Satış: listenin %55'i → {px['satis']} EUR",
         f"Kur: 1 EUR = {px['kur']} TRY (KDV %20)",
         f"KDV dahil: {fmt_try(px['fiyat'])}",
         "Kaynak: pimak 27-27-030426",
@@ -327,15 +327,15 @@ def apply_row(row: dict, item: dict, kur: Decimal, photos: dict[str, str]) -> di
     row["liste_fiyati_eur"] = float(liste)
     row["satis_fiyati_eur"] = float(satis)
     row["satis_eur_indirimli"] = float(satis)
-    row["satis_oran"] = 0.45
-    row["iskonto_oran"] = 55
+    row["satis_oran"] = 0.55
+    row["iskonto_oran"] = 45
     row["kur_eur_try"] = float(kur)
     row["kdv_oran"] = 20
     row["fiyat_tl_net"] = net
     row["fiyat_tl"] = fiyat
     row["price"] = f"{fmt_try(fiyat)} KDV dahil"
     row["para_birimi"] = "EUR"
-    row["fiyat_kaynak"] = "pimak-katalog-45"
+    row["fiyat_kaynak"] = "pimak-katalog-55"
     row["kaynak_fiyat_listesi"] = "pimak-27-27-030426"
     row["fiyat_bekleniyor"] = False
     for drop in (
@@ -487,10 +487,10 @@ def main() -> None:
             }
         )
     meta = raw_price.get("_meta") if isinstance(raw_price.get("_meta"), dict) else {}
-    meta["satis_oran"] = 0.45
-    meta["iskonto_yuzde"] = 55
+    meta["satis_oran"] = 0.55
+    meta["iskonto_yuzde"] = 45
     meta["kar_yuzde"] = 0
-    meta["not"] = "Satış = liste × %45, üzerine KDV %20. Boğaziçi, Dampak, Gastrolley ayrı marka."
+    meta["not"] = "Satış = liste × %55, üzerine KDV %20. Boğaziçi, Dampak, Gastrolley ayrı marka."
     raw_price["_meta"] = meta
     PRICE_PATH.write_text(json.dumps(raw_price, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
