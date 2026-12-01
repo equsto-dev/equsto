@@ -296456,7 +296456,7 @@
     "price": "₺245.664,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7375 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-52-79.jpg"
+      "images/catalog/kef/web/fagor-ace-061.jpg"
     ],
     "sku": "FAGOR-C-061-E",
     "model": "C-061-E",
@@ -296478,7 +296478,7 @@
       "Fagor C-061-E"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-52-79.jpg"
+    "image": "images/catalog/kef/web/fagor-ace-061.jpg"
   },
   {
     "id": "kefkat__fagor__apw-061-e-r-sw-s",
@@ -296489,7 +296489,7 @@
     "price": "₺416.381,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 12500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-973-73.jpg"
+      "images/catalog/kef/web/fagor-ape-061.jpg"
     ],
     "sku": "FAGOR-APW-061-E-R-SW-S",
     "model": "APW-061-E R SW S",
@@ -296511,7 +296511,7 @@
       "Fagor APW-061-E R SW S"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-973-73.jpg"
+    "image": "images/catalog/kef/web/fagor-ape-061.jpg"
   },
   {
     "id": "kefkat__fagor__c-061-g-ng",
@@ -296522,7 +296522,7 @@
     "price": "₺349.760,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-52-79.jpg"
+      "images/catalog/kef/web/fagor-acg-061.jpg"
     ],
     "sku": "FAGOR-C-061-G-NG",
     "model": "C-061-G NG",
@@ -296544,7 +296544,7 @@
       "Fagor C-061-G NG"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-52-79.jpg"
+    "image": "images/catalog/kef/web/fagor-acg-061.jpg"
   },
   {
     "id": "kefkat__fagor__apw-061-g-r-sw-s-ng",
@@ -296555,7 +296555,7 @@
     "price": "₺532.967,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 16000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-973-73.jpg"
+      "images/catalog/kef/web/fagor-apg-061.jpg"
     ],
     "sku": "FAGOR-APW-061-G-R-SW-S-NG",
     "model": "APW-061-G R SW S NG",
@@ -296577,7 +296577,7 @@
       "Fagor APW-061-G R SW S NG"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-973-73.jpg"
+    "image": "images/catalog/kef/web/fagor-apg-061.jpg"
   },
   {
     "id": "kefkat__fagor__c-101-e",
@@ -296588,7 +296588,7 @@
     "price": "₺319.447,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9590 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-51-263.jpg"
+      "images/catalog/kef/web/fagor-ace-101.jpg"
     ],
     "sku": "FAGOR-C-101-E",
     "model": "C-101-E",
@@ -296610,7 +296610,7 @@
       "Fagor C-101-E"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-51-263.jpg"
+    "image": "images/catalog/kef/web/fagor-ace-101.jpg"
   },
   {
     "id": "kefkat__fagor__apw-101-e-r-sw-s",
@@ -296621,7 +296621,7 @@
     "price": "₺549.622,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 16500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-979-248.jpg"
+      "images/catalog/kef/web/fagor-ape-101.jpg"
     ],
     "sku": "FAGOR-APW-101-E-R-SW-S",
     "model": "APW-101-E R SW S",
@@ -296643,7 +296643,7 @@
       "Fagor APW-101-E R SW S"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-979-248.jpg"
+    "image": "images/catalog/kef/web/fagor-ape-101.jpg"
   },
   {
     "id": "kefkat__fagor__c-101-g-ng",
@@ -296654,7 +296654,7 @@
     "price": "₺451.023,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13540 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-51-263.jpg"
+      "images/catalog/kef/web/fagor-acg-101.jpg"
     ],
     "sku": "FAGOR-C-101-G-NG",
     "model": "C-101-G NG",
@@ -296676,7 +296676,7 @@
       "Fagor C-101-G NG"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-51-263.jpg"
+    "image": "images/catalog/kef/web/fagor-acg-101.jpg"
   },
   {
     "id": "kefkat__fagor__apw-101-g-r-sw-s-ng",
@@ -296687,7 +296687,7 @@
     "price": "₺639.560,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 19200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-979-248.jpg"
+      "images/catalog/kef/web/fagor-apg-101.jpg"
     ],
     "sku": "FAGOR-APW-101-G-R-SW-S-NG",
     "model": "APW-101-G R SW S NG",
@@ -296709,7 +296709,7 @@
       "Fagor APW-101-G R SW S NG"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-979-248.jpg"
+    "image": "images/catalog/kef/web/fagor-apg-101.jpg"
   },
   {
     "id": "kefkat__fagor__apw-102-e-r-sw-s",
@@ -296720,7 +296720,7 @@
     "price": "₺692.857,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 20800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-974-423.jpg"
+      "images/catalog/kef/web/fagor-ape-102.jpg"
     ],
     "sku": "FAGOR-APW-102-E-R-SW-S",
     "model": "APW-102-E R SW S",
@@ -296742,7 +296742,7 @@
       "Fagor APW-102-E R SW S"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-974-423.jpg"
+    "image": "images/catalog/kef/web/fagor-ape-102.jpg"
   },
   {
     "id": "kefkat__fagor__c-102-e",
@@ -296753,7 +296753,7 @@
     "price": "₺499.657,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 15000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-51-430.jpg"
+      "images/catalog/kef/web/fagor-ace-102.jpg"
     ],
     "sku": "FAGOR-C-102-E",
     "model": "C-102-E",
@@ -296775,7 +296775,7 @@
       "Fagor C-102-E"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-51-430.jpg"
+    "image": "images/catalog/kef/web/fagor-ace-102.jpg"
   },
   {
     "id": "kefkat__fagor__apw-102-g-ng-r-sw-s",
@@ -296786,7 +296786,7 @@
     "price": "₺869.402,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 26100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-974-423.jpg"
+      "images/catalog/kef/web/fagor-apg-102.jpg"
     ],
     "sku": "FAGOR-APW-102-G-NG-R-SW-S",
     "model": "APW-102-G NG R SW S",
@@ -296808,7 +296808,7 @@
       "Fagor APW-102-G NG R SW S"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-974-423.jpg"
+    "image": "images/catalog/kef/web/fagor-apg-102.jpg"
   },
   {
     "id": "kefkat__fagor__c-102-g",
@@ -296819,7 +296819,7 @@
     "price": "₺596.257,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-51-430.jpg"
+      "images/catalog/kef/web/fagor-acg-102.jpg"
     ],
     "sku": "FAGOR-C-102-G",
     "model": "C-102-G",
@@ -296841,7 +296841,7 @@
       "Fagor C-102-G"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-51-430.jpg"
+    "image": "images/catalog/kef/web/fagor-acg-102.jpg"
   },
   {
     "id": "kefkat__fagor__apw-202-e-sw-s-t-r",
@@ -296852,7 +296852,7 @@
     "price": "₺1.232.486,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 37000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-974-609.jpg"
+      "images/catalog/kef/web/fagor-ape-202.jpg"
     ],
     "sku": "FAGOR-APW-202-E-SW-S-T-R",
     "model": "APW-202-E SW S T R",
@@ -296874,7 +296874,7 @@
       "Fagor APW-202-E SW S T R"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-974-609.jpg"
+    "image": "images/catalog/kef/web/fagor-ape-202.jpg"
   },
   {
     "id": "kefkat__fagor__c-202-e",
@@ -296885,7 +296885,7 @@
     "price": "₺932.692,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-58-610.jpg"
+      "images/catalog/kef/web/fagor-ace-202-c.jpg"
     ],
     "sku": "FAGOR-C-202-E",
     "model": "C-202-E",
@@ -296907,7 +296907,7 @@
       "Fagor C-202-E"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-58-610.jpg"
+    "image": "images/catalog/kef/web/fagor-ace-202-c.jpg"
   },
   {
     "id": "kefkat__fagor__apw-202-g-r-sw-s-t-ng",
@@ -296918,7 +296918,7 @@
     "price": "₺1.399.038,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 42000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-974-609.jpg"
+      "images/catalog/kef/web/fagor-apg-202.jpg"
     ],
     "sku": "FAGOR-APW-202-G-R-SW-S-T-NG",
     "model": "APW-202-G R SW S T NG",
@@ -296940,7 +296940,7 @@
       "Fagor APW-202-G R SW S T NG"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-974-609.jpg"
+    "image": "images/catalog/kef/web/fagor-apg-202.jpg"
   },
   {
     "id": "kefkat__fagor__c-202-g",
@@ -296951,7 +296951,7 @@
     "price": "₺1.032.624,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 31000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p85-58-610.jpg"
+      "images/catalog/kef/web/fagor-acg-202-c.jpg"
     ],
     "sku": "FAGOR-C-202-G",
     "model": "C-202-G",
@@ -296973,7 +296973,7 @@
       "Fagor C-202-G"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p85-58-610.jpg"
+    "image": "images/catalog/kef/web/fagor-acg-202-c.jpg"
   },
   {
     "id": "kefkat__fagor__abco-061",
@@ -300977,7 +300977,7 @@
     "price": "₺265.484,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7970 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-57-134.jpg"
+      "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-5",
     "model": "5*",
@@ -300999,7 +300999,7 @@
       "Salva 5*"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-57-134.jpg"
+    "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__5-b",
@@ -301010,7 +301010,7 @@
     "price": "₺294.631,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8845 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-57-134.jpg"
+      "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-5-B",
     "model": "5* B",
@@ -301032,7 +301032,7 @@
       "Salva 5* B"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-57-134.jpg"
+    "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__5-b-2",
@@ -301043,7 +301043,7 @@
     "price": "₺348.427,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10460 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-57-134.jpg"
+      "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-5-B",
     "model": "5* B",
@@ -301065,7 +301065,7 @@
       "Salva 5* B"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-57-134.jpg"
+    "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__basic-9",
@@ -301076,7 +301076,7 @@
     "price": "₺434.701,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13050 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-275-134.jpg"
+      "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-BASIC-9",
     "model": "Basic 9*",
@@ -301098,7 +301098,7 @@
       "Salva Basic 9*"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-275-134.jpg"
+    "image": "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__9",
@@ -301109,7 +301109,7 @@
     "price": "₺462.682,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13890 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-275-134.jpg"
+      "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-9",
     "model": "9*",
@@ -301131,7 +301131,7 @@
       "Salva 9*"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-275-134.jpg"
+    "image": "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__premium-9",
@@ -301142,7 +301142,7 @@
     "price": "₺528.637,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 15870 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p61-333-494.jpg"
+      "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-PREMIUM-9",
     "model": "Premium 9*",
@@ -301164,7 +301164,7 @@
       "Salva Premium 9*"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-333-494.jpg"
+    "image": "images/catalog/kef/web/salva-kx-9-h-elektrikli-pastane-firinlari.jpg"
   },
   {
     "id": "kefkat__salva__20",
@@ -302105,7 +302105,7 @@
     "price": "₺116.587,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p74-58-128.jpg"
+      "images/catalog/kef/web/smeg-spd525.jpg"
     ],
     "sku": "SMEG-UD505-D",
     "model": "UD505 D",
@@ -302127,7 +302127,7 @@
       "Smeg UD505 D"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p74-58-128.jpg"
+    "image": "images/catalog/kef/web/smeg-spd525.jpg"
   },
   {
     "id": "kefkat__smeg__ud520-d",
@@ -302138,7 +302138,7 @@
     "price": "₺183.207,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p74-52-345.jpg"
+      "images/catalog/kef/web/smeg-spd505.jpg"
     ],
     "sku": "SMEG-UD520-D",
     "model": "UD520 D",
@@ -302160,7 +302160,7 @@
       "Smeg UD520 D"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p74-52-345.jpg"
+    "image": "images/catalog/kef/web/smeg-spd505.jpg"
   },
   {
     "id": "kefkat__smeg__hty503d",
@@ -302171,7 +302171,7 @@
     "price": "₺199.863,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p74-878-319.jpg"
+      "images/catalog/kef/web/smeg-sph503l.jpg"
     ],
     "sku": "SMEG-HTY503D",
     "model": "HTY503D",
@@ -302193,7 +302193,7 @@
       "Smeg HTY503D"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p74-878-319.jpg"
+    "image": "images/catalog/kef/web/smeg-sph503l.jpg"
   },
   {
     "id": "kefkat__smeg__ug401-dm",
@@ -302204,7 +302204,7 @@
     "price": "₺88.273,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p74-52-590.jpg"
+      "images/catalog/kef/web/smeg-spg403ml.jpg"
     ],
     "sku": "SMEG-UG401-DM",
     "model": "UG401 DM",
@@ -302226,6 +302226,6 @@
       "Smeg UG401 DM"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p74-52-590.jpg"
+    "image": "images/catalog/kef/web/smeg-spg403ml.jpg"
   }
 ]
