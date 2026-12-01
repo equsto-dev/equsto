@@ -1,5 +1,5 @@
 import { resolveCatalogImagePath } from "@/lib/catalog-image-resolve";
-import { catalogUrlSlug } from "@/lib/catalog-product-slug";
+import { catalogUrlSlug, publicCatalogCode } from "@/lib/catalog-product-slug";
 import { loadEkipmanlarJson } from "@/lib/catalog-json";
 import { getSiteOrigin } from "@/lib/site-origin";
 import { resolveShopDept } from "@/lib/shop/category-dept";
@@ -162,7 +162,7 @@ export function feedTitle(row: CatalogRow): string {
 }
 
 function feedId(row: CatalogRow, dept: string): string {
-  const sku = String(row.sku || row.model || "").trim();
+  const sku = publicCatalogCode(String(row.sku || row.model || ""));
   if (sku) return sku.replace(/[^\w.\-+]/g, "_").slice(0, 50);
   const slug = catalogUrlSlug(row);
   return `${dept}__${slug}`.slice(0, 50);
@@ -192,7 +192,7 @@ export function rowToMerchantItem(
 
   const link = `${origin}/shop/${dept}/${encodeURIComponent(slug)}`;
   const brand = String(row.brand || "Equsto").trim().slice(0, 70);
-  const mpn = String(row.sku || row.model || slug).trim().slice(0, 70);
+  const mpn = publicCatalogCode(String(row.sku || row.model || slug)).slice(0, 70);
   
   const productDetails = extractTechnicalDetails(row);
 

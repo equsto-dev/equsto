@@ -61,6 +61,8 @@ function meiliId(raw) {
 }
 
 function productSlug(row) {
+  const rawSku = String(row.sku || "").trim();
+  if (/^KEF25-/i.test(rawSku)) return slugify(rawSku.replace(/^KEF25-/i, ""));
   const id = String(row.id || "").trim();
   if (id) return id.toLowerCase();
   const b = slugify(row.brand);

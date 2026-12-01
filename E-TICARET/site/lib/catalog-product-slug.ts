@@ -102,9 +102,16 @@ export function pdpSlugAliases(pathSlug: string): string[] {
   return [...out];
 }
 
+/** İç katalog öneki adreste ve vitrinde kullanılmaz. */
+export function publicCatalogCode(value: string): string {
+  return String(value || "").trim().replace(/^KEF25-/i, "");
+}
+
 /** Vitrin PDP slug — stok kodu öncelikli (marka öneki yok). */
 export function catalogUrlSlug(row: Record<string, unknown>): string {
-  const sku = String(row.sku || row.model || row.urun_kodu || row.stok_no || "").trim();
+  const sku = publicCatalogCode(
+    String(row.sku || row.model || row.urun_kodu || row.stok_no || ""),
+  );
   if (sku) {
     const fromSku = skuPathSlug(sku);
     if (fromSku) return fromSku;
@@ -183,5 +190,18 @@ function matchCatalogRowByPathSlugOne(
     return true;
   }
 
+  return false;
+}
+
+/** Tam adres: yeni slug veya eski stok slug'ı. Kısa model kuyruğu başka ürüne kaymasın. */
+export function isExactCatalogSlug(
+  row: Record<string, unknown>,
+  pathSlug: string,
+): boolean {
+  const ps = normPathSlug(pathSlug);
+  if (!ps) return false;
+  if (normPathSlug(catalogUrlSlug(row)) === ps) return true;
+  const raw = String(row.sku || row.model || row.urun_kodu || row.stok_no || "").trim();
+  if (raw && normPathSlug(skuPathSlug(raw)) === ps) return true;
   return false;
 }

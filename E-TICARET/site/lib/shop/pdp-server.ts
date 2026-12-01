@@ -1,7 +1,9 @@
 import {
   catalogUrlSlug,
+  isExactCatalogSlug,
   matchCatalogRowByPathSlug,
   pdpSlugAliases,
+  publicCatalogCode,
   slugifyCatalogPart,
 } from "@/lib/catalog-product-slug";
 import { slugifyTr } from "@/lib/slug";
@@ -90,6 +92,20 @@ export async function findProductForPdp(
 
   const deptRows = await loadDeptCatalogRows(urlDept);
 
+  const exactInRows = (rows: CatalogRow[] | null | undefined, slug: string) => {
+    if (!Array.isArray(rows)) return null;
+    for (const row of rows) {
+      if (!row || isBarDesignShopProduct(row) || resolveShopDept(row) !== urlDept) continue;
+      if (isExactCatalogSlug(row, slug)) return row;
+    }
+    return null;
+  };
+
+  for (const slug of slugCandidates) {
+    const exact = exactInRows(deptRows, slug);
+    if (exact) return { row: exact, dept: urlDept };
+  }
+
   const matchInRows = (rows: CatalogRow[] | null | undefined, slug: string) => {
     if (!Array.isArray(rows)) return null;
     for (const row of rows) {
@@ -148,6 +164,8 @@ export async function findProductForPdp(
 export function rowToPdpClientSeed(row: CatalogRow, dept: ShopDeptSlug): CatalogRow {
   const out = decodeCatalogRowText({ ...row });
   if (!out.dept) out.dept = dept;
+  if (typeof out.sku === "string") out.sku = publicCatalogCode(out.sku);
+  if (typeof out.equsto_kod === "string") out.equsto_kod = publicCatalogCode(out.equsto_kod);
   return out;
 }
 
@@ -171,8 +189,8 @@ export function rowToPdpSsr(
   const img = productImagePath(row);
   const isEn = prefix === "/en";
 
-  const mpn = String(row.model || row.sku || row.urun_kodu || "").trim();
-  const sku = String(row.sku || row.id || "").trim();
+  const mpn = publicCatalogCode(String(row.model || row.sku || row.urun_kodu || ""));
+  const sku = publicCatalogCode(String(row.sku || row.id || ""));
   const gtin = String(row.barcode || row.barkod || row.gtin || "").trim();
 
   // Better Breadcrumbs
