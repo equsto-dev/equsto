@@ -60543,7 +60543,7 @@
     "price": "₺69.952,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p34-70-295.jpg"
+      "images/catalog/kef/web/eureka-helios-75.jpg"
     ],
     "sku": "EUREKA-HELIOS-75",
     "model": "HELIOS 75",
@@ -60565,7 +60565,7 @@
       "Eureka HELIOS 75"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p34-70-295.jpg"
+    "image": "images/catalog/kef/web/eureka-helios-75.jpg"
   },
   {
     "id": "kefkat__eureka__atom-specialty-75",
@@ -60642,7 +60642,7 @@
     "price": "₺44.969,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p34-962-559.jpg"
+      "images/catalog/kef/web/eureka-zenith-65-neo.jpg"
     ],
     "sku": "EUREKA-ZENITH-65-NEO",
     "model": "ZENITH 65 NEO",
@@ -60664,7 +60664,7 @@
       "Eureka ZENITH 65 NEO"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p34-962-559.jpg"
+    "image": "images/catalog/kef/web/eureka-zenith-65-neo.jpg"
   },
   {
     "id": "kefkat__eureka__easy",
@@ -61170,7 +61170,7 @@
     "price": "₺127.651,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p28-135-284.jpg"
+      "images/catalog/kef/web/franke-su05-ec.jpg"
     ],
     "sku": "FRANKE-SU05-EC",
     "model": "SU05 EC",
@@ -61192,7 +61192,7 @@
       "Franke SU05 EC"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p28-135-284.jpg"
+    "image": "images/catalog/kef/web/franke-su05-ec.jpg"
   },
   {
     "id": "kefkat__franke__fs30",
@@ -61566,7 +61566,7 @@
     "price": "₺137.395,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p29-978-158.jpg"
+      "images/catalog/kef/web/drcoffee-m12-big.jpg"
     ],
     "sku": "DR-COFFEE-M12-BIG-PLUS",
     "model": "M12 Big Plus",
@@ -61588,7 +61588,7 @@
       "Dr Coffee M12 Big Plus"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p29-978-158.jpg"
+    "image": "images/catalog/kef/web/drcoffee-m12-big.jpg"
   },
   {
     "id": "kefkat__kef__v650",
@@ -61665,7 +61665,7 @@
     "price": "₺1.998.626,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 60000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p37-964-323.jpg"
+      "images/catalog/kef/web/roest-l100-plus.jpg"
     ],
     "sku": "ROEST-L100-PLUS",
     "model": "L100 Plus",
@@ -61687,7 +61687,7 @@
       "ROEST L100 Plus"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p37-964-323.jpg"
+    "image": "images/catalog/kef/web/roest-l100-plus.jpg"
   },
   {
     "id": "kefkat__roest__sg-85-barista",
