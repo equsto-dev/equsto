@@ -167,11 +167,12 @@ function matchCatalogRowByPathSlugOne(
   if (id) {
     if (id === ps) return true;
     const idDash = id.replace(/__/g, "-");
-    if (idDash === ps || ps.endsWith("-" + idDash) || ps.endsWith(idDash)) {
+    /* Ayraçsız endsWith yasak: vmd06, remta d06'ya düşmesin. */
+    if (idDash === ps || ps.endsWith("-" + idDash)) {
       return true;
     }
     const tail = id.includes("__") ? id.split("__").pop() || "" : "";
-    if (tail && (ps.endsWith(tail) || ps.endsWith(tail.replace(/__/g, "-")))) {
+    if (tail && (tail === ps || ps.endsWith("-" + tail))) {
       return true;
     }
   }

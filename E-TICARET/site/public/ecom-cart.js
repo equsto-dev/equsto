@@ -1193,11 +1193,16 @@
     arr.forEach(function (x, i) {
       var qty = x.q > 1 ? ' (x' + x.q + ')' : '';
       var price = String(x.p || '').trim();
+      var href = String(x.href || '').trim();
+      if (href && href.indexOf('http') !== 0) {
+        href = 'https://equsto.com' + (href.charAt(0) === '/' ? href : '/' + href);
+      }
       if (x.quote || isQuotePriceLabel(price)) {
         lines.push(i + 1 + '. ' + x.n + ' — ' + x.b + ' — ' + price + qty);
       } else {
         lines.push(i + 1 + '. ' + x.n + ' — ' + x.b + ' — ' + x.c + ' — ₺' + price + qty);
       }
+      if (href) lines.push('   ' + href);
     });
     lines.push(
       '',

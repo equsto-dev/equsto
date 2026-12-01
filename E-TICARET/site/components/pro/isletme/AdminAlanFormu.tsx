@@ -2,6 +2,7 @@
 
 import { App } from "antd";
 import { useState } from "react";
+import { linkifyAdminText } from "@/lib/isletme/linkify-admin-text";
 import type { IslemAksiyon, IslemKarti, IslemTon } from "@/lib/isletme/siparis-not-alanlari";
 import styles from "./AdminAlanFormu.module.css";
 
@@ -49,7 +50,9 @@ export default function AdminAlanFormu({ sections }: { sections: AlanSection[] }
           <h3 className={styles.head}>{section.title}</h3>
           {section.headline ? <p className={styles.headline}>{section.headline}</p> : null}
           {section.body ? (
-            <p className={section.bubble ? styles.bubble : styles.body}>{section.body}</p>
+            <p className={section.bubble ? styles.bubble : styles.body}>
+              {linkifyAdminText(section.body)}
+            </p>
           ) : null}
           {section.facts && section.facts.length > 0 ? (
             <div className={styles.facts}>

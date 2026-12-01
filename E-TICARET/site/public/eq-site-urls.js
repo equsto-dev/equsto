@@ -374,9 +374,10 @@
         if (id && id === ps) return row;
         if (id) {
           var idDash = id.replace(/__/g, "-");
-          if (idDash === ps || ps.endsWith("-" + idDash) || ps.endsWith(idDash)) return row;
+          /* Sadece tam eşleşme veya ayraçlı sonek. vmd06.endsWith(d06) yanlış ürün açmasın. */
+          if (idDash === ps || ps.endsWith("-" + idDash)) return row;
           var tail = id.indexOf("__") >= 0 ? id.split("__").pop() : "";
-          if (tail && (ps.endsWith(tail) || ps.endsWith(tail.replace(/__/g, "-")))) return row;
+          if (tail && (tail === ps || ps.endsWith("-" + tail))) return row;
         }
         if (typeof window.eqProductSlug === "function" && window.eqProductSlug(row) === ps) return row;
         if (
