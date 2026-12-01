@@ -3,11 +3,13 @@
     "kaynak": "C:\\D Disk\\FİYAT LİSTELERİ\\pimak 27-27-030426.pdf",
     "tarih": "2026-06-12",
     "para_birimi": "EUR",
-    "iskonto_yuzde": 47,
-    "odeme_carpani": 0.53,
-    "kar_yuzde": 5,
+    "iskonto_yuzde": 55,
+    "odeme_carpani": 0.45,
+    "kar_yuzde": 0,
     "toplam_pdf_satir": 1020,
-    "katalog_eslesen": 484
+    "katalog_eslesen": 484,
+    "satis_oran": 0.45,
+    "not": "Satış = liste × %45, üzerine KDV %20. Boğaziçi, Dampak, Gastrolley ayrı marka."
   },
   "134A": {
     "urun_kodu": "134a",

@@ -155,6 +155,10 @@ next-env.d.ts
 # İnoksan resmi galeri kareleri
 !public/images/catalog/inoksan/
 !public/images/catalog/inoksan/**
+# Üretici sitesinden alınan ürün görselleri
+!public/images/catalog/pimak/
+!public/images/catalog/pimak/web/
+!public/images/catalog/pimak/web/**
 !public/images/brands/
 !public/images/brands/protek-hijyen.png
 

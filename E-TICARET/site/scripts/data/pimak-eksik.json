@@ -1,0 +1,4143 @@
+{
+  "kur": 55.5636,
+  "tcmb": "01.12.2026",
+  "guncellenen": 443,
+  "gorsel": 117,
+  "sitede_yok": 689,
+  "urunler": [
+    {
+      "kod": "220x100/12",
+      "marka": "Pimak",
+      "sayfa": 202,
+      "liste_eur": 60.0
+    },
+    {
+      "kod": "22B001/1S-GN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1600.0
+    },
+    {
+      "kod": "22B001/1S-GN(1/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1600.0
+    },
+    {
+      "kod": "22B001/1S-GN/MN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "22B001/1S-GN/MN(1/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "22B001S-GN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "22B001S-GN(2/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "22B001SO-GN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "22B001SO-GN(2/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "22B002S-GN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 2800.0
+    },
+    {
+      "kod": "22B002S-GN(2/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 2800.0
+    },
+    {
+      "kod": "22B002SO-GN",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 3900.0
+    },
+    {
+      "kod": "22B002SO-GN(2/1GN)",
+      "marka": "Dampak",
+      "sayfa": 143,
+      "liste_eur": 3900.0
+    },
+    {
+      "kod": "22CKS1S-75",
+      "marka": "Dampak",
+      "sayfa": 147,
+      "liste_eur": 4000.0
+    },
+    {
+      "kod": "22CKS2S-75",
+      "marka": "Dampak",
+      "sayfa": 147,
+      "liste_eur": 4600.0
+    },
+    {
+      "kod": "22CKS3S-75",
+      "marka": "Dampak",
+      "sayfa": 147,
+      "liste_eur": 5200.0
+    },
+    {
+      "kod": "22DBF1C-GN",
+      "marka": "Dampak",
+      "sayfa": 132,
+      "liste_eur": 2200.0
+    },
+    {
+      "kod": "22DBF1S-GN",
+      "marka": "Dampak",
+      "sayfa": 132,
+      "liste_eur": 1900.0
+    },
+    {
+      "kod": "22DBF1S/1S-GN",
+      "marka": "Dampak",
+      "sayfa": 132,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "22DBF2C-GN",
+      "marka": "Dampak",
+      "sayfa": 133,
+      "liste_eur": 3250.0
+    },
+    {
+      "kod": "22DBF2S-GN",
+      "marka": "Dampak",
+      "sayfa": 133,
+      "liste_eur": 2750.0
+    },
+    {
+      "kod": "22DBS1C-GN.35",
+      "marka": "Dampak",
+      "sayfa": 134,
+      "liste_eur": 2650.0
+    },
+    {
+      "kod": "22DBS2C-GN.35",
+      "marka": "Dampak",
+      "sayfa": 134,
+      "liste_eur": 3650.0
+    },
+    {
+      "kod": "22DBS2S-GN",
+      "marka": "Dampak",
+      "sayfa": 133,
+      "liste_eur": 3450.0
+    },
+    {
+      "kod": "22DDF1S-GN",
+      "marka": "Dampak",
+      "sayfa": 132,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "22DDF2S-GN",
+      "marka": "Dampak",
+      "sayfa": 133,
+      "liste_eur": 3400.0
+    },
+    {
+      "kod": "22DSI-50",
+      "marka": "Dampak",
+      "sayfa": 145,
+      "liste_eur": 1350.0
+    },
+    {
+      "kod": "22DSS-50",
+      "marka": "Dampak",
+      "sayfa": 145,
+      "liste_eur": 1650.0
+    },
+    {
+      "kod": "22KTS-40",
+      "marka": "Dampak",
+      "sayfa": 145,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "22TBF1S-70",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 1850.0
+    },
+    {
+      "kod": "22TBF1S-70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "22TBF1S-PA70",
+      "marka": "Dampak",
+      "sayfa": 140,
+      "liste_eur": 2300.0
+    },
+    {
+      "kod": "22TBF1S-PY70",
+      "marka": "Dampak",
+      "sayfa": 141,
+      "liste_eur": 2500.0
+    },
+    {
+      "kod": "22TBF1S-PY70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 2950.0
+    },
+    {
+      "kod": "22TBF1S-SBAR",
+      "marka": "Dampak",
+      "sayfa": 148,
+      "liste_eur": 2700.0
+    },
+    {
+      "kod": "22TBF2C-70",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "22TBF2S-60",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 2000.0
+    },
+    {
+      "kod": "22TBF2S-70",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "22TBF2S-70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 2750.0
+    },
+    {
+      "kod": "22TBF2S-PA70",
+      "marka": "Dampak",
+      "sayfa": 140,
+      "liste_eur": 2700.0
+    },
+    {
+      "kod": "22TBF2S-PY70",
+      "marka": "Dampak",
+      "sayfa": 141,
+      "liste_eur": 2750.0
+    },
+    {
+      "kod": "22TBF2S-PY70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "22TBF2S-SBAR",
+      "marka": "Dampak",
+      "sayfa": 148,
+      "liste_eur": 3100.0
+    },
+    {
+      "kod": "22TBF3C-70",
+      "marka": "Dampak",
+      "sayfa": 137,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "22TBF3S-60",
+      "marka": "Dampak",
+      "sayfa": 137,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "22TBF3S-70",
+      "marka": "Dampak",
+      "sayfa": 137,
+      "liste_eur": 2450.0
+    },
+    {
+      "kod": "22TBF3S-70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 3400.0
+    },
+    {
+      "kod": "22TBF3S-PA70",
+      "marka": "Dampak",
+      "sayfa": 140,
+      "liste_eur": 3000.0
+    },
+    {
+      "kod": "22TBF3S-PY70",
+      "marka": "Dampak",
+      "sayfa": 141,
+      "liste_eur": 3100.0
+    },
+    {
+      "kod": "22TBF3S-PY70-GR",
+      "marka": "Dampak",
+      "sayfa": 142,
+      "liste_eur": 4450.0
+    },
+    {
+      "kod": "22TBF3S-SBAR",
+      "marka": "Dampak",
+      "sayfa": 148,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "22TDF2S-60",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "22TDF2S-70",
+      "marka": "Dampak",
+      "sayfa": 136,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "22TDF3S-60",
+      "marka": "Dampak",
+      "sayfa": 137,
+      "liste_eur": 2450.0
+    },
+    {
+      "kod": "22TDF3S-70",
+      "marka": "Dampak",
+      "sayfa": 137,
+      "liste_eur": 2650.0
+    },
+    {
+      "kod": "240x100/14",
+      "marka": "Pimak",
+      "sayfa": 202,
+      "liste_eur": 74.0
+    },
+    {
+      "kod": "260x100/14",
+      "marka": "Pimak",
+      "sayfa": 202,
+      "liste_eur": 86.0
+    },
+    {
+      "kod": "30x30cm",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1650.0
+    },
+    {
+      "kod": "60S-M068-1",
+      "marka": "Pimak",
+      "sayfa": 11,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "60S-M068E",
+      "marka": "Pimak",
+      "sayfa": 11,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "70DE-M175",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "70DE-M179",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "70MX-2W",
+      "marka": "Pimak",
+      "sayfa": 18,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "70MX-W",
+      "marka": "Pimak",
+      "sayfa": 18,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "70S-M067",
+      "marka": "Pimak",
+      "sayfa": 25,
+      "liste_eur": 280.0
+    },
+    {
+      "kod": "70S-M180",
+      "marka": "Pimak",
+      "sayfa": 24,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "70S-M180-1",
+      "marka": "Pimak",
+      "sayfa": 24,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "70S-M190-90",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "70SD-M067",
+      "marka": "Pimak",
+      "sayfa": 25,
+      "liste_eur": 580.0
+    },
+    {
+      "kod": "70SD-M180",
+      "marka": "Pimak",
+      "sayfa": 24,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "70SD-M180-1",
+      "marka": "Pimak",
+      "sayfa": 24,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "70SDE-M182",
+      "marka": "Pimak",
+      "sayfa": 17,
+      "liste_eur": 850.0
+    },
+    {
+      "kod": "70SDE-M182-1",
+      "marka": "Pimak",
+      "sayfa": 17,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "70SE-M175",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 680.0
+    },
+    {
+      "kod": "70SE-M179",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "70SMX-2W",
+      "marka": "Pimak",
+      "sayfa": 18,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "70SMX-W",
+      "marka": "Pimak",
+      "sayfa": 18,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "90MX-2W",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1640.0
+    },
+    {
+      "kod": "90MX-W",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "90S-DTE-120",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 5400.0
+    },
+    {
+      "kod": "90S-DTE-80",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 3900.0
+    },
+    {
+      "kod": "90S-DTG-120",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 5400.0
+    },
+    {
+      "kod": "90S-DTG-80",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 3900.0
+    },
+    {
+      "kod": "90S-KKE-100",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 4600.0
+    },
+    {
+      "kod": "90S-KKE-150",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 4900.0
+    },
+    {
+      "kod": "90S-KKE-250",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 8800.0
+    },
+    {
+      "kod": "90S-KKE-80",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 4300.0
+    },
+    {
+      "kod": "90S-KKG-100",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 7100.0
+    },
+    {
+      "kod": "90S-KKG-150",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 7300.0
+    },
+    {
+      "kod": "90S-KKG-250",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 9000.0
+    },
+    {
+      "kod": "90S-KKG-80",
+      "marka": "Pimak",
+      "sayfa": 38,
+      "liste_eur": 6800.0
+    },
+    {
+      "kod": "90S-M015-4F",
+      "marka": "Pimak",
+      "sayfa": 29,
+      "liste_eur": 2750.0
+    },
+    {
+      "kod": "90S-M015-6F",
+      "marka": "Pimak",
+      "sayfa": 29,
+      "liste_eur": 3450.0
+    },
+    {
+      "kod": "90S-M061E",
+      "marka": "Pimak",
+      "sayfa": 32,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "90S-M061G",
+      "marka": "Pimak",
+      "sayfa": 32,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "90S-M062E",
+      "marka": "Pimak",
+      "sayfa": 32,
+      "liste_eur": 3250.0
+    },
+    {
+      "kod": "90S-M062G",
+      "marka": "Pimak",
+      "sayfa": 32,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "90S-M067E",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1650.0
+    },
+    {
+      "kod": "90SD-M064E",
+      "marka": "Pimak",
+      "sayfa": 33,
+      "liste_eur": 1150.0
+    },
+    {
+      "kod": "90SD-M065E",
+      "marka": "Pimak",
+      "sayfa": 33,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "90SD-M067",
+      "marka": "Pimak",
+      "sayfa": 37,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "90SD-M068",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "90SD-M069E",
+      "marka": "Pimak",
+      "sayfa": 36,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "90SD-M070E",
+      "marka": "Pimak",
+      "sayfa": 36,
+      "liste_eur": 1600.0
+    },
+    {
+      "kod": "90SF-M068",
+      "marka": "Pimak",
+      "sayfa": 29,
+      "liste_eur": 2900.0
+    },
+    {
+      "kod": "90SF-M068-6",
+      "marka": "Pimak",
+      "sayfa": 29,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "AYRMKN-50",
+      "marka": "Pimak",
+      "sayfa": 149,
+      "liste_eur": 1650.0
+    },
+    {
+      "kod": "BKTB.1840 ECO",
+      "marka": "Boğaziçi",
+      "sayfa": 113,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "BL25",
+      "marka": "Pimak",
+      "sayfa": 98,
+      "liste_eur": 350.0
+    },
+    {
+      "kod": "BL40-C",
+      "marka": "Pimak",
+      "sayfa": 98,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "BRV2G",
+      "marka": "Pimak",
+      "sayfa": 96,
+      "liste_eur": 7250.0
+    },
+    {
+      "kod": "BRV3G",
+      "marka": "Pimak",
+      "sayfa": 96,
+      "liste_eur": 10600.0
+    },
+    {
+      "kod": "DFKE20-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 5250.0
+    },
+    {
+      "kod": "DFKE40-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 7550.0
+    },
+    {
+      "kod": "DFKG10",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 4300.0
+    },
+    {
+      "kod": "DFKG20",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 4600.0
+    },
+    {
+      "kod": "DFKG40",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 6800.0
+    },
+    {
+      "kod": "DFKG40-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 41,
+      "liste_eur": 7800.0
+    },
+    {
+      "kod": "DKON",
+      "marka": "Pimak",
+      "sayfa": 68,
+      "liste_eur": 4400.0
+    },
+    {
+      "kod": "DO1/M077-X4+4(ARABALI)",
+      "marka": "Pimak",
+      "sayfa": 63,
+      "liste_eur": 5000.0
+    },
+    {
+      "kod": "DO2/M077-X5+5(ARABALI)",
+      "marka": "Pimak",
+      "sayfa": 63,
+      "liste_eur": 5200.0
+    },
+    {
+      "kod": "DO6/M77-",
+      "marka": "Pimak",
+      "sayfa": 59,
+      "liste_eur": 980.0
+    },
+    {
+      "kod": "DO7/M077-X4(ARABALI)",
+      "marka": "Pimak",
+      "sayfa": 63,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "DO7/M77-",
+      "marka": "Pimak",
+      "sayfa": 59,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "DO7/M77-1",
+      "marka": "Pimak",
+      "sayfa": 59,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "DO8/M077-X5(ARABALI)",
+      "marka": "Pimak",
+      "sayfa": 63,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "DO8/M77-",
+      "marka": "Pimak",
+      "sayfa": 59,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "DO8/M77-1",
+      "marka": "Pimak",
+      "sayfa": 59,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "DR04-1203030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 130.0
+    },
+    {
+      "kod": "DR04-1403030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 145.0
+    },
+    {
+      "kod": "DR04-1603030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 160.0
+    },
+    {
+      "kod": "DR04-1803030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 175.0
+    },
+    {
+      "kod": "DR04-2003030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 190.0
+    },
+    {
+      "kod": "DR04-503030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 80.0
+    },
+    {
+      "kod": "DR04-703030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 100.0
+    },
+    {
+      "kod": "DR04-903030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 110.0
+    },
+    {
+      "kod": "DRTT",
+      "marka": "Pimak",
+      "sayfa": 68,
+      "liste_eur": 940.0
+    },
+    {
+      "kod": "FLT120",
+      "marka": "Pimak",
+      "sayfa": 96,
+      "liste_eur": 510.0
+    },
+    {
+      "kod": "FRN-SMK.G",
+      "marka": "Pimak",
+      "sayfa": 49,
+      "liste_eur": 3100.0
+    },
+    {
+      "kod": "FRN-SMK.K",
+      "marka": "Pimak",
+      "sayfa": 49,
+      "liste_eur": 2950.0
+    },
+    {
+      "kod": "G.BQ.100.GN",
+      "marka": "Gastrolley",
+      "sayfa": 165,
+      "liste_eur": 1520.0
+    },
+    {
+      "kod": "G.BQ.125.GN",
+      "marka": "Gastrolley",
+      "sayfa": 165,
+      "liste_eur": 1750.0
+    },
+    {
+      "kod": "G.BQ.75.GN",
+      "marka": "Gastrolley",
+      "sayfa": 165,
+      "liste_eur": 1350.0
+    },
+    {
+      "kod": "G.CQ.100.GN",
+      "marka": "Gastrolley",
+      "sayfa": 165,
+      "liste_eur": 2000.0
+    },
+    {
+      "kod": "G.GN.150.D.3",
+      "marka": "Gastrolley",
+      "sayfa": 162,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "G.GN.150.D.4",
+      "marka": "Gastrolley",
+      "sayfa": 163,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "G.GN.150.S.3",
+      "marka": "Gastrolley",
+      "sayfa": 162,
+      "liste_eur": 590.0
+    },
+    {
+      "kod": "G.GN.150.S.4",
+      "marka": "Gastrolley",
+      "sayfa": 163,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "G.GN.75.D.3",
+      "marka": "Gastrolley",
+      "sayfa": 162,
+      "liste_eur": 630.0
+    },
+    {
+      "kod": "G.GN.75.D.4",
+      "marka": "Gastrolley",
+      "sayfa": 163,
+      "liste_eur": 820.0
+    },
+    {
+      "kod": "G.GN.75.S.3",
+      "marka": "Gastrolley",
+      "sayfa": 162,
+      "liste_eur": 415.0
+    },
+    {
+      "kod": "G.GN.75.S.4",
+      "marka": "Gastrolley",
+      "sayfa": 163,
+      "liste_eur": 490.0
+    },
+    {
+      "kod": "G.HSL.11",
+      "marka": "Gastrolley",
+      "sayfa": 168,
+      "liste_eur": 22.0
+    },
+    {
+      "kod": "G.MD-CQ.100.25.D",
+      "marka": "Gastrolley",
+      "sayfa": 164,
+      "liste_eur": 3700.0
+    },
+    {
+      "kod": "G.PCS.01",
+      "marka": "Gastrolley",
+      "sayfa": 168,
+      "liste_eur": 6.0
+    },
+    {
+      "kod": "G.ST.3753",
+      "marka": "Gastrolley",
+      "sayfa": 168,
+      "liste_eur": 8.0
+    },
+    {
+      "kod": "G.STP.3753",
+      "marka": "Gastrolley",
+      "sayfa": 168,
+      "liste_eur": 8.0
+    },
+    {
+      "kod": "G.TC.100.GN",
+      "marka": "Gastrolley",
+      "sayfa": 166,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "G.TC.125.GN",
+      "marka": "Gastrolley",
+      "sayfa": 166,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "G.TC.75.GN",
+      "marka": "Gastrolley",
+      "sayfa": 166,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "G.TT.09.S.1",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 370.0
+    },
+    {
+      "kod": "G.TT.09.S.2",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 440.0
+    },
+    {
+      "kod": "G.TT.09.S.3",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 470.0
+    },
+    {
+      "kod": "G.TT.09.S.4",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "G.TT.18.D.1",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 590.0
+    },
+    {
+      "kod": "G.TT.18.D.2",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 680.0
+    },
+    {
+      "kod": "G.TT.18.D.3",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "G.TT.18.D.4",
+      "marka": "Gastrolley",
+      "sayfa": 167,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "GDM25",
+      "marka": "Pimak",
+      "sayfa": 98,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "GDM27",
+      "marka": "Pimak",
+      "sayfa": 98,
+      "liste_eur": 1300.0
+    },
+    {
+      "kod": "GDM30",
+      "marka": "Pimak",
+      "sayfa": 98,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "IZ/70S-M171",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 680.0
+    },
+    {
+      "kod": "IZ/70SD-M171",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "IZ1/70S-M171-2",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "IZ1/70S-M190-60",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "IZ1/70SD-M171-2",
+      "marka": "Pimak",
+      "sayfa": 21,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "IZ2/90SD-M171",
+      "marka": "Pimak",
+      "sayfa": 34,
+      "liste_eur": 1150.0
+    },
+    {
+      "kod": "IZ3/90SD-M171-1",
+      "marka": "Pimak",
+      "sayfa": 34,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "IZ4/M171-40",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 620.0
+    },
+    {
+      "kod": "IZ4/M171-60",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "IZ5/M171-70",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 850.0
+    },
+    {
+      "kod": "KC-M005",
+      "marka": "Pimak",
+      "sayfa": 81,
+      "liste_eur": 2800.0
+    },
+    {
+      "kod": "KC-M006",
+      "marka": "Pimak",
+      "sayfa": 81,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "KC-M007",
+      "marka": "Pimak",
+      "sayfa": 81,
+      "liste_eur": 4200.0
+    },
+    {
+      "kod": "KM012X-5S",
+      "marka": "Pimak",
+      "sayfa": 80,
+      "liste_eur": 3200.0
+    },
+    {
+      "kod": "KM012X-6S",
+      "marka": "Pimak",
+      "sayfa": 80,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "KMR-IZGR.SI",
+      "marka": "Pimak",
+      "sayfa": 50,
+      "liste_eur": 4400.0
+    },
+    {
+      "kod": "KT-M096",
+      "marka": "Pimak",
+      "sayfa": 80,
+      "liste_eur": 18000.0
+    },
+    {
+      "kod": "KTTB",
+      "marka": "Pimak",
+      "sayfa": 67,
+      "liste_eur": 440.0
+    },
+    {
+      "kod": "KU-M015-2.6",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 4600.0
+    },
+    {
+      "kod": "LTI/70S-M170-1",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "LTI/70S-M170-2",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1200.0
+    },
+    {
+      "kod": "LTI/70SD-M170-1",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "LTI/70SD-M170-2",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "LTI1/70S-M170-3",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "LTI1/70SD-M170-3",
+      "marka": "Pimak",
+      "sayfa": 20,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "LTI2/90SD-M170-1",
+      "marka": "Pimak",
+      "sayfa": 35,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "LTI3/90SD-M170-3",
+      "marka": "Pimak",
+      "sayfa": 35,
+      "liste_eur": 1950.0
+    },
+    {
+      "kod": "LTI4/M170-1",
+      "marka": "Pimak",
+      "sayfa": 10,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "LTI5/M170-2",
+      "marka": "Pimak",
+      "sayfa": 10,
+      "liste_eur": 850.0
+    },
+    {
+      "kod": "LTI6/M170-3",
+      "marka": "Pimak",
+      "sayfa": 10,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "M00-T.2",
+      "marka": "Pimak",
+      "sayfa": 87,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "M00-T.3",
+      "marka": "Pimak",
+      "sayfa": 87,
+      "liste_eur": 2300.0
+    },
+    {
+      "kod": "M00-T.4",
+      "marka": "Pimak",
+      "sayfa": 87,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "M00-T.5",
+      "marka": "Pimak",
+      "sayfa": 87,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "M015-2",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 1900.0
+    },
+    {
+      "kod": "M015-3",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 2300.0
+    },
+    {
+      "kod": "M015-4",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "M015-6",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 2900.0
+    },
+    {
+      "kod": "M016-4",
+      "marka": "Pimak",
+      "sayfa": 48,
+      "liste_eur": 3000.0
+    },
+    {
+      "kod": "M016-6",
+      "marka": "Pimak",
+      "sayfa": 48,
+      "liste_eur": 4200.0
+    },
+    {
+      "kod": "M018",
+      "marka": "Pimak",
+      "sayfa": 14,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "M018-1",
+      "marka": "Pimak",
+      "sayfa": 14,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "M018-2",
+      "marka": "Pimak",
+      "sayfa": 14,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "M018E-1.3",
+      "marka": "Pimak",
+      "sayfa": 14,
+      "liste_eur": 650.0
+    },
+    {
+      "kod": "M018E-1.4",
+      "marka": "Pimak",
+      "sayfa": 14,
+      "liste_eur": 820.0
+    },
+    {
+      "kod": "M020",
+      "marka": "Pimak",
+      "sayfa": 84,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "M020-1",
+      "marka": "Pimak",
+      "sayfa": 84,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "M022-1",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 650.0
+    },
+    {
+      "kod": "M022-1(EKONOMIK)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 650.0
+    },
+    {
+      "kod": "M022-2",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "M022-2(EKONOMIK)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "M022-3",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "M022-3(EKONOMIK)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "M022-L2",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "M022-L2(LÜKS)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "M022-L3",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 830.0
+    },
+    {
+      "kod": "M022-L3(LÜKS)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 830.0
+    },
+    {
+      "kod": "M022-L4",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "M022-L4(LÜKS)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "M026-120",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 170.0
+    },
+    {
+      "kod": "M026-160",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 180.0
+    },
+    {
+      "kod": "M026-250",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 200.0
+    },
+    {
+      "kod": "M026-350",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 300.0
+    },
+    {
+      "kod": "M026-50",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 140.0
+    },
+    {
+      "kod": "M026-500",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 350.0
+    },
+    {
+      "kod": "M026-80",
+      "marka": "Pimak",
+      "sayfa": 95,
+      "liste_eur": 150.0
+    },
+    {
+      "kod": "M026-B2",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 870.0
+    },
+    {
+      "kod": "M026-B2(BAKIR)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 870.0
+    },
+    {
+      "kod": "M026-B3",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "M026-B3(BAKIR)",
+      "marka": "Pimak",
+      "sayfa": 94,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "M027",
+      "marka": "Pimak",
+      "sayfa": 91,
+      "liste_eur": 280.0
+    },
+    {
+      "kod": "M036-1",
+      "marka": "Pimak",
+      "sayfa": 177,
+      "liste_eur": 3600.0
+    },
+    {
+      "kod": "M036-B",
+      "marka": "Pimak",
+      "sayfa": 176,
+      "liste_eur": 2200.0
+    },
+    {
+      "kod": "M036-DS",
+      "marka": "Pimak",
+      "sayfa": 176,
+      "liste_eur": 220.0
+    },
+    {
+      "kod": "M036-T1",
+      "marka": "Pimak",
+      "sayfa": 178,
+      "liste_eur": 17600.0
+    },
+    {
+      "kod": "M038-1",
+      "marka": "Pimak",
+      "sayfa": 176,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "M044",
+      "marka": "Pimak",
+      "sayfa": 149,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "M044(AÇIK)",
+      "marka": "Pimak",
+      "sayfa": 149,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "M044-1",
+      "marka": "Pimak",
+      "sayfa": 149,
+      "liste_eur": 2800.0
+    },
+    {
+      "kod": "M062",
+      "marka": "Pimak",
+      "sayfa": 8,
+      "liste_eur": 890.0
+    },
+    {
+      "kod": "M062-1",
+      "marka": "Pimak",
+      "sayfa": 8,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "M064-40",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 620.0
+    },
+    {
+      "kod": "M064-60",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "M064-70",
+      "marka": "Pimak",
+      "sayfa": 9,
+      "liste_eur": 850.0
+    },
+    {
+      "kod": "M067",
+      "marka": "Pimak",
+      "sayfa": 13,
+      "liste_eur": 240.0
+    },
+    {
+      "kod": "M067-1",
+      "marka": "Pimak",
+      "sayfa": 13,
+      "liste_eur": 240.0
+    },
+    {
+      "kod": "M071",
+      "marka": "Pimak",
+      "sayfa": 79,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "M071-1(BLOKKAPAK)",
+      "marka": "Pimak",
+      "sayfa": 84,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "M071-2(ÇIFTKAPAK)",
+      "marka": "Pimak",
+      "sayfa": 84,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "M077-4AK",
+      "marka": "Pimak",
+      "sayfa": 65,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "M077-L3",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "M077-L4",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "M08220",
+      "marka": "Pimak",
+      "sayfa": 207,
+      "liste_eur": 310.0
+    },
+    {
+      "kod": "M08221",
+      "marka": "Pimak",
+      "sayfa": 207,
+      "liste_eur": 490.0
+    },
+    {
+      "kod": "M085-1",
+      "marka": "Pimak",
+      "sayfa": 92,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "M085-2",
+      "marka": "Pimak",
+      "sayfa": 92,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "M085-3",
+      "marka": "Pimak",
+      "sayfa": 92,
+      "liste_eur": 2300.0
+    },
+    {
+      "kod": "M086",
+      "marka": "Pimak",
+      "sayfa": 92,
+      "liste_eur": 3700.0
+    },
+    {
+      "kod": "M087",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 130.0
+    },
+    {
+      "kod": "M087(KOLLU)",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 130.0
+    },
+    {
+      "kod": "M087-E",
+      "marka": "Pimak",
+      "sayfa": 92,
+      "liste_eur": 4800.0
+    },
+    {
+      "kod": "M088",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 560.0
+    },
+    {
+      "kod": "M088(KATIMEYVE)",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 560.0
+    },
+    {
+      "kod": "M089",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 390.0
+    },
+    {
+      "kod": "M089(NARENCIYESIKACAĞI)",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 390.0
+    },
+    {
+      "kod": "M090",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 3500.0
+    },
+    {
+      "kod": "M090(PORTAKALSIKACAĞI)",
+      "marka": "Pimak",
+      "sayfa": 93,
+      "liste_eur": 3500.0
+    },
+    {
+      "kod": "M166",
+      "marka": "Pimak",
+      "sayfa": 12,
+      "liste_eur": 680.0
+    },
+    {
+      "kod": "M166-X.2",
+      "marka": "Pimak",
+      "sayfa": 88,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "M166-X.4",
+      "marka": "Pimak",
+      "sayfa": 88,
+      "liste_eur": 670.0
+    },
+    {
+      "kod": "M166-X.6",
+      "marka": "Pimak",
+      "sayfa": 88,
+      "liste_eur": 840.0
+    },
+    {
+      "kod": "M167",
+      "marka": "Pimak",
+      "sayfa": 12,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "M169",
+      "marka": "Pimak",
+      "sayfa": 8,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "M169-1",
+      "marka": "Pimak",
+      "sayfa": 8,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "M77-",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "M77-(3K)",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "M77-(3L)",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1950.0
+    },
+    {
+      "kod": "M77-(4K)",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 1750.0
+    },
+    {
+      "kod": "M77-(4L)",
+      "marka": "Pimak",
+      "sayfa": 61,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "MB-120X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 480.0
+    },
+    {
+      "kod": "MB-134X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 300.0
+    },
+    {
+      "kod": "MB-136X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "MB-152C",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "MB-152C1",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "MB-152T",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 480.0
+    },
+    {
+      "kod": "MB-152T1",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "MB-172X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 300.0
+    },
+    {
+      "kod": "MB17-1",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "MB17-1(PASLANMAZ)",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "MB17-2",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "MB17-2(PASLANMAZ)",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "MB17-A",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1410.0
+    },
+    {
+      "kod": "MB17-A(AÇIK)",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1410.0
+    },
+    {
+      "kod": "MB17-K",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1660.0
+    },
+    {
+      "kod": "MB17-K(KAPALI)",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1660.0
+    },
+    {
+      "kod": "MB18-A",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "MB18-A(AÇIK)",
+      "marka": "Pimak",
+      "sayfa": 89,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "MD/1200/2",
+      "marka": "Pimak",
+      "sayfa": 45,
+      "liste_eur": 16600.0
+    },
+    {
+      "kod": "ME/1200",
+      "marka": "Pimak",
+      "sayfa": 45,
+      "liste_eur": 6200.0
+    },
+    {
+      "kod": "MK/1200/D",
+      "marka": "Pimak",
+      "sayfa": 45,
+      "liste_eur": 3500.0
+    },
+    {
+      "kod": "MR38-1.1204060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 620.0
+    },
+    {
+      "kod": "MR38-1.1404060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 660.0
+    },
+    {
+      "kod": "MR38-1.1604060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "MR38-1.1804060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "MR38-1.2004060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "MR38-1.904060.10",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 560.0
+    },
+    {
+      "kod": "MR38-1204060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "MR38-1404060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 610.0
+    },
+    {
+      "kod": "MR38-1604060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 660.0
+    },
+    {
+      "kod": "MR38-1804060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "MR38-2004060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "MR38-904060.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 510.0
+    },
+    {
+      "kod": "MS-122X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 460.0
+    },
+    {
+      "kod": "MS-123X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 520.0
+    },
+    {
+      "kod": "MT-152X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "MT-162X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "MT-170X",
+      "marka": "Pimak",
+      "sayfa": 199,
+      "liste_eur": 220.0
+    },
+    {
+      "kod": "MT/1200/3",
+      "marka": "Pimak",
+      "sayfa": 45,
+      "liste_eur": 22000.0
+    },
+    {
+      "kod": "MTB",
+      "marka": "Pimak",
+      "sayfa": 69,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "MX-2A",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "MX-3A",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "MX-4A",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 1300.0
+    },
+    {
+      "kod": "MX-6A",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 1600.0
+    },
+    {
+      "kod": "MX037-1",
+      "marka": "Pimak",
+      "sayfa": 184,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "MX26-4",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "MX26-6",
+      "marka": "Pimak",
+      "sayfa": 31,
+      "liste_eur": 3400.0
+    },
+    {
+      "kod": "MX27-4",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "MX27-6",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 1900.0
+    },
+    {
+      "kod": "MX27-8",
+      "marka": "Pimak",
+      "sayfa": 30,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "MYK1",
+      "marka": "Pimak",
+      "sayfa": 52,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "MYK2",
+      "marka": "Pimak",
+      "sayfa": 52,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "OC/60MX-2S",
+      "marka": "Pimak",
+      "sayfa": 11,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "OC1/60MX-4S",
+      "marka": "Pimak",
+      "sayfa": 11,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "OC2/70MX-2D",
+      "marka": "Pimak",
+      "sayfa": 16,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "OC3/70MX-4D",
+      "marka": "Pimak",
+      "sayfa": 16,
+      "liste_eur": 1650.0
+    },
+    {
+      "kod": "OC4/70MX-6D",
+      "marka": "Pimak",
+      "sayfa": 16,
+      "liste_eur": 2450.0
+    },
+    {
+      "kod": "OC4/70MX-6S",
+      "marka": "Pimak",
+      "sayfa": 16,
+      "liste_eur": 1850.0
+    },
+    {
+      "kod": "OC5/90SMX-2D",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1150.0
+    },
+    {
+      "kod": "OC6/90SMX-4D",
+      "marka": "Pimak",
+      "sayfa": 28,
+      "liste_eur": 1750.0
+    },
+    {
+      "kod": "PDR100-E",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 14400.0
+    },
+    {
+      "kod": "PDR100-G",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 14200.0
+    },
+    {
+      "kod": "PDR120-E",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 15200.0
+    },
+    {
+      "kod": "PDR120-G",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 15000.0
+    },
+    {
+      "kod": "PDR150-E",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 16000.0
+    },
+    {
+      "kod": "PDR150-G",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 15800.0
+    },
+    {
+      "kod": "PDR350-G",
+      "marka": "Pimak",
+      "sayfa": 57,
+      "liste_eur": 32000.0
+    },
+    {
+      "kod": "PDR500-G",
+      "marka": "Pimak",
+      "sayfa": 57,
+      "liste_eur": 50000.0
+    },
+    {
+      "kod": "PDR650-G",
+      "marka": "Pimak",
+      "sayfa": 57,
+      "liste_eur": 54000.0
+    },
+    {
+      "kod": "PDR80-E",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 13600.0
+    },
+    {
+      "kod": "PDR80-G",
+      "marka": "Pimak",
+      "sayfa": 56,
+      "liste_eur": 13400.0
+    },
+    {
+      "kod": "PDRP",
+      "marka": "Pimak",
+      "sayfa": 67,
+      "liste_eur": 24500.0
+    },
+    {
+      "kod": "PI4/M015.DNL",
+      "marka": "Pimak",
+      "sayfa": 79,
+      "liste_eur": 11000.0
+    },
+    {
+      "kod": "PI6/M013L",
+      "marka": "Pimak",
+      "sayfa": 76,
+      "liste_eur": 4100.0
+    },
+    {
+      "kod": "PI7/M014L",
+      "marka": "Pimak",
+      "sayfa": 76,
+      "liste_eur": 4800.0
+    },
+    {
+      "kod": "PIMAK.05050.91",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 460.0
+    },
+    {
+      "kod": "PIMAK.06060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 270.0
+    },
+    {
+      "kod": "PIMAK.06060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 370.0
+    },
+    {
+      "kod": "PIMAK.06060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 340.0
+    },
+    {
+      "kod": "PIMAK.06060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 490.0
+    },
+    {
+      "kod": "PIMAK.06060.91",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "PIMAK.06070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 280.0
+    },
+    {
+      "kod": "PIMAK.06070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "PIMAK.06070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 360.0
+    },
+    {
+      "kod": "PIMAK.06070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 505.0
+    },
+    {
+      "kod": "PIMAK.06070.91",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 550.0
+    },
+    {
+      "kod": "PIMAK.07060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 505.0
+    },
+    {
+      "kod": "PIMAK.07070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 530.0
+    },
+    {
+      "kod": "PIMAK.07070.91",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 610.0
+    },
+    {
+      "kod": "PIMAK.08060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 530.0
+    },
+    {
+      "kod": "PIMAK.08070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 545.0
+    },
+    {
+      "kod": "PIMAK.09060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 300.0
+    },
+    {
+      "kod": "PIMAK.09060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 430.0
+    },
+    {
+      "kod": "PIMAK.09060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 380.0
+    },
+    {
+      "kod": "PIMAK.09070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 310.0
+    },
+    {
+      "kod": "PIMAK.09070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 455.0
+    },
+    {
+      "kod": "PIMAK.09070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "PIMAK.10060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 310.0
+    },
+    {
+      "kod": "PIMAK.10060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 450.0
+    },
+    {
+      "kod": "PIMAK.10060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "PIMAK.10060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 550.0
+    },
+    {
+      "kod": "PIMAK.10060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 760.0
+    },
+    {
+      "kod": "PIMAK.10060.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "PIMAK.10060.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 450.0
+    },
+    {
+      "kod": "PIMAK.10070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 330.0
+    },
+    {
+      "kod": "PIMAK.10070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 470.0
+    },
+    {
+      "kod": "PIMAK.10070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 420.0
+    },
+    {
+      "kod": "PIMAK.10070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "PIMAK.10070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "PIMAK.10070.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 520.0
+    },
+    {
+      "kod": "PIMAK.10070.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 470.0
+    },
+    {
+      "kod": "PIMAK.10105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 655.0
+    },
+    {
+      "kod": "PIMAK.10608.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "PIMAK.10708.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1470.0
+    },
+    {
+      "kod": "PIMAK.12060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 330.0
+    },
+    {
+      "kod": "PIMAK.12060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 470.0
+    },
+    {
+      "kod": "PIMAK.12060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 420.0
+    },
+    {
+      "kod": "PIMAK.12060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "PIMAK.12060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 880.0
+    },
+    {
+      "kod": "PIMAK.12060.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 520.0
+    },
+    {
+      "kod": "PIMAK.12060.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 710.0
+    },
+    {
+      "kod": "PIMAK.12060.31",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 520.0
+    },
+    {
+      "kod": "PIMAK.12060.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 620.0
+    },
+    {
+      "kod": "PIMAK.12060.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 530.0
+    },
+    {
+      "kod": "PIMAK.12060.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 610.0
+    },
+    {
+      "kod": "PIMAK.12060.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "PIMAK.12060.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1240.0
+    },
+    {
+      "kod": "PIMAK.12060.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 470.0
+    },
+    {
+      "kod": "PIMAK.12070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 350.0
+    },
+    {
+      "kod": "PIMAK.12070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 510.0
+    },
+    {
+      "kod": "PIMAK.12070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 450.0
+    },
+    {
+      "kod": "PIMAK.12070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "PIMAK.12070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 920.0
+    },
+    {
+      "kod": "PIMAK.12070.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 540.0
+    },
+    {
+      "kod": "PIMAK.12070.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "PIMAK.12070.31",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "PIMAK.12070.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 650.0
+    },
+    {
+      "kod": "PIMAK.12070.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 550.0
+    },
+    {
+      "kod": "PIMAK.12070.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 670.0
+    },
+    {
+      "kod": "PIMAK.12070.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.12070.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1280.0
+    },
+    {
+      "kod": "PIMAK.12070.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 690.0
+    },
+    {
+      "kod": "PIMAK.12070.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "PIMAK.12080.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 480.0
+    },
+    {
+      "kod": "PIMAK.12125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 690.0
+    },
+    {
+      "kod": "PIMAK.12125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.12608.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1090.0
+    },
+    {
+      "kod": "PIMAK.12708.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 990.0
+    },
+    {
+      "kod": "PIMAK.14060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 350.0
+    },
+    {
+      "kod": "PIMAK.14060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 520.0
+    },
+    {
+      "kod": "PIMAK.14060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 460.0
+    },
+    {
+      "kod": "PIMAK.14060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 610.0
+    },
+    {
+      "kod": "PIMAK.14060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "PIMAK.14060.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "PIMAK.14060.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "PIMAK.14060.31",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 575.0
+    },
+    {
+      "kod": "PIMAK.14060.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 660.0
+    },
+    {
+      "kod": "PIMAK.14060.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 550.0
+    },
+    {
+      "kod": "PIMAK.14060.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 690.0
+    },
+    {
+      "kod": "PIMAK.14060.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.14060.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1300.0
+    },
+    {
+      "kod": "PIMAK.14060.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 510.0
+    },
+    {
+      "kod": "PIMAK.14070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 370.0
+    },
+    {
+      "kod": "PIMAK.14070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 560.0
+    },
+    {
+      "kod": "PIMAK.14070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 490.0
+    },
+    {
+      "kod": "PIMAK.14070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 640.0
+    },
+    {
+      "kod": "PIMAK.14070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 990.0
+    },
+    {
+      "kod": "PIMAK.14070.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "PIMAK.14070.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.14070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.14070.31",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 840.0
+    },
+    {
+      "kod": "PIMAK.14070.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "PIMAK.14070.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "PIMAK.14070.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 760.0
+    },
+    {
+      "kod": "PIMAK.14070.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 840.0
+    },
+    {
+      "kod": "PIMAK.14070.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1340.0
+    },
+    {
+      "kod": "PIMAK.14070.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 710.0
+    },
+    {
+      "kod": "PIMAK.14070.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 540.0
+    },
+    {
+      "kod": "PIMAK.14080.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 530.0
+    },
+    {
+      "kod": "PIMAK.14608.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1130.0
+    },
+    {
+      "kod": "PIMAK.14708.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1140.0
+    },
+    {
+      "kod": "PIMAK.15105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 735.0
+    },
+    {
+      "kod": "PIMAK.15105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "PIMAK.15125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.15125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 810.0
+    },
+    {
+      "kod": "PIMAK.15155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.15155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 960.0
+    },
+    {
+      "kod": "PIMAK.15155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 810.0
+    },
+    {
+      "kod": "PIMAK.16060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 370.0
+    },
+    {
+      "kod": "PIMAK.16060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 580.0
+    },
+    {
+      "kod": "PIMAK.16060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "PIMAK.16060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 650.0
+    },
+    {
+      "kod": "PIMAK.16060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.16060.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 630.0
+    },
+    {
+      "kod": "PIMAK.16060.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 790.0
+    },
+    {
+      "kod": "PIMAK.16060.31",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 625.0
+    },
+    {
+      "kod": "PIMAK.16060.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 730.0
+    },
+    {
+      "kod": "PIMAK.16060.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 600.0
+    },
+    {
+      "kod": "PIMAK.16060.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 760.0
+    },
+    {
+      "kod": "PIMAK.16060.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 840.0
+    },
+    {
+      "kod": "PIMAK.16060.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1370.0
+    },
+    {
+      "kod": "PIMAK.16060.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 550.0
+    },
+    {
+      "kod": "PIMAK.16070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "PIMAK.16070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 630.0
+    },
+    {
+      "kod": "PIMAK.16070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 540.0
+    },
+    {
+      "kod": "PIMAK.16070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "PIMAK.16070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "PIMAK.16070.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 630.0
+    },
+    {
+      "kod": "PIMAK.16070.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 840.0
+    },
+    {
+      "kod": "PIMAK.16070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "PIMAK.16070.31",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 920.0
+    },
+    {
+      "kod": "PIMAK.16070.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 820.0
+    },
+    {
+      "kod": "PIMAK.16070.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 675.0
+    },
+    {
+      "kod": "PIMAK.16070.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 860.0
+    },
+    {
+      "kod": "PIMAK.16070.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "PIMAK.16070.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1420.0
+    },
+    {
+      "kod": "PIMAK.16070.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 740.0
+    },
+    {
+      "kod": "PIMAK.16070.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 590.0
+    },
+    {
+      "kod": "PIMAK.16080.57",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 560.0
+    },
+    {
+      "kod": "PIMAK.16608.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1200.0
+    },
+    {
+      "kod": "PIMAK.16708.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1190.0
+    },
+    {
+      "kod": "PIMAK.18060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 680.0
+    },
+    {
+      "kod": "PIMAK.18060.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 820.0
+    },
+    {
+      "kod": "PIMAK.18070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 750.0
+    },
+    {
+      "kod": "PIMAK.18070.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 890.0
+    },
+    {
+      "kod": "PIMAK.18070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1090.0
+    },
+    {
+      "kod": "PIMAK.19060.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 400.0
+    },
+    {
+      "kod": "PIMAK.19060.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 660.0
+    },
+    {
+      "kod": "PIMAK.19060.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 570.0
+    },
+    {
+      "kod": "PIMAK.19060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1130.0
+    },
+    {
+      "kod": "PIMAK.19060.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 690.0
+    },
+    {
+      "kod": "PIMAK.19060.31",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 700.0
+    },
+    {
+      "kod": "PIMAK.19060.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 850.0
+    },
+    {
+      "kod": "PIMAK.19060.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 675.0
+    },
+    {
+      "kod": "PIMAK.19060.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "PIMAK.19060.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "PIMAK.19060.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "PIMAK.19060.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 620.0
+    },
+    {
+      "kod": "PIMAK.19070.00",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 430.0
+    },
+    {
+      "kod": "PIMAK.19070.04",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "PIMAK.19070.08",
+      "marka": "Pimak",
+      "sayfa": 188,
+      "liste_eur": 590.0
+    },
+    {
+      "kod": "PIMAK.19070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1200.0
+    },
+    {
+      "kod": "PIMAK.19070.15",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 690.0
+    },
+    {
+      "kod": "PIMAK.19070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1130.0
+    },
+    {
+      "kod": "PIMAK.19070.31",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.19070.46",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 990.0
+    },
+    {
+      "kod": "PIMAK.19070.50",
+      "marka": "Pimak",
+      "sayfa": 191,
+      "liste_eur": 735.0
+    },
+    {
+      "kod": "PIMAK.19070.51",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.19070.52",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 980.0
+    },
+    {
+      "kod": "PIMAK.19070.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1500.0
+    },
+    {
+      "kod": "PIMAK.19070.70",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 640.0
+    },
+    {
+      "kod": "PIMAK.19608.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1340.0
+    },
+    {
+      "kod": "PIMAK.19708.23",
+      "marka": "Pimak",
+      "sayfa": 190,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "PIMAK.20060.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 720.0
+    },
+    {
+      "kod": "PIMAK.20060.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 860.0
+    },
+    {
+      "kod": "PIMAK.20070.11",
+      "marka": "Pimak",
+      "sayfa": 193,
+      "liste_eur": 790.0
+    },
+    {
+      "kod": "PIMAK.20070.17",
+      "marka": "Pimak",
+      "sayfa": 194,
+      "liste_eur": 930.0
+    },
+    {
+      "kod": "PIMAK.20105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 780.0
+    },
+    {
+      "kod": "PIMAK.20105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 810.0
+    },
+    {
+      "kod": "PIMAK.20125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 825.0
+    },
+    {
+      "kod": "PIMAK.20125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 865.0
+    },
+    {
+      "kod": "PIMAK.20155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 900.0
+    },
+    {
+      "kod": "PIMAK.20155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "PIMAK.20155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "PIMAK.20155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.20205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1050.0
+    },
+    {
+      "kod": "PIMAK.21070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1290.0
+    },
+    {
+      "kod": "PIMAK.22060.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1220.0
+    },
+    {
+      "kod": "PIMAK.22070.13",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1280.0
+    },
+    {
+      "kod": "PIMAK.24060.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1720.0
+    },
+    {
+      "kod": "PIMAK.24070.25",
+      "marka": "Pimak",
+      "sayfa": 192,
+      "liste_eur": 1470.0
+    },
+    {
+      "kod": "PIMAK.24070.56",
+      "marka": "Pimak",
+      "sayfa": 189,
+      "liste_eur": 1790.0
+    },
+    {
+      "kod": "PIMAK.25105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 825.0
+    },
+    {
+      "kod": "PIMAK.25105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 865.0
+    },
+    {
+      "kod": "PIMAK.25125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "PIMAK.25125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.25155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1000.0
+    },
+    {
+      "kod": "PIMAK.25155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1080.0
+    },
+    {
+      "kod": "PIMAK.25155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "PIMAK.25155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1140.0
+    },
+    {
+      "kod": "PIMAK.25205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1200.0
+    },
+    {
+      "kod": "PIMAK.25205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "PIMAK.25255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1630.0
+    },
+    {
+      "kod": "PIMAK.2809070",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 790.0
+    },
+    {
+      "kod": "PIMAK.2810070",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 800.0
+    },
+    {
+      "kod": "PIMAK.2812070",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 980.0
+    },
+    {
+      "kod": "PIMAK.2814070",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 1100.0
+    },
+    {
+      "kod": "PIMAK.2816070",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 1350.0
+    },
+    {
+      "kod": "PIMAK.30105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 950.0
+    },
+    {
+      "kod": "PIMAK.30105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1010.0
+    },
+    {
+      "kod": "PIMAK.30125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1080.0
+    },
+    {
+      "kod": "PIMAK.30125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1140.0
+    },
+    {
+      "kod": "PIMAK.30155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1150.0
+    },
+    {
+      "kod": "PIMAK.30155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "PIMAK.30155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1400.0
+    },
+    {
+      "kod": "PIMAK.30155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "PIMAK.30205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1350.0
+    },
+    {
+      "kod": "PIMAK.30205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1630.0
+    },
+    {
+      "kod": "PIMAK.30255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "PIMAK.35105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1080.0
+    },
+    {
+      "kod": "PIMAK.35105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1140.0
+    },
+    {
+      "kod": "PIMAK.35125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1250.0
+    },
+    {
+      "kod": "PIMAK.35125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1450.0
+    },
+    {
+      "kod": "PIMAK.35155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1300.0
+    },
+    {
+      "kod": "PIMAK.35155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1750.0
+    },
+    {
+      "kod": "PIMAK.35155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1630.0
+    },
+    {
+      "kod": "PIMAK.35155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1830.0
+    },
+    {
+      "kod": "PIMAK.35205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "PIMAK.35205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "PIMAK.35255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "PIMAK.40105.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1230.0
+    },
+    {
+      "kod": "PIMAK.40105.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1300.0
+    },
+    {
+      "kod": "PIMAK.40125.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1750.0
+    },
+    {
+      "kod": "PIMAK.40125.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1830.0
+    },
+    {
+      "kod": "PIMAK.40155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1550.0
+    },
+    {
+      "kod": "PIMAK.40155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1920.0
+    },
+    {
+      "kod": "PIMAK.40155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "PIMAK.40155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 1980.0
+    },
+    {
+      "kod": "PIMAK.40205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "PIMAK.40205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "PIMAK.40255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "PIMAK.45155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1700.0
+    },
+    {
+      "kod": "PIMAK.45155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "PIMAK.45155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "PIMAK.45155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2180.0
+    },
+    {
+      "kod": "PIMAK.45205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2000.0
+    },
+    {
+      "kod": "PIMAK.45205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "PIMAK.45255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2620.0
+    },
+    {
+      "kod": "PIMAK.50155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 1800.0
+    },
+    {
+      "kod": "PIMAK.50155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2280.0
+    },
+    {
+      "kod": "PIMAK.50155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2350.0
+    },
+    {
+      "kod": "PIMAK.50155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2370.0
+    },
+    {
+      "kod": "PIMAK.50205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2250.0
+    },
+    {
+      "kod": "PIMAK.50205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2620.0
+    },
+    {
+      "kod": "PIMAK.50255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2940.0
+    },
+    {
+      "kod": "PIMAK.55155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2000.0
+    },
+    {
+      "kod": "PIMAK.55155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2460.0
+    },
+    {
+      "kod": "PIMAK.55155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2620.0
+    },
+    {
+      "kod": "PIMAK.55155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2560.0
+    },
+    {
+      "kod": "PIMAK.55205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2400.0
+    },
+    {
+      "kod": "PIMAK.55205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2940.0
+    },
+    {
+      "kod": "PIMAK.55255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 3200.0
+    },
+    {
+      "kod": "PIMAK.60155.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2200.0
+    },
+    {
+      "kod": "PIMAK.60155.01",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2640.0
+    },
+    {
+      "kod": "PIMAK.60155.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2940.0
+    },
+    {
+      "kod": "PIMAK.60155.11",
+      "marka": "Pimak",
+      "sayfa": 196,
+      "liste_eur": 2790.0
+    },
+    {
+      "kod": "PIMAK.60205.00",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 2600.0
+    },
+    {
+      "kod": "PIMAK.60205.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 3200.0
+    },
+    {
+      "kod": "PIMAK.60255.10",
+      "marka": "Pimak",
+      "sayfa": 195,
+      "liste_eur": 3450.0
+    },
+    {
+      "kod": "PMK-CKM",
+      "marka": "Pimak",
+      "sayfa": 64,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "PMK-HY110",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 12000.0
+    },
+    {
+      "kod": "PMK-HY130",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 12000.0
+    },
+    {
+      "kod": "PMK-HY70",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 12000.0
+    },
+    {
+      "kod": "PMK-HY90",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 12000.0
+    },
+    {
+      "kod": "PMK-KBM.20-DC",
+      "marka": "Pimak",
+      "sayfa": 65,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "PMK-KY120",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 6500.0
+    },
+    {
+      "kod": "PMK-KY240",
+      "marka": "Pimak",
+      "sayfa": 46,
+      "liste_eur": 6500.0
+    },
+    {
+      "kod": "PMK-SD166",
+      "marka": "Pimak",
+      "sayfa": 152,
+      "liste_eur": 5000.0
+    },
+    {
+      "kod": "PMK-SD244",
+      "marka": "Pimak",
+      "sayfa": 152,
+      "liste_eur": 7000.0
+    },
+    {
+      "kod": "PMK-SD322",
+      "marka": "Pimak",
+      "sayfa": 152,
+      "liste_eur": 8700.0
+    },
+    {
+      "kod": "PMK-USV200",
+      "marka": "Pimak",
+      "sayfa": 47,
+      "liste_eur": 6700.0
+    },
+    {
+      "kod": "PMK.TB.01",
+      "marka": "Pimak",
+      "sayfa": 177,
+      "liste_eur": 25.0
+    },
+    {
+      "kod": "PMK.TB.02",
+      "marka": "Pimak",
+      "sayfa": 177,
+      "liste_eur": 20.0
+    },
+    {
+      "kod": "PMK.TB.03",
+      "marka": "Pimak",
+      "sayfa": 177,
+      "liste_eur": 22.0
+    },
+    {
+      "kod": "PST01",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 26.0
+    },
+    {
+      "kod": "PST02",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 38.0
+    },
+    {
+      "kod": "PST03",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 46.0
+    },
+    {
+      "kod": "PST04",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 58.0
+    },
+    {
+      "kod": "PST05",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 12.0
+    },
+    {
+      "kod": "PST06",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 22.0
+    },
+    {
+      "kod": "PST07",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 18.0
+    },
+    {
+      "kod": "PST08",
+      "marka": "Pimak",
+      "sayfa": 209,
+      "liste_eur": 30.0
+    },
+    {
+      "kod": "PT/1400/E",
+      "marka": "Pimak",
+      "sayfa": 45,
+      "liste_eur": 2700.0
+    },
+    {
+      "kod": "PTS04-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 40,
+      "liste_eur": 2200.0
+    },
+    {
+      "kod": "PTS06-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 40,
+      "liste_eur": 2700.0
+    },
+    {
+      "kod": "PTS09-DIGITAL",
+      "marka": "Pimak",
+      "sayfa": 40,
+      "liste_eur": 4200.0
+    },
+    {
+      "kod": "R-TK.M77-",
+      "marka": "Pimak",
+      "sayfa": 62,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "R1",
+      "marka": "Pimak",
+      "sayfa": 90,
+      "liste_eur": 610.0
+    },
+    {
+      "kod": "R1-1",
+      "marka": "Pimak",
+      "sayfa": 90,
+      "liste_eur": 500.0
+    },
+    {
+      "kod": "R2",
+      "marka": "Pimak",
+      "sayfa": 90,
+      "liste_eur": 580.0
+    },
+    {
+      "kod": "R2-2",
+      "marka": "Pimak",
+      "sayfa": 90,
+      "liste_eur": 480.0
+    },
+    {
+      "kod": "SKA",
+      "marka": "Pimak",
+      "sayfa": 99,
+      "liste_eur": 250.0
+    },
+    {
+      "kod": "TB04-1203030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 190.0
+    },
+    {
+      "kod": "TB04-1403030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 200.0
+    },
+    {
+      "kod": "TB04-1603030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 210.0
+    },
+    {
+      "kod": "TB04-1803030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 220.0
+    },
+    {
+      "kod": "TB04-2003030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 230.0
+    },
+    {
+      "kod": "TB04-503030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 160.0
+    },
+    {
+      "kod": "TB04-703030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 170.0
+    },
+    {
+      "kod": "TB04-903030.00",
+      "marka": "Pimak",
+      "sayfa": 197,
+      "liste_eur": 180.0
+    },
+    {
+      "kod": "TBF100",
+      "marka": "Pimak",
+      "sayfa": 208,
+      "liste_eur": 305.0
+    },
+    {
+      "kod": "TBF600",
+      "marka": "Pimak",
+      "sayfa": 208,
+      "liste_eur": 380.0
+    },
+    {
+      "kod": "TTFG-100",
+      "marka": "Pimak",
+      "sayfa": 51,
+      "liste_eur": 3800.0
+    },
+    {
+      "kod": "TTFG-127",
+      "marka": "Pimak",
+      "sayfa": 51,
+      "liste_eur": 4600.0
+    },
+    {
+      "kod": "YK-KON",
+      "marka": "Pimak",
+      "sayfa": 67,
+      "liste_eur": 2100.0
+    },
+    {
+      "kod": "YK-KTTB",
+      "marka": "Pimak",
+      "sayfa": 67,
+      "liste_eur": 2150.0
+    },
+    {
+      "kod": "YK-SARB",
+      "marka": "Pimak",
+      "sayfa": 67,
+      "liste_eur": 2800.0
+    },
+    {
+      "kod": "ZZ-M085.2",
+      "marka": "Pimak",
+      "sayfa": 207,
+      "liste_eur": 370.0
+    },
+    {
+      "kod": "ZZ-M085.9",
+      "marka": "Pimak",
+      "sayfa": 207,
+      "liste_eur": 270.0
+    }
+  ]
+}
