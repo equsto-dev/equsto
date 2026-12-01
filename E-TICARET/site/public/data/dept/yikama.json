@@ -16181,7 +16181,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bke1500l",
     "images": [
-      "images/catalog/inoksan/web/ino-bke1500l.jpg"
+      "images/catalog/inoksan/galeri/11698/1.jpg",
+      "images/catalog/inoksan/galeri/11698/2.jpg",
+      "images/catalog/inoksan/galeri/11698/3.jpg",
+      "images/catalog/inoksan/galeri/11698/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16231,7 +16234,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2135×790×1880 mm"
+    "olcu_etiket": "2135×790×1880 mm",
+    "image": "images/catalog/inoksan/galeri/11698/1.jpg"
   },
   {
     "category": "2000lik",
@@ -16246,7 +16250,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bke1500r",
     "images": [
-      "images/catalog/inoksan/web/ino-bke1500r.jpg"
+      "images/catalog/inoksan/galeri/11698/1.jpg",
+      "images/catalog/inoksan/galeri/11698/2.jpg",
+      "images/catalog/inoksan/galeri/11698/3.jpg",
+      "images/catalog/inoksan/galeri/11698/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16296,7 +16303,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2135×790×1880 mm"
+    "olcu_etiket": "2135×790×1880 mm",
+    "image": "images/catalog/inoksan/galeri/11698/1.jpg"
   },
   {
     "category": "2000lik",
@@ -16311,7 +16319,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bke2000l",
     "images": [
-      "images/catalog/inoksan/web/ino-bke2000l.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16361,7 +16372,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2985×805×1850 mm"
+    "olcu_etiket": "2985×805×1850 mm",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "2000lik",
@@ -16376,7 +16388,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bke2000r",
     "images": [
-      "images/catalog/inoksan/web/ino-bke2000r.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16426,7 +16441,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2985×805×1850 mm"
+    "olcu_etiket": "2985×805×1850 mm",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16441,7 +16457,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf300l",
     "images": [
-      "images/catalog/inoksan/web/ino-byf300l.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16491,7 +16510,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2750×880×1760 mm"
+    "olcu_etiket": "2750×880×1760 mm",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16506,7 +16526,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf300r",
     "images": [
-      "images/catalog/inoksan/web/ino-byf300r.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16557,7 +16580,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2750×880×1760 mm",
-    "description": "Bulaşık yıkama mak. palet tip, 3000 tb/h"
+    "description": "Bulaşık yıkama mak. palet tip, 3000 tb/h",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16572,7 +16596,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf360l",
     "images": [
-      "images/catalog/inoksan/web/ino-byf360l.jpg"
+      "images/catalog/inoksan/galeri/10279/1.jpg",
+      "images/catalog/inoksan/galeri/10279/2.jpg",
+      "images/catalog/inoksan/galeri/10279/3.jpg",
+      "images/catalog/inoksan/galeri/10279/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16622,7 +16649,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3350×880×1760 mm"
+    "olcu_etiket": "3350×880×1760 mm",
+    "image": "images/catalog/inoksan/galeri/10279/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16637,7 +16665,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf360r",
     "images": [
-      "images/catalog/inoksan/web/ino-byf360r.jpg"
+      "images/catalog/inoksan/galeri/10279/1.jpg",
+      "images/catalog/inoksan/galeri/10279/2.jpg",
+      "images/catalog/inoksan/galeri/10279/3.jpg",
+      "images/catalog/inoksan/galeri/10279/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16687,7 +16718,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3350×880×1760 mm"
+    "olcu_etiket": "3350×880×1760 mm",
+    "image": "images/catalog/inoksan/galeri/10279/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16702,7 +16734,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf450l",
     "images": [
-      "images/catalog/inoksan/web/ino-byf450l.jpg"
+      "images/catalog/inoksan/galeri/10280/1.jpg",
+      "images/catalog/inoksan/galeri/10280/2.jpg",
+      "images/catalog/inoksan/galeri/10280/3.jpg",
+      "images/catalog/inoksan/galeri/10280/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16753,7 +16788,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3700×880×1760 mm",
-    "description": "Bulaşık yıkama mak. palet tip 4500 tb/h."
+    "description": "Bulaşık yıkama mak. palet tip 4500 tb/h.",
+    "image": "images/catalog/inoksan/galeri/10280/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16768,7 +16804,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf520l",
     "images": [
-      "images/catalog/inoksan/web/ino-byf520l.jpg"
+      "images/catalog/inoksan/galeri/10281/1.jpg",
+      "images/catalog/inoksan/galeri/10281/2.jpg",
+      "images/catalog/inoksan/galeri/10281/3.jpg",
+      "images/catalog/inoksan/galeri/10281/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16818,7 +16857,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "4300×880×1760 mm"
+    "olcu_etiket": "4300×880×1760 mm",
+    "image": "images/catalog/inoksan/galeri/10281/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16833,7 +16873,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf520r",
     "images": [
-      "images/catalog/inoksan/web/ino-byf520r.jpg"
+      "images/catalog/inoksan/galeri/10281/1.jpg",
+      "images/catalog/inoksan/galeri/10281/2.jpg",
+      "images/catalog/inoksan/galeri/10281/3.jpg",
+      "images/catalog/inoksan/galeri/10281/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16883,7 +16926,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "4300×900×1745 mm"
+    "olcu_etiket": "4300×900×1745 mm",
+    "image": "images/catalog/inoksan/galeri/10281/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16898,7 +16942,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf600l",
     "images": [
-      "images/catalog/inoksan/web/ino-byf600l.jpg"
+      "images/catalog/inoksan/galeri/10282/1.jpg",
+      "images/catalog/inoksan/galeri/10282/2.jpg",
+      "images/catalog/inoksan/galeri/10282/3.jpg",
+      "images/catalog/inoksan/galeri/10282/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -16948,7 +16995,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "4650×920×2220 mm"
+    "olcu_etiket": "4650×920×2220 mm",
+    "image": "images/catalog/inoksan/galeri/10282/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -16963,7 +17011,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf600r",
     "images": [
-      "images/catalog/inoksan/web/ino-byf600r.jpg"
+      "images/catalog/inoksan/galeri/10282/1.jpg",
+      "images/catalog/inoksan/galeri/10282/2.jpg",
+      "images/catalog/inoksan/galeri/10282/3.jpg",
+      "images/catalog/inoksan/galeri/10282/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17013,7 +17064,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "4650×920×2220 mm"
+    "olcu_etiket": "4650×920×2220 mm",
+    "image": "images/catalog/inoksan/galeri/10282/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -17028,7 +17080,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf-k17",
     "images": [
-      "images/catalog/inoksan/web/ino-byf-k17.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17079,7 +17134,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "1700×940×2020 mm"
+    "olcu_etiket": "1700×940×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -17094,7 +17150,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf-k20",
     "images": [
-      "images/catalog/inoksan/web/ino-byf-k20.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17144,7 +17203,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2000×940×2020 mm"
+    "olcu_etiket": "2000×940×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -17159,7 +17219,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf-kp20",
     "images": [
-      "images/catalog/inoksan/web/ino-byf-kp20.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17210,7 +17273,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2000×940×2020 mm"
+    "olcu_etiket": "2000×940×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "flight-tip",
@@ -17225,7 +17289,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byf-kp25",
     "images": [
-      "images/catalog/inoksan/web/ino-byf-kp25.jpg"
+      "images/catalog/inoksan/galeri/10278/1.jpg",
+      "images/catalog/inoksan/galeri/10278/2.jpg",
+      "images/catalog/inoksan/galeri/10278/3.jpg",
+      "images/catalog/inoksan/galeri/10278/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17275,7 +17342,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2500×920×2020 mm"
+    "olcu_etiket": "2500×920×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10278/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17290,7 +17358,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220l",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220l.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17340,7 +17411,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "1800×785×1720 mm"
+    "olcu_etiket": "1800×785×1720 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17355,7 +17427,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220l-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220l-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17405,7 +17480,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2250×800×2020 mm",
-    "description": "Bulaşık yıkama mak. konveyörlü,kurutmalı"
+    "description": "Bulaşık yıkama mak. konveyörlü,kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17420,7 +17496,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220l-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220l-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17471,7 +17550,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2430×870×2020 mm"
+    "olcu_etiket": "2430×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17486,7 +17566,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220l-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220l-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17536,7 +17619,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2450×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17551,7 +17635,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220r",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220r.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17602,7 +17689,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "1800×785×1720 mm",
-    "description": "Bulaşık yıkama makinası, konveyörlü 1600"
+    "description": "Bulaşık yıkama makinası, konveyörlü 1600",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17617,7 +17705,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220r-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220r-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17667,7 +17758,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2250×800×2020 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17682,7 +17774,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220r-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220r-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17733,7 +17828,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2430×870×2020 mm"
+    "olcu_etiket": "2430×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17748,7 +17844,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk220r-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk220r-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17798,7 +17897,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2450×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü,kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17813,7 +17913,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l.jpg"
+      "images/catalog/inoksan/galeri/10276/1.jpg",
+      "images/catalog/inoksan/galeri/10276/2.jpg",
+      "images/catalog/inoksan/galeri/10276/3.jpg",
+      "images/catalog/inoksan/galeri/10276/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17863,7 +17966,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2400×840×1755 mm"
+    "olcu_etiket": "2400×840×1755 mm",
+    "image": "images/catalog/inoksan/galeri/10276/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17878,7 +17982,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17928,7 +18035,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -17943,7 +18051,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -17994,7 +18105,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3030×870×2020 mm"
+    "olcu_etiket": "3030×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18009,7 +18121,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k70dhr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k70dhr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18060,7 +18175,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3030×870×2020 mm"
+    "olcu_etiket": "3030×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18075,7 +18191,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k70-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k70-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18127,7 +18246,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18142,7 +18262,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18192,7 +18315,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18207,7 +18331,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270l-k90-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270l-k90-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18259,7 +18386,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18274,7 +18402,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r.jpg"
+      "images/catalog/inoksan/galeri/10276/1.jpg",
+      "images/catalog/inoksan/galeri/10276/2.jpg",
+      "images/catalog/inoksan/galeri/10276/3.jpg",
+      "images/catalog/inoksan/galeri/10276/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18324,7 +18455,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2400×785×1720 mm"
+    "olcu_etiket": "2400×785×1720 mm",
+    "image": "images/catalog/inoksan/galeri/10276/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18339,7 +18471,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18389,7 +18524,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18404,7 +18540,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18455,7 +18594,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3030×870×2020 mm"
+    "olcu_etiket": "3030×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18470,7 +18610,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k70dhr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k70dhr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18521,7 +18664,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3030×870×2020 mm"
+    "olcu_etiket": "3030×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18536,7 +18680,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k70-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k70-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18587,7 +18734,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "2850×800×2020 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18602,7 +18750,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18652,7 +18803,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18667,7 +18819,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk270r-k90-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk270r-k90-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18718,7 +18873,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3050×800×2050 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18733,7 +18889,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l.jpg"
+      "images/catalog/inoksan/galeri/10277/1.jpg",
+      "images/catalog/inoksan/galeri/10277/2.jpg",
+      "images/catalog/inoksan/galeri/10277/3.jpg",
+      "images/catalog/inoksan/galeri/10277/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18783,7 +18942,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2550×785×1720 mm"
+    "olcu_etiket": "2550×785×1720 mm",
+    "image": "images/catalog/inoksan/galeri/10277/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18798,7 +18958,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18848,7 +19011,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18863,7 +19027,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18913,7 +19080,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3180×870×2020 mm"
+    "olcu_etiket": "3180×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18928,7 +19096,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k70dhr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k70dhr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -18978,7 +19149,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3180×870×2020 mm"
+    "olcu_etiket": "3180×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -18993,7 +19165,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k70-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k70-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19044,7 +19219,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19059,7 +19235,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19109,7 +19288,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19124,7 +19304,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360l-k90-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360l-k90-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19175,7 +19358,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19190,7 +19374,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r.jpg"
+      "images/catalog/inoksan/galeri/10277/1.jpg",
+      "images/catalog/inoksan/galeri/10277/2.jpg",
+      "images/catalog/inoksan/galeri/10277/3.jpg",
+      "images/catalog/inoksan/galeri/10277/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19240,7 +19427,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "2550×785×1720 mm"
+    "olcu_etiket": "2550×785×1720 mm",
+    "image": "images/catalog/inoksan/galeri/10277/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19255,7 +19443,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k70",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k70.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19305,7 +19496,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19320,7 +19512,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k70d",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k70d.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19370,7 +19565,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3180×870×2020 mm"
+    "olcu_etiket": "3180×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19385,7 +19581,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k70dhr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k70dhr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19435,7 +19634,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "3180×870×2020 mm"
+    "olcu_etiket": "3180×870×2020 mm",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19450,7 +19650,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k70-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k70-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19501,7 +19704,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3000×800×2020 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19516,7 +19720,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k90",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k90.jpg"
+      "images/catalog/inoksan/galeri/10268/1.jpg",
+      "images/catalog/inoksan/galeri/10268/2.jpg",
+      "images/catalog/inoksan/galeri/10268/3.jpg",
+      "images/catalog/inoksan/galeri/10268/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19566,7 +19773,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
-    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı"
+    "description": "Bulaşık yıkama mak, konveyörlü kurutmalı",
+    "image": "images/catalog/inoksan/galeri/10268/1.jpg"
   },
   {
     "category": "konveyorlu",
@@ -19581,7 +19789,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-byk360r-k90-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-byk360r-k90-hr.jpg"
+      "images/catalog/inoksan/galeri/10275/1.jpg",
+      "images/catalog/inoksan/galeri/10275/2.jpg",
+      "images/catalog/inoksan/galeri/10275/3.jpg",
+      "images/catalog/inoksan/galeri/10275/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19632,7 +19843,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "3200×800×2050 mm",
-    "description": "Bulaşık yık. mak. kurutma, ısı geri dön."
+    "description": "Bulaşık yık. mak. kurutma, ısı geri dön.",
+    "image": "images/catalog/inoksan/galeri/10275/1.jpg"
   },
   {
     "category": "042lik",
@@ -19647,7 +19859,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19697,7 +19912,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "460×563×735 mm"
+    "olcu_etiket": "460×563×735 mm",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -19712,7 +19928,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042-pz.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19763,7 +19982,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
-    "description": "Bar.yıkam mak,Parlat pompasız600-800 B/h"
+    "description": "Bar.yıkam mak,Parlat pompasız600-800 B/h",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -19778,7 +19998,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042s",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042s.jpg"
+      "images/catalog/inoksan/galeri/11411/1.jpg",
+      "images/catalog/inoksan/galeri/11411/2.jpg",
+      "images/catalog/inoksan/galeri/11411/3.jpg",
+      "images/catalog/inoksan/galeri/11411/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19829,7 +20052,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
-    "description": "Bardak yıkama makinası, 600-800 Bardak/h"
+    "description": "Bardak yıkama makinası, 600-800 Bardak/h",
+    "image": "images/catalog/inoksan/galeri/11411/1.jpg"
   },
   {
     "category": "042lik",
@@ -19844,7 +20068,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042st",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042st.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19894,7 +20121,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
-    "description": "Bardak yıkama makinası, 600-800 Bardak/h"
+    "description": "Bardak yıkama makinası, 600-800 Bardak/h",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -19909,7 +20137,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042stpd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042stpd.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -19959,7 +20190,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "460×560×730 mm",
-    "description": "Bardak yıkama makinası, 600-800 Bardak/h"
+    "description": "Bardak yıkama makinası, 600-800 Bardak/h",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -19974,7 +20206,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042t",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042t.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20023,7 +20258,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "455×566×730 mm"
+    "olcu_etiket": "455×566×730 mm",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -20038,7 +20274,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042tpd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042tpd.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20087,7 +20326,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "460×560×730 mm"
+    "olcu_etiket": "460×560×730 mm",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "042lik",
@@ -20102,7 +20342,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym042t-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym042t-pz.jpg"
+      "images/catalog/inoksan/galeri/10271/1.jpg",
+      "images/catalog/inoksan/galeri/10271/2.jpg",
+      "images/catalog/inoksan/galeri/10271/3.jpg",
+      "images/catalog/inoksan/galeri/10271/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20153,7 +20396,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "455×566×730 mm",
-    "description": "B.yıka mak.Parlatıcı pompasız600-800 B/h"
+    "description": "B.yıka mak.Parlatıcı pompasız600-800 B/h",
+    "image": "images/catalog/inoksan/galeri/10271/1.jpg"
   },
   {
     "category": "500luk",
@@ -20168,7 +20412,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20218,7 +20465,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×622×832 mm"
+    "olcu_etiket": "600×622×832 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20233,7 +20481,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052n",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052n.jpg"
+      "images/catalog/inoksan/galeri/10270/1.jpg",
+      "images/catalog/inoksan/galeri/10270/2.jpg",
+      "images/catalog/inoksan/galeri/10270/3.jpg",
+      "images/catalog/inoksan/galeri/10270/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20285,7 +20536,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×650×845 mm"
+    "olcu_etiket": "600×650×845 mm",
+    "image": "images/catalog/inoksan/galeri/10270/1.jpg"
   },
   {
     "category": "500luk",
@@ -20300,7 +20552,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052n-rp",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052n-rp.jpg"
+      "images/catalog/inoksan/galeri/10270/1.jpg",
+      "images/catalog/inoksan/galeri/10270/2.jpg",
+      "images/catalog/inoksan/galeri/10270/3.jpg",
+      "images/catalog/inoksan/galeri/10270/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20352,7 +20607,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×650×845 mm"
+    "olcu_etiket": "600×650×845 mm",
+    "image": "images/catalog/inoksan/galeri/10270/1.jpg"
   },
   {
     "category": "500luk",
@@ -20367,7 +20623,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052-pz.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20418,7 +20677,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm",
-    "description": "B.yıkama mak,Parlatıcı pompasız 500 Tb/h"
+    "description": "B.yıkama mak,Parlatıcı pompasız 500 Tb/h",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20433,7 +20693,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052s",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052s.jpg"
+      "images/catalog/inoksan/galeri/10270/1.jpg",
+      "images/catalog/inoksan/galeri/10270/2.jpg",
+      "images/catalog/inoksan/galeri/10270/3.jpg",
+      "images/catalog/inoksan/galeri/10270/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20483,7 +20746,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×625×830 mm"
+    "olcu_etiket": "600×625×830 mm",
+    "image": "images/catalog/inoksan/galeri/10270/1.jpg"
   },
   {
     "category": "500luk",
@@ -20498,7 +20762,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052st",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052st.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20548,7 +20815,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×625×830 mm"
+    "olcu_etiket": "600×625×830 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20563,7 +20831,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052stpd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052stpd.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20614,7 +20885,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×625×830 mm"
+    "olcu_etiket": "600×625×830 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20629,7 +20901,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052t",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052t.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20680,7 +20955,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×622×832 mm"
+    "olcu_etiket": "600×622×832 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20695,7 +20971,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052tpd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052tpd.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20745,7 +21024,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "600×600×835 mm"
+    "olcu_etiket": "600×600×835 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "500luk",
@@ -20760,7 +21040,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym052t-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym052t-pz.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20812,7 +21095,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×622×832 mm",
-    "description": "B.yıkama mak.Parlatıcı pompasız 500 Tb/h"
+    "description": "B.yıkama mak.Parlatıcı pompasız 500 Tb/h",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "1000lik",
@@ -20827,7 +21111,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym100-k",
     "images": [
-      "images/catalog/inoksan/web/ino-bym100-k.jpg"
+      "images/catalog/inoksan/galeri/10270/1.jpg",
+      "images/catalog/inoksan/galeri/10270/2.jpg",
+      "images/catalog/inoksan/galeri/10270/3.jpg",
+      "images/catalog/inoksan/galeri/10270/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20878,7 +21165,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "600×580×865 mm",
-    "description": "Kurutma ünitesi, 1000'lik makineler için"
+    "description": "Kurutma ünitesi, 1000'lik makineler için",
+    "image": "images/catalog/inoksan/galeri/10270/1.jpg"
   },
   {
     "category": "1000lik",
@@ -20893,7 +21181,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -20943,7 +21234,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "750×820×1535 mm"
+    "olcu_etiket": "750×820×1535 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -20958,7 +21250,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102-hr.jpg"
+      "images/catalog/inoksan/galeri/11679/1.jpg",
+      "images/catalog/inoksan/galeri/11679/2.jpg",
+      "images/catalog/inoksan/galeri/11679/3.jpg",
+      "images/catalog/inoksan/galeri/11679/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21008,7 +21303,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "750×820×2012 mm"
+    "olcu_etiket": "750×820×2012 mm",
+    "image": "images/catalog/inoksan/galeri/11679/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21023,7 +21319,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102n",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102n.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21073,7 +21372,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "752×820×1540 mm"
+    "olcu_etiket": "752×820×1540 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21088,7 +21388,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102pd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102pd.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21139,7 +21442,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "760×812×1546 mm"
+    "olcu_etiket": "760×812×1546 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21154,7 +21458,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102-pz.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21205,7 +21512,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm",
-    "description": "B.yıkama mak,parlatıcı pompasız 1080Tb/h"
+    "description": "B.yıkama mak,parlatıcı pompasız 1080Tb/h",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21220,7 +21528,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102s",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102s.jpg"
+      "images/catalog/inoksan/galeri/10274/1.jpg",
+      "images/catalog/inoksan/galeri/10274/2.jpg",
+      "images/catalog/inoksan/galeri/10274/3.jpg",
+      "images/catalog/inoksan/galeri/10274/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21270,7 +21581,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "760×820×1470 mm"
+    "olcu_etiket": "760×820×1470 mm",
+    "image": "images/catalog/inoksan/galeri/10274/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21285,7 +21597,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102spd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102spd.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21335,7 +21650,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "760×788×1470 mm"
+    "olcu_etiket": "760×788×1470 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21350,7 +21666,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102st",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102st.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21400,7 +21719,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "760×820×1470 mm"
+    "olcu_etiket": "760×820×1470 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21415,7 +21735,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102stpd",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102stpd.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21466,7 +21789,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "760×820×1470 mm"
+    "olcu_etiket": "760×820×1470 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21481,7 +21805,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102t",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102t.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21531,7 +21858,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "750×820×1535 mm"
+    "olcu_etiket": "750×820×1535 mm",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21546,7 +21874,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102t-hr",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102t-hr.jpg"
+      "images/catalog/inoksan/galeri/10272/1.jpg",
+      "images/catalog/inoksan/galeri/10272/2.jpg",
+      "images/catalog/inoksan/galeri/10272/3.jpg",
+      "images/catalog/inoksan/galeri/10272/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21595,7 +21926,8 @@
     "inoksan_enriched": true,
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
-    "olcu_etiket": "750×820×1970 mm"
+    "olcu_etiket": "750×820×1970 mm",
+    "image": "images/catalog/inoksan/galeri/10272/1.jpg"
   },
   {
     "category": "1000lik",
@@ -21610,7 +21942,10 @@
     "vitrin_arka_plan": false,
     "id": "inoksan__ino-bym102t-pz",
     "images": [
-      "images/catalog/inoksan/web/ino-bym102t-pz.jpg"
+      "images/catalog/inoksan/galeri/10273/1.jpg",
+      "images/catalog/inoksan/galeri/10273/2.jpg",
+      "images/catalog/inoksan/galeri/10273/3.jpg",
+      "images/catalog/inoksan/galeri/10273/4.jpg"
     ],
     "keywords": [
       "İnoksan",
@@ -21662,7 +21997,8 @@
     "inoksan_enriched_at": "2026-06-09",
     "equsto_site_markup": 0.0388,
     "olcu_etiket": "750×820×1535 mm",
-    "description": "B.yıkama mak,Parlatıcı pompasız1080 Tb/h"
+    "description": "B.yıkama mak,Parlatıcı pompasız1080 Tb/h",
+    "image": "images/catalog/inoksan/galeri/10273/1.jpg"
   },
   {
     "category": "bardak-yikama",

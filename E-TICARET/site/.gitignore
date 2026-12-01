@@ -152,6 +152,9 @@ next-env.d.ts
 # KEF Katalog 2025 ürün görselleri
 !public/images/catalog/kef/
 !public/images/catalog/kef/**
+# İnoksan resmi galeri kareleri
+!public/images/catalog/inoksan/
+!public/images/catalog/inoksan/**
 !public/images/brands/
 !public/images/brands/protek-hijyen.png
 
