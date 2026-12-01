@@ -64742,7 +64742,7 @@
     "price": "₺61.957,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1860 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p75-55-83.jpg"
+      "images/catalog/kef/web/fagor-co-350.jpg"
     ],
     "sku": "KEF25-FAGOR-CO-350",
     "model": "CO-350",
@@ -64764,7 +64764,7 @@
       "Fagor CO-350"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p75-55-83.jpg"
+    "image": "images/catalog/kef/web/fagor-co-350.jpg"
   },
   {
     "id": "kefkat__fagor__co-110",
@@ -64775,7 +64775,7 @@
     "price": "₺164.887,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p75-973-104.jpg"
+      "images/catalog/kef/web/fagor-co-110.jpg"
     ],
     "sku": "KEF25-FAGOR-CO-110",
     "model": "CO-110",
@@ -64797,7 +64797,7 @@
       "Fagor CO-110"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p75-973-104.jpg"
+    "image": "images/catalog/kef/web/fagor-co-110.jpg"
   },
   {
     "id": "kefkat__fagor__co-400-c",
@@ -64808,7 +64808,7 @@
     "price": "₺71.951,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2160 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p75-49-308.jpg"
+      "images/catalog/kef/web/fagor-co-400-c.jpg"
     ],
     "sku": "KEF25-FAGOR-CO-400-C",
     "model": "CO-400 C",
@@ -64830,7 +64830,7 @@
       "Fagor CO-400 C"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p75-49-308.jpg"
+    "image": "images/catalog/kef/web/fagor-co-400-c.jpg"
   },
   {
     "id": "kefkat__fagor__cco-160-l-d-hw",
@@ -64907,7 +64907,7 @@
     "price": "₺89.439,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2685 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p75-49-561.jpg"
+      "images/catalog/kef/web/fagor-co-500.jpg"
     ],
     "sku": "KEF25-FAGOR-CO-500",
     "model": "CO-500",
@@ -64929,7 +64929,7 @@
       "Fagor CO-500"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p75-49-561.jpg"
+    "image": "images/catalog/kef/web/fagor-co-500.jpg"
   },
   {
     "id": "kefkat__fagor__co-500-b",
@@ -64940,7 +64940,7 @@
     "price": "₺94.435,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2835 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p75-49-561.jpg"
+      "images/catalog/kef/web/fagor-co-500-b.jpg"
     ],
     "sku": "KEF25-FAGOR-CO-500-B",
     "model": "CO-500 B",
@@ -64962,7 +64962,7 @@
       "Fagor CO-500 B"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p75-49-561.jpg"
+    "image": "images/catalog/kef/web/fagor-co-500-b.jpg"
   },
   {
     "id": "kefkat__fagor__la-11-tp-2e-11-6-5",
@@ -64973,7 +64973,7 @@
     "price": "₺327.775,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9840 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p98-54-137.jpg"
+      "images/catalog/kef/web/fagor-la-11-tp-2e.jpg"
     ],
     "sku": "KEF25-FAGOR-LA-11-TP-2E-11-6-5",
     "model": "LA-11 TP 2E 11 6,5",
@@ -64995,7 +64995,7 @@
       "Fagor LA-11 TP 2E 11 6,5"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p98-54-137.jpg"
+    "image": "images/catalog/kef/web/fagor-la-11-tp-2e.jpg"
   },
   {
     "id": "kefkat__fagor__sr-11-mp-e-10-21-kg-h-12-55",
@@ -65006,7 +65006,7 @@
     "price": "₺219.849,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p98-980-150.jpg"
+      "images/catalog/kef/web/fagor-sr-11-mp-e.jpg"
     ],
     "sku": "KEF25-FAGOR-SR-11-MP-E-10-21-KG-H-12-55",
     "model": "SR-11 MP E 10 21 kg/h 12,55",
@@ -65028,7 +65028,7 @@
       "Fagor SR-11 MP E 10 21 kg/h 12,55"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p98-980-150.jpg"
+    "image": "images/catalog/kef/web/fagor-sr-11-mp-e.jpg"
   },
   {
     "id": "kefkat__fagor__la-14-tp-2e-14-9-5",
@@ -65039,7 +65039,7 @@
     "price": "₺456.020,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13690 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p98-54-137.jpg"
+      "images/catalog/kef/web/fagor-la-14-tp-2e.jpg"
     ],
     "sku": "KEF25-FAGOR-LA-14-TP-2E-14-9-5",
     "model": "LA-14 TP 2E 14 9,5",
@@ -65061,7 +65061,7 @@
       "Fagor LA-14 TP 2E 14 9,5"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p98-54-137.jpg"
+    "image": "images/catalog/kef/web/fagor-la-14-tp-2e.jpg"
   },
   {
     "id": "kefkat__fagor__la-18-tp-2e-18-12-75",
@@ -65072,7 +65072,7 @@
     "price": "₺562.280,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 16880 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p98-54-137.jpg"
+      "images/catalog/kef/web/fagor-la-18-tp-2e.jpg"
     ],
     "sku": "KEF25-FAGOR-LA-18-TP-2E-18-12-75",
     "model": "LA-18 TP 2E 18 12,75",
@@ -65094,7 +65094,7 @@
       "Fagor LA-18 TP 2E 18 12,75"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p98-54-137.jpg"
+    "image": "images/catalog/kef/web/fagor-la-18-tp-2e.jpg"
   },
   {
     "id": "kefkat__fagor__sr-23-mp-e-21-46-kg-h-24-97",
@@ -65105,7 +65105,7 @@
     "price": "₺266.484,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
     "images": [
-      "images/catalog/kef/p98-980-150.jpg"
+      "images/catalog/kef/web/fagor-sr-23-mp-e.jpg"
     ],
     "sku": "KEF25-FAGOR-SR-23-MP-E-21-46-KG-H-24-97",
     "model": "SR-23 MP E 21 46 kg/h 24,97",
@@ -65127,7 +65127,7 @@
       "Fagor SR-23 MP E 21 46 kg/h 24,97"
     ],
     "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p98-980-150.jpg"
+    "image": "images/catalog/kef/web/fagor-sr-23-mp-e.jpg"
   },
   {
     "id": "kefkat__fagor__sr-28-mp-e-25-55-kg-h-31-15",
