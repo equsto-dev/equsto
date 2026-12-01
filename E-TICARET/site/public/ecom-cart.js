@@ -98,6 +98,14 @@
     return parsePriceNum(s) === 0 && /\d/.test(s);
   }
 
+  function currentShopProductHref() {
+    try {
+      var path = String(location.pathname || '');
+      if (/\/shop\/[^/]+\/[^/]+/.test(path)) return path.split('?')[0];
+    } catch (e) {}
+    return '';
+  }
+
   function normalizeCartItem(x) {
     if (!x) return null;
     var n = String(x.n || '').trim();
@@ -115,6 +123,8 @@
       p: p,
       img: resolveCartItemImg(String(x.img || '').trim()),
       href: String(x.href || '').trim(),
+      sku: String(x.sku || x.model || '').trim(),
+      dept: String(x.dept || '').trim(),
       q: Math.max(1, Math.round(Number(x.q) || 1)),
       quote: quote,
     };
@@ -131,6 +141,8 @@
         if (it.p) map[it.id].p = it.p;
         if (it.img && !map[it.id].img) map[it.id].img = it.img;
         if (it.href && !map[it.id].href) map[it.id].href = it.href;
+        if (it.sku && !map[it.id].sku) map[it.id].sku = it.sku;
+        if (it.dept && !map[it.id].dept) map[it.id].dept = it.dept;
         if (it.quote) map[it.id].quote = true;
       } else {
         map[it.id] = it;
@@ -750,7 +762,9 @@
       c: el.getAttribute('data-eq-c') || '',
       p: el.getAttribute('data-eq-p') || '',
       img: el.getAttribute('data-eq-img') || '',
-      href: hrefFromCartTrigger(el),
+      href: hrefFromCartTrigger(el) || currentShopProductHref(),
+      sku: el.getAttribute('data-eq-sku') || '',
+      dept: el.getAttribute('data-eq-dept') || '',
       quote: el.getAttribute('data-eq-quote') === '1',
       q: q,
     };
@@ -786,7 +800,9 @@
     var imgSrc = imgEl ? imgEl.getAttribute('src') || imgEl.currentSrc || '' : '';
     var img = imgRaw || imgSrc || card.getAttribute('data-eq-img') || '';
     if (!n && !b) return null;
-    return { n: n, b: b, c: c, p: p, img: img };
+    var a = card.querySelector('a[href*="/shop/"]');
+    var href = a ? String(a.getAttribute('href') || '').trim() : '';
+    return { n: n, b: b, c: c, p: p, img: img, href: href };
   }
 
   function addFromCard(card) {
@@ -1586,10 +1602,22 @@
           }
         }
       }
-      if (hit && !line.href) {
-        var href = hrefFromCatalogRow(hit);
-        if (href) {
-          line.href = href;
+      if (hit) {
+        if (!line.href) {
+          var href = hrefFromCatalogRow(hit);
+          if (href) {
+            line.href = href;
+            changed = true;
+          }
+        }
+        var skuHit = String(hit.sku || hit.model || hit.urun_kodu || '').trim();
+        if (skuHit && !line.sku) {
+          line.sku = skuHit;
+          changed = true;
+        }
+        var deptHit = String(hit.dept || '').trim();
+        if (deptHit && !line.dept) {
+          line.dept = deptHit;
           changed = true;
         }
       }
@@ -3184,6 +3212,8 @@
         marka: x.b || '',
         ad: x.n || '',
         href: String(x.href || '').trim(),
+        sku: String(x.sku || '').trim(),
+        dept: String(x.dept || '').trim(),
         birim_fiyat_tl: birim,
         adet: adet,
         ara_toplam_tl: birim * adet,
@@ -3212,6 +3242,19 @@
     }
     attachFaturaPayload(payload, contact);
     return payload;
+  }
+
+  function ensureCartProductLinks(arr) {
+    return loadSiteCatalog()
+      .then(function (catalog) {
+        if (enrichCartLineImagesFromCatalog(arr, catalog || [])) {
+          save(arr);
+        }
+        return arr;
+      })
+      .catch(function () {
+        return arr;
+      });
   }
 
   function submitOrder() {
@@ -3272,13 +3315,16 @@
       });
     }
 
-    previewKupon(function (err, finalToplam, kuponData) {
-      if (err && f.kupon) {
-        if (btn) { btn.disabled = false; btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.order', 'Sipariş talebi'); }
-        toast(__cartT('cart.order_failed', 'Sipariş gönderilemedi: ') + err);
-        return;
-      }
-      sendOrder(finalToplam != null ? finalToplam : cartSubtotal(arr), kuponData);
+    ensureCartProductLinks(arr).then(function (ready) {
+      arr = ready || arr;
+      previewKupon(function (err, finalToplam, kuponData) {
+        if (err && f.kupon) {
+          if (btn) { btn.disabled = false; btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.order', 'Sipariş talebi'); }
+          toast(__cartT('cart.order_failed', 'Sipariş gönderilemedi: ') + err);
+          return;
+        }
+        sendOrder(finalToplam != null ? finalToplam : cartSubtotal(arr), kuponData);
+      });
     });
   }
 
@@ -3368,17 +3414,21 @@
       });
     }
 
-    previewKupon(function (err, finalToplam, kuponData) {
+    ensureCartProductLinks(arr).then(function (ready) {
       if (payGen !== checkoutPayGen) return;
-      if (err && f.kupon) {
-        if (btn) {
-          btn.disabled = false;
-          btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.pay', 'Ödeme Yap');
+      arr = ready || arr;
+      previewKupon(function (err, finalToplam, kuponData) {
+        if (payGen !== checkoutPayGen) return;
+        if (err && f.kupon) {
+          if (btn) {
+            btn.disabled = false;
+            btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.pay', 'Ödeme Yap');
+          }
+          toast(__cartT('cart.pay_failed', 'Ödeme başlatılamadı: ') + err);
+          return;
         }
-        toast(__cartT('cart.pay_failed', 'Ödeme başlatılamadı: ') + err);
-        return;
-      }
-      sendPay(finalToplam != null ? finalToplam : cartSubtotal(arr), kuponData);
+        sendPay(finalToplam != null ? finalToplam : cartSubtotal(arr), kuponData);
+      });
     });
   }
 

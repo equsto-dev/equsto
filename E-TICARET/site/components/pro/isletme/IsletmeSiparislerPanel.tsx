@@ -2,7 +2,7 @@
 
 import { ProTable } from "@ant-design/pro-components";
 import { App, Button, Drawer, Select, Space, Table, Tag, Typography } from "antd";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import AdminAlanFormu, { type AlanSection } from "@/components/pro/isletme/AdminAlanFormu";
 import { mailHref, telHref, waHref } from "@/lib/isletme/iletisim-link";
 import { shopProductPath } from "@/lib/isletme/urun-href";
@@ -70,13 +70,18 @@ function siparisFormu(detail: SiparisAdminRow): AlanSection[] {
   return [musteri, ...siparisNotBolumleri(parseSiparisNot(detail.not_))];
 }
 
-export default function IsletmeSiparislerPanel() {
+export default function IsletmeSiparislerPanel({
+  focusSiparis,
+}: {
+  focusSiparis?: string | null;
+}) {
   const { message, modal } = App.useApp();
   const [loading, setLoading] = useState(true);
   const [rows, setRows] = useState<SiparisAdminRow[]>([]);
   const [detail, setDetail] = useState<SiparisAdminRow | null>(null);
   const [odemeBusy, setOdemeBusy] = useState(false);
   const tablePagination = useAdminTablePagination();
+  const focusedRef = useRef("");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -107,6 +112,18 @@ export default function IsletmeSiparislerPanel() {
     }
   }
 
+  function syncSiparisUrl(siparisNo: string | null) {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("tab", "siparisler");
+      if (siparisNo) url.searchParams.set("siparis", siparisNo);
+      else url.searchParams.delete("siparis");
+      window.history.replaceState(null, "", `${url.pathname}?${url.searchParams.toString()}`);
+    } catch {
+      /* ignore */
+    }
+  }
+
   async function openDetail(id: string) {
     const res = await fetchSiparis(id);
     if (res.error || !res.row) {
@@ -114,7 +131,20 @@ export default function IsletmeSiparislerPanel() {
       return;
     }
     setDetail(res.row);
+    syncSiparisUrl(res.row.siparis_no);
   }
+
+  useEffect(() => {
+    const key = String(focusSiparis || "").trim();
+    if (!key || loading || !rows.length) return;
+    if (focusedRef.current === key) return;
+    const hit = rows.find(
+      (r) => r.siparis_no === key || r.id === key,
+    );
+    if (!hit) return;
+    focusedRef.current = key;
+    void openDetail(hit.id);
+  }, [focusSiparis, loading, rows]);
 
   async function onCapture() {
     if (!detail) return;
@@ -189,7 +219,15 @@ export default function IsletmeSiparislerPanel() {
             title: "No",
             dataIndex: "siparis_no",
             render: (_, r) => (
-              <Typography.Link onClick={() => openDetail(r.id)}>{r.siparis_no}</Typography.Link>
+              <Typography.Link
+                href={`/yonetim/isletme?tab=siparisler&siparis=${encodeURIComponent(r.siparis_no)}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  void openDetail(r.id);
+                }}
+              >
+                {r.siparis_no}
+              </Typography.Link>
             ),
           },
           { title: "Müşteri", dataIndex: "musteri_ad" },
@@ -228,7 +266,10 @@ export default function IsletmeSiparislerPanel() {
       <Drawer
         title={detail ? `Sipariş ${detail.siparis_no}` : "Detay"}
         open={!!detail}
-        onClose={() => setDetail(null)}
+        onClose={() => {
+          setDetail(null);
+          syncSiparisUrl(null);
+        }}
         width={640}
       >
         {detail && (

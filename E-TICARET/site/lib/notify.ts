@@ -1,4 +1,6 @@
 import type { Musteri, Siparis } from "@/lib/prisma";
+import { skuPathSlug } from "@/lib/catalog-product-slug";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 import { appendWaChatMessage, isInternalWhatsAppPhone } from "@/lib/wa-chat";
 import { normalizeWaRecipient } from "@/lib/whatsapp/config";
 import { encodeWaMeQueryText } from "@/lib/whatsapp/encode-text";
@@ -12,6 +14,7 @@ import {
   whatsAppSendConfigured,
 } from "@/lib/whatsapp";
 import { ownerWhatsAppAlertText } from "@/lib/notify-lead-format";
+import { resolveShopDept } from "@/lib/shop/category-dept";
 
 export { leadBodyForWhatsApp, ownerWhatsAppAlertText } from "@/lib/notify-lead-format";
 
@@ -59,6 +62,13 @@ function telegramChatId(): string {
 
 function siteUrl(): string {
   return env("NEXT_PUBLIC_SITE_URL") || "https://equsto.com";
+}
+
+function isletmeSiparisUrl(siparisNo: string): string {
+  const no = String(siparisNo || "").trim();
+  const base = `${siteUrl()}/yonetim/isletme?tab=siparisler`;
+  if (!no) return base;
+  return `${base}&siparis=${encodeURIComponent(no)}`;
 }
 
 function smsE164(): string {
@@ -111,15 +121,38 @@ function escapeHtml(s: string): string {
 const WA_CHAT_LINE = /^(WhatsApp \(müşteriye yaz\): )(https:\/\/wa\.me\/\d+)(?:\?text=\S+)?$/;
 const HAZIR_PREFIX = "Hazır mesaj: ";
 const NOTIFY_FIELD =
-  /^(Panel|Zaman|Kim|Tel|E-posta|Kaynak|Referans|Müşteri|Konsept|Tutar|Sipariş|Ödeme|Kalem|Not|Mesaj|Sayfa|WhatsApp)\b/;
+  /^(Panel|Zaman|Kim|Tel|E-posta|Kaynak|Referans|Müşteri|Konsept|Tutar|Sipariş|Ödeme|Kalem|Ürünler|Not|Mesaj|Sayfa|WhatsApp)\b/;
+const SIPARIS_NO_LINE = /^Sipariş:\s*(EQ-[A-Za-z0-9-]+)\s*$/i;
+
+function linkifyPlainLine(raw: string): string {
+  const re = /(https?:\/\/[^\s]+)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  const parts: string[] = [];
+  while ((m = re.exec(raw))) {
+    parts.push(escapeHtml(raw.slice(last, m.index)));
+    const url = m[1];
+    parts.push(`<a href="${escapeHtml(url)}">${escapeHtml(url)}</a>`);
+    last = m.index + url.length;
+  }
+  parts.push(escapeHtml(raw.slice(last)));
+  return parts.join("");
+}
 
 function formatNotifyLinesHtml(raw: string, lineJoin: string): string {
   const lines = raw.split("\n");
   const out: string[] = [];
   for (let i = 0; i < lines.length; i++) {
+    const siparisNo = lines[i].match(SIPARIS_NO_LINE);
+    if (siparisNo) {
+      const no = siparisNo[1];
+      const href = isletmeSiparisUrl(no);
+      out.push(`Sipariş: <a href="${escapeHtml(href)}">${escapeHtml(no)}</a>`);
+      continue;
+    }
     const m = lines[i].match(WA_CHAT_LINE);
     if (!m) {
-      out.push(escapeHtml(lines[i]));
+      out.push(linkifyPlainLine(lines[i]));
       continue;
     }
     const label = m[1];
@@ -438,9 +471,45 @@ export async function notifyCustomerLeadAck(m: Musteri): Promise<void> {
   }).catch((e) => console.error("[wa-chat] customer ack", e));
 }
 
+function siparisUrunSatirlari(s: Siparis): string[] {
+  const kalemler = Array.isArray(s.kalemler) ? (s.kalemler as unknown[]) : [];
+  const lines: string[] = [];
+  for (const raw of kalemler) {
+    if (!raw || typeof raw !== "object") continue;
+    const row = raw as Record<string, unknown>;
+    const name = String(row.ad || row.name || "").trim() || "Ürün";
+    const adet = Math.max(1, Number(row.adet ?? 1) || 1);
+    const label = adet > 1 ? `${name} ×${adet}` : name;
+    let path =
+      shopProductPath(row.href) ||
+      shopProductPath(row.url) ||
+      shopProductPath(row.product_url);
+    if (!path) {
+      const sku = String(row.sku || row.model || row.urun_kodu || "").trim();
+      const dept =
+        resolveShopDept({
+          dept: row.dept,
+          category: row.kategori || row.category,
+        }) || "";
+      const slug = sku ? skuPathSlug(sku) : "";
+      if (dept && slug) path = `/shop/${dept}/${slug}`;
+    }
+    if (path) {
+      lines.push(`• ${label}`);
+      lines.push(`  ${siteUrl()}${path}`);
+    } else {
+      lines.push(`• ${label}`);
+    }
+  }
+  if (!lines.length) return [];
+  return ["Ürünler:", ...lines];
+}
+
 function siparisBody(s: Siparis): string {
+  const panel = isletmeSiparisUrl(s.siparisNo);
   return [
     `Sipariş: ${s.siparisNo}`,
+    panel,
     `Müşteri: ${s.musteriAd || "—"}`,
     s.musteriTel ? `Tel: ${s.musteriTel}` : "",
     s.musteriMail ? `E-posta: ${s.musteriMail}` : "",
@@ -448,11 +517,12 @@ function siparisBody(s: Siparis): string {
     `Kalem: ${s.toplamKalem} · Adet: ${s.toplamAdet}`,
     `Tutar: ₺${Number(s.toplamTl)}`,
     s.kaynak ? `Kaynak: ${s.kaynak}` : "",
+    ...siparisUrunSatirlari(s),
     ...customerWhatsAppLines(
       s.musteriTel,
       `Sipariş ${s.siparisNo} (${Number(s.toplamTl)} TL) hakkında yazıyorum.`,
     ),
-    `Panel: ${siteUrl()}/yonetim/isletme`,
+    `Panel: ${panel}`,
   ]
     .filter(Boolean)
     .join("\n");

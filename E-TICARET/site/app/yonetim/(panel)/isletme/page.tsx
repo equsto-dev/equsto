@@ -73,10 +73,10 @@ function isTabKey(v: string | null): v is TabKey {
   return !!v && (TAB_KEYS as readonly string[]).includes(v);
 }
 
-function tabPanel(key: TabKey) {
+function tabPanel(key: TabKey, focusSiparis: string | null) {
   switch (key) {
     case "siparisler":
-      return <IsletmeSiparislerPanel />;
+      return <IsletmeSiparislerPanel focusSiparis={focusSiparis} />;
     case "teklifler":
       return <IsletmeTekliflerPanel />;
     case "pfos":
@@ -102,11 +102,14 @@ function IsletmePageInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const rawTab = searchParams.get("tab");
+  const focusSiparis = String(searchParams.get("siparis") || "").trim() || null;
   const activeTab: TabKey = isTabKey(rawTab) ? rawTab : "siparisler";
 
   function onTabChange(key: string) {
     const next = isTabKey(key) ? key : "siparisler";
-    router.replace(`/yonetim/isletme?tab=${next}`, { scroll: false });
+    const qs = new URLSearchParams();
+    qs.set("tab", next);
+    router.replace(`/yonetim/isletme?${qs.toString()}`, { scroll: false });
   }
 
   return (
@@ -126,7 +129,7 @@ function IsletmePageInner() {
                 <ShoppingOutlined /> Siparişler
               </>
             ),
-            children: tabPanel("siparisler"),
+            children: tabPanel("siparisler", focusSiparis),
           },
           {
             key: "teklifler",
@@ -135,7 +138,7 @@ function IsletmePageInner() {
                 <FileTextOutlined /> Teklifler
               </>
             ),
-            children: tabPanel("teklifler"),
+            children: tabPanel("teklifler", null),
           },
           {
             key: "pfos",
@@ -144,7 +147,7 @@ function IsletmePageInner() {
                 <ExperimentOutlined /> PFOS
               </>
             ),
-            children: tabPanel("pfos"),
+            children: tabPanel("pfos", null),
           },
           {
             key: "mesajlar",
@@ -153,7 +156,7 @@ function IsletmePageInner() {
                 <MessageOutlined /> Mesajlar
               </>
             ),
-            children: tabPanel("mesajlar"),
+            children: tabPanel("mesajlar", null),
           },
           {
             key: "musteriler",
@@ -162,7 +165,7 @@ function IsletmePageInner() {
                 <TeamOutlined /> Müşteriler
               </>
             ),
-            children: tabPanel("musteriler"),
+            children: tabPanel("musteriler", null),
           },
           {
             key: "raporlar",
@@ -171,7 +174,7 @@ function IsletmePageInner() {
                 <BarChartOutlined /> Raporlar
               </>
             ),
-            children: tabPanel("raporlar"),
+            children: tabPanel("raporlar", null),
           },
           {
             key: "kullanici",
@@ -180,7 +183,7 @@ function IsletmePageInner() {
                 <UserOutlined /> Kullanıcı raporu
               </>
             ),
-            children: tabPanel("kullanici"),
+            children: tabPanel("kullanici", null),
           },
           {
             key: "ayarlar",
@@ -189,7 +192,7 @@ function IsletmePageInner() {
                 <SettingOutlined /> Ayarlar
               </>
             ),
-            children: tabPanel("ayarlar"),
+            children: tabPanel("ayarlar", null),
           },
           {
             key: "pazarlama",
@@ -198,7 +201,7 @@ function IsletmePageInner() {
                 <TagOutlined /> Pazarlama
               </>
             ),
-            children: tabPanel("pazarlama"),
+            children: tabPanel("pazarlama", null),
           },
         ]}
       />
