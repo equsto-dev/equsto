@@ -3417,6 +3417,8 @@
       return;
     }
     if (e.target.closest('#equsto-checkout-place')) {
+      var placeEl = e.target.closest('#equsto-checkout-place');
+      if (placeEl && placeEl.dataset.eqCartBound === '1') return;
       e.preventDefault();
       placeCheckout();
       return;
@@ -3582,6 +3584,9 @@
       });
     }
     window.addEventListener('equsto-cart-changed', onCartChangedRemote);
+    if (/\/odeme\/basarili\/?$/.test(location.pathname)) {
+      clearAll();
+    }
     if (isCartPage()) {
       bindCartPageActions();
       renderPanelList();

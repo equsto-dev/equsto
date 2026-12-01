@@ -156,11 +156,13 @@ export async function createSiparis(
     notify?: boolean;
     odemeDurum?: OdemeDurum;
     odemeGateway?: string | null;
+    client?: Prisma.TransactionClient;
   },
 ) {
   const data = normalizeSiparisPayload(body);
   const err = validateSiparisCreate(data);
   if (err) throw new Error(err);
+  const write = opts?.client ?? db;
 
   const musteriAd = data.musteri_ad || data.musteri?.ad || "";
   const musteriTel = data.musteri?.telefon || "";
@@ -169,7 +171,7 @@ export async function createSiparis(
 
   let siparisNo = genSiparisNo();
   for (let i = 0; i < 5; i++) {
-    const exists = await db.siparis.findUnique({ where: { siparisNo } });
+    const exists = await write.siparis.findUnique({ where: { siparisNo } });
     if (!exists) break;
     siparisNo = genSiparisNo();
   }
@@ -178,7 +180,7 @@ export async function createSiparis(
     ? (data.durum as SiparisDurum)
     : "beklemede";
 
-  const row = await db.siparis.create({
+  const row = await write.siparis.create({
     data: {
       siparisNo,
       musteriAd,

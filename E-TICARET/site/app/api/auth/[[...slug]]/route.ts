@@ -229,11 +229,27 @@ async function action(req: NextRequest, ctx: Ctx): Promise<Response> {
     const memberId = await getMemberIdByToken(token);
     if (!session || !memberId) return err("Oturum geçersiz", 401);
 
-    const orders = await db.siparis.findMany({
-      where: {
-        OR: [{ musteriId: memberId }, { musteriMail: session.user.email }],
-      },
-      orderBy: { createdAt: "desc" },
+    const orders = (
+      await db.siparis.findMany({
+        where: {
+          OR: [{ musteriId: memberId }, { musteriMail: session.user.email }],
+        },
+        orderBy: { createdAt: "desc" },
+      })
+    ).filter((order) => {
+      const kart =
+        String(order.kaynak || "").includes("kart") ||
+        order.odemeGateway === "tepeplatform" ||
+        order.odemeGateway === "iyzico";
+      if (!kart) return true;
+      return (
+        order.odemeDurum === "tahsil" ||
+        order.odemeDurum === "provizyon" ||
+        order.odemeDurum === "iade" ||
+        order.durum === "hazirlaniyor" ||
+        order.durum === "kargoda" ||
+        order.durum === "teslim"
+      );
     });
 
     const quotes = await db.teklif.findMany({

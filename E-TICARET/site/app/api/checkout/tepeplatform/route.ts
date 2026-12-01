@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
     });
     const result = await initTepeplatformCheckout(body);
     const kupon = String(body.kupon_kod ?? "").trim();
-    if (kupon) {
+    if (kupon && !result.reused) {
       await incrementKuponUsage(kupon).catch(() => {});
     }
     return adminOk(

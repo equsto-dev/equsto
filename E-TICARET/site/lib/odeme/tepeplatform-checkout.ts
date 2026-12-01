@@ -21,6 +21,8 @@ export type CheckoutInitResult = {
   checkoutUrl: string;
   sessionId: string;
   orderRef: string;
+  /** Aynı sepet isteği ikinci kez geldiyse yeni sipariş açılmaz. */
+  reused?: boolean;
 };
 
 function dec(v: Prisma.Decimal | null | undefined): number {
@@ -119,14 +121,52 @@ export async function initTepeplatformCheckout(
     durum: "beklemede",
   };
 
-  const row = await createSiparis(orderBody, {
-    notify: false,
-    odemeDurum: "bekliyor",
-    odemeGateway: "tepeplatform",
+  const istekId = String(body.istek_id || "").trim().slice(0, 80);
+  const since = new Date(Date.now() - 30 * 60 * 1000);
+  const claimed = await db.$transaction(async (tx) => {
+    if (istekId) {
+      await tx.$queryRaw`SELECT pg_advisory_xact_lock(hashtext(${`eqck:${istekId}`}))`;
+      const existing = await tx.siparis.findFirst({
+        where: {
+          odemeDurum: "bekliyor",
+          durum: "beklemede",
+          createdAt: { gte: since },
+          payload: { path: ["istek_id"], equals: istekId },
+        },
+        orderBy: { createdAt: "desc" },
+      });
+      if (existing) return { siparis: existing, reused: true as const };
+    }
+    const created = await createSiparis(orderBody, {
+      notify: false,
+      odemeDurum: "bekliyor",
+      odemeGateway: "tepeplatform",
+      client: tx,
+    });
+    const siparis = await tx.siparis.findUniqueOrThrow({ where: { id: created.id } });
+    return { siparis, reused: false as const };
   });
 
-  const siparis = await db.siparis.findUniqueOrThrow({ where: { id: row.id } });
+  const siparis = claimed.siparis;
   const orderRef = siparis.siparisNo;
+  const prevPay =
+    siparis.odemePayload && typeof siparis.odemePayload === "object"
+      ? (siparis.odemePayload as Record<string, unknown>)
+      : {};
+  const prevInit =
+    prevPay.init && typeof prevPay.init === "object"
+      ? (prevPay.init as Record<string, unknown>)
+      : {};
+  const existingUrl = String(prevInit.checkoutUrl || "").trim();
+  if (claimed.reused && existingUrl && siparis.odemePaymentId) {
+    return {
+      siparis: siparisToAdmin(siparis),
+      checkoutUrl: existingUrl,
+      sessionId: siparis.odemePaymentId,
+      orderRef,
+      reused: true,
+    };
+  }
   const musteri =
     body.musteri && typeof body.musteri === "object"
       ? (body.musteri as Record<string, unknown>)
@@ -197,6 +237,7 @@ export async function initTepeplatformCheckout(
     checkoutUrl: String(init.checkoutUrl),
     sessionId: String(init.sessionId),
     orderRef,
+    reused: claimed.reused,
   };
 }
 

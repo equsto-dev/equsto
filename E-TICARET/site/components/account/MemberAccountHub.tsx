@@ -98,6 +98,19 @@ function providerLabel(provider: string) {
   return provider || "—";
 }
 
+function orderStatusLabel(order: { durum?: string; odemeDurum?: string }): string {
+  const durum = String(order.durum || "");
+  const odeme = String(order.odemeDurum || "");
+  if (durum === "iptal" || odeme === "iptal") return "İptal";
+  if (odeme === "iade") return "İade edildi";
+  if (durum === "teslim") return "Teslim edildi";
+  if (durum === "kargoda") return "Kargoda";
+  if (durum === "hazirlaniyor") return "Hazırlanıyor";
+  if (odeme === "tahsil") return "Ödendi";
+  if (odeme === "bekliyor") return "Ödeme bekliyor";
+  return "Beklemede";
+}
+
 export default function MemberAccountHub() {
   const [profile, setProfile] = useState<MemberProfile | null>(null);
   const [ready, setReady] = useState(false);
@@ -432,6 +445,7 @@ export default function MemberAccountHub() {
               <tbody>
                 {orders.map((order) => {
                   const dateStr = order.createdAt ? new Date(order.createdAt).toLocaleDateString("tr-TR") : "—";
+                  const durumLabel = orderStatusLabel(order);
                   return (
                     <tr key={order.id} style={{ borderBottom: "1px solid #dde1ea" }}>
                       <td style={{ padding: "12px 10px", fontSize: "0.88rem", fontWeight: "600", color: "#001e50" }}>
@@ -453,7 +467,7 @@ export default function MemberAccountHub() {
                           background: order.durum === "teslim" ? "#e6f4ea" : order.durum === "beklemede" ? "#fff8e6" : "#eef3fb",
                           color: order.durum === "teslim" ? "#137333" : order.durum === "beklemede" ? "#b06000" : "#001e50",
                         }}>
-                          {order.durum}
+                          {durumLabel}
                         </span>
                       </td>
                       <td style={{ padding: "12px 10px", fontSize: "0.88rem", fontWeight: "600", color: "#1a1d2b", textAlign: "right" }}>
