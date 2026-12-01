@@ -59915,7 +59915,9 @@
     "name": "BWT KIT 20",
     "price": "₺11.659,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p30-124-128.jpg"
+    ],
     "sku": "KEF25-BWT-KIT-20",
     "model": "KIT 20",
     "fiyat_tl": 11659,
@@ -59935,7 +59937,8 @@
       "KIT 20",
       "BWT KIT 20"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p30-124-128.jpg"
   },
   {
     "id": "kefkat__bwt__kit-25",
@@ -59945,7 +59948,9 @@
     "name": "BWT KIT 25",
     "price": "₺13.990,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 420 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p30-124-128.jpg"
+    ],
     "sku": "KEF25-BWT-KIT-25",
     "model": "KIT 25",
     "fiyat_tl": 13990,
@@ -59965,7 +59970,8 @@
       "KIT 25",
       "BWT KIT 25"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p30-124-128.jpg"
   },
   {
     "id": "kefkat__bwt__kit-30",
@@ -59975,7 +59981,9 @@
     "name": "BWT KIT 30",
     "price": "₺17.655,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 530 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p30-124-128.jpg"
+    ],
     "sku": "KEF25-BWT-KIT-30",
     "model": "KIT 30",
     "fiyat_tl": 17655,
@@ -59995,7 +60003,8 @@
       "KIT 30",
       "BWT KIT 30"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p30-124-128.jpg"
   },
   {
     "id": "kefkat__bwt__kit-35",
@@ -60005,7 +60014,9 @@
     "name": "BWT KIT 35",
     "price": "₺20.652,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 620 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p30-124-128.jpg"
+    ],
     "sku": "KEF25-BWT-KIT-35",
     "model": "KIT 35",
     "fiyat_tl": 20652,
@@ -60025,7 +60036,8 @@
       "KIT 35",
       "BWT KIT 35"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p30-124-128.jpg"
   },
   {
     "id": "kefkat__dalla-corte__zero-2-classic-gr",
@@ -60035,7 +60047,9 @@
     "name": "Dalla Corte ZERO 2 CLASSIC GR",
     "price": "₺799.451,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 24000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p11-972-642.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ZERO-2-CLASSIC-GR",
     "model": "ZERO 2 CLASSIC GR",
     "fiyat_tl": 799451,
@@ -60055,7 +60069,8 @@
       "ZERO 2 CLASSIC GR",
       "Dalla Corte ZERO 2 CLASSIC GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p11-972-642.jpg"
   },
   {
     "id": "kefkat__dalla-corte__zero-2-barista-gr",
@@ -60065,7 +60080,9 @@
     "name": "Dalla Corte ZERO 2 BARISTA GR",
     "price": "₺886.058,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 26600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p11-52-649.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ZERO-2-BARISTA-GR",
     "model": "ZERO 2 BARISTA GR",
     "fiyat_tl": 886058,
@@ -60085,7 +60102,8 @@
       "ZERO 2 BARISTA GR",
       "Dalla Corte ZERO 2 BARISTA GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p11-52-649.jpg"
   },
   {
     "id": "kefkat__dalla-corte__zero-3-classic-gr",
@@ -60095,7 +60113,9 @@
     "name": "Dalla Corte ZERO 3 CLASSIC GR",
     "price": "₺932.692,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p11-972-642.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ZERO-3-CLASSIC-GR",
     "model": "ZERO 3 CLASSIC GR",
     "fiyat_tl": 932692,
@@ -60115,7 +60135,8 @@
       "ZERO 3 CLASSIC GR",
       "Dalla Corte ZERO 3 CLASSIC GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p11-972-642.jpg"
   },
   {
     "id": "kefkat__dalla-corte__zero-3-barista-gr",
@@ -60125,7 +60146,9 @@
     "name": "Dalla Corte ZERO 3 BARISTA GR",
     "price": "₺1.062.603,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 31900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p11-52-649.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ZERO-3-BARISTA-GR",
     "model": "ZERO 3 BARISTA GR",
     "fiyat_tl": 1062603,
@@ -60145,7 +60168,8 @@
       "ZERO 3 BARISTA GR",
       "Dalla Corte ZERO 3 BARISTA GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p11-52-649.jpg"
   },
   {
     "id": "kefkat__dalla-corte__xt-barista-2-gr",
@@ -60155,7 +60179,9 @@
     "name": "Dalla Corte XT BARISTA 2 GR",
     "price": "₺659.547,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 19800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p12-47-661.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-XT-BARISTA-2-GR",
     "model": "XT BARISTA 2 GR",
     "fiyat_tl": 659547,
@@ -60175,7 +60201,8 @@
       "XT BARISTA 2 GR",
       "Dalla Corte XT BARISTA 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p12-47-661.jpg"
   },
   {
     "id": "kefkat__dalla-corte__xt-classic-2-gr",
@@ -60185,7 +60212,9 @@
     "name": "Dalla Corte XT CLASSIC 2 GR",
     "price": "₺592.926,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p12-971-665.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-2-GR",
     "model": "XT CLASSIC 2 GR",
     "fiyat_tl": 592926,
@@ -60205,7 +60234,8 @@
       "XT CLASSIC 2 GR",
       "Dalla Corte XT CLASSIC 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p12-971-665.jpg"
   },
   {
     "id": "kefkat__dalla-corte__xt-barista-3-gr",
@@ -60215,7 +60245,9 @@
     "name": "Dalla Corte XT BARISTA 3 GR",
     "price": "₺766.140,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p12-47-661.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-XT-BARISTA-3-GR",
     "model": "XT BARISTA 3 GR",
     "fiyat_tl": 766140,
@@ -60235,7 +60267,8 @@
       "XT BARISTA 3 GR",
       "Dalla Corte XT BARISTA 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p12-47-661.jpg"
   },
   {
     "id": "kefkat__dalla-corte__xt-classic-3-gr",
@@ -60245,7 +60278,9 @@
     "name": "Dalla Corte XT CLASSIC 3 GR",
     "price": "₺699.519,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p12-971-665.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-XT-CLASSIC-3-GR",
     "model": "XT CLASSIC 3 GR",
     "fiyat_tl": 699519,
@@ -60265,7 +60300,8 @@
       "XT CLASSIC 3 GR",
       "Dalla Corte XT CLASSIC 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p12-971-665.jpg"
   },
   {
     "id": "kefkat__dalla-corte__evo-hv-2-gr",
@@ -60275,7 +60311,9 @@
     "name": "Dalla Corte EVO HV 2 GR",
     "price": "₺413.049,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 12400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p13-971-632.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-EVO-HV-2-GR",
     "model": "EVO HV 2 GR",
     "fiyat_tl": 413049,
@@ -60295,7 +60333,8 @@
       "EVO HV 2 GR",
       "Dalla Corte EVO HV 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p13-971-632.jpg"
   },
   {
     "id": "kefkat__dalla-corte__icon-hv-2-gr",
@@ -60305,7 +60344,9 @@
     "name": "Dalla Corte ICON HV 2 GR",
     "price": "₺592.926,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p13-52-634.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ICON-HV-2-GR",
     "model": "ICON HV 2 GR",
     "fiyat_tl": 592926,
@@ -60325,7 +60366,8 @@
       "ICON HV 2 GR",
       "Dalla Corte ICON HV 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p13-52-634.jpg"
   },
   {
     "id": "kefkat__dalla-corte__evo-hv-3-gr",
@@ -60335,7 +60377,9 @@
     "name": "Dalla Corte EVO HV 3 GR",
     "price": "₺479.670,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 14400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p13-971-632.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-EVO-HV-3-GR",
     "model": "EVO HV 3 GR",
     "fiyat_tl": 479670,
@@ -60355,7 +60399,8 @@
       "EVO HV 3 GR",
       "Dalla Corte EVO HV 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p13-971-632.jpg"
   },
   {
     "id": "kefkat__dalla-corte__icon-hv-3-gr",
@@ -60365,7 +60410,9 @@
     "name": "Dalla Corte ICON HV 3 GR",
     "price": "₺699.519,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p13-52-634.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-ICON-HV-3-GR",
     "model": "ICON HV 3 GR",
     "fiyat_tl": 699519,
@@ -60385,7 +60432,8 @@
       "ICON HV 3 GR",
       "Dalla Corte ICON HV 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p13-52-634.jpg"
   },
   {
     "id": "kefkat__dalla-corte__mina",
@@ -60395,7 +60443,9 @@
     "name": "Dalla Corte MINA",
     "price": "₺393.063,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 11800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p14-51-443.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-MINA",
     "model": "MINA",
     "fiyat_tl": 393063,
@@ -60415,7 +60465,8 @@
       "MINA",
       "Dalla Corte MINA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p14-51-443.jpg"
   },
   {
     "id": "kefkat__dalla-corte__studio-aqua",
@@ -60425,7 +60476,9 @@
     "name": "Dalla Corte STUDIO AQUA",
     "price": "₺219.849,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p14-63-625.jpg"
+    ],
     "sku": "KEF25-DALLA-CORTE-STUDIO-AQUA",
     "model": "STUDIO AQUA",
     "fiyat_tl": 219849,
@@ -60445,7 +60498,8 @@
       "STUDIO AQUA",
       "Dalla Corte STUDIO AQUA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p14-63-625.jpg"
   },
   {
     "id": "kefkat__eureka__atom",
@@ -60455,7 +60509,9 @@
     "name": "Eureka ATOM",
     "price": "₺83.276,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p34-972-70.jpg"
+    ],
     "sku": "KEF25-EUREKA-ATOM",
     "model": "ATOM",
     "fiyat_tl": 83276,
@@ -60475,7 +60531,8 @@
       "ATOM",
       "Eureka ATOM"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p34-972-70.jpg"
   },
   {
     "id": "kefkat__eureka__helios-75",
@@ -60485,7 +60542,9 @@
     "name": "Eureka HELIOS 75",
     "price": "₺69.952,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p34-70-295.jpg"
+    ],
     "sku": "KEF25-EUREKA-HELIOS-75",
     "model": "HELIOS 75",
     "fiyat_tl": 69952,
@@ -60505,7 +60564,8 @@
       "HELIOS 75",
       "Eureka HELIOS 75"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p34-70-295.jpg"
   },
   {
     "id": "kefkat__eureka__atom-specialty-75",
@@ -60515,7 +60575,9 @@
     "name": "Eureka ATOM SPECIALTY 75",
     "price": "₺65.955,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1980 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p34-987-318.jpg"
+    ],
     "sku": "KEF25-EUREKA-ATOM-SPECIALTY-75",
     "model": "ATOM SPECIALTY 75",
     "fiyat_tl": 65955,
@@ -60535,7 +60597,8 @@
       "ATOM SPECIALTY 75",
       "Eureka ATOM SPECIALTY 75"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p34-987-318.jpg"
   },
   {
     "id": "kefkat__eureka__helios-65",
@@ -60545,7 +60608,9 @@
     "name": "Eureka HELIOS 65",
     "price": "₺53.297,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p34-71-557.jpg"
+    ],
     "sku": "KEF25-EUREKA-HELIOS-65",
     "model": "HELIOS 65",
     "fiyat_tl": 53297,
@@ -60565,7 +60630,8 @@
       "HELIOS 65",
       "Eureka HELIOS 65"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p34-71-557.jpg"
   },
   {
     "id": "kefkat__eureka__zenith-65-neo",
@@ -60575,7 +60641,9 @@
     "name": "Eureka ZENITH 65 NEO",
     "price": "₺44.969,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p34-962-559.jpg"
+    ],
     "sku": "KEF25-EUREKA-ZENITH-65-NEO",
     "model": "ZENITH 65 NEO",
     "fiyat_tl": 44969,
@@ -60595,7 +60663,8 @@
       "ZENITH 65 NEO",
       "Eureka ZENITH 65 NEO"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p34-962-559.jpg"
   },
   {
     "id": "kefkat__eureka__easy",
@@ -60605,7 +60674,9 @@
     "name": "Eureka EASY",
     "price": "₺11.659,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-986-83.jpg"
+    ],
     "sku": "KEF25-EUREKA-EASY",
     "model": "EASY",
     "fiyat_tl": 11659,
@@ -60625,7 +60696,8 @@
       "EASY",
       "Eureka EASY"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-986-83.jpg"
   },
   {
     "id": "kefkat__eureka__mcd4-drogheria",
@@ -60635,7 +60707,9 @@
     "name": "Eureka MCD4 DROGHERIA",
     "price": "₺76.614,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-51-62.jpg"
+    ],
     "sku": "KEF25-EUREKA-MCD4-DROGHERIA",
     "model": "MCD4 DROGHERIA",
     "fiyat_tl": 76614,
@@ -60655,7 +60729,8 @@
       "MCD4 DROGHERIA",
       "Eureka MCD4 DROGHERIA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-51-62.jpg"
   },
   {
     "id": "kefkat__eureka__mignon-specialita",
@@ -60665,7 +60740,9 @@
     "name": "Eureka MIGNON SPECIALITA",
     "price": "₺24.983,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-978-292.jpg"
+    ],
     "sku": "KEF25-EUREKA-MIGNON-SPECIALITA",
     "model": "MIGNON SPECIALITA",
     "fiyat_tl": 24983,
@@ -60685,7 +60762,8 @@
       "MIGNON SPECIALITA",
       "Eureka MIGNON SPECIALITA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-978-292.jpg"
   },
   {
     "id": "kefkat__eureka__atom-pro",
@@ -60695,7 +60773,9 @@
     "name": "Eureka ATOM PRO",
     "price": "₺81.611,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-73-343.jpg"
+    ],
     "sku": "KEF25-EUREKA-ATOM-PRO",
     "model": "ATOM PRO",
     "fiyat_tl": 81611,
@@ -60715,7 +60795,8 @@
       "ATOM PRO",
       "Eureka ATOM PRO"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-73-343.jpg"
   },
   {
     "id": "kefkat__eureka__mignon-perfetto",
@@ -60725,7 +60806,9 @@
     "name": "Eureka MIGNON PERFETTO",
     "price": "₺26.648,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-983-516.jpg"
+    ],
     "sku": "KEF25-EUREKA-MIGNON-PERFETTO",
     "model": "MIGNON PERFETTO",
     "fiyat_tl": 26648,
@@ -60745,7 +60828,8 @@
       "MIGNON PERFETTO",
       "Eureka MIGNON PERFETTO"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-983-516.jpg"
   },
   {
     "id": "kefkat__eureka__sg-85-barista",
@@ -60755,7 +60839,9 @@
     "name": "Eureka SG 85 BARISTA",
     "price": "₺83.276,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p35-62-585.jpg"
+    ],
     "sku": "KEF25-EUREKA-SG-85-BARISTA",
     "model": "SG 85 BARISTA",
     "fiyat_tl": 83276,
@@ -60775,7 +60861,8 @@
       "SG 85 BARISTA",
       "Eureka SG 85 BARISTA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p35-62-585.jpg"
   },
   {
     "id": "kefkat__franke__a300-ms-ec-1g-h2-w3",
@@ -60785,7 +60872,9 @@
     "name": "Franke A300 MS EC 1G H2 W3",
     "price": "₺317.303,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8700 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p24-1019-387.jpg"
+    ],
     "sku": "KEF25-FRANKE-A300-MS-EC-1G-H2-W3",
     "model": "A300 MS EC 1G H2 W3",
     "fiyat_tl": 317303,
@@ -60805,7 +60894,8 @@
       "A300 MS EC 1G H2 W3",
       "Franke A300 MS EC 1G H2 W3"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p24-1019-387.jpg"
   },
   {
     "id": "kefkat__franke__a300-w3-fm-ec-1p-1g-h2",
@@ -60815,7 +60905,9 @@
     "name": "Franke A300 W3 FM EC 1P 1G H2",
     "price": "₺361.069,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9900 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p24-1019-387.jpg"
+    ],
     "sku": "KEF25-FRANKE-A300-W3-FM-EC-1P-1G-H2",
     "model": "A300 W3 FM EC 1P 1G H2",
     "fiyat_tl": 361069,
@@ -60835,7 +60927,8 @@
       "A300 W3 FM EC 1P 1G H2",
       "Franke A300 W3 FM EC 1P 1G H2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p24-1019-387.jpg"
   },
   {
     "id": "kefkat__franke__a400-ms-ec-1g-h1",
@@ -60845,7 +60938,9 @@
     "name": "Franke A400 MS EC 1G H1",
     "price": "₺384.776,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10550 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p24-1012-596.jpg"
+    ],
     "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1",
     "model": "A400 MS EC 1G H1",
     "fiyat_tl": 384776,
@@ -60865,7 +60960,8 @@
       "A400 MS EC 1G H1",
       "Franke A400 MS EC 1G H1"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p24-1012-596.jpg"
   },
   {
     "id": "kefkat__franke__a400-ms-ec-1g-h1-1p",
@@ -60875,7 +60971,9 @@
     "name": "Franke A400 MS EC 1G H1 1P",
     "price": "₺442.584,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 12135 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p24-1012-596.jpg"
+    ],
     "sku": "KEF25-FRANKE-A400-MS-EC-1G-H1-1P",
     "model": "A400 MS EC 1G H1 1P",
     "fiyat_tl": 442584,
@@ -60895,7 +60993,8 @@
       "A400 MS EC 1G H1 1P",
       "Franke A400 MS EC 1G H1 1P"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p24-1012-596.jpg"
   },
   {
     "id": "kefkat__franke__a600-fm-ec-1g-1p-h1",
@@ -60905,7 +61004,9 @@
     "name": "Franke A600 FM EC 1G 1P H1",
     "price": "₺638.254,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p25-48-569.jpg"
+    ],
     "sku": "KEF25-FRANKE-A600-FM-EC-1G-1P-H1",
     "model": "A600 FM EC 1G 1P H1",
     "fiyat_tl": 638254,
@@ -60925,7 +61026,8 @@
       "A600 FM EC 1G 1P H1",
       "Franke A600 FM EC 1G 1P H1"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p25-48-569.jpg"
   },
   {
     "id": "kefkat__franke__a800-fm-ec-1g-1p-h1",
@@ -60935,7 +61037,9 @@
     "name": "Franke A800 FM EC 1G 1P H1",
     "price": "₺857.084,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 23500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p25-1011-591.jpg"
+    ],
     "sku": "KEF25-FRANKE-A800-FM-EC-1G-1P-H1",
     "model": "A800 FM EC 1G 1P H1",
     "fiyat_tl": 857084,
@@ -60955,7 +61059,8 @@
       "A800 FM EC 1G 1P H1",
       "Franke A800 FM EC 1G 1P H1"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p25-1011-591.jpg"
   },
   {
     "id": "kefkat__franke__s700-2g-h1-s2",
@@ -60965,7 +61070,9 @@
     "name": "Franke S700 2G H1 S2",
     "price": "₺802.377,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 22000 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p26-1006-557.jpg"
+    ],
     "sku": "KEF25-FRANKE-S700-2G-H1-S2",
     "model": "S700 2G H1 S2",
     "fiyat_tl": 802377,
@@ -60985,7 +61092,8 @@
       "S700 2G H1 S2",
       "Franke S700 2G H1 S2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p26-1006-557.jpg"
   },
   {
     "id": "kefkat__franke__a1000-fm-cm-1g-h1-1p",
@@ -60995,7 +61103,9 @@
     "name": "Franke A1000 FM CM 1G H1 1P",
     "price": "₺930.027,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 25500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p26-52-516.jpg"
+    ],
     "sku": "KEF25-FRANKE-A1000-FM-CM-1G-H1-1P",
     "model": "A1000 FM CM 1G H1 1P",
     "fiyat_tl": 930027,
@@ -61015,7 +61125,8 @@
       "A1000 FM CM 1G H1 1P",
       "Franke A1000 FM CM 1G H1 1P"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p26-52-516.jpg"
   },
   {
     "id": "kefkat__franke__k200c",
@@ -61025,7 +61136,9 @@
     "name": "Franke K200C",
     "price": "₺65.649,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1800 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p28-96-101.jpg"
+    ],
     "sku": "KEF25-FRANKE-K200C",
     "model": "K200C",
     "fiyat_tl": 65649,
@@ -61045,7 +61158,8 @@
       "K200C",
       "Franke K200C"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p28-96-101.jpg"
   },
   {
     "id": "kefkat__franke__su05-ec",
@@ -61055,7 +61169,9 @@
     "name": "Franke SU05 EC",
     "price": "₺127.651,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3500 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p28-135-284.jpg"
+    ],
     "sku": "KEF25-FRANKE-SU05-EC",
     "model": "SU05 EC",
     "fiyat_tl": 127651,
@@ -61075,7 +61191,8 @@
       "SU05 EC",
       "Franke SU05 EC"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p28-135-284.jpg"
   },
   {
     "id": "kefkat__franke__fs30",
@@ -61085,7 +61202,9 @@
     "name": "Franke FS30",
     "price": "₺229.771,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6300 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p28-135-284.jpg"
+    ],
     "sku": "KEF25-FRANKE-FS30",
     "model": "FS30",
     "fiyat_tl": 229771,
@@ -61105,7 +61224,8 @@
       "FS30",
       "Franke FS30"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p28-135-284.jpg"
   },
   {
     "id": "kefkat__franke__fs60",
@@ -61115,7 +61235,9 @@
     "name": "Franke FS60",
     "price": "₺286.303,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7850 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p28-135-284.jpg"
+    ],
     "sku": "KEF25-FRANKE-FS60",
     "model": "FS60",
     "fiyat_tl": 286303,
@@ -61135,7 +61257,8 @@
       "FS60",
       "Franke FS60"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p28-135-284.jpg"
   },
   {
     "id": "kefkat__franke__567-0000-001-brematron",
@@ -61145,7 +61268,9 @@
     "name": "Franke 567.0000.001 Brematron",
     "price": "₺26.807,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 735 CHF · satış %50 + KDV · kur 60,7861 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p28-135-284.jpg"
+    ],
     "sku": "KEF25-FRANKE-567-0000-001-BREMATRON",
     "model": "567.0000.001 Brematron",
     "fiyat_tl": 26807,
@@ -61165,7 +61290,8 @@
       "567.0000.001 Brematron",
       "Franke 567.0000.001 Brematron"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p28-135-284.jpg"
   },
   {
     "id": "kefkat__kef__fls-3-8",
@@ -61175,7 +61301,9 @@
     "name": "KEF FLS-3.8",
     "price": "₺93.269,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p7-957-107.jpg"
+    ],
     "sku": "KEF25-KEF-FLS-3-8",
     "model": "FLS-3.8",
     "fiyat_tl": 93269,
@@ -61195,7 +61323,8 @@
       "FLS-3.8",
       "KEF FLS-3.8"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p7-957-107.jpg"
   },
   {
     "id": "kefkat__kef__fls-6-short",
@@ -61205,7 +61334,9 @@
     "name": "KEF FLS-6 SHORT",
     "price": "₺111.590,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p7-977-457.jpg"
+    ],
     "sku": "KEF25-KEF-FLS-6-SHORT",
     "model": "FLS-6 SHORT",
     "fiyat_tl": 111590,
@@ -61225,7 +61356,8 @@
       "FLS-6 SHORT",
       "KEF FLS-6 SHORT"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p7-977-457.jpg"
   },
   {
     "id": "kefkat__kef__flt120-g1",
@@ -61235,7 +61367,9 @@
     "name": "KEF FLT120 (G1)",
     "price": "₺16.322,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-G1",
     "model": "FLT120 (G1)",
     "fiyat_tl": 16322,
@@ -61255,7 +61389,8 @@
       "FLT120 (G1)",
       "KEF FLT120 (G1)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__kef__flt120-2-g1",
@@ -61265,7 +61400,9 @@
     "name": "KEF FLT120-2 (G1)",
     "price": "₺17.321,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-2-G1",
     "model": "FLT120-2 (G1)",
     "fiyat_tl": 17321,
@@ -61285,7 +61422,8 @@
       "FLT120-2 (G1)",
       "KEF FLT120-2 (G1)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__kef__flt120-g2",
@@ -61295,7 +61433,9 @@
     "name": "KEF FLT120 (G2)",
     "price": "₺16.322,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-G2",
     "model": "FLT120 (G2)",
     "fiyat_tl": 16322,
@@ -61315,7 +61455,8 @@
       "FLT120 (G2)",
       "KEF FLT120 (G2)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__kef__flt120-2-g2",
@@ -61325,7 +61466,9 @@
     "name": "KEF FLT120-2 (G2)",
     "price": "₺17.321,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-2-G2",
     "model": "FLT120-2 (G2)",
     "fiyat_tl": 17321,
@@ -61345,7 +61488,8 @@
       "FLT120-2 (G2)",
       "KEF FLT120-2 (G2)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__kef__flt120-g3",
@@ -61355,7 +61499,9 @@
     "name": "KEF FLT120 (G3)",
     "price": "₺16.322,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 490 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-G3",
     "model": "FLT120 (G3)",
     "fiyat_tl": 16322,
@@ -61375,7 +61521,8 @@
       "FLT120 (G3)",
       "KEF FLT120 (G3)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__kef__flt120-2-g3",
@@ -61385,7 +61532,9 @@
     "name": "KEF FLT120-2 (G3)",
     "price": "₺17.321,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 520 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p9-81-319.jpg"
+    ],
     "sku": "KEF25-KEF-FLT120-2-G3",
     "model": "FLT120-2 (G3)",
     "fiyat_tl": 17321,
@@ -61405,7 +61554,8 @@
       "FLT120-2 (G3)",
       "KEF FLT120-2 (G3)"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p9-81-319.jpg"
   },
   {
     "id": "kefkat__dr-coffee__m12-big-plus",
@@ -61415,7 +61565,9 @@
     "name": "Dr Coffee M12 Big Plus",
     "price": "₺137.395,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p29-978-158.jpg"
+    ],
     "sku": "KEF25-DR-COFFEE-M12-BIG-PLUS",
     "model": "M12 Big Plus",
     "fiyat_tl": 137395,
@@ -61435,7 +61587,8 @@
       "M12 Big Plus",
       "Dr Coffee M12 Big Plus"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p29-978-158.jpg"
   },
   {
     "id": "kefkat__kef__v650",
@@ -61445,7 +61598,9 @@
     "name": "KEF V650",
     "price": "₺15.266,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p29-1005-604.jpg"
+    ],
     "sku": "KEF25-KEF-V650",
     "model": "V650",
     "fiyat_tl": 15266,
@@ -61465,7 +61620,8 @@
       "V650",
       "KEF V650"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p29-1005-604.jpg"
   },
   {
     "id": "kefkat__kef__hc-600",
@@ -61475,7 +61631,9 @@
     "name": "KEF HC-600",
     "price": "₺36.641,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p32-992-321.jpg"
+    ],
     "sku": "KEF25-KEF-HC-600",
     "model": "HC-600",
     "fiyat_tl": 36641,
@@ -61495,7 +61653,8 @@
       "HC-600",
       "KEF HC-600"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p32-992-321.jpg"
   },
   {
     "id": "kefkat__roest__l100-plus",
@@ -61505,7 +61664,9 @@
     "name": "ROEST L100 Plus",
     "price": "₺1.998.626,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 60000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p37-964-323.jpg"
+    ],
     "sku": "KEF25-ROEST-L100-PLUS",
     "model": "L100 Plus",
     "fiyat_tl": 1998626,
@@ -61525,7 +61686,8 @@
       "L100 Plus",
       "ROEST L100 Plus"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p37-964-323.jpg"
   },
   {
     "id": "kefkat__roest__sg-85-barista",
@@ -61535,7 +61697,9 @@
     "name": "ROEST SG 85 BARISTA",
     "price": "₺1.998.626,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 60000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p37-959-553.jpg"
+    ],
     "sku": "KEF25-ROEST-SG-85-BARISTA",
     "model": "SG 85 BARISTA",
     "fiyat_tl": 1998626,
@@ -61555,7 +61719,8 @@
       "SG 85 BARISTA",
       "ROEST SG 85 BARISTA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p37-959-553.jpg"
   },
   {
     "id": "kefkat__tempesta__saep-2-gr",
@@ -61565,7 +61730,9 @@
     "name": "Tempesta SAEP 2 GR",
     "price": "₺732.830,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 22000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-968-460.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEP-2-GR",
     "model": "SAEP 2 GR",
     "fiyat_tl": 732830,
@@ -61585,7 +61752,8 @@
       "SAEP 2 GR",
       "Tempesta SAEP 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-968-460.jpg"
   },
   {
     "id": "kefkat__tempesta__saep-3-gr",
@@ -61595,7 +61763,9 @@
     "name": "Tempesta SAEP 3 GR",
     "price": "₺899.382,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 27000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-968-460.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEP-3-GR",
     "model": "SAEP 3 GR",
     "fiyat_tl": 899382,
@@ -61615,7 +61785,8 @@
       "SAEP 3 GR",
       "Tempesta SAEP 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-968-460.jpg"
   },
   {
     "id": "kefkat__tempesta__saep-gara-2-gr",
@@ -61625,7 +61796,9 @@
     "name": "Tempesta SAEP GARA 2 GR",
     "price": "₺766.140,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-52-659.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEP-GARA-2-GR",
     "model": "SAEP GARA 2 GR",
     "fiyat_tl": 766140,
@@ -61645,7 +61818,8 @@
       "SAEP GARA 2 GR",
       "Tempesta SAEP GARA 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-52-659.jpg"
   },
   {
     "id": "kefkat__tempesta__saef-2-gr",
@@ -61655,7 +61829,9 @@
     "name": "Tempesta SAEF 2 GR",
     "price": "₺832.761,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 25000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-973-665.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEF-2-GR",
     "model": "SAEF 2 GR",
     "fiyat_tl": 832761,
@@ -61675,7 +61851,8 @@
       "SAEF 2 GR",
       "Tempesta SAEF 2 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-973-665.jpg"
   },
   {
     "id": "kefkat__tempesta__saep-gara-3-gr",
@@ -61685,7 +61862,9 @@
     "name": "Tempesta SAEP GARA 3 GR",
     "price": "₺932.692,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-52-659.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEP-GARA-3-GR",
     "model": "SAEP GARA 3 GR",
     "fiyat_tl": 932692,
@@ -61705,7 +61884,8 @@
       "SAEP GARA 3 GR",
       "Tempesta SAEP GARA 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-52-659.jpg"
   },
   {
     "id": "kefkat__tempesta__saef-3-gr",
@@ -61715,7 +61895,9 @@
     "name": "Tempesta SAEF 3 GR",
     "price": "₺966.003,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 29000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p15-973-665.jpg"
+    ],
     "sku": "KEF25-TEMPESTA-SAEF-3-GR",
     "model": "SAEF 3 GR",
     "fiyat_tl": 966003,
@@ -61735,7 +61917,8 @@
       "SAEF 3 GR",
       "Tempesta SAEF 3 GR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p15-973-665.jpg"
   },
   {
     "id": "kefkat__wega__urban-evd2",
@@ -61745,7 +61928,9 @@
     "name": "Wega URBAN EVD2",
     "price": "₺566.277,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p16-973-666.jpg"
+    ],
     "sku": "KEF25-WEGA-URBAN-EVD2",
     "model": "URBAN EVD2",
     "fiyat_tl": 566277,
@@ -61765,7 +61950,8 @@
       "URBAN EVD2",
       "Wega URBAN EVD2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p16-973-666.jpg"
   },
   {
     "id": "kefkat__wega__myconcept-2-gr-230-400-240-415",
@@ -61775,7 +61961,9 @@
     "name": "Wega MyCONCEPT 2 GR 230-400 240-415",
     "price": "₺766.140,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 23000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p16-52-656.jpg"
+    ],
     "sku": "KEF25-WEGA-MYCONCEPT-2-GR-230-400-240-415",
     "model": "MyCONCEPT 2 GR 230-400 240-415",
     "fiyat_tl": 766140,
@@ -61795,7 +61983,8 @@
       "MyCONCEPT 2 GR 230-400 240-415",
       "Wega MyCONCEPT 2 GR 230-400 240-415"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p16-52-656.jpg"
   },
   {
     "id": "kefkat__wega__urban-evd3",
@@ -61805,7 +61994,9 @@
     "name": "Wega URBAN EVD3",
     "price": "₺699.519,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 21000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p16-973-666.jpg"
+    ],
     "sku": "KEF25-WEGA-URBAN-EVD3",
     "model": "URBAN EVD3",
     "fiyat_tl": 699519,
@@ -61825,7 +62016,8 @@
       "URBAN EVD3",
       "Wega URBAN EVD3"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p16-973-666.jpg"
   },
   {
     "id": "kefkat__wega__myconcept-3-gr-230-400-240-415",
@@ -61835,7 +62027,9 @@
     "name": "Wega MyCONCEPT 3 GR 230-400 240-415",
     "price": "₺932.692,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p16-52-656.jpg"
+    ],
     "sku": "KEF25-WEGA-MYCONCEPT-3-GR-230-400-240-415",
     "model": "MyCONCEPT 3 GR 230-400 240-415",
     "fiyat_tl": 932692,
@@ -61855,7 +62049,8 @@
       "MyCONCEPT 3 GR 230-400 240-415",
       "Wega MyCONCEPT 3 GR 230-400 240-415"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p16-52-656.jpg"
   },
   {
     "id": "kefkat__wega__urban-evd4",
@@ -61865,7 +62060,9 @@
     "name": "Wega URBAN EVD4",
     "price": "₺866.071,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 26000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p16-973-666.jpg"
+    ],
     "sku": "KEF25-WEGA-URBAN-EVD4",
     "model": "URBAN EVD4",
     "fiyat_tl": 866071,
@@ -61885,7 +62082,8 @@
       "URBAN EVD4",
       "Wega URBAN EVD4"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p16-973-666.jpg"
   },
   {
     "id": "kefkat__wega__nova-evd2-220-400-v-1n-3n-4",
@@ -61895,7 +62093,9 @@
     "name": "Wega NOVA EVD2 220/400 V- 1N/3N 4",
     "price": "₺449.691,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p17-975-648.jpg"
+    ],
     "sku": "KEF25-WEGA-NOVA-EVD2-220-400-V-1N-3N-4",
     "model": "NOVA EVD2 220/400 V- 1N/3N 4",
     "fiyat_tl": 449691,
@@ -61915,7 +62115,8 @@
       "NOVA EVD2 220/400 V- 1N/3N 4",
       "Wega NOVA EVD2 220/400 V- 1N/3N 4"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p17-975-648.jpg"
   },
   {
     "id": "kefkat__wega__nova-evd3-220-400-v-1n-3n-5-7",
@@ -61925,7 +62126,9 @@
     "name": "Wega NOVA EVD3 220/400 V- 1N/3N 5,7",
     "price": "₺582.933,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p17-975-648.jpg"
+    ],
     "sku": "KEF25-WEGA-NOVA-EVD3-220-400-V-1N-3N-5-7",
     "model": "NOVA EVD3 220/400 V- 1N/3N 5,7",
     "fiyat_tl": 582933,
@@ -61945,7 +62148,8 @@
       "NOVA EVD3 220/400 V- 1N/3N 5,7",
       "Wega NOVA EVD3 220/400 V- 1N/3N 5,7"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p17-975-648.jpg"
   },
   {
     "id": "kefkat__wega__evd2-wbar",
@@ -61955,7 +62159,9 @@
     "name": "Wega EVD2 WBAR",
     "price": "₺364.749,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p18-48-610.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD2-WBAR",
     "model": "EVD2 WBAR",
     "fiyat_tl": 364749,
@@ -61975,7 +62181,8 @@
       "EVD2 WBAR",
       "Wega EVD2 WBAR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p18-48-610.jpg"
   },
   {
     "id": "kefkat__wega__evd3-wbar",
@@ -61985,7 +62192,9 @@
     "name": "Wega EVD3 WBAR",
     "price": "₺449.691,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p18-48-610.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD3-WBAR",
     "model": "EVD3 WBAR",
     "fiyat_tl": 449691,
@@ -62005,7 +62214,8 @@
       "EVD3 WBAR",
       "Wega EVD3 WBAR"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p18-48-610.jpg"
   },
   {
     "id": "kefkat__wega__polaris-evd2",
@@ -62015,7 +62225,9 @@
     "name": "Wega POLARIS EVD2",
     "price": "₺364.749,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p19-966-534.jpg"
+    ],
     "sku": "KEF25-WEGA-POLARIS-EVD2",
     "model": "POLARIS EVD2",
     "fiyat_tl": 364749,
@@ -62035,7 +62247,8 @@
       "POLARIS EVD2",
       "Wega POLARIS EVD2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p19-966-534.jpg"
   },
   {
     "id": "kefkat__wega__polaris-evd3",
@@ -62045,7 +62258,9 @@
     "name": "Wega POLARIS EVD3",
     "price": "₺449.691,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p19-966-534.jpg"
+    ],
     "sku": "KEF25-WEGA-POLARIS-EVD3",
     "model": "POLARIS EVD3",
     "fiyat_tl": 449691,
@@ -62065,7 +62280,8 @@
       "POLARIS EVD3",
       "Wega POLARIS EVD3"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p19-966-534.jpg"
   },
   {
     "id": "kefkat__wega__evd2-io",
@@ -62075,7 +62291,9 @@
     "name": "Wega EVD2 IO",
     "price": "₺219.849,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p20-970-156.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD2-IO",
     "model": "EVD2 IO",
     "fiyat_tl": 219849,
@@ -62095,7 +62313,8 @@
       "EVD2 IO",
       "Wega EVD2 IO"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p20-970-156.jpg"
   },
   {
     "id": "kefkat__wega__evd2-cio-220v-1n-50-2-7",
@@ -62105,7 +62324,9 @@
     "name": "Wega EVD2 CIO 220V 1N 50 2,7",
     "price": "₺199.863,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p20-970-410.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD2-CIO-220V-1N-50-2-7",
     "model": "EVD2 CIO 220V 1N 50 2,7",
     "fiyat_tl": 199863,
@@ -62125,7 +62346,8 @@
       "EVD2 CIO 220V 1N 50 2,7",
       "Wega EVD2 CIO 220V 1N 50 2,7"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p20-970-410.jpg"
   },
   {
     "id": "kefkat__wega__evd1-io-220v-1n-50-2-7",
@@ -62135,7 +62357,9 @@
     "name": "Wega EVD1 IO 220V 1N 50 2,7",
     "price": "₺166.552,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p20-969-640.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD1-IO-220V-1N-50-2-7",
     "model": "EVD1 IO 220V 1N 50 2,7",
     "fiyat_tl": 166552,
@@ -62155,7 +62379,8 @@
       "EVD1 IO 220V 1N 50 2,7",
       "Wega EVD1 IO 220V 1N 50 2,7"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p20-969-640.jpg"
   },
   {
     "id": "kefkat__wega__lunna-epu2",
@@ -62165,7 +62390,9 @@
     "name": "Wega LUNNA EPU2",
     "price": "₺129.911,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p21-967-415.jpg"
+    ],
     "sku": "KEF25-WEGA-LUNNA-EPU2",
     "model": "LUNNA EPU2",
     "fiyat_tl": 129911,
@@ -62185,7 +62412,8 @@
       "LUNNA EPU2",
       "Wega LUNNA EPU2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p21-967-415.jpg"
   },
   {
     "id": "kefkat__wega__pegaso-epu-3-220-400-v-1n-3n-5-3",
@@ -62195,7 +62423,9 @@
     "name": "Wega PEGASO EPU 3 220/400 V- 1N/3N 5,3",
     "price": "₺249.828,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p21-967-415.jpg"
+    ],
     "sku": "KEF25-WEGA-PEGASO-EPU-3-220-400-V-1N-3N-5-3",
     "model": "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
     "fiyat_tl": 249828,
@@ -62215,7 +62445,8 @@
       "PEGASO EPU 3 220/400 V- 1N/3N 5,3",
       "Wega PEGASO EPU 3 220/400 V- 1N/3N 5,3"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p21-967-415.jpg"
   },
   {
     "id": "kefkat__wega__lunna-evd2-tc",
@@ -62225,7 +62456,9 @@
     "name": "Wega LUNNA EVD2 TC",
     "price": "₺141.569,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4250 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p21-967-636.jpg"
+    ],
     "sku": "KEF25-WEGA-LUNNA-EVD2-TC",
     "model": "LUNNA EVD2 TC",
     "fiyat_tl": 141569,
@@ -62245,7 +62478,8 @@
       "LUNNA EVD2 TC",
       "Wega LUNNA EVD2 TC"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p21-967-636.jpg"
   },
   {
     "id": "kefkat__wega__rower-evd2-tc",
@@ -62255,7 +62489,9 @@
     "name": "Wega ROWER EVD2 TC",
     "price": "₺163.221,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p21-48-636.jpg"
+    ],
     "sku": "KEF25-WEGA-ROWER-EVD2-TC",
     "model": "ROWER EVD2 TC",
     "fiyat_tl": 163221,
@@ -62275,7 +62511,8 @@
       "ROWER EVD2 TC",
       "Wega ROWER EVD2 TC"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p21-48-636.jpg"
   },
   {
     "id": "kefkat__wega__evd3-pegaso-tc",
@@ -62285,7 +62522,9 @@
     "name": "Wega EVD3 PEGASO TC",
     "price": "₺266.484,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p21-967-636.jpg"
+    ],
     "sku": "KEF25-WEGA-EVD3-PEGASO-TC",
     "model": "EVD3 PEGASO TC",
     "fiyat_tl": 266484,
@@ -62305,7 +62544,8 @@
       "EVD3 PEGASO TC",
       "Wega EVD3 PEGASO TC"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p21-967-636.jpg"
   },
   {
     "id": "kefkat__wega__ale2-vela",
@@ -62315,7 +62555,9 @@
     "name": "Wega ALE2 VELA",
     "price": "₺273.146,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p22-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-ALE2-VELA",
     "model": "ALE2 VELA",
     "fiyat_tl": 273146,
@@ -62335,7 +62577,8 @@
       "ALE2 VELA",
       "Wega ALE2 VELA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p22-972-415.jpg"
   },
   {
     "id": "kefkat__wega__ale3-vela",
@@ -62345,7 +62588,9 @@
     "name": "Wega ALE3 VELA",
     "price": "₺316.449,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p22-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-ALE3-VELA",
     "model": "ALE3 VELA",
     "fiyat_tl": 316449,
@@ -62365,7 +62610,8 @@
       "ALE3 VELA",
       "Wega ALE3 VELA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p22-972-415.jpg"
   },
   {
     "id": "kefkat__wega__minic-ema1",
@@ -62375,7 +62621,9 @@
     "name": "Wega MINIC EMA1",
     "price": "₺126.580,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p22-46-420.jpg"
+    ],
     "sku": "KEF25-WEGA-MINIC-EMA1",
     "model": "MINIC EMA1",
     "fiyat_tl": 126580,
@@ -62395,7 +62643,8 @@
       "MINIC EMA1",
       "Wega MINIC EMA1"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p22-46-420.jpg"
   },
   {
     "id": "kefkat__wega__ale4-vela",
@@ -62405,7 +62654,9 @@
     "name": "Wega ALE4 VELA",
     "price": "₺383.070,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 11500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p22-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-ALE4-VELA",
     "model": "ALE4 VELA",
     "fiyat_tl": 383070,
@@ -62425,7 +62676,8 @@
       "ALE4 VELA",
       "Wega ALE4 VELA"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p22-972-415.jpg"
   },
   {
     "id": "kefkat__wega__minic-ema2",
@@ -62435,7 +62687,9 @@
     "name": "Wega MINIC EMA2",
     "price": "₺183.207,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p22-46-420.jpg"
+    ],
     "sku": "KEF25-WEGA-MINIC-EMA2",
     "model": "MINIC EMA2",
     "fiyat_tl": 183207,
@@ -62455,7 +62709,8 @@
       "MINIC EMA2",
       "Wega MINIC EMA2"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p22-46-420.jpg"
   },
   {
     "id": "kefkat__wega__stainless-steel",
@@ -62465,7 +62720,9 @@
     "name": "Wega Stainless Steel",
     "price": "₺103.262,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p23-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-STAINLESS-STEEL",
     "model": "Stainless Steel",
     "fiyat_tl": 103262,
@@ -62485,7 +62742,8 @@
       "Stainless Steel",
       "Wega Stainless Steel"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p23-972-415.jpg"
   },
   {
     "id": "kefkat__wega__matt-black",
@@ -62495,7 +62753,9 @@
     "name": "Wega Matt Black",
     "price": "₺106.593,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p23-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-MATT-BLACK",
     "model": "Matt Black",
     "fiyat_tl": 106593,
@@ -62515,7 +62775,8 @@
       "Matt Black",
       "Wega Matt Black"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p23-972-415.jpg"
   },
   {
     "id": "kefkat__wega__personalized",
@@ -62525,7 +62786,9 @@
     "name": "Wega Personalized",
     "price": "₺109.924,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p23-972-415.jpg"
+    ],
     "sku": "KEF25-WEGA-PERSONALIZED",
     "model": "Personalized",
     "fiyat_tl": 109924,
@@ -62545,6 +62808,7 @@
       "Personalized",
       "Wega Personalized"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p23-972-415.jpg"
   }
 ]

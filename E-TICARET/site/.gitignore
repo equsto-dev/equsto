@@ -149,6 +149,9 @@ next-env.d.ts
 # Yüksel / Portabianco bar & teşhir görselleri
 !public/images/catalog/yuksel/
 !public/images/catalog/yuksel/**
+# KEF Katalog 2025 ürün görselleri
+!public/images/catalog/kef/
+!public/images/catalog/kef/**
 !public/images/brands/
 !public/images/brands/protek-hijyen.png
 

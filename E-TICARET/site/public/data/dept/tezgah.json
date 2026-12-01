@@ -38520,7 +38520,9 @@
     "name": "KEF EY-54",
     "price": "₺9.993,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p95-46-634.jpg"
+    ],
     "sku": "KEF25-KEF-EY-54",
     "model": "EY-54",
     "fiyat_tl": 9993,
@@ -38540,6 +38542,7 @@
       "EY-54",
       "KEF EY-54"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p95-46-634.jpg"
   }
 ]

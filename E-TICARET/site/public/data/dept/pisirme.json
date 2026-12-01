@@ -295030,7 +295030,9 @@
     "name": "Fagor ISM-35 EDENOX E",
     "price": "₺24.983,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p56-66-334.jpg"
+    ],
     "sku": "KEF25-FAGOR-ISM-35-EDENOX-E",
     "model": "ISM-35 EDENOX E",
     "fiyat_tl": 24983,
@@ -295050,7 +295052,8 @@
       "ISM-35 EDENOX E",
       "Fagor ISM-35 EDENOX E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p56-66-334.jpg"
   },
   {
     "id": "kefkat__fagor__ie-35-edenox-e",
@@ -295060,7 +295063,9 @@
     "name": "Fagor IE-35 EDENOX E",
     "price": "₺26.648,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p56-55-473.jpg"
+    ],
     "sku": "KEF25-FAGOR-IE-35-EDENOX-E",
     "model": "IE-35 EDENOX E",
     "fiyat_tl": 26648,
@@ -295080,7 +295085,8 @@
       "IE-35 EDENOX E",
       "Fagor IE-35 EDENOX E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p56-55-473.jpg"
   },
   {
     "id": "kefkat__fagor__c-061-e",
@@ -295090,7 +295096,9 @@
     "name": "Fagor C-061-E",
     "price": "₺245.664,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7375 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-52-79.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-061-E",
     "model": "C-061-E",
     "fiyat_tl": 245664,
@@ -295110,7 +295118,8 @@
       "C-061-E",
       "Fagor C-061-E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-52-79.jpg"
   },
   {
     "id": "kefkat__fagor__apw-061-e-r-sw-s",
@@ -295120,7 +295129,9 @@
     "name": "Fagor APW-061-E R SW S",
     "price": "₺416.381,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 12500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-973-73.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-061-E-R-SW-S",
     "model": "APW-061-E R SW S",
     "fiyat_tl": 416381,
@@ -295140,7 +295151,8 @@
       "APW-061-E R SW S",
       "Fagor APW-061-E R SW S"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-973-73.jpg"
   },
   {
     "id": "kefkat__fagor__c-061-g-ng",
@@ -295150,7 +295162,9 @@
     "name": "Fagor C-061-G NG",
     "price": "₺349.760,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-52-79.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-061-G-NG",
     "model": "C-061-G NG",
     "fiyat_tl": 349760,
@@ -295170,7 +295184,8 @@
       "C-061-G NG",
       "Fagor C-061-G NG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-52-79.jpg"
   },
   {
     "id": "kefkat__fagor__apw-061-g-r-sw-s-ng",
@@ -295180,7 +295195,9 @@
     "name": "Fagor APW-061-G R SW S NG",
     "price": "₺532.967,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 16000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-973-73.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-061-G-R-SW-S-NG",
     "model": "APW-061-G R SW S NG",
     "fiyat_tl": 532967,
@@ -295200,7 +295217,8 @@
       "APW-061-G R SW S NG",
       "Fagor APW-061-G R SW S NG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-973-73.jpg"
   },
   {
     "id": "kefkat__fagor__c-101-e",
@@ -295210,7 +295228,9 @@
     "name": "Fagor C-101-E",
     "price": "₺319.447,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9590 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-51-263.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-101-E",
     "model": "C-101-E",
     "fiyat_tl": 319447,
@@ -295230,7 +295250,8 @@
       "C-101-E",
       "Fagor C-101-E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-51-263.jpg"
   },
   {
     "id": "kefkat__fagor__apw-101-e-r-sw-s",
@@ -295240,7 +295261,9 @@
     "name": "Fagor APW-101-E R SW S",
     "price": "₺549.622,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 16500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-979-248.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-101-E-R-SW-S",
     "model": "APW-101-E R SW S",
     "fiyat_tl": 549622,
@@ -295260,7 +295283,8 @@
       "APW-101-E R SW S",
       "Fagor APW-101-E R SW S"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-979-248.jpg"
   },
   {
     "id": "kefkat__fagor__c-101-g-ng",
@@ -295270,7 +295294,9 @@
     "name": "Fagor C-101-G NG",
     "price": "₺451.023,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13540 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-51-263.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-101-G-NG",
     "model": "C-101-G NG",
     "fiyat_tl": 451023,
@@ -295290,7 +295316,8 @@
       "C-101-G NG",
       "Fagor C-101-G NG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-51-263.jpg"
   },
   {
     "id": "kefkat__fagor__apw-101-g-r-sw-s-ng",
@@ -295300,7 +295327,9 @@
     "name": "Fagor APW-101-G R SW S NG",
     "price": "₺639.560,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 19200 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-979-248.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-101-G-R-SW-S-NG",
     "model": "APW-101-G R SW S NG",
     "fiyat_tl": 639560,
@@ -295320,7 +295349,8 @@
       "APW-101-G R SW S NG",
       "Fagor APW-101-G R SW S NG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-979-248.jpg"
   },
   {
     "id": "kefkat__fagor__apw-102-e-r-sw-s",
@@ -295330,7 +295360,9 @@
     "name": "Fagor APW-102-E R SW S",
     "price": "₺692.857,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 20800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-974-423.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-102-E-R-SW-S",
     "model": "APW-102-E R SW S",
     "fiyat_tl": 692857,
@@ -295350,7 +295382,8 @@
       "APW-102-E R SW S",
       "Fagor APW-102-E R SW S"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-974-423.jpg"
   },
   {
     "id": "kefkat__fagor__c-102-e",
@@ -295360,7 +295393,9 @@
     "name": "Fagor C-102-E",
     "price": "₺499.657,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 15000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-51-430.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-102-E",
     "model": "C-102-E",
     "fiyat_tl": 499657,
@@ -295380,7 +295415,8 @@
       "C-102-E",
       "Fagor C-102-E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-51-430.jpg"
   },
   {
     "id": "kefkat__fagor__apw-102-g-ng-r-sw-s",
@@ -295390,7 +295426,9 @@
     "name": "Fagor APW-102-G NG R SW S",
     "price": "₺869.402,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 26100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-974-423.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-102-G-NG-R-SW-S",
     "model": "APW-102-G NG R SW S",
     "fiyat_tl": 869402,
@@ -295410,7 +295448,8 @@
       "APW-102-G NG R SW S",
       "Fagor APW-102-G NG R SW S"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-974-423.jpg"
   },
   {
     "id": "kefkat__fagor__c-102-g",
@@ -295420,7 +295459,9 @@
     "name": "Fagor C-102-G",
     "price": "₺596.257,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-51-430.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-102-G",
     "model": "C-102-G",
     "fiyat_tl": 596257,
@@ -295440,7 +295481,8 @@
       "C-102-G",
       "Fagor C-102-G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-51-430.jpg"
   },
   {
     "id": "kefkat__fagor__apw-202-e-sw-s-t-r",
@@ -295450,7 +295492,9 @@
     "name": "Fagor APW-202-E SW S T R",
     "price": "₺1.232.486,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 37000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-974-609.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-202-E-SW-S-T-R",
     "model": "APW-202-E SW S T R",
     "fiyat_tl": 1232486,
@@ -295470,7 +295514,8 @@
       "APW-202-E SW S T R",
       "Fagor APW-202-E SW S T R"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-974-609.jpg"
   },
   {
     "id": "kefkat__fagor__c-202-e",
@@ -295480,7 +295525,9 @@
     "name": "Fagor C-202-E",
     "price": "₺932.692,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 28000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-58-610.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-202-E",
     "model": "C-202-E",
     "fiyat_tl": 932692,
@@ -295500,7 +295547,8 @@
       "C-202-E",
       "Fagor C-202-E"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-58-610.jpg"
   },
   {
     "id": "kefkat__fagor__apw-202-g-r-sw-s-t-ng",
@@ -295510,7 +295558,9 @@
     "name": "Fagor APW-202-G R SW S T NG",
     "price": "₺1.399.038,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 42000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-974-609.jpg"
+    ],
     "sku": "KEF25-FAGOR-APW-202-G-R-SW-S-T-NG",
     "model": "APW-202-G R SW S T NG",
     "fiyat_tl": 1399038,
@@ -295530,7 +295580,8 @@
       "APW-202-G R SW S T NG",
       "Fagor APW-202-G R SW S T NG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-974-609.jpg"
   },
   {
     "id": "kefkat__fagor__c-202-g",
@@ -295540,7 +295591,9 @@
     "name": "Fagor C-202-G",
     "price": "₺1.032.624,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 31000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p85-58-610.jpg"
+    ],
     "sku": "KEF25-FAGOR-C-202-G",
     "model": "C-202-G",
     "fiyat_tl": 1032624,
@@ -295560,7 +295613,8 @@
       "C-202-G",
       "Fagor C-202-G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p85-58-610.jpg"
   },
   {
     "id": "kefkat__fagor__abco-061",
@@ -295570,7 +295624,9 @@
     "name": "Fagor ABCO-061",
     "price": "₺324.777,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p86-46-88.jpg"
+    ],
     "sku": "KEF25-FAGOR-ABCO-061",
     "model": "ABCO-061",
     "fiyat_tl": 324777,
@@ -295590,7 +295646,8 @@
       "ABCO-061",
       "Fagor ABCO-061"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p86-46-88.jpg"
   },
   {
     "id": "kefkat__fagor__abco-101",
@@ -295600,7 +295657,9 @@
     "name": "Fagor ABCO-101",
     "price": "₺433.036,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p86-47-320.jpg"
+    ],
     "sku": "KEF25-FAGOR-ABCO-101",
     "model": "ABCO-101",
     "fiyat_tl": 433036,
@@ -295620,7 +295679,8 @@
       "ABCO-101",
       "Fagor ABCO-101"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p86-47-320.jpg"
   },
   {
     "id": "kefkat__fagor__abco-102",
@@ -295630,7 +295690,9 @@
     "name": "Fagor ABCO-102",
     "price": "₺866.071,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 26000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p86-46-583.jpg"
+    ],
     "sku": "KEF25-FAGOR-ABCO-102",
     "model": "ABCO-102",
     "fiyat_tl": 866071,
@@ -295650,7 +295712,8 @@
       "ABCO-102",
       "Fagor ABCO-102"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p86-46-583.jpg"
   },
   {
     "id": "kefkat__josper__pvj-50-1-1-ct",
@@ -295660,7 +295723,9 @@
     "name": "Josper PVJ-50-1-1-CT",
     "price": "₺349.760,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-50-1-1-CT",
     "model": "PVJ-50-1-1-CT",
     "fiyat_tl": 349760,
@@ -295680,7 +295745,8 @@
       "PVJ-50-1-1-CT",
       "Josper PVJ-50-1-1-CT"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-76-1-1-ct",
@@ -295690,7 +295756,9 @@
     "name": "Josper PVJ-76-1-1-CT",
     "price": "₺391.398,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 11750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-76-1-1-CT",
     "model": "PVJ-76-1-1-CT",
     "fiyat_tl": 391398,
@@ -295710,7 +295778,8 @@
       "PVJ-76-1-1-CT",
       "Josper PVJ-76-1-1-CT"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-50-2-1-ct",
@@ -295720,7 +295789,9 @@
     "name": "Josper PVJ-50-2-1-CT",
     "price": "₺631.233,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 18950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-50-2-1-CT",
     "model": "PVJ-50-2-1-CT",
     "fiyat_tl": 631233,
@@ -295740,7 +295811,8 @@
       "PVJ-50-2-1-CT",
       "Josper PVJ-50-2-1-CT"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-76-2-1-ct",
@@ -295750,7 +295822,9 @@
     "name": "Josper PVJ-76-2-1-CT",
     "price": "₺764.475,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 22950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-76-2-1-CT",
     "model": "PVJ-76-2-1-CT",
     "fiyat_tl": 764475,
@@ -295770,7 +295844,8 @@
       "PVJ-76-2-1-CT",
       "Josper PVJ-76-2-1-CT"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-50-1-1-mb",
@@ -295780,7 +295855,9 @@
     "name": "Josper PVJ-50-1-1-MB",
     "price": "₺582.933,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-50-1-1-MB",
     "model": "PVJ-50-1-1-MB",
     "fiyat_tl": 582933,
@@ -295800,7 +295877,8 @@
       "PVJ-50-1-1-MB",
       "Josper PVJ-50-1-1-MB"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-76-1-1-mb",
@@ -295810,7 +295888,9 @@
     "name": "Josper PVJ-76-1-1-MB",
     "price": "₺609.581,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 18300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-76-1-1-MB",
     "model": "PVJ-76-1-1-MB",
     "fiyat_tl": 609581,
@@ -295830,7 +295910,8 @@
       "PVJ-76-1-1-MB",
       "Josper PVJ-76-1-1-MB"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-50-2-1-mb",
@@ -295840,7 +295921,9 @@
     "name": "Josper PVJ-50-2-1-MB",
     "price": "₺857.744,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 25750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-50-2-1-MB",
     "model": "PVJ-50-2-1-MB",
     "fiyat_tl": 857744,
@@ -295860,7 +295943,8 @@
       "PVJ-50-2-1-MB",
       "Josper PVJ-50-2-1-MB"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-76-2-2-mb",
@@ -295870,7 +295954,9 @@
     "name": "Josper PVJ-76-2-2-MB",
     "price": "₺1.089.251,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 32700 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-76-2-2-MB",
     "model": "PVJ-76-2-2-MB",
     "fiyat_tl": 1089251,
@@ -295890,7 +295976,8 @@
       "PVJ-76-2-2-MB",
       "Josper PVJ-76-2-2-MB"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__pvj-76-3-3-mb",
@@ -295900,7 +295987,9 @@
     "name": "Josper PVJ-76-3-3-MB",
     "price": "₺1.552.267,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 46600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-960-316.jpg"
+    ],
     "sku": "KEF25-JOSPER-PVJ-76-3-3-MB",
     "model": "PVJ-76-3-3-MB",
     "fiyat_tl": 1552267,
@@ -295920,7 +296009,8 @@
       "PVJ-76-3-3-MB",
       "Josper PVJ-76-3-3-MB"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-960-316.jpg"
   },
   {
     "id": "kefkat__josper__hjx-pro-l175",
@@ -295930,7 +296020,9 @@
     "name": "Josper HJX-PRO-L175",
     "price": "₺464.847,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13955 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-65-350.jpg"
+    ],
     "sku": "KEF25-JOSPER-HJX-PRO-L175",
     "model": "HJX-PRO-L175",
     "fiyat_tl": 464847,
@@ -295950,7 +296042,8 @@
       "HJX-PRO-L175",
       "Josper HJX-PRO-L175"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-65-350.jpg"
   },
   {
     "id": "kefkat__josper__rgj-050",
@@ -295960,7 +296053,9 @@
     "name": "Josper RGJ-050",
     "price": "₺149.897,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-973-479.jpg"
+    ],
     "sku": "KEF25-JOSPER-RGJ-050",
     "model": "RGJ-050",
     "fiyat_tl": 149897,
@@ -295980,7 +296075,8 @@
       "RGJ-050",
       "Josper RGJ-050"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-973-479.jpg"
   },
   {
     "id": "kefkat__josper__rgj-100",
@@ -295990,7 +296086,9 @@
     "name": "Josper RGJ-100",
     "price": "₺231.508,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-973-479.jpg"
+    ],
     "sku": "KEF25-JOSPER-RGJ-100",
     "model": "RGJ-100",
     "fiyat_tl": 231508,
@@ -296010,7 +296108,8 @@
       "RGJ-100",
       "Josper RGJ-100"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-973-479.jpg"
   },
   {
     "id": "kefkat__josper__hja-plus",
@@ -296020,7 +296119,9 @@
     "name": "Josper HJA-PLUS",
     "price": "₺443.862,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13325 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-81-498.jpg"
+    ],
     "sku": "KEF25-JOSPER-HJA-PLUS",
     "model": "HJA-PLUS",
     "fiyat_tl": 443862,
@@ -296040,7 +296141,8 @@
       "HJA-PLUS",
       "Josper HJA-PLUS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-81-498.jpg"
   },
   {
     "id": "kefkat__josper__rgj-140",
@@ -296050,7 +296152,9 @@
     "name": "Josper RGJ-140",
     "price": "₺264.818,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7950 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-973-479.jpg"
+    ],
     "sku": "KEF25-JOSPER-RGJ-140",
     "model": "RGJ-140",
     "fiyat_tl": 264818,
@@ -296070,7 +296174,8 @@
       "RGJ-140",
       "Josper RGJ-140"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-973-479.jpg"
   },
   {
     "id": "kefkat__josper__hjx-pro-s80-wtd",
@@ -296080,7 +296185,9 @@
     "name": "Josper HJX-PRO-S80-WTD",
     "price": "₺443.862,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13325 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-79-628.jpg"
+    ],
     "sku": "KEF25-JOSPER-HJX-PRO-S80-WTD",
     "model": "HJX-PRO-S80-WTD",
     "fiyat_tl": 443862,
@@ -296100,7 +296207,8 @@
       "HJX-PRO-S80-WTD",
       "Josper HJX-PRO-S80-WTD"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-79-628.jpg"
   },
   {
     "id": "kefkat__josper__mgj-132",
@@ -296110,7 +296218,9 @@
     "name": "Josper MGJ-132",
     "price": "₺592.926,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-976-649.jpg"
+    ],
     "sku": "KEF25-JOSPER-MGJ-132",
     "model": "MGJ-132",
     "fiyat_tl": 592926,
@@ -296130,7 +296240,8 @@
       "MGJ-132",
       "Josper MGJ-132"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-976-649.jpg"
   },
   {
     "id": "kefkat__josper__hjx-pro-m120-wtd",
@@ -296140,7 +296251,9 @@
     "name": "Josper HJX-PRO-M120-WTD",
     "price": "₺525.472,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 15775 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-79-628.jpg"
+    ],
     "sku": "KEF25-JOSPER-HJX-PRO-M120-WTD",
     "model": "HJX-PRO-M120-WTD",
     "fiyat_tl": 525472,
@@ -296160,7 +296273,8 @@
       "HJX-PRO-M120-WTD",
       "Josper HJX-PRO-M120-WTD"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-79-628.jpg"
   },
   {
     "id": "kefkat__josper__hjx-pro-l175-wtd",
@@ -296170,7 +296284,9 @@
     "name": "Josper HJX-PRO-L175-WTD",
     "price": "₺566.444,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 17005 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p81-79-628.jpg"
+    ],
     "sku": "KEF25-JOSPER-HJX-PRO-L175-WTD",
     "model": "HJX-PRO-L175-WTD",
     "fiyat_tl": 566444,
@@ -296190,7 +296306,8 @@
       "HJX-PRO-L175-WTD",
       "Josper HJX-PRO-L175-WTD"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p81-79-628.jpg"
   },
   {
     "id": "kefkat__kef__my7b",
@@ -296200,7 +296317,9 @@
     "name": "KEF MY7B",
     "price": "₺36.639,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1200 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p57-992-499.jpg"
+    ],
     "sku": "KEF25-KEF-MY7B",
     "model": "MY7B",
     "fiyat_tl": 36639,
@@ -296220,7 +296339,8 @@
       "MY7B",
       "KEF MY7B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p57-992-499.jpg"
   },
   {
     "id": "kefkat__menumaster__1025f1e-eu",
@@ -296230,7 +296350,9 @@
     "name": "Menumaster 1025F1E-EU",
     "price": "₺26.648,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p55-971-163.jpg"
+    ],
     "sku": "KEF25-MENUMASTER-1025F1E-EU",
     "model": "1025F1E-EU",
     "fiyat_tl": 26648,
@@ -296250,7 +296372,8 @@
       "1025F1E-EU",
       "Menumaster 1025F1E-EU"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p55-971-163.jpg"
   },
   {
     "id": "kefkat__menumaster__1434n1e-eu",
@@ -296260,7 +296383,9 @@
     "name": "Menumaster 1434N1E-EU",
     "price": "₺41.219,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1350 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p55-972-414.jpg"
+    ],
     "sku": "KEF25-MENUMASTER-1434N1E-EU",
     "model": "1434N1E-EU",
     "fiyat_tl": 41219,
@@ -296280,7 +296405,8 @@
       "1434N1E-EU",
       "Menumaster 1434N1E-EU"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p55-972-414.jpg"
   },
   {
     "id": "kefkat__menumaster__2134g1e-eu",
@@ -296290,7 +296416,9 @@
     "name": "Menumaster 2134G1E-EU",
     "price": "₺76.331,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p55-969-615.jpg"
+    ],
     "sku": "KEF25-MENUMASTER-2134G1E-EU",
     "model": "2134G1E-EU",
     "fiyat_tl": 76331,
@@ -296310,7 +296438,8 @@
       "2134G1E-EU",
       "Menumaster 2134G1E-EU"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p55-969-615.jpg"
   },
   {
     "id": "kefkat__nayati__c-g720",
@@ -296320,7 +296449,9 @@
     "name": "Nayati C-G720",
     "price": "₺47.467,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1425 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G720",
     "model": "C-G720",
     "fiyat_tl": 47467,
@@ -296340,7 +296471,8 @@
       "C-G720",
       "Nayati C-G720"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-g705",
@@ -296350,7 +296482,9 @@
     "name": "Nayati B-G705",
     "price": "₺75.115,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2255 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G705",
     "model": "B-G705",
     "fiyat_tl": 75115,
@@ -296370,7 +296504,8 @@
       "B-G705",
       "Nayati B-G705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__c-g740",
@@ -296380,7 +296515,9 @@
     "name": "Nayati C-G740",
     "price": "₺80.611,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2420 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G740",
     "model": "C-G740",
     "fiyat_tl": 80611,
@@ -296400,7 +296537,8 @@
       "C-G740",
       "Nayati C-G740"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-g705-b",
@@ -296410,7 +296548,9 @@
     "name": "Nayati B-G705 B",
     "price": "₺77.480,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2326 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G705-B",
     "model": "B-G705 B",
     "fiyat_tl": 77480,
@@ -296430,7 +296570,8 @@
       "B-G705 B",
       "Nayati B-G705 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__c-g760",
@@ -296440,7 +296581,9 @@
     "name": "Nayati C-G760",
     "price": "₺115.254,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3460 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G760",
     "model": "C-G760",
     "fiyat_tl": 115254,
@@ -296460,7 +296603,8 @@
       "C-G760",
       "Nayati C-G760"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-e705",
@@ -296470,7 +296614,9 @@
     "name": "Nayati B-E705",
     "price": "₺82.710,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2483 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-E705",
     "model": "B-E705",
     "fiyat_tl": 82710,
@@ -296490,7 +296636,8 @@
       "B-E705",
       "Nayati B-E705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__c-e720",
@@ -296500,7 +296647,9 @@
     "name": "Nayati C-E720",
     "price": "₺51.964,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1560 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E720",
     "model": "C-E720",
     "fiyat_tl": 51964,
@@ -296520,7 +296669,8 @@
       "C-E720",
       "Nayati C-E720"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-g710",
@@ -296530,7 +296680,9 @@
     "name": "Nayati B-G710",
     "price": "₺117.919,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3540 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G710",
     "model": "B-G710",
     "fiyat_tl": 117919,
@@ -296550,7 +296702,8 @@
       "B-G710",
       "Nayati B-G710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__c-e740",
@@ -296560,7 +296713,9 @@
     "name": "Nayati C-E740",
     "price": "₺77.613,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2330 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E740",
     "model": "C-E740",
     "fiyat_tl": 77613,
@@ -296580,7 +296735,8 @@
       "C-E740",
       "Nayati C-E740"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-g710-b",
@@ -296590,7 +296746,9 @@
     "name": "Nayati B-G710 B",
     "price": "₺121.583,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G710-B",
     "model": "B-G710 B",
     "fiyat_tl": 121583,
@@ -296610,7 +296768,8 @@
       "B-G710 B",
       "Nayati B-G710 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__c-e760",
@@ -296620,7 +296779,9 @@
     "name": "Nayati C-E760",
     "price": "₺104.928,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3150 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-46-179.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E760",
     "model": "C-E760",
     "fiyat_tl": 104928,
@@ -296640,7 +296801,8 @@
       "C-E760",
       "Nayati C-E760"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-46-179.jpg"
   },
   {
     "id": "kefkat__nayati__b-e710",
@@ -296650,7 +296812,9 @@
     "name": "Nayati B-E710",
     "price": "₺129.578,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3890 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-978-169.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-E710",
     "model": "B-E710",
     "fiyat_tl": 129578,
@@ -296670,7 +296834,8 @@
       "B-E710",
       "Nayati B-E710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-978-169.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g705",
@@ -296680,7 +296845,9 @@
     "name": "Nayati FT-G705",
     "price": "₺69.286,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2080 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G705",
     "model": "FT-G705",
     "fiyat_tl": 69286,
@@ -296700,7 +296867,8 @@
       "FT-G705",
       "Nayati FT-G705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g705-b",
@@ -296710,7 +296878,9 @@
     "name": "Nayati FT-G705 B",
     "price": "₺78.113,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2345 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G705-B",
     "model": "FT-G705 B",
     "fiyat_tl": 78113,
@@ -296730,7 +296900,8 @@
       "FT-G705 B",
       "Nayati FT-G705 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g710",
@@ -296740,7 +296911,9 @@
     "name": "Nayati FT-G710",
     "price": "₺99.598,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2990 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G710",
     "model": "FT-G710",
     "fiyat_tl": 99598,
@@ -296760,7 +296933,8 @@
       "FT-G710",
       "Nayati FT-G710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g710-b",
@@ -296770,7 +296944,9 @@
     "name": "Nayati FT-G710 B",
     "price": "₺115.088,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3455 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G710-B",
     "model": "FT-G710 B",
     "fiyat_tl": 115088,
@@ -296790,7 +296966,8 @@
       "FT-G710 B",
       "Nayati FT-G710 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g710-b-2",
@@ -296800,7 +296977,9 @@
     "name": "Nayati FT-G710 B",
     "price": "₺107.260,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3220 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G710-B",
     "model": "FT-G710 B",
     "fiyat_tl": 107260,
@@ -296820,7 +296999,8 @@
       "FT-G710 B",
       "Nayati FT-G710 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e705",
@@ -296830,7 +297010,9 @@
     "name": "Nayati FT-E705",
     "price": "₺68.286,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2050 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E705",
     "model": "FT-E705",
     "fiyat_tl": 68286,
@@ -296850,7 +297032,8 @@
       "FT-E705",
       "Nayati FT-E705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e705-b",
@@ -296860,7 +297043,9 @@
     "name": "Nayati FT-E705 B",
     "price": "₺77.946,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2340 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E705-B",
     "model": "FT-E705 B",
     "fiyat_tl": 77946,
@@ -296880,7 +297065,8 @@
       "FT-E705 B",
       "Nayati FT-E705 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e710",
@@ -296890,7 +297076,9 @@
     "name": "Nayati FT-E710",
     "price": "₺103.929,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3120 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E710",
     "model": "FT-E710",
     "fiyat_tl": 103929,
@@ -296910,7 +297098,8 @@
       "FT-E710",
       "Nayati FT-E710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__c-g741",
@@ -296920,7 +297109,9 @@
     "name": "Nayati C-G741",
     "price": "₺146.566,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-48-384.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G741",
     "model": "C-G741",
     "fiyat_tl": 146566,
@@ -296940,7 +297131,8 @@
       "C-G741",
       "Nayati C-G741"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-48-384.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e710-b",
@@ -296950,7 +297142,9 @@
     "name": "Nayati FT-E710 B",
     "price": "₺121.250,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3640 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E710-B",
     "model": "FT-E710 B",
     "fiyat_tl": 121250,
@@ -296970,7 +297164,8 @@
       "FT-E710 B",
       "Nayati FT-E710 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__c-e741",
@@ -296980,7 +297175,9 @@
     "name": "Nayati C-E741",
     "price": "₺133.242,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-48-384.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E741",
     "model": "C-E741",
     "fiyat_tl": 133242,
@@ -297000,7 +297197,8 @@
       "C-E741",
       "Nayati C-E741"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-48-384.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e710-b-2",
@@ -297010,7 +297208,9 @@
     "name": "Nayati FT-E710 B",
     "price": "₺114.588,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3440 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-973-428.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E710-B",
     "model": "FT-E710 B",
     "fiyat_tl": 114588,
@@ -297030,7 +297230,8 @@
       "FT-E710 B",
       "Nayati FT-E710 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-973-428.jpg"
   },
   {
     "id": "kefkat__nayati__cp-g7126",
@@ -297040,7 +297241,9 @@
     "name": "Nayati CP-G7126",
     "price": "₺117.919,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3540 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-984-616.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-G7126",
     "model": "CP-G7126",
     "fiyat_tl": 117919,
@@ -297060,7 +297263,8 @@
       "CP-G7126",
       "Nayati CP-G7126"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-984-616.jpg"
   },
   {
     "id": "kefkat__nayati__cp-g7226",
@@ -297070,7 +297274,9 @@
     "name": "Nayati CP-G7226",
     "price": "₺211.521,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6350 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-984-616.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-G7226",
     "model": "CP-G7226",
     "fiyat_tl": 211521,
@@ -297090,7 +297296,8 @@
       "CP-G7226",
       "Nayati CP-G7226"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-984-616.jpg"
   },
   {
     "id": "kefkat__nayati__cp-e7126",
@@ -297100,7 +297307,9 @@
     "name": "Nayati CP-E7126",
     "price": "₺121.583,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-984-616.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-E7126",
     "model": "CP-E7126",
     "fiyat_tl": 121583,
@@ -297120,7 +297329,8 @@
       "CP-E7126",
       "Nayati CP-E7126"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-984-616.jpg"
   },
   {
     "id": "kefkat__nayati__c-i725",
@@ -297130,7 +297340,9 @@
     "name": "Nayati C-I725",
     "price": "₺305.623,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9175 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-48-662.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-I725",
     "model": "C-I725",
     "fiyat_tl": 305623,
@@ -297150,7 +297362,8 @@
       "C-I725",
       "Nayati C-I725"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-48-662.jpg"
   },
   {
     "id": "kefkat__nayati__cp-e7226",
@@ -297160,7 +297373,9 @@
     "name": "Nayati CP-E7226",
     "price": "₺195.366,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5865 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p89-984-616.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-E7226",
     "model": "CP-E7226",
     "fiyat_tl": 195366,
@@ -297180,7 +297395,8 @@
       "CP-E7226",
       "Nayati CP-E7226"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p89-984-616.jpg"
   },
   {
     "id": "kefkat__nayati__en-705",
@@ -297190,7 +297406,9 @@
     "name": "Nayati EN-705",
     "price": "₺25.816,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 775 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-980-92.jpg"
+    ],
     "sku": "KEF25-NAYATI-EN-705",
     "model": "EN-705",
     "fiyat_tl": 25816,
@@ -297210,7 +297428,8 @@
       "EN-705",
       "Nayati EN-705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-980-92.jpg"
   },
   {
     "id": "kefkat__nayati__en-710",
@@ -297220,7 +297439,9 @@
     "name": "Nayati EN-710",
     "price": "₺33.810,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1015 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-980-92.jpg"
+    ],
     "sku": "KEF25-NAYATI-EN-710",
     "model": "EN-710",
     "fiyat_tl": 33810,
@@ -297240,7 +297461,8 @@
       "EN-710",
       "Nayati EN-710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-980-92.jpg"
   },
   {
     "id": "kefkat__nayati__f-g7115",
@@ -297250,7 +297472,9 @@
     "name": "Nayati F-G7115",
     "price": "₺103.762,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3115 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-47-93.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-G7115",
     "model": "F-G7115",
     "fiyat_tl": 103762,
@@ -297270,7 +297494,8 @@
       "F-G7115",
       "Nayati F-G7115"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-47-93.jpg"
   },
   {
     "id": "kefkat__nayati__f-g7215",
@@ -297280,7 +297505,9 @@
     "name": "Nayati F-G7215",
     "price": "₺188.704,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5665 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-47-93.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-G7215",
     "model": "F-G7215",
     "fiyat_tl": 188704,
@@ -297300,7 +297527,8 @@
       "F-G7215",
       "Nayati F-G7215"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-47-93.jpg"
   },
   {
     "id": "kefkat__nayati__f-e7115",
@@ -297310,7 +297538,9 @@
     "name": "Nayati F-E7115",
     "price": "₺103.262,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3100 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-47-93.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-E7115",
     "model": "F-E7115",
     "fiyat_tl": 103262,
@@ -297330,7 +297560,8 @@
       "F-E7115",
       "Nayati F-E7115"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-47-93.jpg"
   },
   {
     "id": "kefkat__nayati__f-e7215",
@@ -297340,7 +297571,9 @@
     "name": "Nayati F-E7215",
     "price": "₺187.871,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5640 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-47-93.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-E7215",
     "model": "F-E7215",
     "fiyat_tl": 187871,
@@ -297360,7 +297593,8 @@
       "F-E7215",
       "Nayati F-E7215"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-47-93.jpg"
   },
   {
     "id": "kefkat__nayati__mb-705",
@@ -297370,7 +297604,9 @@
     "name": "Nayati MB-705",
     "price": "₺19.154,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 575 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-977-263.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-705",
     "model": "MB-705",
     "fiyat_tl": 19154,
@@ -297390,7 +297626,8 @@
       "MB-705",
       "Nayati MB-705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-977-263.jpg"
   },
   {
     "id": "kefkat__nayati__mb-710",
@@ -297400,7 +297637,9 @@
     "name": "Nayati MB-710",
     "price": "₺26.315,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 790 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-977-263.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-710",
     "model": "MB-710",
     "fiyat_tl": 26315,
@@ -297420,7 +297659,8 @@
       "MB-710",
       "Nayati MB-710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-977-263.jpg"
   },
   {
     "id": "kefkat__nayati__mb-715",
@@ -297430,7 +297670,9 @@
     "name": "Nayati MB-715",
     "price": "₺34.143,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1025 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-977-263.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-715",
     "model": "MB-715",
     "fiyat_tl": 34143,
@@ -297450,7 +297692,8 @@
       "MB-715",
       "Nayati MB-715"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-977-263.jpg"
   },
   {
     "id": "kefkat__nayati__mf-e705",
@@ -297460,7 +297703,9 @@
     "name": "Nayati MF-E705",
     "price": "₺61.791,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1855 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-50-356.jpg"
+    ],
     "sku": "KEF25-NAYATI-MF-E705",
     "model": "MF-E705",
     "fiyat_tl": 61791,
@@ -297480,7 +297725,8 @@
       "MF-E705",
       "Nayati MF-E705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-50-356.jpg"
   },
   {
     "id": "kefkat__nayati__bm-g705",
@@ -297490,7 +297736,9 @@
     "name": "Nayati BM-G705",
     "price": "₺63.623,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1910 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-46-661.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-G705",
     "model": "BM-G705",
     "fiyat_tl": 63623,
@@ -297510,7 +297758,8 @@
       "BM-G705",
       "Nayati BM-G705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-46-661.jpg"
   },
   {
     "id": "kefkat__nayati__ccp-7",
@@ -297520,7 +297769,9 @@
     "name": "Nayati CCP-7",
     "price": "₺110.591,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3320 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-972-640.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP-7",
     "model": "CCP-7",
     "fiyat_tl": 110591,
@@ -297540,7 +297791,8 @@
       "CCP-7",
       "Nayati CCP-7"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-972-640.jpg"
   },
   {
     "id": "kefkat__nayati__bm-g710",
@@ -297550,7 +297802,9 @@
     "name": "Nayati BM-G710",
     "price": "₺79.279,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2380 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-46-661.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-G710",
     "model": "BM-G710",
     "fiyat_tl": 79279,
@@ -297570,7 +297824,8 @@
       "BM-G710",
       "Nayati BM-G710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-46-661.jpg"
   },
   {
     "id": "kefkat__nayati__ccp7-2g",
@@ -297580,7 +297835,9 @@
     "name": "Nayati CCP7-2G",
     "price": "₺122.916,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3690 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-972-640.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP7-2G",
     "model": "CCP7-2G",
     "fiyat_tl": 122916,
@@ -297600,7 +297857,8 @@
       "CCP7-2G",
       "Nayati CCP7-2G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-972-640.jpg"
   },
   {
     "id": "kefkat__nayati__bm-e705",
@@ -297610,7 +297868,9 @@
     "name": "Nayati BM-E705",
     "price": "₺59.126,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1775 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-46-661.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-E705",
     "model": "BM-E705",
     "fiyat_tl": 59126,
@@ -297630,7 +297890,8 @@
       "BM-E705",
       "Nayati BM-E705"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-46-661.jpg"
   },
   {
     "id": "kefkat__nayati__ccp7-3g",
@@ -297640,7 +297901,9 @@
     "name": "Nayati CCP7-3G",
     "price": "₺125.414,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3765 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-972-640.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP7-3G",
     "model": "CCP7-3G",
     "fiyat_tl": 125414,
@@ -297660,7 +297923,8 @@
       "CCP7-3G",
       "Nayati CCP7-3G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-972-640.jpg"
   },
   {
     "id": "kefkat__nayati__bm-e710",
@@ -297670,7 +297934,9 @@
     "name": "Nayati BM-E710",
     "price": "₺76.447,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2295 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-46-661.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-E710",
     "model": "BM-E710",
     "fiyat_tl": 76447,
@@ -297690,7 +297956,8 @@
       "BM-E710",
       "Nayati BM-E710"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-46-661.jpg"
   },
   {
     "id": "kefkat__nayati__ccp7-3g-b",
@@ -297700,7 +297967,9 @@
     "name": "Nayati CCP7-3G B",
     "price": "₺147.066,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4415 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p90-972-640.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP7-3G-B",
     "model": "CCP7-3G B",
     "fiyat_tl": 147066,
@@ -297720,7 +297989,8 @@
       "CCP7-3G B",
       "Nayati CCP7-3G B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p90-972-640.jpg"
   },
   {
     "id": "kefkat__nayati__c-g920",
@@ -297730,7 +298000,9 @@
     "name": "Nayati C-G920",
     "price": "₺68.286,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2050 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G920",
     "model": "C-G920",
     "fiyat_tl": 68286,
@@ -297750,7 +298022,8 @@
       "C-G920",
       "Nayati C-G920"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__b-g9051",
@@ -297760,7 +298033,9 @@
     "name": "Nayati B-G9051",
     "price": "₺107.093,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3215 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-973-114.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G9051",
     "model": "B-G9051",
     "fiyat_tl": 107093,
@@ -297780,7 +298055,8 @@
       "B-G9051",
       "Nayati B-G9051"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-973-114.jpg"
   },
   {
     "id": "kefkat__nayati__c-g940",
@@ -297790,7 +298066,9 @@
     "name": "Nayati C-G940",
     "price": "₺110.424,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3315 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G940",
     "model": "C-G940",
     "fiyat_tl": 110424,
@@ -297810,7 +298088,8 @@
       "C-G940",
       "Nayati C-G940"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__b-e9051",
@@ -297820,7 +298099,9 @@
     "name": "Nayati B-E9051",
     "price": "₺103.762,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3115 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-973-114.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-E9051",
     "model": "B-E9051",
     "fiyat_tl": 103762,
@@ -297840,7 +298121,8 @@
       "B-E9051",
       "Nayati B-E9051"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-973-114.jpg"
   },
   {
     "id": "kefkat__nayati__c-g960",
@@ -297850,7 +298132,9 @@
     "name": "Nayati C-G960",
     "price": "₺155.393,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4665 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G960",
     "model": "C-G960",
     "fiyat_tl": 155393,
@@ -297870,7 +298154,8 @@
       "C-G960",
       "Nayati C-G960"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__c-e920",
@@ -297880,7 +298165,9 @@
     "name": "Nayati C-E920",
     "price": "₺96.600,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2900 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E920",
     "model": "C-E920",
     "fiyat_tl": 96600,
@@ -297900,7 +298187,8 @@
       "C-E920",
       "Nayati C-E920"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__b-g9101",
@@ -297910,7 +298198,9 @@
     "name": "Nayati B-G9101",
     "price": "₺161.722,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4855 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-973-114.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-G9101",
     "model": "B-G9101",
     "fiyat_tl": 161722,
@@ -297930,7 +298220,8 @@
       "B-G9101",
       "Nayati B-G9101"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-973-114.jpg"
   },
   {
     "id": "kefkat__nayati__c-e940",
@@ -297940,7 +298231,9 @@
     "name": "Nayati C-E940",
     "price": "₺156.559,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4700 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E940",
     "model": "C-E940",
     "fiyat_tl": 156559,
@@ -297960,7 +298253,8 @@
       "C-E940",
       "Nayati C-E940"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__b-e9101",
@@ -297970,7 +298264,9 @@
     "name": "Nayati B-E9101",
     "price": "₺161.722,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4855 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-973-114.jpg"
+    ],
     "sku": "KEF25-NAYATI-B-E9101",
     "model": "B-E9101",
     "fiyat_tl": 161722,
@@ -297990,7 +298286,8 @@
       "B-E9101",
       "Nayati B-E9101"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-973-114.jpg"
   },
   {
     "id": "kefkat__nayati__c-e960",
@@ -298000,7 +298297,9 @@
     "name": "Nayati C-E960",
     "price": "₺211.854,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6360 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-45-155.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E960",
     "model": "C-E960",
     "fiyat_tl": 211854,
@@ -298020,7 +298319,8 @@
       "C-E960",
       "Nayati C-E960"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-45-155.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g905",
@@ -298030,7 +298330,9 @@
     "name": "Nayati FT-G905",
     "price": "₺81.611,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G905",
     "model": "FT-G905",
     "fiyat_tl": 81611,
@@ -298050,7 +298352,8 @@
       "FT-G905",
       "Nayati FT-G905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g905-b",
@@ -298060,7 +298363,9 @@
     "name": "Nayati FT-G905 B",
     "price": "₺92.603,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2780 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G905-B",
     "model": "FT-G905 B",
     "fiyat_tl": 92603,
@@ -298080,7 +298385,8 @@
       "FT-G905 B",
       "Nayati FT-G905 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g910",
@@ -298090,7 +298396,9 @@
     "name": "Nayati FT-G910",
     "price": "₺131.243,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3940 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G910",
     "model": "FT-G910",
     "fiyat_tl": 131243,
@@ -298110,7 +298418,8 @@
       "FT-G910",
       "Nayati FT-G910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-g910-b",
@@ -298120,7 +298429,9 @@
     "name": "Nayati FT-G910 B",
     "price": "₺145.900,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4380 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-G910-B",
     "model": "FT-G910 B",
     "fiyat_tl": 145900,
@@ -298140,7 +298451,8 @@
       "FT-G910 B",
       "Nayati FT-G910 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e905",
@@ -298150,7 +298462,9 @@
     "name": "Nayati FT-E905",
     "price": "₺77.946,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2340 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E905",
     "model": "FT-E905",
     "fiyat_tl": 77946,
@@ -298170,7 +298484,8 @@
       "FT-E905",
       "Nayati FT-E905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e905-b",
@@ -298180,7 +298495,9 @@
     "name": "Nayati FT-E905 B",
     "price": "₺91.271,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2740 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E905-B",
     "model": "FT-E905 B",
     "fiyat_tl": 91271,
@@ -298200,7 +298517,8 @@
       "FT-E905 B",
       "Nayati FT-E905 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e910",
@@ -298210,7 +298528,9 @@
     "name": "Nayati FT-E910",
     "price": "₺121.916,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3660 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E910",
     "model": "FT-E910",
     "fiyat_tl": 121916,
@@ -298230,7 +298550,8 @@
       "FT-E910",
       "Nayati FT-E910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e910-b",
@@ -298240,7 +298561,9 @@
     "name": "Nayati FT-E910 B",
     "price": "₺146.233,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4390 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E910-B",
     "model": "FT-E910 B",
     "fiyat_tl": 146233,
@@ -298260,7 +298583,8 @@
       "FT-E910 B",
       "Nayati FT-E910 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__c-g941",
@@ -298270,7 +298594,9 @@
     "name": "Nayati C-G941",
     "price": "₺175.713,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5275 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-46-384.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-G941",
     "model": "C-G941",
     "fiyat_tl": 175713,
@@ -298290,7 +298616,8 @@
       "C-G941",
       "Nayati C-G941"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-46-384.jpg"
   },
   {
     "id": "kefkat__nayati__ft-e910-b-2",
@@ -298300,7 +298627,9 @@
     "name": "Nayati FT-E910 B",
     "price": "₺142.236,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4270 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-974-414.jpg"
+    ],
     "sku": "KEF25-NAYATI-FT-E910-B",
     "model": "FT-E910 B",
     "fiyat_tl": 142236,
@@ -298320,7 +298649,8 @@
       "FT-E910 B",
       "Nayati FT-E910 B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-974-414.jpg"
   },
   {
     "id": "kefkat__nayati__c-e941",
@@ -298330,7 +298660,9 @@
     "name": "Nayati C-E941",
     "price": "₺234.006,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7025 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-46-384.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-E941",
     "model": "C-E941",
     "fiyat_tl": 234006,
@@ -298350,7 +298682,8 @@
       "C-E941",
       "Nayati C-E941"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-46-384.jpg"
   },
   {
     "id": "kefkat__nayati__cp-g905",
@@ -298360,7 +298693,9 @@
     "name": "Nayati CP-G905",
     "price": "₺138.238,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4150 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-976-615.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-G905",
     "model": "CP-G905",
     "fiyat_tl": 138238,
@@ -298380,7 +298715,8 @@
       "CP-G905",
       "Nayati CP-G905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-976-615.jpg"
   },
   {
     "id": "kefkat__nayati__cp-g910",
@@ -298390,7 +298726,9 @@
     "name": "Nayati CP-G910",
     "price": "₺232.840,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6990 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-976-615.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-G910",
     "model": "CP-G910",
     "fiyat_tl": 232840,
@@ -298410,7 +298748,8 @@
       "CP-G910",
       "Nayati CP-G910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-976-615.jpg"
   },
   {
     "id": "kefkat__nayati__cp-e905",
@@ -298420,7 +298759,9 @@
     "name": "Nayati CP-E905",
     "price": "₺149.897,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-976-615.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-E905",
     "model": "CP-E905",
     "fiyat_tl": 149897,
@@ -298440,7 +298781,8 @@
       "CP-E905",
       "Nayati CP-E905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-976-615.jpg"
   },
   {
     "id": "kefkat__nayati__c-i925",
@@ -298450,7 +298792,9 @@
     "name": "Nayati C-I925",
     "price": "₺328.441,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 9860 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-56-636.jpg"
+    ],
     "sku": "KEF25-NAYATI-C-I925",
     "model": "C-I925",
     "fiyat_tl": 328441,
@@ -298470,7 +298814,8 @@
       "C-I925",
       "Nayati C-I925"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-56-636.jpg"
   },
   {
     "id": "kefkat__nayati__cp-e910",
@@ -298480,7 +298825,9 @@
     "name": "Nayati CP-E910",
     "price": "₺248.896,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7472 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p91-976-615.jpg"
+    ],
     "sku": "KEF25-NAYATI-CP-E910",
     "model": "CP-E910",
     "fiyat_tl": 248896,
@@ -298500,7 +298847,8 @@
       "CP-E910",
       "Nayati CP-E910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p91-976-615.jpg"
   },
   {
     "id": "kefkat__nayati__en-905",
@@ -298510,7 +298858,9 @@
     "name": "Nayati EN-905",
     "price": "₺30.313,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 910 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-122.jpg"
+    ],
     "sku": "KEF25-NAYATI-EN-905",
     "model": "EN-905",
     "fiyat_tl": 30313,
@@ -298530,7 +298880,8 @@
       "EN-905",
       "Nayati EN-905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-122.jpg"
   },
   {
     "id": "kefkat__nayati__en-910",
@@ -298540,7 +298891,9 @@
     "name": "Nayati EN-910",
     "price": "₺41.305,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1240 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-122.jpg"
+    ],
     "sku": "KEF25-NAYATI-EN-910",
     "model": "EN-910",
     "fiyat_tl": 41305,
@@ -298560,7 +298913,8 @@
       "EN-910",
       "Nayati EN-910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-122.jpg"
   },
   {
     "id": "kefkat__nayati__f-g9115",
@@ -298570,7 +298924,9 @@
     "name": "Nayati F-G9115",
     "price": "₺125.247,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3760 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-45-124.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-G9115",
     "model": "F-G9115",
     "fiyat_tl": 125247,
@@ -298590,7 +298946,8 @@
       "F-G9115",
       "Nayati F-G9115"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-45-124.jpg"
   },
   {
     "id": "kefkat__nayati__f-g9215",
@@ -298600,7 +298957,9 @@
     "name": "Nayati F-G9215",
     "price": "₺225.845,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6780 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-45-124.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-G9215",
     "model": "F-G9215",
     "fiyat_tl": 225845,
@@ -298620,7 +298979,8 @@
       "F-G9215",
       "Nayati F-G9215"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-45-124.jpg"
   },
   {
     "id": "kefkat__nayati__f-e9115",
@@ -298630,7 +298990,9 @@
     "name": "Nayati F-E9115",
     "price": "₺123.582,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3710 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-45-124.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-E9115",
     "model": "F-E9115",
     "fiyat_tl": 123582,
@@ -298650,7 +299012,8 @@
       "F-E9115",
       "Nayati F-E9115"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-45-124.jpg"
   },
   {
     "id": "kefkat__nayati__f-e9215",
@@ -298660,7 +299023,9 @@
     "name": "Nayati F-E9215",
     "price": "₺217.517,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6530 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-45-124.jpg"
+    ],
     "sku": "KEF25-NAYATI-F-E9215",
     "model": "F-E9215",
     "fiyat_tl": 217517,
@@ -298680,7 +299045,8 @@
       "F-E9215",
       "Nayati F-E9215"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-45-124.jpg"
   },
   {
     "id": "kefkat__nayati__mb-905",
@@ -298690,7 +299056,9 @@
     "name": "Nayati MB-905",
     "price": "₺21.652,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-972-306.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-905",
     "model": "MB-905",
     "fiyat_tl": 21652,
@@ -298710,7 +299078,8 @@
       "MB-905",
       "Nayati MB-905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-972-306.jpg"
   },
   {
     "id": "kefkat__nayati__mb-910",
@@ -298720,7 +299089,9 @@
     "name": "Nayati MB-910",
     "price": "₺28.980,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 870 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-972-306.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-910",
     "model": "MB-910",
     "fiyat_tl": 28980,
@@ -298740,7 +299111,8 @@
       "MB-910",
       "Nayati MB-910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-972-306.jpg"
   },
   {
     "id": "kefkat__nayati__mb-915",
@@ -298750,7 +299122,9 @@
     "name": "Nayati MB-915",
     "price": "₺37.308,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1120 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-972-306.jpg"
+    ],
     "sku": "KEF25-NAYATI-MB-915",
     "model": "MB-915",
     "fiyat_tl": 37308,
@@ -298770,7 +299144,8 @@
       "MB-915",
       "Nayati MB-915"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-972-306.jpg"
   },
   {
     "id": "kefkat__nayati__mf-e905",
@@ -298780,7 +299155,9 @@
     "name": "Nayati MF-E905",
     "price": "₺74.949,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2250 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-45-371.jpg"
+    ],
     "sku": "KEF25-NAYATI-MF-E905",
     "model": "MF-E905",
     "fiyat_tl": 74949,
@@ -298800,7 +299177,8 @@
       "MF-E905",
       "Nayati MF-E905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-45-371.jpg"
   },
   {
     "id": "kefkat__nayati__bm-g905",
@@ -298810,7 +299188,9 @@
     "name": "Nayati BM-G905",
     "price": "₺84.942,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2550 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-42-610.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-G905",
     "model": "BM-G905",
     "fiyat_tl": 84942,
@@ -298830,7 +299210,8 @@
       "BM-G905",
       "Nayati BM-G905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-42-610.jpg"
   },
   {
     "id": "kefkat__nayati__bm-g910",
@@ -298840,7 +299221,9 @@
     "name": "Nayati BM-G910",
     "price": "₺109.258,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3280 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-42-610.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-G910",
     "model": "BM-G910",
     "fiyat_tl": 109258,
@@ -298860,7 +299243,8 @@
       "BM-G910",
       "Nayati BM-G910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-42-610.jpg"
   },
   {
     "id": "kefkat__nayati__ccp9-2g",
@@ -298870,7 +299254,9 @@
     "name": "Nayati CCP9-2G",
     "price": "₺114.921,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-650.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP9-2G",
     "model": "CCP9-2G",
     "fiyat_tl": 114921,
@@ -298890,7 +299276,8 @@
       "CCP9-2G",
       "Nayati CCP9-2G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-650.jpg"
   },
   {
     "id": "kefkat__nayati__bm-e905",
@@ -298900,7 +299287,9 @@
     "name": "Nayati BM-E905",
     "price": "₺78.946,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2370 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-42-610.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-E905",
     "model": "BM-E905",
     "fiyat_tl": 78946,
@@ -298920,7 +299309,8 @@
       "BM-E905",
       "Nayati BM-E905"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-42-610.jpg"
   },
   {
     "id": "kefkat__nayati__ccp9-2g-b",
@@ -298930,7 +299320,9 @@
     "name": "Nayati CCP9-2G B",
     "price": "₺134.907,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4050 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-650.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP9-2G-B",
     "model": "CCP9-2G B",
     "fiyat_tl": 134907,
@@ -298950,7 +299342,8 @@
       "CCP9-2G B",
       "Nayati CCP9-2G B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-650.jpg"
   },
   {
     "id": "kefkat__nayati__bm-e910",
@@ -298960,7 +299353,9 @@
     "name": "Nayati BM-E910",
     "price": "₺102.596,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3080 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-42-610.jpg"
+    ],
     "sku": "KEF25-NAYATI-BM-E910",
     "model": "BM-E910",
     "fiyat_tl": 102596,
@@ -298980,7 +299375,8 @@
       "BM-E910",
       "Nayati BM-E910"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-42-610.jpg"
   },
   {
     "id": "kefkat__nayati__ccp9-3g",
@@ -298990,7 +299386,9 @@
     "name": "Nayati CCP9-3G",
     "price": "₺134.241,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4030 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-650.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP9-3G",
     "model": "CCP9-3G",
     "fiyat_tl": 134241,
@@ -299010,7 +299408,8 @@
       "CCP9-3G",
       "Nayati CCP9-3G"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-650.jpg"
   },
   {
     "id": "kefkat__nayati__ccp9-3g-b",
@@ -299020,7 +299419,9 @@
     "name": "Nayati CCP9-3G B",
     "price": "₺157.225,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4720 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p92-973-650.jpg"
+    ],
     "sku": "KEF25-NAYATI-CCP9-3G-B",
     "model": "CCP9-3G B",
     "fiyat_tl": 157225,
@@ -299040,7 +299441,8 @@
       "CCP9-3G B",
       "Nayati CCP9-3G B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p92-973-650.jpg"
   },
   {
     "id": "kefkat__pratica__fit-single-express-mag",
@@ -299050,7 +299452,9 @@
     "name": "Pratica Fit Single Express MAG",
     "price": "₺305.323,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10000 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p78-949-419.jpg"
+    ],
     "sku": "KEF25-PRATICA-FIT-SINGLE-EXPRESS-MAG",
     "model": "Fit Single Express MAG",
     "fiyat_tl": 305323,
@@ -299070,7 +299474,8 @@
       "Fit Single Express MAG",
       "Pratica Fit Single Express MAG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p78-949-419.jpg"
   },
   {
     "id": "kefkat__pratica__copa-single-express-mag",
@@ -299080,7 +299485,9 @@
     "name": "Pratica Copa Single Express MAG",
     "price": "₺305.323,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10000 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p79-363-453.jpg"
+    ],
     "sku": "KEF25-PRATICA-COPA-SINGLE-EXPRESS-MAG",
     "model": "Copa Single Express MAG",
     "fiyat_tl": 305323,
@@ -299100,7 +299507,8 @@
       "Copa Single Express MAG",
       "Pratica Copa Single Express MAG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p79-363-453.jpg"
   },
   {
     "id": "kefkat__pratica__copa-double-express-mag",
@@ -299110,7 +299518,9 @@
     "name": "Pratica Copa Double Express MAG",
     "price": "₺351.121,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 11500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p79-363-453.jpg"
+    ],
     "sku": "KEF25-PRATICA-COPA-DOUBLE-EXPRESS-MAG",
     "model": "Copa Double Express MAG",
     "fiyat_tl": 351121,
@@ -299130,7 +299540,8 @@
       "Copa Double Express MAG",
       "Pratica Copa Double Express MAG"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p79-363-453.jpg"
   },
   {
     "id": "kefkat__pratica__rocket-express",
@@ -299140,7 +299551,9 @@
     "name": "Pratica Rocket Express",
     "price": "₺381.653,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 12500 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p80-44-251.jpg"
+    ],
     "sku": "KEF25-PRATICA-ROCKET-EXPRESS",
     "model": "Rocket Express",
     "fiyat_tl": 381653,
@@ -299160,7 +299573,8 @@
       "Rocket Express",
       "Pratica Rocket Express"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p80-44-251.jpg"
   },
   {
     "id": "kefkat__pratica__forza-sti",
@@ -299170,7 +299584,9 @@
     "name": "Pratica Forza Sti",
     "price": "₺268.684,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8800 USD · satış %50 + KDV · kur 50,8871 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p80-976-358.jpg"
+    ],
     "sku": "KEF25-PRATICA-FORZA-STI",
     "model": "Forza Sti",
     "fiyat_tl": 268684,
@@ -299190,7 +299606,8 @@
       "Forza Sti",
       "Pratica Forza Sti"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p80-976-358.jpg"
   },
   {
     "id": "kefkat__salva__5",
@@ -299200,7 +299617,9 @@
     "name": "Salva 5*",
     "price": "₺265.484,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 7970 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-57-134.jpg"
+    ],
     "sku": "KEF25-SALVA-5",
     "model": "5*",
     "fiyat_tl": 265484,
@@ -299220,7 +299639,8 @@
       "5*",
       "Salva 5*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-57-134.jpg"
   },
   {
     "id": "kefkat__salva__5-b",
@@ -299230,7 +299650,9 @@
     "name": "Salva 5* B",
     "price": "₺294.631,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8845 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-57-134.jpg"
+    ],
     "sku": "KEF25-SALVA-5-B",
     "model": "5* B",
     "fiyat_tl": 294631,
@@ -299250,7 +299672,8 @@
       "5* B",
       "Salva 5* B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-57-134.jpg"
   },
   {
     "id": "kefkat__salva__5-b-2",
@@ -299260,7 +299683,9 @@
     "name": "Salva 5* B",
     "price": "₺348.427,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10460 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-57-134.jpg"
+    ],
     "sku": "KEF25-SALVA-5-B",
     "model": "5* B",
     "fiyat_tl": 348427,
@@ -299280,7 +299705,8 @@
       "5* B",
       "Salva 5* B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-57-134.jpg"
   },
   {
     "id": "kefkat__salva__basic-9",
@@ -299290,7 +299716,9 @@
     "name": "Salva Basic 9*",
     "price": "₺434.701,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13050 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-275-134.jpg"
+    ],
     "sku": "KEF25-SALVA-BASIC-9",
     "model": "Basic 9*",
     "fiyat_tl": 434701,
@@ -299310,7 +299738,8 @@
       "Basic 9*",
       "Salva Basic 9*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-275-134.jpg"
   },
   {
     "id": "kefkat__salva__9",
@@ -299320,7 +299749,9 @@
     "name": "Salva 9*",
     "price": "₺462.682,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13890 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-275-134.jpg"
+    ],
     "sku": "KEF25-SALVA-9",
     "model": "9*",
     "fiyat_tl": 462682,
@@ -299340,7 +299771,8 @@
       "9*",
       "Salva 9*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-275-134.jpg"
   },
   {
     "id": "kefkat__salva__premium-9",
@@ -299350,7 +299782,9 @@
     "name": "Salva Premium 9*",
     "price": "₺528.637,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 15870 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-333-494.jpg"
+    ],
     "sku": "KEF25-SALVA-PREMIUM-9",
     "model": "Premium 9*",
     "fiyat_tl": 528637,
@@ -299370,7 +299804,8 @@
       "Premium 9*",
       "Salva Premium 9*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-333-494.jpg"
   },
   {
     "id": "kefkat__salva__20",
@@ -299380,7 +299815,9 @@
     "name": "Salva 20*",
     "price": "₺160.390,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4815 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-675-474.jpg"
+    ],
     "sku": "KEF25-SALVA-20",
     "model": "20*",
     "fiyat_tl": 160390,
@@ -299400,7 +299837,8 @@
       "20*",
       "Salva 20*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-675-474.jpg"
   },
   {
     "id": "kefkat__salva__20-b",
@@ -299410,7 +299848,9 @@
     "name": "Salva 20* B",
     "price": "₺41.805,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1255 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-675-474.jpg"
+    ],
     "sku": "KEF25-SALVA-20-B",
     "model": "20* B",
     "fiyat_tl": 41805,
@@ -299430,7 +299870,8 @@
       "20* B",
       "Salva 20* B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-675-474.jpg"
   },
   {
     "id": "kefkat__salva__10-2-cm-19",
@@ -299440,7 +299881,9 @@
     "name": "Salva 10,2 cm 19",
     "price": "₺19.986,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p61-675-474.jpg"
+    ],
     "sku": "KEF25-SALVA-10-2-CM-19",
     "model": "10,2 cm 19",
     "fiyat_tl": 19986,
@@ -299460,7 +299903,8 @@
       "10,2 cm 19",
       "Salva 10,2 cm 19"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p61-675-474.jpg"
   },
   {
     "id": "kefkat__salva__2",
@@ -299740,7 +300184,9 @@
     "name": "Salva 6*",
     "price": "₺461.350,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 13850 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-6",
     "model": "6*",
     "fiyat_tl": 461350,
@@ -299760,7 +300206,8 @@
       "6*",
       "Salva 6*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__ed-30-13-advance",
@@ -299770,7 +300217,9 @@
     "name": "Salva ED-30/13 ADVANCE",
     "price": "₺348.094,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10450 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-ED-30-13-ADVANCE",
     "model": "ED-30/13 ADVANCE",
     "fiyat_tl": 348094,
@@ -299790,7 +300239,8 @@
       "ED-30/13 ADVANCE",
       "Salva ED-30/13 ADVANCE"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__ed-30-13-pastane-buhar-400v-advance-6",
@@ -299800,7 +300250,9 @@
     "name": "Salva ED-30/13 Pastane+Buhar 400V ADVANCE 6*",
     "price": "₺478.171,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 14355 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-ED-30-13-PASTANE-BUHAR-400V-ADVANCE-",
     "model": "ED-30/13 Pastane+Buhar 400V ADVANCE 6*",
     "fiyat_tl": 478171,
@@ -299820,7 +300272,8 @@
       "ED-30/13 Pastane+Buhar 400V ADVANCE 6*",
       "Salva ED-30/13 Pastane+Buhar 400V ADVANCE 6*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__pizza-b",
@@ -299830,7 +300283,9 @@
     "name": "Salva Pizza B",
     "price": "₺273.812,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 8220 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-PIZZA-B",
     "model": "Pizza B",
     "fiyat_tl": 273812,
@@ -299850,7 +300305,8 @@
       "Pizza B",
       "Salva Pizza B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__65-95",
@@ -299860,7 +300316,9 @@
     "name": "Salva 65 95",
     "price": "₺158.225,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4750 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-65-95",
     "model": "65 95",
     "fiyat_tl": 158225,
@@ -299880,7 +300338,8 @@
       "65 95",
       "Salva 65 95"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__3",
@@ -299890,7 +300349,9 @@
     "name": "Salva 3*",
     "price": "₺354.257,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 10635 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-3",
     "model": "3*",
     "fiyat_tl": 354257,
@@ -299910,7 +300371,8 @@
       "3*",
       "Salva 3*"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__stand-90",
@@ -299920,7 +300382,9 @@
     "name": "Salva Stand 90",
     "price": "₺49.299,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1480 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-STAND-90",
     "model": "Stand 90",
     "fiyat_tl": 49299,
@@ -299940,7 +300404,8 @@
       "Stand 90",
       "Salva Stand 90"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__45-65",
@@ -299950,7 +300415,9 @@
     "name": "Salva 45 65",
     "price": "₺108.759,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3265 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-45-65",
     "model": "45 65",
     "fiyat_tl": 108759,
@@ -299970,7 +300437,8 @@
       "45 65",
       "Salva 45 65"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__stand-50",
@@ -299980,7 +300448,9 @@
     "name": "Salva stand 50",
     "price": "₺39.473,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1185 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-974-647.jpg"
+    ],
     "sku": "KEF25-SALVA-STAND-50",
     "model": "stand 50",
     "fiyat_tl": 39473,
@@ -300000,7 +300470,8 @@
       "stand 50",
       "Salva stand 50"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-974-647.jpg"
   },
   {
     "id": "kefkat__salva__kabini-b",
@@ -300010,7 +300481,9 @@
     "name": "Salva Kabini B",
     "price": "₺169.050,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5075 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p62-821-648.jpg"
+    ],
     "sku": "KEF25-SALVA-KABINI-B",
     "model": "Kabini B",
     "fiyat_tl": 169050,
@@ -300030,7 +300503,8 @@
       "Kabini B",
       "Salva Kabini B"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p62-821-648.jpg"
   },
   {
     "id": "kefkat__smeg__alfa420e1hds",
@@ -300040,7 +300514,9 @@
     "name": "Smeg ALFA420E1HDS",
     "price": "₺109.924,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3300 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p60-976-110.jpg"
+    ],
     "sku": "KEF25-SMEG-ALFA420E1HDS",
     "model": "ALFA420E1HDS",
     "fiyat_tl": 109924,
@@ -300060,7 +300536,8 @@
       "ALFA420E1HDS",
       "Smeg ALFA420E1HDS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p60-976-110.jpg"
   },
   {
     "id": "kefkat__smeg__alfa625e1hds",
@@ -300070,7 +300547,9 @@
     "name": "Smeg ALFA625E1HDS",
     "price": "₺146.566,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 4400 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p60-970-355.jpg"
+    ],
     "sku": "KEF25-SMEG-ALFA625E1HDS",
     "model": "ALFA625E1HDS",
     "fiyat_tl": 146566,
@@ -300090,7 +300569,8 @@
       "ALFA625E1HDS",
       "Smeg ALFA625E1HDS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p60-970-355.jpg"
   },
   {
     "id": "kefkat__smeg__alfa43xmfhds",
@@ -300100,7 +300580,9 @@
     "name": "Smeg ALFA43XMFHDS",
     "price": "₺53.297,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p60-53-397.jpg"
+    ],
     "sku": "KEF25-SMEG-ALFA43XMFHDS",
     "model": "ALFA43XMFHDS",
     "fiyat_tl": 53297,
@@ -300120,7 +300602,8 @@
       "ALFA43XMFHDS",
       "Smeg ALFA43XMFHDS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p60-53-397.jpg"
   },
   {
     "id": "kefkat__smeg__alfa43xe2hds",
@@ -300130,7 +300613,9 @@
     "name": "Smeg ALFA43XE2HDS",
     "price": "₺59.959,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p60-57-609.jpg"
+    ],
     "sku": "KEF25-SMEG-ALFA43XE2HDS",
     "model": "ALFA43XE2HDS",
     "fiyat_tl": 59959,
@@ -300150,7 +300635,8 @@
       "ALFA43XE2HDS",
       "Smeg ALFA43XE2HDS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p60-57-609.jpg"
   },
   {
     "id": "kefkat__smeg__alfa1035e1hds",
@@ -300160,7 +300646,9 @@
     "name": "Smeg ALFA1035E1HDS",
     "price": "₺219.849,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6600 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p60-968-599.jpg"
+    ],
     "sku": "KEF25-SMEG-ALFA1035E1HDS",
     "model": "ALFA1035E1HDS",
     "fiyat_tl": 219849,
@@ -300180,7 +300668,8 @@
       "ALFA1035E1HDS",
       "Smeg ALFA1035E1HDS"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p60-968-599.jpg"
   },
   {
     "id": "kefkat__smeg__fab5rrd5",
@@ -300190,7 +300679,9 @@
     "name": "Smeg FAB5RRD5",
     "price": "₺59.959,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p64-983-80.jpg"
+    ],
     "sku": "KEF25-SMEG-FAB5RRD5",
     "model": "FAB5RRD5",
     "fiyat_tl": 59959,
@@ -300210,7 +300701,8 @@
       "FAB5RRD5",
       "Smeg FAB5RRD5"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p64-983-80.jpg"
   },
   {
     "id": "kefkat__smeg__fab5rbl5",
@@ -300220,7 +300712,9 @@
     "name": "Smeg FAB5RBL5",
     "price": "₺59.959,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 1800 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p64-1001-305.jpg"
+    ],
     "sku": "KEF25-SMEG-FAB5RBL5",
     "model": "FAB5RBL5",
     "fiyat_tl": 59959,
@@ -300240,7 +300734,8 @@
       "FAB5RBL5",
       "Smeg FAB5RBL5"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p64-1001-305.jpg"
   },
   {
     "id": "kefkat__smeg__ud505-d",
@@ -300250,7 +300745,9 @@
     "name": "Smeg UD505 D",
     "price": "₺116.587,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 3500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p74-58-128.jpg"
+    ],
     "sku": "KEF25-SMEG-UD505-D",
     "model": "UD505 D",
     "fiyat_tl": 116587,
@@ -300270,7 +300767,8 @@
       "UD505 D",
       "Smeg UD505 D"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p74-58-128.jpg"
   },
   {
     "id": "kefkat__smeg__ud520-d",
@@ -300280,7 +300778,9 @@
     "name": "Smeg UD520 D",
     "price": "₺183.207,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 5500 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p74-52-345.jpg"
+    ],
     "sku": "KEF25-SMEG-UD520-D",
     "model": "UD520 D",
     "fiyat_tl": 183207,
@@ -300300,7 +300800,8 @@
       "UD520 D",
       "Smeg UD520 D"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p74-52-345.jpg"
   },
   {
     "id": "kefkat__smeg__hty503d",
@@ -300310,7 +300811,9 @@
     "name": "Smeg HTY503D",
     "price": "₺199.863,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 6000 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p74-878-319.jpg"
+    ],
     "sku": "KEF25-SMEG-HTY503D",
     "model": "HTY503D",
     "fiyat_tl": 199863,
@@ -300330,7 +300833,8 @@
       "HTY503D",
       "Smeg HTY503D"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p74-878-319.jpg"
   },
   {
     "id": "kefkat__smeg__ug401-dm",
@@ -300340,7 +300844,9 @@
     "name": "Smeg UG401 DM",
     "price": "₺88.273,00 KDV dahil",
     "specs": "KEF Katalog 2025 · liste 2650 EUR · satış %50 + KDV · kur 55,5174 (30.11.2026)",
-    "images": [],
+    "images": [
+      "images/catalog/kef/p74-52-590.jpg"
+    ],
     "sku": "KEF25-SMEG-UG401-DM",
     "model": "UG401 DM",
     "fiyat_tl": 88273,
@@ -300360,6 +300866,7 @@
       "UG401 DM",
       "Smeg UG401 DM"
     ],
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "image": "images/catalog/kef/p74-52-590.jpg"
   }
 ]
