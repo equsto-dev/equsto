@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { catalogUrlSlug, normalizeSlug } from "@/lib/catalog-product-slug";
 import ShopBodyClass from "@/components/shop/ShopBodyClass";
 import ShopEqustoChrome from "@/components/shop/ShopEqustoChrome";
@@ -76,7 +76,7 @@ export default async function ShopProductPage({
   // dolap → tezgah (next.config); asla /shop/dolap/... üretme (redirect loop)
   const canonicalDept = found.dept === "dolap" ? "tezgah" : found.dept;
   if (canonicalDept !== dept || (canonicalSlug && normalizedSlug !== canonicalSlug)) {
-    redirect(
+    permanentRedirect(
       `${langPrefix}/shop/${canonicalDept}/${encodeURIComponent(canonicalSlug)}`,
     );
   }
