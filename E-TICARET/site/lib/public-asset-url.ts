@@ -61,6 +61,16 @@ const CDN_OPTIMIZED: Record<string, string> = {
   "/images/home/hero-bar-vitrin.png": "/images/home/hero-bar-vitrin.webp",
   "/images/home/hero-kafe-pastane-vitrin.png": "/images/home/hero-kafe-pastane-vitrin.webp",
   "/images/home/hero-yer-sofrasi-bufe.png": "/images/home/hero-yer-sofrasi-bufe.webp",
+  /* 2026-12-02: ana sayfa LCP hero + Cafemarkt vitrin görselleri (maks 800–900 px, WebP q82) */
+  "/images/pfos/pfos_gorsel-1200.jpeg": "/images/pfos/pfos_gorsel-1200.webp",
+  "/images/catalog/soguk-oda/soguk-oda-vitrin.png": "/images/catalog/soguk-oda/soguk-oda-vitrin.webp",
+  "/images/catalog/ozti/web/ozti-7865-n1-80903-20.jpg": "/images/catalog/ozti/web/ozti-7865-n1-80903-20.webp",
+  "/images/catalog/ozti/web/ozti-79e3-37nmv-03-cutout.png": "/images/catalog/ozti/web/ozti-79e3-37nmv-03-cutout.webp",
+  "/images/catalog/senox/mutbex/28608.jpg": "/images/catalog/senox/mutbex/28608.webp",
+  "/data/prosogutma-market/tiger-wfg/tigerwfgon.png": "/data/prosogutma-market/tiger-wfg/tigerwfgon.webp",
+  "/images/catalog/inoksan/web/ino-bym052.jpg": "/images/catalog/inoksan/web/ino-bym052.webp",
+  "/images/catalog/electrolux/391065/hero-1.jpg": "/images/catalog/electrolux/391065/hero-1.webp",
+  "/images/catalog/ozti/web/ozti-9580-appia-3v.jpg": "/images/catalog/ozti/web/ozti-9580-appia-3v.webp",
 };
 
 export function isCdnPublicPath(publicPath: string): boolean {

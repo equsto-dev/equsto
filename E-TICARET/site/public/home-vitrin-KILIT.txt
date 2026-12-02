@@ -61,3 +61,5 @@ bÃ¶lÃ¼mÃ¼ vardÄ±r. Ä°kisi de HomeVitrinPortals ile mount edilir.
 2026-12-02 (kullanýcý onayý: 'hepsini düzelt' / #418): lib/vitrin/bodies/index.ts IndexBodyHtml sonuna eksik </div> (<div class=pg> kapanýþý) eklendi; ana sayfa/EN hidrasyon hatasý #418 giderildi. Görsel/düzen deðiþmez.
 
 2026-12-02 (CLS gerilemesi, #418 duzeltmesi sonrasi): lib/vitrin/legacy-scripts.ts HOME_CRITICAL_CSS sonuna #eq-shop-chrome-root min-height rezervasyonu (mobil 179 / 769+ 140 / 850-1049 153+hdr 113 / 1050+ 104). Chrome portal'i istemcide geldiginde .pg'nin asagi kaymasi onlenir. Degerleri degistirme: gercek chrome yuksekligi ile eslesmeli.
+
+2026-12-02: HOME_EXTRA_STYLES'tan contact.css çýkarýldý (ShopStyles zaten yüklüyor, çift istek).

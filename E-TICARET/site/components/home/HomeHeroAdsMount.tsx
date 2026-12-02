@@ -25,6 +25,13 @@ export function HomeHeroAdsMount() {
         wrap.appendChild(mountEl);
       }
     }
+    if (mountEl && mountEl.querySelector(":scope > section.eq-home-hero-ads")) {
+      /* Kartlar sunucu HTML'inde (lib/home/hero-ads-html.ts) — LCP için; portal kurma, çift içerik olmasın */
+      mountEl.removeAttribute("aria-busy");
+      const w = window as Window & { eqI18nApply?: (node?: ParentNode | Document) => void };
+      if (typeof w.eqI18nApply === "function") w.eqI18nApply(mountEl);
+      return;
+    }
     if (mountEl) {
       /* SSR SEO fallback linklerini temizle; React <a href> kartları alır */
       mountEl.replaceChildren();

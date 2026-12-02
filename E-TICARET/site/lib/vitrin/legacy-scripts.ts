@@ -27,7 +27,7 @@ export const HOME_EXTRA_STYLES = [
   `/eq-home-decor.css?v=${v}&m=20261202-slider-cls-fix`,
   `/eq-home-cafemarkt.css?v=${v}`,
   `/eq-home-reserve.css?v=${v}`,
-  `/contact.css?v=${v}`,
+  /* contact.css: ShopStyles zaten (daha sonra, wa-guest sürümüyle) yüklüyor — çift istek kaldırıldı */
 ];
 
 export const HOME_SCRIPTS = [

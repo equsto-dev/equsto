@@ -3,6 +3,7 @@ import Script from "next/script";
 import { HomeVitrinPortalsDynamic } from "@/components/home/HomeVitrinPortalsDynamic";
 import LegacyVitrinPage from "@/components/vitrin/LegacyVitrinPage";
 import { heroPillars } from "@/lib/home-content";
+import { injectHeroAds } from "@/lib/home/hero-ads-html";
 import { publicAssetUrl } from "@/lib/public-asset-url";
 import { SHOP_ASSET_V } from "@/lib/shop/assets";
 import { IndexBodyHtml } from "@/lib/vitrin/bodies/index";
@@ -22,6 +23,9 @@ export const metadata: Metadata = {
     languages: { tr: "https://equsto.com/", en: "https://equsto.com/en/" },
   },
 };
+
+/** Hero kartları (LCP) sunucu HTML'inde — JS beklemeden; bkz. lib/home/hero-ads-html.ts */
+const HOME_BODY_HTML = injectHeroAds(IndexBodyHtml);
 
 const PFOS_LCP_IMAGE = heroPillars.find((p) => p.visual === "pfos")?.image;
 
@@ -44,7 +48,7 @@ export default function HomePage() {
       </Script>
       <LegacyVitrinPage
         bodyClass={HOME_BODY_CLASS}
-        bodyHtml={IndexBodyHtml}
+        bodyHtml={HOME_BODY_HTML}
         scripts={HOME_SCRIPTS}
         headStyles={HOME_EXTRA_STYLES}
         portal={<HomeVitrinPortalsDynamic />}
