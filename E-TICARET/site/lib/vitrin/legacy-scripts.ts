@@ -18,6 +18,11 @@ body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--ba
 @media(min-width:769px) and (max-width:849px){#eq-shop-chrome-root header.hdr{min-height:100px}}
 @media(min-width:850px) and (max-width:1049px){#eq-shop-chrome-root{min-height:153px}#eq-shop-chrome-root header.hdr{min-height:113px}}
 @media(min-width:1050px){#eq-shop-chrome-root{min-height:104px}}
+body.eq-home #eq-home-hero-mount[aria-busy="true"]{min-height:calc(3*(0.7*min(100vw,1500px) + 120px) - 40px)}
+@media(min-width:769px){body.eq-home #eq-home-hero-mount[aria-busy="true"]{min-height:calc(0.19*min(100vw,1500px) + 170px)}}
+body.eq-home #eq-home-cafemarkt-mount[aria-busy="true"]{min-height:calc(1110px + 0.4375*100vw)}
+@media(min-width:641px) and (max-width:1100px){body.eq-home #eq-home-cafemarkt-mount[aria-busy="true"]{min-height:calc(620px + 0.34*100vw)}}
+@media(min-width:1101px){body.eq-home #eq-home-cafemarkt-mount[aria-busy="true"]{min-height:calc(554px + 0.369*min(100vw,1500px))}}
 `.trim();
 
 export const HOME_BODY_CLASS = "eq-shop eq-home eq-home-mutbex eq-home-decor";
@@ -26,7 +31,7 @@ export const HOME_EXTRA_STYLES = [
   `/eq-home-equsto.css?v=${v}&m=20260918-seo-paths`,
   `/eq-home-decor.css?v=${v}&m=20261202-slider-cls-fix`,
   `/eq-home-cafemarkt.css?v=${v}`,
-  `/eq-home-reserve.css?v=${v}`,
+  /* eq-home-reserve.css: HOME_CRITICAL_CSS içine taşındı (render-blocking istek azaltıldı) */
   /* contact.css: ShopStyles zaten (daha sonra, wa-guest sürümüyle) yüklüyor — çift istek kaldırıldı */
 ];
 

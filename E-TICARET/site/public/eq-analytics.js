@@ -81,12 +81,36 @@
     }
   } catch (_) {}
 
-  var s = document.createElement("script");
-  s.async = true;
-  s.src =
-    "https://www.googletagmanager.com/gtag/js?id=" +
-    encodeURIComponent(primary);
-  document.head.appendChild(s);
+  /**
+   * gtag.js (~190 KB) ilk boyama / LCP ile yarışmasın: sayfa yüklendikten sonra boşta ya da ilk
+   * etkileşimde (hangisi önce) yüklenir. dataLayer kuyruğu korunduğu için page_view ve olaylar kaybolmaz.
+   */
+  var gtagLoaded = false;
+  function loadGtag() {
+    if (gtagLoaded) return;
+    gtagLoaded = true;
+    ["pointerdown", "keydown", "scroll", "touchstart"].forEach(function (ev) {
+      window.removeEventListener(ev, loadGtag, { passive: true });
+    });
+    var s = document.createElement("script");
+    s.async = true;
+    s.src =
+      "https://www.googletagmanager.com/gtag/js?id=" +
+      encodeURIComponent(primary);
+    document.head.appendChild(s);
+  }
+  ["pointerdown", "keydown", "scroll", "touchstart"].forEach(function (ev) {
+    window.addEventListener(ev, loadGtag, { passive: true, once: true });
+  });
+  function scheduleGtag() {
+    if (typeof window.requestIdleCallback === "function") {
+      window.requestIdleCallback(loadGtag, { timeout: 3500 });
+    } else {
+      setTimeout(loadGtag, 2500);
+    }
+  }
+  if (document.readyState === "complete") scheduleGtag();
+  else window.addEventListener("load", scheduleGtag, { once: true });
   window.gtag("js", new Date());
 
   if (ga4) window.gtag("config", ga4, { send_page_view: true });

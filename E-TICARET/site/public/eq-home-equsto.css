@@ -2407,3 +2407,10 @@ body.eq-home-decor .eq-mx-vitrin.eq-decor-slider-only .eq-mx-hero__slide--split 
 .eq-home-seo-paths a:hover {
   border-color: #001e50;
 }
+
+/* 2026-12-03 erişilebilirlik: kontrast (WCAG AA 4.5:1) — renk tonu korunarak koyulaştırıldı */
+body.eq-home .eq-rail-tab { color: #666; }
+body.eq-home .eq-rail-tab.is-active { color: var(--home-navy, #001e50); }
+body.eq-home .eq-home-band-title small,
+body.eq-home.eq-home-mutbex .eq-home-cm .eq-home-band-title small { color: #85601f; }
+body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card .hero-tag { color: #666; }

@@ -33,6 +33,7 @@ export default function HomePage() {
   return (
     <>
       {/* LCP görseli hero portalıyla sonradan eklendiği için ilk HTML'de keşfedilemiyor → head'de preload */}
+      <link rel="preconnect" href="https://dqb0g8etbedva.cloudfront.net" />
       {PFOS_LCP_IMAGE ? (
         <link rel="preload" as="image" href={publicAssetUrl(PFOS_LCP_IMAGE)} fetchPriority="high" />
       ) : null}
@@ -51,6 +52,7 @@ export default function HomePage() {
         bodyHtml={HOME_BODY_HTML}
         scripts={HOME_SCRIPTS}
         headStyles={HOME_EXTRA_STYLES}
+        styleVariant="home"
         portal={<HomeVitrinPortalsDynamic />}
       />
     </>

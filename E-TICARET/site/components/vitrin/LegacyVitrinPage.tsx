@@ -24,7 +24,7 @@ type LegacyVitrinPageProps = {
   headStyles?: string[];
   headScripts?: ReactNode;
   portal?: ReactNode;
-  styleVariant?: "plp" | "product" | "cart" | "search" | "pfos";
+  styleVariant?: "plp" | "product" | "cart" | "search" | "pfos" | "home";
 };
 
 /** Büyük legacy sayfalar — HTML gövde TS modülünde, chrome React */

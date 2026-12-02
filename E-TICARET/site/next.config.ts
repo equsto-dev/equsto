@@ -164,6 +164,8 @@ const nextConfig: NextConfig = {
     const securityHeaders = [
       { key: "X-Frame-Options", value: "SAMEORIGIN" },
       { key: "X-Content-Type-Options", value: "nosniff" },
+      // Açılan popup'lar (Google/Apple giriş) çalışmaya devam eder; pencere izolasyonu sağlar
+      { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
       { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
       {
         key: "Strict-Transport-Security",

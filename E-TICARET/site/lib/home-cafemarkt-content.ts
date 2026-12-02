@@ -103,7 +103,7 @@ export const cafemarktHeroSide: CafemarktPromoCard[] = [
     title: "NUOSI APPIA LIFE 3 gruplu kahve makinası",
     cta: "Hemen al",
     href: "/shop/kahve?tip=espresso-makinesi&marka=Nuova+Simonelli",
-    image: "/images/catalog/ozti/web/ozti-9580-appia-3v.jpg",
+    image: "/images/catalog/ozti/web/ozti-9580-appia-3v-w300.webp",
     bg: "#eef4fb",
   },
   {
@@ -113,7 +113,7 @@ export const cafemarktHeroSide: CafemarktPromoCard[] = [
     subtitle: "500 tabak/saat — dijital panel",
     cta: "Hemen al",
     href: "/shop/yikama/inoksan__ino-bym052",
-    image: "/images/catalog/inoksan/web/ino-bym052.jpg",
+    image: "/images/catalog/inoksan/web/ino-bym052-w300.webp",
     bg: "#f3efe6",
   },
   {
@@ -123,7 +123,7 @@ export const cafemarktHeroSide: CafemarktPromoCard[] = [
     subtitle: "900 serisi gazlı — 80×90 cm",
     cta: "Pişirme vitrini",
     href: "/shop/pisirme?tip=ocak-vitrini",
-    image: "/images/catalog/ozti/web/ozti-7865-n1-80903-20.jpg",
+    image: "/images/catalog/ozti/web/ozti-7865-n1-80903-20-w300.webp",
     bg: "#e8eef5",
   },
   {
@@ -133,7 +133,7 @@ export const cafemarktHeroSide: CafemarktPromoCard[] = [
     subtitle: "900XP gazlı — 80×90 cm",
     cta: "Hemen al",
     href: "/shop/pisirme/electrolux-professional__391065",
-    image: "/images/catalog/electrolux/391065/hero-1.jpg",
+    image: "/images/catalog/electrolux/391065/hero-1-w300.webp",
     bg: "#f5f0ea",
   },
 ];

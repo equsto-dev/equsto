@@ -1,7 +1,7 @@
 import { ECOM_ASSET_V, SHOP_ASSET_V } from "@/lib/shop/assets";
 
 /** Legacy vitrin CSS — eq-shop sayfaları */
-export default function ShopStyles({ variant = "plp" }: { variant?: "plp" | "product" | "cart" | "search" | "pfos" }) {
+export default function ShopStyles({ variant = "plp" }: { variant?: "plp" | "product" | "cart" | "search" | "pfos" | "home" }) {
   const v = SHOP_ASSET_V;
   const pdpCssV = ECOM_ASSET_V;
   return (

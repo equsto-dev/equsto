@@ -42,7 +42,7 @@ export function HomeHeroAds() {
                   }
                   width={pillar.imageWidth}
                   height={pillar.imageHeight}
-                  loading={pillar.visual === "pfos" || pillar.visual === "besos" ? "eager" : "lazy"}
+                  loading="eager"
                   decoding="async"
                   fetchPriority={pillar.visual === "pfos" ? "high" : undefined}
                 />

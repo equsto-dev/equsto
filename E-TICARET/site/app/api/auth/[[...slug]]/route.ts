@@ -267,6 +267,8 @@ async function action(req: NextRequest, ctx: Ctx): Promise<Response> {
   }
 
   if (path === "me" && method === "GET") {
+    // Kimlik bilgisi hiç yoksa (anonim ziyaretçi): 401 yerine 200 — tarayıcı konsoluna hata düşmez.
+    if (!token) return json({ success: false, user: null, error: "Oturum yok" }, 200);
     const session = await getSessionByToken(token);
     if (!session) return err("Oturum geçersiz", 401);
     return json(

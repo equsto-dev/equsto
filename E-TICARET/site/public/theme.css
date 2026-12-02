@@ -6901,3 +6901,6 @@ body.eq-shop.eq-pfos:not(.admin-app) .topnav-hamburger span {
     gap: 20px;
   }
 }
+
+/* 2026-12-03 erişilebilirlik: koyu üst çubukta aktif dil (TR/EN) kontrastı */
+header.hdr .eq-lang-switch a.eq-lang-opt.is-active { color: #c9a050 !important; }

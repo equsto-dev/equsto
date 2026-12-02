@@ -200,8 +200,17 @@
       });
   }
 
+  var loadPromise = null;
+
   function load() {
-    return fetchJson(DEFAULT_JSON)
+    if (loadPromise) return loadPromise;
+    loadPromise = loadOnce();
+    return loadPromise;
+  }
+
+  function loadOnce() {
+    // /data/homepage-vitrin.json yayında yok (404) — ağ isteği yapmadan varsayılan yapılandırma.
+    return Promise.reject(new Error('no-static-config'))
       .then(function (fileCfg) {
         var cfg = fileCfg;
         state.source = 'file';
@@ -561,6 +570,7 @@
     mergeEticaret: mergeEticaret,
     reload: function () {
       state.ready = false;
+      loadPromise = null;
       return load().then(function (cfg) {
         if (document.body && document.body.classList.contains('eq-home')) {
           applyHome(cfg);

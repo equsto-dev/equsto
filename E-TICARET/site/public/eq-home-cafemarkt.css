@@ -1224,3 +1224,65 @@ body.eq-home.eq-home-mutbex .eq-cmkt-inner {
     max-height: 92%;
   }
 }
+
+/* 2026-12-03 erişilebilirlik (PageSpeed target-size): noktalar görsel olarak aynı, dokunma alanı 24x24.
+   Görünür nokta ::before ile çizilir; negatif margin düzen ayak izini eski boyutta tutar. */
+.eq-cmkt-hero-main-dot {
+  position: relative;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  margin: -7.5px;
+  border: 0;
+  background: transparent;
+}
+.eq-cmkt-hero-main-dot::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  box-sizing: content-box;
+  width: 7px;
+  height: 7px;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+}
+.eq-cmkt-hero-main-dot.is-active {
+  background: transparent;
+}
+.eq-cmkt-hero-main-dot.is-active::before {
+  background: #fff;
+  border-color: #fff;
+}
+.eq-cmkt-cats__dot {
+  position: relative;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  margin: -8px;
+  background: transparent;
+  transition: none;
+}
+.eq-cmkt-cats__dot::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #c5cdd8;
+  transition: width 0.2s ease, border-radius 0.2s ease, background 0.2s ease;
+}
+.eq-cmkt-cats__dot.is-active {
+  width: 44px;
+  background: transparent;
+}
+.eq-cmkt-cats__dot.is-active::before {
+  width: 28px;
+  border-radius: 999px;
+  background: #1a1d2b;
+}

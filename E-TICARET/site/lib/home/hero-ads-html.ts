@@ -44,7 +44,7 @@ function cardHtml(p: Pillar): string {
       : p.visual === "besos"
         ? "Besos modüler kokteyl istasyonu"
         : "Yer Sofrası — açık büfe ve chafing ekipmanları";
-  const eager = p.visual === "pfos" || p.visual === "besos";
+  const eager = true; /* masaüstünde 3 kart da ilk ekranda; yer sofrası lazy iken LCP öğesi olarak işaretleniyordu */
 
   const img = p.image
     ? `<img class="${imgClass(p.visual)}" src="${esc(imgSrc(p))}" alt="${esc(alt)}" width="${p.imageWidth}" height="${p.imageHeight}" loading="${eager ? "eager" : "lazy"}" decoding="async"${p.visual === "pfos" ? ' fetchpriority="high"' : ""}>`
