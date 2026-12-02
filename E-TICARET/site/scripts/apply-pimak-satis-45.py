@@ -31,7 +31,7 @@ PIMAK_WORD = re.compile(r"(?i)(?<![0-9A-Za-z])p[iıİI]mak(?![0-9A-Za-z])")
 FAMILY = re.compile(r"pimak|bo[gğ]azi[cç]i|dampak|gastrolley", re.I)
 DIM = re.compile(r"^(\d+[X×]\d+|R?134A|\d+MM|\d+LT)$", re.I)
 PRICE_SPEC = re.compile(
-    r"^(Kaynak fiyat|Equsto |Liste fiyatı|Cafemarkt:|Kur:|Bayi |Satış EUR|Satış:|Kaynak: Cafemarkt|Kaynak: Pimak fiyat).*$",
+    r"^(Kaynak fiyat|Equsto |Liste fiyatı|Cafemarkt:|Kur:|Bayi |Satış EUR|Satış:|Kaynak:|Ürün kodu:|KDV dahil:).*$",
     re.I,
 )
 
@@ -244,11 +244,13 @@ def patch_specs(row: dict, name: str, px: dict) -> str:
     old = str(row.get("specs") or "")
     lines = []
     for ln in old.splitlines():
-        if PRICE_SPEC.match(ln.strip()):
+        s = ln.strip()
+        if not s or PRICE_SPEC.match(s):
             continue
-        if ln.strip() == str(row.get("name") or "").strip():
+        s = strip_pimak(s)
+        if not s or s == name:
             continue
-        lines.append(ln)
+        lines.append(s)
     while lines and not lines[0].strip():
         lines.pop(0)
     block = [
