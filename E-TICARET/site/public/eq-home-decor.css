@@ -1341,3 +1341,22 @@ body.eq-home-simple .hero-card-visual__shade--pfos {
     max-height: none;
   }
 }
+
+/* CLS düzeltmesi (2026-12-02, kullanıcı onaylı): slider otomatik dönerken kutu yüksekliği
+   PFOS (panoramik) ile split slaytlar arasında 184↔444 px değişip altındaki her şeyi kaydırıyordu.
+   Kutu artık her slaytta split yüksekliğinde SABİT; PFOS eskizi aynı kutuda contain ile ortalanır. */
+html body.eq-home-decor .eq-mx-vitrin.eq-decor-slider-only .eq-mx-hero__slides {
+  aspect-ratio: auto;
+  width: 100%;
+  max-width: 100%;
+  min-height: min(50vh, 500px);
+  max-height: none;
+  height: auto;
+  box-sizing: border-box;
+}
+@media (max-width: 720px) {
+  html body.eq-home-decor .eq-mx-vitrin.eq-decor-slider-only .eq-mx-hero__slides {
+    min-height: min(58vh, 420px);
+    max-height: none;
+  }
+}
