@@ -59,8 +59,7 @@ function applyPricing(row, cm, pricing) {
     "Kaynak: Cafemarkt",
     `Model: ${cm.code}`,
     cm.url ? `Cafemarkt: ${cm.url}` : "",
-    `Kaynak fiyat (Cafemarkt KDV dahil): ₺${fmtTry(pricing.cm_ref)}`,
-    `Equsto Cafemarkt −%${Math.round(CM_DISCOUNT * 100)} (KDV dahil): ₺${fmtTry(pricing.kdvDahil)}`,
+    `Fiyat (KDV dahil): ₺${fmtTry(pricing.kdvDahil)}`,
   ]
     .filter(Boolean)
     .join("\n");

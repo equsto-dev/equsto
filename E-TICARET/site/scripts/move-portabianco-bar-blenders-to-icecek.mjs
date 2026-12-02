@@ -116,7 +116,7 @@ async function buildBarBlenderRow(cm) {
     price: pricing?.price || "",
     specs: `${cm.name}\nKaynak: Cafemarkt\nModel: ${code}\nCafemarkt: ${cm.url || ""}${
       pricing
-        ? `\nKaynak fiyat (Cafemarkt KDV dahil): ₺${fmtTry(pricing.cm_ref)}\nEqusto Cafemarkt −%${Math.round(CM_DISCOUNT * 100)} (KDV dahil): ₺${fmtTry(pricing.kdvDahil)}`
+        ? `\nFiyat (KDV dahil): ₺${fmtTry(pricing.kdvDahil)}`
         : ""
     }`,
     aciklama: String(cm.name || "").trim(),

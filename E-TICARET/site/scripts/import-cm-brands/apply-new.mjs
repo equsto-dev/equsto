@@ -86,9 +86,7 @@ function makeRationalRow(cm, cls, imgRel) {
     "Kaynak: Cafemarkt (fiyat)",
     `Model: ${model}`,
     `Cafemarkt: ${cm.url || ""}`,
-    px.cm ? `Kaynak fiyat (Cafemarkt KDV dahil): ${formatTl(px.cm)}` : "",
-    px.vitrin ? `Equsto Cafemarkt −%2 (KDV dahil): ${formatTl(px.vitrin)}` : "",
-    px.havale ? `Havale / EFT: %2 indirim → ${formatTl(px.havale)}` : "",
+    px.vitrin ? `Fiyat (KDV dahil): ${formatTl(px.vitrin)}` : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -163,9 +161,7 @@ function makeRobotCoupeRow(cm, cls, imgRel) {
     "Kaynak: Cafemarkt (fiyat)",
     `Robot Coupe ref: ${stripDistributorPrefix(cm.code || "")}`,
     `Cafemarkt: ${cm.url || ""}`,
-    px.cm ? `Kaynak fiyat (Cafemarkt KDV dahil): ${formatTl(px.cm)}` : "",
-    px.vitrin ? `Equsto Cafemarkt −%2 (KDV dahil): ${formatTl(px.vitrin)}` : "",
-    px.havale ? `Havale / EFT: %2 indirim → ${formatTl(px.havale)}` : "",
+    px.vitrin ? `Fiyat (KDV dahil): ${formatTl(px.vitrin)}` : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -243,9 +239,7 @@ function makeUnoxRow(cm, cls, imgRel) {
     "Kaynak: Cafemarkt (fiyat)",
     `Unox kod: ${sku}`,
     `Cafemarkt: ${cm.url || ""}`,
-    px.cm ? `Kaynak fiyat (Cafemarkt KDV dahil): ${formatTl(px.cm)}` : "",
-    px.vitrin ? `Equsto Cafemarkt −%2 (KDV dahil): ${formatTl(px.vitrin)}` : "",
-    px.havale ? `Havale / EFT: %2 indirim → ${formatTl(px.havale)}` : "",
+    px.vitrin ? `Fiyat (KDV dahil): ${formatTl(px.vitrin)}` : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -373,9 +367,7 @@ function makeGenericRow(brand, cm, cls, imgRel, eqRows) {
     "Kaynak: Cafemarkt (fiyat)",
     `Stok: ${sku}`,
     `Cafemarkt: ${cm.url || ""}`,
-    px.cm ? `Kaynak fiyat (Cafemarkt KDV dahil): ${formatTl(px.cm)}` : "",
-    px.vitrin ? `Equsto Cafemarkt −%2 (KDV dahil): ${formatTl(px.vitrin)}` : "",
-    px.havale ? `Havale / EFT: %2 indirim → ${formatTl(px.havale)}` : "",
+    px.vitrin ? `Fiyat (KDV dahil): ${formatTl(px.vitrin)}` : "",
     ...(Array.isArray(cm.pdp_specs) ? cm.pdp_specs.slice(0, 24) : []),
   ]
     .filter(Boolean)

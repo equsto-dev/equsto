@@ -410,6 +410,7 @@ export const SPEC_LABELS = [
   ["bayi net", "dealer net"],
   ["ödeme çarpanı", "payment multiplier"],
   ["Equsto satış (EUR)", "Equsto price (EUR)"],
+  ["Fiyat (KDV dahil):", "Price (VAT incl.):"],
   ["Equsto satış (TL, KDV dahil)", "Equsto price (TRY, VAT incl.)"],
   ["Equsto satış (TL KDV dahil)", "Equsto price (TRY, VAT incl.)"],
   ["Hesap: liste × ödeme çarpanı (Excel BAYİ İSKONTO)", "Calculation: list × payment factor (Excel dealer column)"],

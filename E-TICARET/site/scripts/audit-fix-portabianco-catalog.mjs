@@ -390,8 +390,7 @@ async function main() {
         .split("\n")
         .filter((l) => !/^Kaynak fiyat \(Cafemarkt|^Equsto Cafemarkt/i.test(l));
       specsLines.push(
-        `Kaynak fiyat (Cafemarkt KDV dahil): ₺${fmtTry(cmPrice.cm_ref)}`,
-        `Equsto Cafemarkt −%${Math.round(CM_DISCOUNT * 100)} (KDV dahil): ₺${fmtTry(cmPrice.kdvDahil)}`,
+        `Fiyat (KDV dahil): ₺${fmtTry(cmPrice.kdvDahil)}`,
       );
       row.specs = specsLines.join("\n");
     } else if (src) {
