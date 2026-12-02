@@ -59,3 +59,5 @@ bölümü vardır. İkisi de HomeVitrinPortals ile mount edilir.
 2026-12-02 · Kullanıcının açık onayıyla (AÇIK ONAY, CLS 0,53 düzeltmesi): .eq-mx-hero__slides kutusu artık TÜM slaytlarda split yüksekliğinde sabit (public/eq-home-decor.css sonundaki blok). PFOS eskizi aynı kutuda contain ile ortalanır; slaytlar dönerken altındaki içerik kaymaz. Yazı/slayt içeriği ve oklar değişmedi.
 
 2026-12-02 (kullan�c� onay�: 'hepsini d�zelt' / #418): lib/vitrin/bodies/index.ts IndexBodyHtml sonuna eksik </div> (<div class=pg> kapan���) eklendi; ana sayfa/EN hidrasyon hatas� #418 giderildi. G�rsel/d�zen de�i�mez.
+
+2026-12-02 (CLS gerilemesi, #418 duzeltmesi sonrasi): lib/vitrin/legacy-scripts.ts HOME_CRITICAL_CSS sonuna #eq-shop-chrome-root min-height rezervasyonu (mobil 179 / 769+ 140 / 850-1049 153+hdr 113 / 1050+ 104). Chrome portal'i istemcide geldiginde .pg'nin asagi kaymasi onlenir. Degerleri degistirme: gercek chrome yuksekligi ile eslesmeli.

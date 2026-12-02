@@ -13,6 +13,11 @@ body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-visual{
 body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--pfos-cover,body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--bar-combo,body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--yer-bufe{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain;object-position:center center}
 body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--bar-combo,body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card-img--yer-bufe{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain;object-position:center center}
 @media(max-width:768px){body.eq-shop.eq-home .right-col .eq-home-hero-mount>section.hero.eq-home-hero-ads{grid-template-columns:1fr}}
+#eq-shop-chrome-root{min-height:179px}
+@media(min-width:769px){#eq-shop-chrome-root{min-height:140px}}
+@media(min-width:769px) and (max-width:849px){#eq-shop-chrome-root header.hdr{min-height:100px}}
+@media(min-width:850px) and (max-width:1049px){#eq-shop-chrome-root{min-height:153px}#eq-shop-chrome-root header.hdr{min-height:113px}}
+@media(min-width:1050px){#eq-shop-chrome-root{min-height:104px}}
 `.trim();
 
 export const HOME_BODY_CLASS = "eq-shop eq-home eq-home-mutbex eq-home-decor";
