@@ -19,6 +19,12 @@ const TOP_DEPTS: { key: ShopDeptSlug | string; labelKey: string; fallback: strin
   { key: "icecek", labelKey: "nav.icecek", fallback: "İçecek Ekipmanları" },
 ];
 
+const CHROME_RESERVE_CSS =
+  "body:not(.eq-home) #eq-shop-chrome-root{min-height:175px}" +
+  "@media(min-width:769px){body:not(.eq-home) #eq-shop-chrome-root{min-height:140px}}" +
+  "@media(min-width:850px){body:not(.eq-home) #eq-shop-chrome-root{min-height:152px}}" +
+  "@media(min-width:1050px){body:not(.eq-home) #eq-shop-chrome-root{min-height:104px}}";
+
 function goDept(key: string) {
   const fn = (window as Window & { eqGo?: (k: string) => void }).eqGo;
   if (typeof fn === "function") fn(key);
@@ -74,6 +80,9 @@ export default function ShopEqustoChrome({
   const hrefFor = (key: string) => topnavHref(key, pathname);
 
   return (
+    <>
+      {/* Üst krom hidrasyondan sonra portal ile geldiği için yer ayır (CLS). Değerler gerçek yüksekliklerin alt sınırı. */}
+      {!isBesos ? <style dangerouslySetInnerHTML={{ __html: CHROME_RESERVE_CSS }} /> : null}
     <ShopChromePortal>
       <div className="eq-shop-chrome">
         <header className="hdr">
@@ -294,5 +303,6 @@ export default function ShopEqustoChrome({
         <span data-eq-shop-chrome-v={SHOP_ASSET_V} hidden aria-hidden="true" />
       </div>
     </ShopChromePortal>
+    </>
   );
 }

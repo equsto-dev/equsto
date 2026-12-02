@@ -12,6 +12,11 @@ import { CHROME_HDR, chromeLangFromPath } from "@/lib/shop/chrome-i18n";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
 
+const PFOS_CHROME_RESERVE_CSS =
+  ".eq-shop-chrome>header.hdr{min-height:118px}.eq-shop-chrome>nav.topnav{min-height:53px}" +
+  "@media(min-width:769px){.eq-shop-chrome>header.hdr{min-height:100px}.eq-shop-chrome>nav.topnav{min-height:39px}}" +
+  "@media(min-width:1050px){.eq-shop-chrome>header.hdr{min-height:64px}}";
+
 /** Vitrin d-header — Besos / shop ile aynı üst bank + departman şeridi */
 export default function PfosEqustoChrome() {
   const pathname = usePathname();
@@ -21,6 +26,8 @@ export default function PfosEqustoChrome() {
 
   return (
     <div className="eq-shop-chrome">
+      {/* Stil dosyaları gelmeden önce üst krom daha kısa çiziliyordu (CLS); gerçek yüksekliğin alt sınırını ayır */}
+      <style dangerouslySetInnerHTML={{ __html: PFOS_CHROME_RESERVE_CSS }} />
       <header className="hdr">
         {/* Boş <a> + equsto-logo.js hidrasyondan önce img ekleyip #418 üretiyordu; shop chrome ile aynı bileşen */}
         <EqustoLogoLink />

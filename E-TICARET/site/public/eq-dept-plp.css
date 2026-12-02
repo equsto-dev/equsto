@@ -936,3 +936,8 @@ body.eq-landing-subcat .eq-landing-content {
   padding-top: 18px;
   border-top: 1px solid #e5e7eb;
 }
+
+/* CLS: kart listesi yuklenene kadar footer'in yukari kalip asagi kaymasini onle (yukleme hizina dokunmaz) */
+.eq-dept-plp-grid:has(> .eq-dept-plp-status) {
+  min-height: 70vh;
+}

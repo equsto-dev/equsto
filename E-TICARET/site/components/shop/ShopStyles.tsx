@@ -17,7 +17,7 @@ export default function ShopStyles({ variant = "plp" }: { variant?: "plp" | "pro
       {variant === "plp" || variant === "search" ? (
         /* eslint-disable-next-line @next/next/no-css-tags */
         <>
-          <link rel="stylesheet" href={`/eq-dept-plp.css?v=${v}&m=20260919-tools-row`} />
+          <link rel="stylesheet" href={`/eq-dept-plp.css?v=${v}&m=20261203-cls-reserve`} />
           <link rel="stylesheet" href={`/eq-dept-plp-filter-mob.css?v=${v}&m=20260919-tools-row`} />
         </>
       ) : null}

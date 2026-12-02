@@ -11,6 +11,8 @@ body.eq-shop.eq-marka-hub:not(.admin-app):not(.bd-page) .pg{
 }
 body.eq-marka-hub .breadcrumb{display:none!important;}
 body.eq-marka-hub #eq-filter-col{display:none!important;}
+/* Marka listesi script ile dolduğu için footer aşağı kayıyordu (CLS) — yer ayır */
+#eq-cat-shell[data-cat="marka"]{min-height:100vh}
 `;
 
 export default function MarkaHubScripts() {
