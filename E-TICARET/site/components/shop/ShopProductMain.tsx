@@ -14,6 +14,68 @@ type Props = {
   ssr?: ProductSsr | null;
 };
 
+function escHtml(s: string): string {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+/**
+ * #eq-product-bc ve #eq-product-root içeriğini eq-product-page-inline.js hidrasyondan ÖNCE (beforeInteractive)
+ * yeniden yazıyor. React çocukları karşılaştırınca #418 verip tüm ağacı yeniden kuruyordu (büyük CLS + konsol hatası).
+ * İçerik dangerouslySetInnerHTML ile opak verilir; sunucu HTML'i değişmez, hidrasyon bu iki düğümün çocuklarına bakmaz.
+ */
+function breadcrumbHtml(ssr: ProductSsr | null | undefined, deptHref: string): string {
+  if (ssr?.breadcrumbs) {
+    const n = ssr.breadcrumbs.length;
+    return ssr.breadcrumbs
+      .map(
+        (bc, i) =>
+          "<span>" +
+          (bc.href ? `<a href="${escHtml(bc.href)}">${escHtml(bc.name)}</a>` : `<span>${escHtml(bc.name)}</span>`) +
+          (i < n - 1 ? " › " : "") +
+          "</span>",
+      )
+      .join("");
+  }
+  const home = '<a href="/" id="eq-product-bc-home" data-i18n="breadcrumb.home">Ana Sayfa</a> › ';
+  if (ssr) {
+    return `${home}<a href="${escHtml(deptHref)}">${escHtml(ssr.deptTitle)}</a> › <span>${escHtml(ssr.name)}</span>`;
+  }
+  return `${home}<span data-i18n="pdp.breadcrumb_loading">Yükleniyor…</span>`;
+}
+
+const SKELETON_HTML =
+  '<div class="eq-pdp-skeleton" aria-hidden="true"><div class="eq-pdp-skeleton__hero">' +
+  '<div class="eq-pdp-skeleton__media"></div><div class="eq-pdp-skeleton__copy">' +
+  '<div class="eq-pdp-skeleton__line eq-pdp-skeleton__line--sm"></div>' +
+  '<div class="eq-pdp-skeleton__line eq-pdp-skeleton__line--lg"></div>' +
+  '<div class="eq-pdp-skeleton__line eq-pdp-skeleton__line--md"></div>' +
+  '<div class="eq-pdp-skeleton__box"></div>' +
+  '<div class="eq-pdp-skeleton__line eq-pdp-skeleton__line--md"></div>' +
+  "</div></div></div>";
+
+function mainHtml(ssr: ProductSsr | null | undefined): string {
+  let article = "";
+  if (ssr) {
+    const title =
+      ssr.brand && !ssr.name.toLowerCase().includes(ssr.brand.toLowerCase()) ? `${ssr.brand} ${ssr.name}` : ssr.name;
+    article =
+      '<article class="eq-product-seo-only">' +
+      `<h1>${escHtml(title)}</h1>` +
+      (ssr.brand ? `<p>${escHtml(ssr.brand)}</p>` : "") +
+      `<p>${escHtml(ssr.description)}</p>` +
+      (ssr.priceLabel ? `<p>${escHtml(ssr.priceLabel)}</p>` : "") +
+      (ssr.priceTry
+        ? `<p>₺${escHtml(ssr.priceTry.toLocaleString("tr-TR", { minimumFractionDigits: 2 }))} TL</p>`
+        : "") +
+      "</article>";
+  }
+  return article + SKELETON_HTML;
+}
+
 export default function ShopProductMain({ ssr }: Props) {
   const deptHref = ssr?.deptHref ?? "/shop";
 
@@ -35,55 +97,18 @@ export default function ShopProductMain({ ssr }: Props) {
           </div>
         </aside>
         <div className="right-col">
-          <div className="breadcrumb" id="eq-product-bc">
-            {ssr?.breadcrumbs ? (
-              ssr.breadcrumbs.map((bc, i) => (
-                <span key={i}>
-                  {bc.href ? <a href={bc.href}>{bc.name}</a> : <span>{bc.name}</span>}
-                  {i < ssr.breadcrumbs!.length - 1 ? " › " : ""}
-                </span>
-              ))
-            ) : (
-              <>
-                <a href="/" id="eq-product-bc-home" data-i18n="breadcrumb.home">
-                  Ana Sayfa
-                </a>{" "}
-                ›{" "}
-                {ssr ? (
-                  <>
-                    <a href={deptHref}>{ssr.deptTitle}</a> › <span>{ssr.name}</span>
-                  </>
-                ) : (
-                  <span data-i18n="pdp.breadcrumb_loading">Yükleniyor…</span>
-                )}
-              </>
-            )}
-          </div>
-          <main className="eq-product-main eq-pdp-booting" id="eq-product-root">
-            {ssr ? (
-              <article className="eq-product-seo-only">
-                <h1>{ssr.brand && !ssr.name.toLowerCase().includes(ssr.brand.toLowerCase()) ? `${ssr.brand} ${ssr.name}` : ssr.name}</h1>
-                {ssr.brand ? <p>{ssr.brand}</p> : null}
-                <p>{ssr.description}</p>
-                {ssr.priceLabel ? <p>{ssr.priceLabel}</p> : null}
-                {ssr.priceTry ? (
-                  <p>₺{ssr.priceTry.toLocaleString("tr-TR", { minimumFractionDigits: 2 })} TL</p>
-                ) : null}
-              </article>
-            ) : null}
-            <div className="eq-pdp-skeleton" aria-hidden="true">
-              <div className="eq-pdp-skeleton__hero">
-                <div className="eq-pdp-skeleton__media" />
-                <div className="eq-pdp-skeleton__copy">
-                  <div className="eq-pdp-skeleton__line eq-pdp-skeleton__line--sm" />
-                  <div className="eq-pdp-skeleton__line eq-pdp-skeleton__line--lg" />
-                  <div className="eq-pdp-skeleton__line eq-pdp-skeleton__line--md" />
-                  <div className="eq-pdp-skeleton__box" />
-                  <div className="eq-pdp-skeleton__line eq-pdp-skeleton__line--md" />
-                </div>
-              </div>
-            </div>
-          </main>
+          <div
+            className="breadcrumb"
+            id="eq-product-bc"
+            suppressHydrationWarning
+            dangerouslySetInnerHTML={{ __html: breadcrumbHtml(ssr, deptHref) }}
+          />
+          <main
+            className="eq-product-main eq-pdp-booting"
+            id="eq-product-root"
+            suppressHydrationWarning
+            dangerouslySetInnerHTML={{ __html: mainHtml(ssr) }}
+          />
         </div>
       </div>
       <footer className="footer">
