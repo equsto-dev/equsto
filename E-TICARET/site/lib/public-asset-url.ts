@@ -45,6 +45,24 @@ function resolvePimakCatalogPath(publicPath: string): string {
   return norm;
 }
 
+/**
+ * Ana sayfa vitrin PNG'lerinin CDN'deki WebP kopyaları (aynı görüntü, yeni anahtar).
+ * CloudFront eski anahtarları 1 yıl önbellekte tutar ve temizleme yetkisi yoktur;
+ * bu yüzden kaynak yolları değişmez, yalnızca CDN adresi buradan yönlendirilir.
+ */
+const CDN_OPTIMIZED: Record<string, string> = {
+  "/images/imt300/imt300-2.png": "/images/imt300/imt300-2-1200.webp",
+  "/images/pfos/proje-fabrikasi-mutfak-eskiz.png": "/images/pfos/proje-fabrikasi-mutfak-eskiz.webp",
+  "/images/pfos/proje-fabrikasi-bar-plan-eskiz.png": "/images/pfos/proje-fabrikasi-bar-plan-eskiz.webp",
+  "/images/home/hero-bar-cocktailstation.png": "/images/home/hero-bar-cocktailstation.webp",
+  "/images/home/hero-bar-cocktailstation-cutout.png": "/images/home/hero-bar-cocktailstation-cutout.webp",
+  "/images/home/hero-bar-cocktailstation-popcat-white.png": "/images/home/hero-bar-cocktailstation-popcat-white.webp",
+  "/images/home/hero-yaz-kafe-bar.png": "/images/home/hero-yaz-kafe-bar.webp",
+  "/images/home/hero-bar-vitrin.png": "/images/home/hero-bar-vitrin.webp",
+  "/images/home/hero-kafe-pastane-vitrin.png": "/images/home/hero-kafe-pastane-vitrin.webp",
+  "/images/home/hero-yer-sofrasi-bufe.png": "/images/home/hero-yer-sofrasi-bufe.webp",
+};
+
 export function isCdnPublicPath(publicPath: string): boolean {
   const rel = relFromPublicPath(publicPath);
   if (/^images\//i.test(rel)) return true;
@@ -68,7 +86,7 @@ export function publicAssetUrl(path: string, version = SHOP_ASSET_V): string {
   if (isEqustoFiyatListesiPath(norm)) {
     href = norm;
   } else if (isCdnPublicPath(norm)) {
-    href = `${publicAssetCdnBase()}/${encodeRelPath(relFromPublicPath(norm))}`;
+    href = `${publicAssetCdnBase()}/${encodeRelPath(relFromPublicPath(CDN_OPTIMIZED[norm] ?? norm))}`;
   }
 
   const sep = href.includes("?") ? "&" : "?";

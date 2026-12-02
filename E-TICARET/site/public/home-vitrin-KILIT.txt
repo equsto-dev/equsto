@@ -53,3 +53,5 @@ bölümü vardır. İkisi de HomeVitrinPortals ile mount edilir.
   eq-decor-featured «Atalay · Öne çıkanlar» ürün şeridi (eq-rail-featured)
 
 ═══════════════════════════════════════════════════════════════════════════
+
+2026-12-02 · Kullanıcının açık onayıyla (AÇIK ONAY, PageSpeed: "hepsini düzelt"): ana sayfa vitrin PNG'leri (imt300-2, proje-fabrikasi-mutfak-eskiz, proje-fabrikasi-bar-plan-eskiz, hero-bar-cocktailstation[-cutout|-popcat-white], hero-yaz-kafe-bar, hero-bar-vitrin, hero-kafe-pastane-vitrin, hero-yer-sofrasi-bufe) CDN'de aynı ölçüde WebP kopyalarıyla sunulur (imt300-2 → imt300-2-1200.webp, 3381→1200 px, şeffaflık korunur). Kaynak yollar ve içerik dosyaları DEĞİŞMEDİ; yönlendirme lib/public-asset-url.ts CDN_OPTIMIZED tablosunda. HomeVitrinPortals.tsx PFOS LCP görseli için <head> preload + CDN preconnect ekler. Görünüm aynı.
