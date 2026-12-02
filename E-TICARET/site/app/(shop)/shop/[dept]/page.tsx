@@ -8,8 +8,13 @@ import ShopEqustoChrome from "@/components/shop/ShopEqustoChrome";
 import ShopPlpScripts from "@/components/shop/ShopPlpScripts";
 import ShopStyles from "@/components/shop/ShopStyles";
 import { SHOP_DEPTS, SHOP_DEPT_SLUGS, isShopDeptSlug, type ShopDeptSlug } from "@/lib/shop/depts";
-import { ECOM_ASSET_V } from "@/lib/shop/assets";
 import { buildDeptBreadcrumbJsonLd } from "@/lib/seo/schemas";
+
+/**
+ * PLP katalog JSON sürümü — public/eq-dept-plp.js CATALOG_V ile BİREBİR aynı olmalı.
+ * (Eskiden preload ?v=ECOM_ASSET_V idi, script ise bosfor-45 istiyordu → dosya iki kez iniyordu.)
+ */
+const PLP_CATALOG_JSON_V = "20261201-bosfor-45";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -58,7 +63,7 @@ export default async function ShopDeptPage({ params }: { params: Promise<{ dept:
     <>
       <link
         rel="preload"
-        href={`/data/dept/${catalogDept}.json?v=${ECOM_ASSET_V}`}
+        href={`/data/dept/${catalogDept}.json?v=${PLP_CATALOG_JSON_V}`}
         as="fetch"
         crossOrigin="anonymous"
       />

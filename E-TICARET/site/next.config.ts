@@ -240,6 +240,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        /* PLP katalog JSON (MB'larca) — ?v= sürümlü; kategori gezintisinde her seferinde yeniden doğrulama yapma.
+           Fiyat/katalog güncellemesi en geç ~2 dk içinde görünür (deploy sonrası). */
+        source: "/data/dept/:file.json",
+        headers: [
+          utf8Json,
+          { key: "Cache-Control", value: "public, max-age=120, stale-while-revalidate=600" },
+        ],
+      },
+      {
         source: "/data/:path*.pdf",
         headers: [
           { key: "Content-Type", value: "application/pdf" },

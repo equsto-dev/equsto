@@ -1622,6 +1622,15 @@
       });
     }
 
+    /* Fiyat + kur isteği katalog JSON'u ile PARALEL başlasın (eskiden JSON ayrıştırıldıktan sonra seri başlıyordu) */
+    var pricesEarly = null;
+    try {
+      if (window.EqFiyatlarBridge && window.EqFiyatlarBridge.load) {
+        pricesEarly = window.EqFiyatlarBridge.load();
+        if (pricesEarly && pricesEarly.catch) pricesEarly.catch(function () {});
+      }
+    } catch (_) {}
+
     fetchDeptArray()
       .then(function (arr) {
         if (!arr.length) {
@@ -1659,7 +1668,7 @@
           } else {
             function afterChunk() {
               if (window.EqFiyatlarBridge && window.EqFiyatlarBridge.load) {
-                window.EqFiyatlarBridge.load()
+                (pricesEarly || window.EqFiyatlarBridge.load())
                   .then(function () {
                     try {
                       window.EqFiyatlarBridge.applyToList(out);
