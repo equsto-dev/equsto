@@ -42,6 +42,8 @@ function normAliasKey(s) {
 
 function collectLegacyAliases(row) {
   const canon = normCanonSlug(catalogSlug(row));
+  /* url_slug (ürün adı adresi) olan satırlar için eski kod/id adresleri yönlendirilmez (404). */
+  if (String(row.url_slug || "").trim()) return { canon, aliases: [] };
   const out = new Set();
   const id = String(row.id || "").trim().toLowerCase();
 

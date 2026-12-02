@@ -491,7 +491,7 @@ function siparisUrunSatirlari(s: Siparis): string[] {
           dept: row.dept,
           category: row.kategori || row.category,
         }) || "";
-      const slug = sku ? skuPathSlug(sku) : "";
+      const slug = String(row.url_slug || "").trim() || (sku ? skuPathSlug(sku) : "");
       if (dept && slug) path = `/shop/${dept}/${slug}`;
     }
     if (path) {

@@ -156,6 +156,10 @@ function matchCatalogRowByPathSlugOne(
   const ps = String(pathSlug || "").toLowerCase().replace(/_/g, "-");
   if (!ps) return false;
 
+  /* Ürün adı adresi (`url_slug`) olan satırın tek adresi odur; eski kod/id adresleri eşleşmez. */
+  const ownSlug = String(row.url_slug || "").trim().toLowerCase();
+  if (ownSlug) return normPathSlug(ownSlug) === normPathSlug(ps);
+
   const skuSl = skuPathSlug(
     publicCatalogCode(String(row.sku || row.model || row.urun_kodu || row.stok_no || "")),
   );

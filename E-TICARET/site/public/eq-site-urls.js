@@ -363,6 +363,11 @@
       for (var i = 0; i < all.length; i++) {
         var row = all[i];
         if (!row) continue;
+        /* url_slug olan satırın tek adresi odur (eski kod/id adresi eşleşmez). */
+        if (row.url_slug) {
+          if (String(row.url_slug).trim().toLowerCase() === ps) return row;
+          continue;
+        }
         var sku = String(row.sku || row.model || row.urun_kodu || row.stok_no || "").trim();
         if (sku) {
           var skuSl = eqFoldTrSlug(sku)

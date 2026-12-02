@@ -53,7 +53,7 @@ def sku_slug(row: dict) -> str:
 
 def is_target(row: dict) -> str | None:
     b = row.get("brand")
-    if b == "CSA Inox":
+    if b in ("CSA Inox", "Karacasan"):
         return "csa"
     if b in PIMAK_BRANDS or row.get("kaynak_fiyat_listesi") == PIMAK_LIST:
         return "pimak"
@@ -83,8 +83,8 @@ def main() -> None:
     base_slug = {}
     for fp, r, kind in targets:
         s = slugify(r.get("name") or "")
-        if kind == "csa" and not s.startswith("csa"):
-            s = "csa-" + s
+        if kind == "csa" and not s.startswith(("csa", "karacasan")):
+            s = ("karacasan-" if str(r.get("sku", "")).startswith("KRCS.") else "csa-") + s
         base_slug[id(r)] = s
 
     count = collections.Counter(base_slug.values())

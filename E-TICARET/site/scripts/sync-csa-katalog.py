@@ -28,6 +28,8 @@ DEPT = ROOT / "public/data/dept"
 PRICE_PATH = ROOT / "scripts/data/csa-fiyat.json"
 WEB_PATH = ROOT / "scripts/data/csa-web-products.json"
 REPORT = ROOT / "scripts/data/csa-sync-rapor.json"
+KART_PATH = ROOT / "scripts/data/csa-pdf-kart.json"
+PDF_IMG_SRC = ROOT / "public/images/catalog/csa/pdf"
 EN_PATH = ROOT / "public/data/i18n/products-en-by-id.json"
 IMG_DIR = ROOT / "public/images/catalog/csa/web"
 API = "https://admin.csainox.com.tr"
@@ -238,18 +240,9 @@ def price_fields(row: dict, liste: int, kur: Decimal) -> int:
     return fiyat
 
 
-def specs_text(row: dict, liste: int, kur: Decimal) -> str:
-    fiyat = int(row["fiyat_tl"])
-    lines = [
-        row["name"],
-        "",
-        f"Ürün kodu: {row.get('sku')}",
-        f"Liste fiyatı (EUR): {liste}",
-        f"Satış: {format(Decimal(str(row['satis_fiyati_eur'])), 'f')} EUR + KDV %20",
-        f"Kur: 1 EUR = {format(kur, 'f')} TRY",
-        f"KDV dahil: {fmt_try(fiyat)}",
-        "Kaynak: CSA Katalog 2025",
-    ]
+def specs_text(row: dict, liste: int = 0, kur: Decimal | None = None) -> str:
+    """Musteriye gorunen metin. Liste fiyati, iskonto, kur gibi dahili bilgi YAZILMAZ."""
+    lines = [row["name"], "", f"Ürün kodu: {row.get('sku')}"]
     body = [x for x in (row.get("teknik_ozellikler") or []) if not str(x).startswith("Ürün kodu")]
     if row.get("description"):
         lines += ["", str(row["description"])]
@@ -263,19 +256,107 @@ def is_csa_row(r: dict) -> bool:
     return str(r.get("brand") or "") in ("CSA Inox", "Karacasan") or sku.startswith(("KRCS.", "CS."))
 
 
+def brand_of(sku: str) -> tuple[str, str, str]:
+    """KRCS.* (pisirme/hazirlik) = Karacasan, CS.* (sogutma) = CSA Inox."""
+    if str(sku).startswith("KRCS."):
+        return "Karacasan", "KARACASAN", "karacasan"
+    return "CSA Inox", "CSAINOX", "csa-inox"
+
+
+def short_brand(sku: str) -> str:
+    return "Karacasan" if str(sku).startswith("KRCS.") else "CSA"
+
+
 def clean_identity(row: dict) -> None:
-    row["brand"] = "CSA Inox"
-    row["oem_brand"] = "CSA Inox"
-    row["marka_kodu"] = "CSAINOX"
-    nm = str(row.get("name") or "")
-    nm = re.sub(r"^Karacasan\s+", "CSA ", nm)
+    sku = str(row.get("sku") or "")
+    brand, kod, idp = brand_of(sku)
+    row["brand"] = brand
+    row["oem_brand"] = brand
+    row["marka_kodu"] = kod
+    row["equsto_kod"] = f"EQ-{kod}.{sku}"
+    rid = str(row.get("id") or "")
+    if "__" in rid:
+        tail = rid.split("__", 1)[1]
+        row["id"] = f"{idp}__{tail}"
+    nm = re.sub(r"^(CSA|Karacasan)\s+", "", str(row.get("name") or "")).strip()
+    nm = f"{short_brand(sku)} {nm}"
     row["name"] = nm
     for drop in ("cafemarkt_id", "cafemarkt_url", "cafemarkt_fiyat_kdv_dahil", "cafemarkt_fiyat_equsto_kdv_dahil"):
         row.pop(drop, None)
-    row["keywords"] = [x for x in dict.fromkeys(["CSA Inox", str(row.get("sku") or ""), nm]) if x]
+    row["keywords"] = [x for x in dict.fromkeys([brand, sku, nm]) if x]
     t = row.get("teknik_ozellikler")
     if isinstance(t, list):
         row["teknik_ozellikler"] = [x for x in t if not str(x).startswith("Stok:")]
+
+
+def upper_tr(ch: str) -> str:
+    return {"i": "İ", "ı": "I"}.get(ch, ch.upper())
+
+
+def lower_tr(w: str) -> str:
+    return w.replace("İ", "i").replace("I", "ı").lower()
+
+
+def tr_title(s: str) -> str:
+    words = [w for w in re.split(r"\s+", str(s or "").strip()) if w]
+    out = []
+    for w in words:
+        lw = lower_tr(w)
+        out.append(upper_tr(lw[:1]) + lw[1:])
+    return " ".join(out)
+
+
+TITLE_FIX = {"KRCS.UKMS": "ET KIYMA MAKİNASI SOĞUTMALI"}
+
+
+def dims_unit(code: str, olcu: str) -> str:
+    try:
+        mx = max(int(x) for x in str(olcu).split("x"))
+    except ValueError:
+        return "mm"
+    return "cm" if code.startswith("CS.") or mx < 100 else "mm"
+
+
+def pdf_name(code: str, kart: dict) -> str:
+    key, kind = canon_pdf(code)
+    baslik = kart.get("baslik") or ""
+    for pre, t in TITLE_FIX.items():
+        if code.startswith(pre):
+            baslik = t
+    if code.startswith("CS."):
+        if re.search(r"VERTICAL|REFRIGERATOR", baslik.upper()):
+            baslik = "DİKEY BUZDOLABI"
+        if ".DBL" in code and "BUZDOLAB" in baslik.upper().replace("İ", "I"):
+            baslik = re.sub(r"(?i)buzdolab[ıi]", "DERİN DONDURUCU", baslik)
+    title = tr_title(baslik) if baslik else ""
+    seri = tr_title(kart.get("seri") or "")
+    parts = []
+    head = f"{seri} {title}".strip() if seri and seri.split()[0] not in title else title
+    if head:
+        parts.append(head)
+    olcu = kart.get("olcu")
+    if code.startswith("CS."):
+        parts = [f"{cs_label(code)} {parts[0]}".strip()] if parts else [cs_label(code)]
+    if olcu:
+        parts.append(f"{olcu} {dims_unit(code, olcu)}")
+    alpha = re.sub(r"[^A-Z]", "", (code.split(".") + ["", ""])[1])
+    elek = "elektrikli" in lower_tr(title)
+    if kind == "LPG":
+        parts.append("LPG")
+    elif code.startswith("KRCS.") and not elek and ("gazlı" in lower_tr(title) or alpha.endswith("G")):
+        parts.append("Doğalgazlı")
+    return ", ".join(parts) if parts else code
+
+
+def pdf_dept(code: str, kart: dict) -> str:
+    if code.startswith("CS."):
+        return "sogutma"
+    t = lower_tr(kart.get("baslik") or "") + " " + lower_tr(code)
+    if any(k in t for k in ("kıyma", "hamur yoğur", "patates soy", "ukms", "kafesli")):
+        return "hazirlik"
+    if "bulaşık" in t:
+        return "yikama"
+    return "pisirme"
 
 
 def main(mode: str) -> None:
@@ -312,6 +393,11 @@ def main(mode: str) -> None:
                 continue
             sku = str(r.get("sku") or "")
             u = updated.get(sku)
+            imgs0 = r.get("images") or []
+            if not u and (not imgs0 or all("/csa/pdf/" in i for i in imgs0)):
+                continue  # onceki senkronda PDF/gorselsiz eklenen satir: yeniden uretilir
+            if not u and sku not in unmatched_skus and (price.get(sku) or {}).get("liste_fiyati_eur"):
+                u = {"katalog_kodu": sku, "tur": "kod"}  # onceki senkronda eklenen katalog satiri
             if sku in unmatched_skus or not u:
                 removed.append({"sku": sku, "ad": r.get("name"), "neden": "katalogda yok"})
                 continue
@@ -368,73 +454,92 @@ def main(mode: str) -> None:
             if mode in ("apply", "refresh"):
                 r["specs"] = specs_text(r, int(r["liste_fiyati_eur"]), kur) if not r.get("description") else specs_text(r, int(r["liste_fiyati_eur"]), kur)
 
-    # ---- yeni urunler: katalog + resmi site
+    # ---- yeni urunler: katalog (PDF) tek kaynak; gorsel/metin resmi siteden, yoksa PDF kartindan
+    kart = json.loads(KART_PATH.read_text(encoding="utf-8")) if KART_PATH.exists() else {}
     by_dept = {fp.stem: data for fp, text, data in files}
     added: list[dict] = []
-    skipped_noimg: list[str] = []
+    added_noimg: list[dict] = []
+    added_pdf: list[dict] = []
     for code, pv in sorted(price.items()):
         if code == "_meta" or not pv.get("liste_fiyati_eur"):
             continue
         if code in present:
             continue
         hit = web.get(n(code))
-        if not hit:
-            continue
-        it, v = hit
-        imgs = product_images(it) if mode in ("apply", "refresh") else (["x"] if it.get("Images") else [])
-        if not imgs:
-            skipped_noimg.append(code)
-            continue
-        dept = "sogutma" if code.startswith("CS.") else "pisirme"
-        dept_label = {"sogutma": "Soğutma", "pisirme": "Pişirme"}[dept]
-        name = build_name(code, it, v)
+        kc = kart.get(code) or {}
+        brand, brand_kod, idp = brand_of(code)
         sl = re.sub(r"[^a-z0-9]+", "-", code.lower()).strip("-")
+        if hit:
+            it, v = hit
+            imgs = product_images(it) if mode in ("apply", "refresh") else (["x"] if it.get("Images") else [])
+            dept = "sogutma" if code.startswith("CS.") else "pisirme"
+            name = build_name(code, it, v)
+            tek = teknik(code, it, v)
+            desc = description(it)
+            dims = parse_dims(v.get("NetDimensions"))
+            kaynak = "resmi-site"
+        elif kc:
+            dept = pdf_dept(code, kc)
+            name = pdf_name(code, kc)
+            tek = [f"Ürün kodu: {code}"]
+            if kc.get("olcu"):
+                tek.append(f"Ölçü: {kc['olcu']} {dims_unit(code, kc['olcu'])}")
+            desc = "\n".join(kc.get("ozellik") or [])
+            d3 = re.match(r"^(\d+)x(\d+)x(\d+)$", str(kc.get("olcu") or ""))
+            dims = tuple(int(x) for x in d3.groups()) if d3 and dims_unit(code, kc["olcu"]) == "mm" else None
+            imgs = []
+            rs = kc.get("resim") or {}
+            if rs.get("dosya") and (PDF_IMG_SRC / rs["dosya"]).exists():
+                imgs = [f"images/catalog/csa/pdf/{rs['dosya']}"]
+            kaynak = "katalog-pdf"
+        else:
+            continue
+        dept_label = {"sogutma": "Soğutma", "pisirme": "Pişirme", "hazirlik": "Hazırlık", "yikama": "Yıkama"}[dept]
+        name = f"{short_brand(code)} {name}".strip()
         row = {
             "category": dept,
-            "brand": "CSA Inox",
+            "brand": brand,
             "name": name,
             "images": imgs,
             "sku": code,
             "model": code,
-            "oem_brand": "CSA Inox",
+            "oem_brand": brand,
             "dept": dept,
-            "id": f"csa-inox__{sl}",
-            "equsto_kod": f"EQ-CSAINOX.{code}",
-            "marka_kodu": "CSAINOX",
+            "id": f"{idp}__{sl}",
+            "equsto_kod": f"EQ-{brand_kod}.{code}",
+            "marka_kodu": brand_kod,
             "marka_urun_kodu": code,
             "urun_kategori": dept_label,
             "urun_alt_kategori": dept_label,
             "alt_kategori_1": dept,
             "alt_kategori_2": dept_label,
             "kategori_yolu": [dept_label, dept],
-            "teknik_ozellikler": teknik(code, it, v),
-            "keywords": ["CSA Inox", code, name],
-            "image": imgs[0],
+            "teknik_ozellikler": tek,
+            "keywords": [brand, code, name],
         }
-        desc = description(it)
+        if imgs:
+            row["image"] = imgs[0]
         if desc:
             row["description"] = desc
             row["aciklama"] = desc
-        dims = parse_dims(v.get("NetDimensions"))
         if dims:
             row["olculer"] = {"genislik_mm": dims[0], "derinlik_mm": dims[1], "yukseklik_mm": dims[2]}
             row["olcu_etiket"] = f"{dims[0]}×{dims[1]}×{dims[2]} mm"
         price_fields(row, int(pv["liste_fiyati_eur"]), kur)
-        row["specs"] = specs_text(row, int(pv["liste_fiyati_eur"]), kur)
+        row["specs"] = specs_text(row)
         by_dept[dept].append(row)
-        added.append({"sku": code, "ad": name, "dept": dept, "liste": pv["liste_fiyati_eur"]})
-
-    pdf_only = []
-    for code, pv in sorted(price.items()):
-        if code == "_meta" or not pv.get("liste_fiyati_eur"):
-            continue
-        if code in present or any(a["sku"] == code for a in added):
-            continue
-        pdf_only.append({"kod": code, "sayfa": pv.get("pdf_page"), "liste_eur": pv["liste_fiyati_eur"], "neden": "resmi sitede kayıt yok" if not web.get(n(code)) else "resmi sitede görsel yok"})
+        rec = {"sku": code, "ad": name, "dept": dept, "liste": pv["liste_fiyati_eur"], "kaynak": kaynak, "gorsel": len(imgs)}
+        added.append(rec)
+        if not imgs:
+            added_noimg.append(rec)
+        if kaynak == "katalog-pdf":
+            added_pdf.append(rec)
+    skipped_noimg = [a["sku"] for a in added_noimg]
+    pdf_only: list[dict] = []
 
     print("silinen (katalogda yok)", len(removed), "tekrar silinen", len(dup_removed))
     print("kalan CSA satiri", kept_total, "resmi gorselli", img_web, "Cafemarkt gorselli kalan", len(img_cafemarkt))
-    print("yeni eklenen", len(added), "gorselsiz atlanan", len(skipped_noimg), "yalniz PDF", len(pdf_only))
+    print("yeni eklenen", len(added), "(PDF kartindan", len(added_pdf), ") gorselsiz", len(added_noimg))
 
     if mode == "dry":
         return
@@ -445,7 +550,7 @@ def main(mode: str) -> None:
         if not body.endswith("\n"):
             body += "\n"
         if body != text:
-            fp.write_text(body, encoding="utf-8")
+            fp.write_text(body, encoding="utf-8", newline="\n")
             print("wrote", fp.name)
 
     # EN adlari
@@ -457,11 +562,14 @@ def main(mode: str) -> None:
             for r in data:
                 if r.get("kaynak_fiyat_listesi") == "csa-katalog-2025" and r.get("id") in by_id:
                     rec = by_id[r["id"]]
-                    if isinstance(rec, dict) and rec.get("n") and "Karacasan" in rec["n"]:
-                        rec["n"] = rec["n"].replace("Karacasan", "CSA")
-                        ch += 1
+                    if isinstance(rec, dict) and rec.get("n"):
+                        want = short_brand(str(r.get("sku") or ""))
+                        new_n = re.sub(r"^(CSA|Karacasan)\b", want, rec["n"])
+                        if new_n != rec["n"]:
+                            rec["n"] = new_n
+                            ch += 1
         if ch:
-            EN_PATH.write_text(json.dumps(en, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+            EN_PATH.write_text(json.dumps(en, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         print("en", ch)
 
     REPORT.write_text(
@@ -471,9 +579,10 @@ def main(mode: str) -> None:
                 "silinen_katalogda_yok": removed,
                 "tekrar_silinen": dup_removed,
                 "eklenen": added,
-                "gorselsiz_atlanan": skipped_noimg,
+                "gorselsiz_eklenen": added_noimg,
+                "pdf_kartindan_eklenen": added_pdf,
                 "cafemarkt_gorseli_kalan": img_cafemarkt,
-                "yalniz_pdf_eklenmeyen": pdf_only,
+                
             },
             ensure_ascii=False,
             indent=2,
