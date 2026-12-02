@@ -1,0 +1,157 @@
+{
+  "INO-BYF-K17": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP NORMAL KURUTMA, 1700 MM ÇIKIŞ",
+    "blurb": "Bulaşık yıkama mak. palet tip normal kurutma, 1700 mm çıkış",
+    "en": "Inoksan pallet-type dishwasher, standard drying, 1700 mm exit"
+  },
+  "INO-BYF-K20": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP NORMAL KURUTMA, 2000 MM ÇIKIŞ",
+    "blurb": "Bulaşık yıkama mak. palet tip normal kurutma, 2000 mm çıkış",
+    "en": "Inoksan pallet-type dishwasher, standard drying, 2000 mm exit"
+  },
+  "INO-BYF-KP20": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP KUVVETLİ KURUTMA, 2000 MM ÇIKIŞ",
+    "blurb": "Bulaşık yıkama mak. palet tip kuvvetli kurutma, 2000 mm çıkış",
+    "en": "Inoksan pallet-type dishwasher, powerful drying, 2000 mm exit"
+  },
+  "INO-BYF-KP25": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP KUVVETLİ KURUTMA, 2500 MM ÇIKIŞ",
+    "blurb": "Bulaşık yıkama mak. palet tip kuvvetli kurutma, 2500 mm çıkış",
+    "en": "Inoksan pallet-type dishwasher, powerful drying, 2500 mm exit"
+  },
+  "INO-BYK220L-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK220L-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK220L-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK220L-K70D"
+  },
+  "INO-BYK220R-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK220R-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK220R-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK220R-K70D"
+  },
+  "INO-BYK270L-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK270L-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK270L-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK270L-K70D"
+  },
+  "INO-BYK270R-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK270R-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK270R-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK270R-K70D"
+  },
+  "INO-BYK360L-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK360L-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK360L-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK360L-K70D"
+  },
+  "INO-BYK360R-K70D": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK360R-K70D",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, BYK360R-K70D",
+    "en": "Inoksan conveyor dishwasher, corner drying, BYK360R-K70D"
+  },
+  "INO-BYK270L-K70DHR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK270L-K70DHR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, ısı geri kazanımlı, BYK270L-K70DHR",
+    "en": "Inoksan conveyor dishwasher, corner drying, heat recovery, BYK270L-K70DHR"
+  },
+  "INO-BYK270R-K70DHR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK270R-K70DHR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, ısı geri kazanımlı, BYK270R-K70DHR",
+    "en": "Inoksan conveyor dishwasher, corner drying, heat recovery, BYK270R-K70DHR"
+  },
+  "INO-BYK360L-K70DHR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK360L-K70DHR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, ısı geri kazanımlı, BYK360L-K70DHR",
+    "en": "Inoksan conveyor dishwasher, corner drying, heat recovery, BYK360L-K70DHR"
+  },
+  "INO-BYK360R-K70DHR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK360R-K70DHR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, köşe kurutmalı, ısı geri kazanımlı, BYK360R-K70DHR",
+    "en": "Inoksan conveyor dishwasher, corner drying, heat recovery, BYK360R-K70DHR"
+  },
+  "INO-BYK270L-K70-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270L-K70-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK270L-K70-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK270L-K70-HR"
+  },
+  "INO-BYK270L-K90-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270L-K90-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK270L-K90-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK270L-K90-HR"
+  },
+  "INO-BYK270R-K70-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270R-K70-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK270R-K70-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK270R-K70-HR"
+  },
+  "INO-BYK270R-K90-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270R-K90-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK270R-K90-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK270R-K90-HR"
+  },
+  "INO-BYK360L-K70-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360L-K70-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK360L-K70-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK360L-K70-HR"
+  },
+  "INO-BYK360L-K90-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360L-K90-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK360L-K90-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK360L-K90-HR"
+  },
+  "INO-BYK360R-K70-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360R-K70-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK360R-K70-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK360R-K70-HR"
+  },
+  "INO-BYK360R-K90-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360R-K90-HR",
+    "blurb": "Bulaşık yıkama mak. konveyörlü, kurutmalı, ısı geri dönüşümlü, BYK360R-K90-HR",
+    "en": "Inoksan conveyor dishwasher, with drying, heat recovery, BYK360R-K90-HR"
+  },
+  "INO-BYM042-PZ": {
+    "name": "İNOKSAN BARDAK YIKAMA MAK. PARLATICI POMPASIZ, 600-800 BARDAK/H, BYM042-PZ",
+    "blurb": "Bardak yıkama mak. parlatıcı pompasız, 600-800 bardak/h, BYM042-PZ",
+    "en": "Inoksan glasswasher, without rinse-aid pump, 600-800 glasses/h, BYM042-PZ"
+  },
+  "INO-BYM042T-PZ": {
+    "name": "İNOKSAN BARDAK YIKAMA MAK. PARLATICI POMPASIZ, 600-800 BARDAK/H, BYM042T-PZ",
+    "blurb": "Bardak yıkama mak. parlatıcı pompasız, 600-800 bardak/h, BYM042T-PZ",
+    "en": "Inoksan glasswasher, without rinse-aid pump, 600-800 glasses/h, BYM042T-PZ"
+  },
+  "INO-BYM052-PZ": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 500 TB/H, BYM052-PZ",
+    "blurb": "Bulaşık yıkama mak. parlatıcı pompasız, 500 tb/h, BYM052-PZ",
+    "en": "Inoksan dishwasher, without rinse-aid pump, 500 plates/h, BYM052-PZ"
+  },
+  "INO-BYM052T-PZ": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 500 TB/H, BYM052T-PZ",
+    "blurb": "Bulaşık yıkama mak. parlatıcı pompasız, 500 tb/h, BYM052T-PZ",
+    "en": "Inoksan dishwasher, without rinse-aid pump, 500 plates/h, BYM052T-PZ"
+  },
+  "INO-BYM100-K": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. 1000'LİK KURUTMA ÜNİTESİ",
+    "blurb": "Bulaşık yıkama mak. 1000'lik kurutma ünitesi",
+    "en": "Inoksan dishwasher drying unit for 1000-plate machines"
+  },
+  "INO-BYM102-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. DİJİTAL, ISI GERİ DÖNÜŞÜMLÜ, 1080 TB/H, BYM102-HR",
+    "blurb": "Bulaşık yıkama mak. dijital, ısı geri dönüşümlü, 1080 tb/h, BYM102-HR",
+    "en": "Inoksan dishwasher, digital, heat recovery, 1080 plates/h, BYM102-HR"
+  },
+  "INO-BYM102-PZ": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 1080 TB/H, BYM102-PZ",
+    "blurb": "Bulaşık yıkama mak. parlatıcı pompasız, 1080 tb/h, BYM102-PZ",
+    "en": "Inoksan dishwasher, without rinse-aid pump, 1080 plates/h, BYM102-PZ"
+  },
+  "INO-BYM102T-HR": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. DİJİTAL, ISI GERİ DÖNÜŞÜMLÜ, 1080 TB/H, BYM102T-HR",
+    "blurb": "Bulaşık yıkama mak. dijital, ısı geri dönüşümlü, 1080 tb/h, BYM102T-HR",
+    "en": "Inoksan dishwasher, digital, heat recovery, 1080 plates/h, BYM102T-HR"
+  },
+  "INO-BYM102T-PZ": {
+    "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 1080 TB/H, BYM102T-PZ",
+    "blurb": "Bulaşık yıkama mak. parlatıcı pompasız, 1080 tb/h, BYM102T-PZ",
+    "en": "Inoksan dishwasher, without rinse-aid pump, 1080 plates/h, BYM102T-PZ"
+  }
+}

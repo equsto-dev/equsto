@@ -30,6 +30,14 @@ KAR_ORAN = 1.15
 INOKSAN_XLSX = Path(r"c:/D Disk/FİYAT LİSTELERİ/İNOKSAN 2026 Yurtiçi Bayi Fiyatları R1.xlsx")
 BRAND = "İnoksan"
 KAYNAK = "inoksan-fiyat-listesi-2026-r1"
+VITRIN_AD_PATH = ROOT / "scripts/data/inoksan/vitrin-ad.json"
+
+
+def load_vitrin_ad() -> dict:
+    if not VITRIN_AD_PATH.is_file():
+        return {}
+    data = json.loads(VITRIN_AD_PATH.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
 
 DEPT_BY_H1 = {
     "Pişirici Cihazlar": "pisirme",
@@ -157,6 +165,7 @@ def load_excel_rows() -> list[dict]:
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
     ws = wb[wb.sheetnames[0]]
     out: list[dict] = []
+    vitrin_ad = load_vitrin_ad()
     for i, row in enumerate(ws.iter_rows(values_only=True)):
         if i == 0:
             continue
@@ -180,10 +189,13 @@ def load_excel_rows() -> list[dict]:
         if isinstance(y, (int, float)) and y > 0:
             olculer["yukseklik_mm"] = int(y)
         cat_label = " / ".join(x for x in [h1, h2, h3] if x)
-        name = short.upper() if short else sku
-        if not name.startswith("İNOKSAN") and not name.startswith("INOKSAN"):
-            name = f"İNOKSAN {name}"
-        px = pricing_fields(float(liste), sku, short or sku, cat_label, dept=dept)
+        excel_name = short.upper() if short else sku
+        if not excel_name.startswith("İNOKSAN") and not excel_name.startswith("INOKSAN"):
+            excel_name = f"İNOKSAN {excel_name}"
+        vitrin = vitrin_ad.get(sku) or {}
+        name = str(vitrin.get("name") or excel_name).strip() or excel_name
+        title = str(vitrin.get("blurb") or short or sku).strip()
+        px = pricing_fields(float(liste), sku, title, cat_label, dept=dept)
         row_obj = {
             "category": cat,
             "brand": BRAND,
@@ -197,13 +209,13 @@ def load_excel_rows() -> list[dict]:
             "vitrin_arka_plan": False,
             "id": product_id(sku),
             "images": [],
-            "keywords": [BRAND, sku, cat, h1, h2, h3, short],
+            "keywords": [BRAND, sku, cat, h1, h2, h3, title],
             "teknik_ozellikler": [],
             "olculer": olculer or None,
             "inoksan_h1": h1,
             "inoksan_h2": h2,
             "inoksan_h3": h3,
-            "inoksan_excel_name": name,
+            "inoksan_excel_name": excel_name,
         }
         row_obj.update(px)
         out.append(row_obj)

@@ -128558,7 +128558,7 @@
       {
         "id": "ecom_i-noksan-hafif-kurutma-üni-1700mm-çikiş-üniteli_15467",
         "cat": "yikama",
-        "name": "İNOKSAN HAFIF KURUTMA ÜNI. 1700MM ÇIKIŞ ÜNITELI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP NORMAL KURUTMA, 1700 MM ÇIKIŞ",
         "brand": "İnoksan",
         "model": "BYF-K17",
         "tip_kodu": "INO-BYF-K17"
@@ -128566,7 +128566,7 @@
       {
         "id": "ecom_i-noksan-hafif-kurutma-üni-2000mm-çikiş-üniteli_15468",
         "cat": "yikama",
-        "name": "İNOKSAN HAFIF KURUTMA ÜNI. 2000MM ÇIKIŞ ÜNITELI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP NORMAL KURUTMA, 2000 MM ÇIKIŞ",
         "brand": "İnoksan",
         "model": "BYF-K20",
         "tip_kodu": "INO-BYF-K20"
@@ -128574,7 +128574,7 @@
       {
         "id": "ecom_i-noksan-ağir-kurutma-üni-2000mm-çikiş-üniteli_15469",
         "cat": "yikama",
-        "name": "İNOKSAN AĞIR KURUTMA ÜNI., 2000MM ÇIKIŞ ÜNITELI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP KUVVETLİ KURUTMA, 2000 MM ÇIKIŞ",
         "brand": "İnoksan",
         "model": "BYF-KP20",
         "tip_kodu": "INO-BYF-KP20"
@@ -128582,7 +128582,7 @@
       {
         "id": "ecom_i-noksan-ağir-kurutma-üni-2500mm-çikiş-üniteli_15470",
         "cat": "yikama",
-        "name": "İNOKSAN AĞIR KURUTMA ÜNI. 2500MM ÇIKIŞ ÜNITELI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PALET TIP KUVVETLİ KURUTMA, 2500 MM ÇIKIŞ",
         "brand": "İnoksan",
         "model": "BYF-KP25",
         "tip_kodu": "INO-BYF-KP25"
@@ -128606,7 +128606,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15473",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK220L-K70D",
         "brand": "İnoksan",
         "model": "BYK220L-K70D",
         "tip_kodu": "INO-BYK220L-K70D"
@@ -128638,7 +128638,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15477",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK220R-K70D",
         "brand": "İnoksan",
         "model": "BYK220R-K70D",
         "tip_kodu": "INO-BYK220R-K70D"
@@ -128670,7 +128670,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15481",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK270L-K70D",
         "brand": "İnoksan",
         "model": "BYK270L-K70D",
         "tip_kodu": "INO-BYK270L-K70D"
@@ -128678,7 +128678,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-köşe-kurutma-isi-geri-kaz_15482",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KÖŞE KURUTMA+ISI GERI KAZ.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK270L-K70DHR",
         "brand": "İnoksan",
         "model": "BYK270L-K70DHR",
         "tip_kodu": "INO-BYK270L-K70DHR"
@@ -128686,7 +128686,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15483",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270L-K70-HR",
         "brand": "İnoksan",
         "model": "BYK270L-K70-HR",
         "tip_kodu": "INO-BYK270L-K70-HR"
@@ -128702,7 +128702,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15485",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270L-K90-HR",
         "brand": "İnoksan",
         "model": "BYK270L-K90-HR",
         "tip_kodu": "INO-BYK270L-K90-HR"
@@ -128726,7 +128726,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15488",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK270R-K70D",
         "brand": "İnoksan",
         "model": "BYK270R-K70D",
         "tip_kodu": "INO-BYK270R-K70D"
@@ -128734,7 +128734,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-köşe-kurutma-isi-geri-kaz_15489",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KÖŞE KURUTMA+ISI GERI KAZ.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK270R-K70DHR",
         "brand": "İnoksan",
         "model": "BYK270R-K70DHR",
         "tip_kodu": "INO-BYK270R-K70DHR"
@@ -128742,7 +128742,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15490",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270R-K70-HR",
         "brand": "İnoksan",
         "model": "BYK270R-K70-HR",
         "tip_kodu": "INO-BYK270R-K70-HR"
@@ -128758,7 +128758,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15492",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK270R-K90-HR",
         "brand": "İnoksan",
         "model": "BYK270R-K90-HR",
         "tip_kodu": "INO-BYK270R-K90-HR"
@@ -128782,7 +128782,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15495",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK360L-K70D",
         "brand": "İnoksan",
         "model": "BYK360L-K70D",
         "tip_kodu": "INO-BYK360L-K70D"
@@ -128790,7 +128790,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-köşe-kurutma-isi-geri-kaz_15496",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KÖŞE KURUTMA+ISI GERI KAZ.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK360L-K70DHR",
         "brand": "İnoksan",
         "model": "BYK360L-K70DHR",
         "tip_kodu": "INO-BYK360L-K70DHR"
@@ -128798,7 +128798,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15497",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360L-K70-HR",
         "brand": "İnoksan",
         "model": "BYK360L-K70-HR",
         "tip_kodu": "INO-BYK360L-K70-HR"
@@ -128814,7 +128814,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15499",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360L-K90-HR",
         "brand": "İnoksan",
         "model": "BYK360L-K90-HR",
         "tip_kodu": "INO-BYK360L-K90-HR"
@@ -128838,7 +128838,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-konveyörlü-köşe-kurutmali_15502",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KONVEYÖRLÜ, KÖŞE KURUTMALI",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, BYK360R-K70D",
         "brand": "İnoksan",
         "model": "BYK360R-K70D",
         "tip_kodu": "INO-BYK360R-K70D"
@@ -128846,7 +128846,7 @@
       {
         "id": "ecom_i-noksan-bul-yik-mak-köşe-kurutma-isi-geri-kaz_15503",
         "cat": "yikama",
-        "name": "İNOKSAN BUL YIK MAK, KÖŞE KURUTMA+ISI GERI KAZ.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KÖŞE KURUTMALI, ISI GERİ KAZANIMLI, BYK360R-K70DHR",
         "brand": "İnoksan",
         "model": "BYK360R-K70DHR",
         "tip_kodu": "INO-BYK360R-K70DHR"
@@ -128854,7 +128854,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15504",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360R-K70-HR",
         "brand": "İnoksan",
         "model": "BYK360R-K70-HR",
         "tip_kodu": "INO-BYK360R-K70-HR"
@@ -128870,7 +128870,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-kurutma-isi-geri-dön_15506",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK. KURUTMA, ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. KONVEYÖRLÜ, KURUTMALI, ISI GERİ DÖNÜŞÜMLÜ, BYK360R-K90-HR",
         "brand": "İnoksan",
         "model": "BYK360R-K90-HR",
         "tip_kodu": "INO-BYK360R-K90-HR"
@@ -128886,7 +128886,7 @@
       {
         "id": "ecom_i-noksan-bar-yikam-mak-parlat-pompasiz600-800-b-_15508",
         "cat": "yikama",
-        "name": "İNOKSAN BAR.YIKAM MAK,PARLAT POMPASIZ600-800 B/H",
+        "name": "İNOKSAN BARDAK YIKAMA MAK. PARLATICI POMPASIZ, 600-800 BARDAK/H, BYM042-PZ",
         "brand": "İnoksan",
         "model": "BYM042-PZ",
         "tip_kodu": "INO-BYM042-PZ"
@@ -128934,7 +128934,7 @@
       {
         "id": "ecom_i-noksan-b-yika-mak-parlatici-pompasiz600-800-b-_15514",
         "cat": "yikama",
-        "name": "İNOKSAN B.YIKA MAK.PARLATICI POMPASIZ600-800 B/H",
+        "name": "İNOKSAN BARDAK YIKAMA MAK. PARLATICI POMPASIZ, 600-800 BARDAK/H, BYM042T-PZ",
         "brand": "İnoksan",
         "model": "BYM042T-PZ",
         "tip_kodu": "INO-BYM042T-PZ"
@@ -128966,7 +128966,7 @@
       {
         "id": "ecom_i-noksan-b-yikama-mak-parlatici-pompasiz-500-tb-_15518",
         "cat": "yikama",
-        "name": "İNOKSAN B.YIKAMA MAK,PARLATICI POMPASIZ 500 TB/H",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 500 TB/H, BYM052-PZ",
         "brand": "İnoksan",
         "model": "BYM052-PZ",
         "tip_kodu": "INO-BYM052-PZ"
@@ -129014,7 +129014,7 @@
       {
         "id": "ecom_i-noksan-b-yikama-mak-parlatici-pompasiz-500-tb-_15524",
         "cat": "yikama",
-        "name": "İNOKSAN B.YIKAMA MAK.PARLATICI POMPASIZ 500 TB/H",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 500 TB/H, BYM052T-PZ",
         "brand": "İnoksan",
         "model": "BYM052T-PZ",
         "tip_kodu": "INO-BYM052T-PZ"
@@ -129022,7 +129022,7 @@
       {
         "id": "ecom_i-noksan-kurutma-ünitesi-1000-lik-makineler-için_15525",
         "cat": "yikama",
-        "name": "İNOKSAN KURUTMA ÜNITESI, 1000'LIK MAKINELER IÇIN",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. 1000'LİK KURUTMA ÜNİTESİ",
         "brand": "İnoksan",
         "model": "BYM100-K",
         "tip_kodu": "INO-BYM100-K"
@@ -129038,7 +129038,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-dijital-isi-geri-dön_15527",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK. MAK, DIJITAL,ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. DİJİTAL, ISI GERİ DÖNÜŞÜMLÜ, 1080 TB/H, BYM102-HR",
         "brand": "İnoksan",
         "model": "BYM102-HR",
         "tip_kodu": "INO-BYM102-HR"
@@ -129062,7 +129062,7 @@
       {
         "id": "ecom_i-noksan-b-yikama-mak-parlatici-pompasiz-1080tb-_15530",
         "cat": "yikama",
-        "name": "İNOKSAN B.YIKAMA MAK,PARLATICI POMPASIZ 1080TB/H",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 1080 TB/H, BYM102-PZ",
         "brand": "İnoksan",
         "model": "BYM102-PZ",
         "tip_kodu": "INO-BYM102-PZ"
@@ -129110,7 +129110,7 @@
       {
         "id": "ecom_i-noksan-bulaşik-yik-mak-dijital-isi-geri-dön_15536",
         "cat": "yikama",
-        "name": "İNOKSAN BULAŞIK YIK.MAK,DIJITAL,ISI GERI DÖN.",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. DİJİTAL, ISI GERİ DÖNÜŞÜMLÜ, 1080 TB/H, BYM102T-HR",
         "brand": "İnoksan",
         "model": "BYM102T-HR",
         "tip_kodu": "INO-BYM102T-HR"
@@ -129118,7 +129118,7 @@
       {
         "id": "ecom_i-noksan-b-yikama-mak-parlatici-pompasiz1080-tb-_15537",
         "cat": "yikama",
-        "name": "İNOKSAN B.YIKAMA MAK,PARLATICI POMPASIZ1080 TB/H",
+        "name": "İNOKSAN BULAŞIK YIKAMA MAK. PARLATICI POMPASIZ, 1080 TB/H, BYM102T-PZ",
         "brand": "İnoksan",
         "model": "BYM102T-PZ",
         "tip_kodu": "INO-BYM102T-PZ"
