@@ -1,0 +1,5617 @@
+{
+ "KRCS.PFGL.8": {
+  "liste_fiyati_eur": 3775,
+  "pdf_page": 80
+ },
+ "KRCS.SFE.460": {
+  "liste_fiyati_eur": 1020,
+  "pdf_page": 5
+ },
+ "KRCS.SFGL.460": {
+  "liste_fiyati_eur": 1425,
+  "pdf_page": 5
+ },
+ "KRCS.SFG.460": {
+  "liste_fiyati_eur": 1400,
+  "pdf_page": 5
+ },
+ "KRCS.SFE.660": {
+  "liste_fiyati_eur": 1750,
+  "pdf_page": 5
+ },
+ "KRCS.SFGL.660": {
+  "liste_fiyati_eur": 2575,
+  "pdf_page": 5
+ },
+ "KRCS.SFG.660": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 5
+ },
+ "KRCS.IZPG.460": {
+  "liste_fiyati_eur": 870,
+  "pdf_page": 6
+ },
+ "KRCS.IZPGL.460": {
+  "liste_fiyati_eur": 895,
+  "pdf_page": 6
+ },
+ "KRCS.IZPGL.660": {
+  "liste_fiyati_eur": 1175,
+  "pdf_page": 6
+ },
+ "KRCS.IZPG.660": {
+  "liste_fiyati_eur": 1150,
+  "pdf_page": 6
+ },
+ "KRCS.IZPG.1260": {
+  "liste_fiyati_eur": 2125,
+  "pdf_page": 6
+ },
+ "KRCS.IZPGL.1260": {
+  "liste_fiyati_eur": 2150,
+  "pdf_page": 6
+ },
+ "KRCS.IZPE.460": {
+  "liste_fiyati_eur": 825,
+  "pdf_page": 6
+ },
+ "KRCS.IZPE.660": {
+  "liste_fiyati_eur": 1156,
+  "pdf_page": 6
+ },
+ "KRCS.IZYE.660": {
+  "liste_fiyati_eur": 1186,
+  "pdf_page": 7
+ },
+ "KRCS.IZYG.660": {
+  "liste_fiyati_eur": 1215,
+  "pdf_page": 7
+ },
+ "KRCS.IZYGL.660": {
+  "liste_fiyati_eur": 1240,
+  "pdf_page": 7
+ },
+ "KRCS.IZTE.460": {
+  "liste_fiyati_eur": 840,
+  "pdf_page": 7
+ },
+ "KRCS.IZTG.460": {
+  "liste_fiyati_eur": 886,
+  "pdf_page": 7
+ },
+ "KRCS.IZTGL.460": {
+  "liste_fiyati_eur": 910,
+  "pdf_page": 7
+ },
+ "KRCS.IZTE.660": {
+  "liste_fiyati_eur": 1186,
+  "pdf_page": 7
+ },
+ "KRCS.IZTGL.660": {
+  "liste_fiyati_eur": 1250,
+  "pdf_page": 8
+ },
+ "KRCS.IZTG.1260": {
+  "liste_fiyati_eur": 2125,
+  "pdf_page": 8
+ },
+ "KRCS.IZTGL.1260": {
+  "liste_fiyati_eur": 2150,
+  "pdf_page": 8
+ },
+ "KRCS.IZTG.660": {
+  "liste_fiyati_eur": 1225,
+  "pdf_page": 8
+ },
+ "KRCS.IZLDG.660": {
+  "liste_fiyati_eur": 1250,
+  "pdf_page": 8
+ },
+ "KRCS.IZLDGL.660": {
+  "liste_fiyati_eur": 1275,
+  "pdf_page": 8
+ },
+ "KRCS.IZLDG.460": {
+  "liste_fiyati_eur": 960,
+  "pdf_page": 8
+ },
+ "KRCS.IZLDGL.460": {
+  "liste_fiyati_eur": 985,
+  "pdf_page": 8
+ },
+ "KRCS.IZLDG.1260": {
+  "liste_fiyati_eur": 2146,
+  "pdf_page": 9
+ },
+ "KRCS.IZLDGL.1260": {
+  "liste_fiyati_eur": 2170,
+  "pdf_page": 9
+ },
+ "KRCS.SOE.460": {
+  "liste_fiyati_eur": 556,
+  "pdf_page": 9
+ },
+ "KRCS.SOE.660": {
+  "liste_fiyati_eur": 1000,
+  "pdf_page": 9
+ },
+ "KRCS.SOG.460": {
+  "liste_fiyati_eur": 766,
+  "pdf_page": 9
+ },
+ "KRCS.SOGL.460": {
+  "liste_fiyati_eur": 790,
+  "pdf_page": 9
+ },
+ "KRCS.SOG.660": {
+  "liste_fiyati_eur": 1290,
+  "pdf_page": 9
+ },
+ "KRCS.SOGL.660": {
+  "liste_fiyati_eur": 1315,
+  "pdf_page": 9
+ },
+ "KRCS.SMHE.460": {
+  "liste_fiyati_eur": 1100,
+  "pdf_page": 10
+ },
+ "KRCS.SPDE.460": {
+  "liste_fiyati_eur": 538,
+  "pdf_page": 10
+ },
+ "KRCS.SBE.460": {
+  "liste_fiyati_eur": 750,
+  "pdf_page": 10
+ },
+ "KRCS.SBE.660": {
+  "liste_fiyati_eur": 975,
+  "pdf_page": 10
+ },
+ "KRCS.SNAT.460": {
+  "liste_fiyati_eur": 275,
+  "pdf_page": 10
+ },
+ "KRCS.SNAT.660": {
+  "liste_fiyati_eur": 325,
+  "pdf_page": 10
+ },
+ "KRCS.SAD.1260": {
+  "liste_fiyati_eur": 622,
+  "pdf_page": 11
+ },
+ "KRCS.SAD.460": {
+  "liste_fiyati_eur": 300,
+  "pdf_page": 11
+ },
+ "KRCS.SAD.660": {
+  "liste_fiyati_eur": 350,
+  "pdf_page": 11
+ },
+ "KRCS.SFE.470": {
+  "liste_fiyati_eur": 1225,
+  "pdf_page": 13
+ },
+ "KRCS.SFE.870": {
+  "liste_fiyati_eur": 2075,
+  "pdf_page": 13
+ },
+ "KRCS.SFG.470": {
+  "liste_fiyati_eur": 1625,
+  "pdf_page": 13
+ },
+ "KRCS.SFGL.470": {
+  "liste_fiyati_eur": 1650,
+  "pdf_page": 13
+ },
+ "KRCS.SFG.870": {
+  "liste_fiyati_eur": 2674,
+  "pdf_page": 13
+ },
+ "KRCS.SFGL.870": {
+  "liste_fiyati_eur": 2698,
+  "pdf_page": 13
+ },
+ "KRCS.IZPE.470": {
+  "liste_fiyati_eur": 900,
+  "pdf_page": 14
+ },
+ "KRCS.IZPE.870": {
+  "liste_fiyati_eur": 1350,
+  "pdf_page": 14
+ },
+ "KRCS.IZPG.470": {
+  "liste_fiyati_eur": 1000,
+  "pdf_page": 14
+ },
+ "KRCS.IZPGL.470": {
+  "liste_fiyati_eur": 1025,
+  "pdf_page": 14
+ },
+ "KRCS.IZPG.870": {
+  "liste_fiyati_eur": 1426,
+  "pdf_page": 14
+ },
+ "KRCS.IZPGL.870": {
+  "liste_fiyati_eur": 1450,
+  "pdf_page": 14
+ },
+ "KRCS.IZPE.1270": {
+  "liste_fiyati_eur": 2176,
+  "pdf_page": 14
+ },
+ "KRCS.IZPG.1270": {
+  "liste_fiyati_eur": 2326,
+  "pdf_page": 15
+ },
+ "KRCS.IZPGL.1270": {
+  "liste_fiyati_eur": 2350,
+  "pdf_page": 15
+ },
+ "KRCS.IZYE.870": {
+  "liste_fiyati_eur": 1375,
+  "pdf_page": 15
+ },
+ "KRCS.IZYG.870": {
+  "liste_fiyati_eur": 1475,
+  "pdf_page": 15
+ },
+ "KRCS.IZYGL.870": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 15
+ },
+ "KRCS.IZTE.470": {
+  "liste_fiyati_eur": 925,
+  "pdf_page": 16
+ },
+ "KRCS.IZTE.870": {
+  "liste_fiyati_eur": 1388,
+  "pdf_page": 16
+ },
+ "KRCS.IZTG.470": {
+  "liste_fiyati_eur": 1006,
+  "pdf_page": 16
+ },
+ "KRCS.IZTGL.470": {
+  "liste_fiyati_eur": 1030,
+  "pdf_page": 16
+ },
+ "KRCS.IZTG.870": {
+  "liste_fiyati_eur": 1475,
+  "pdf_page": 16
+ },
+ "KRCS.IZTGL.870": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 16
+ },
+ "KRCS.IZYG.1270": {
+  "liste_fiyati_eur": 2375,
+  "pdf_page": 16
+ },
+ "KRCS.IZYGL.1270": {
+  "liste_fiyati_eur": 2400,
+  "pdf_page": 16
+ },
+ "KRCS.IZTE.1270": {
+  "liste_fiyati_eur": 2400,
+  "pdf_page": 16
+ },
+ "KRCS.IZTG.1270": {
+  "liste_fiyati_eur": 2500,
+  "pdf_page": 17
+ },
+ "KRCS.IZTGL.1270": {
+  "liste_fiyati_eur": 2525,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDG.470": {
+  "liste_fiyati_eur": 1125,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDG.870": {
+  "liste_fiyati_eur": 1675,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDGL.470": {
+  "liste_fiyati_eur": 1150,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDGL.870": {
+  "liste_fiyati_eur": 1700,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDG.1270": {
+  "liste_fiyati_eur": 2500,
+  "pdf_page": 17
+ },
+ "KRCS.IZLDGL.1270": {
+  "liste_fiyati_eur": 2525,
+  "pdf_page": 17
+ },
+ "KRCS.IZSDG.470": {
+  "liste_fiyati_eur": 1250,
+  "pdf_page": 18
+ },
+ "KRCS.IZSDGL.470": {
+  "liste_fiyati_eur": 1275,
+  "pdf_page": 18
+ },
+ "KRCS.IZSDG.870": {
+  "liste_fiyati_eur": 1940,
+  "pdf_page": 18
+ },
+ "KRCS.IZSDGL.870": {
+  "liste_fiyati_eur": 1965,
+  "pdf_page": 18
+ },
+ "KRCS.IZSDG.1270": {
+  "liste_fiyati_eur": 2475,
+  "pdf_page": 18
+ },
+ "KRCS.IZSDGL.1270": {
+  "liste_fiyati_eur": 2500,
+  "pdf_page": 18
+ },
+ "KRCS.IZSE.470": {
+  "liste_fiyati_eur": 1418,
+  "pdf_page": 18
+ },
+ "KRCS.IZSE.870": {
+  "liste_fiyati_eur": 1698,
+  "pdf_page": 18
+ },
+ "KRCS.SWOG.870": {
+  "liste_fiyati_eur": 1625,
+  "pdf_page": 19
+ },
+ "KRCS.SWOGL.870": {
+  "liste_fiyati_eur": 1650,
+  "pdf_page": 19
+ },
+ "KRCS.SOE.470": {
+  "liste_fiyati_eur": 675,
+  "pdf_page": 19
+ },
+ "KRCS.SOE.870": {
+  "liste_fiyati_eur": 1050,
+  "pdf_page": 19
+ },
+ "KRCS.SOE.1270": {
+  "liste_fiyati_eur": 1450,
+  "pdf_page": 19
+ },
+ "KRCS.SOG.470": {
+  "liste_fiyati_eur": 850,
+  "pdf_page": 19
+ },
+ "KRCS.SOGL.470": {
+  "liste_fiyati_eur": 875,
+  "pdf_page": 19
+ },
+ "KRCS.SWOG.470": {
+  "liste_fiyati_eur": 960,
+  "pdf_page": 19
+ },
+ "KRCS.SWOGL.470": {
+  "liste_fiyati_eur": 985,
+  "pdf_page": 19
+ },
+ "KRCS.SMHE.470": {
+  "liste_fiyati_eur": 1170,
+  "pdf_page": 20
+ },
+ "KRCS.SPDE.470": {
+  "liste_fiyati_eur": 600,
+  "pdf_page": 20
+ },
+ "KRCS.SOG.1270": {
+  "liste_fiyati_eur": 2125,
+  "pdf_page": 20
+ },
+ "KRCS.SOGL.1270": {
+  "liste_fiyati_eur": 2150,
+  "pdf_page": 20
+ },
+ "KRCS.SOG.870": {
+  "liste_fiyati_eur": 1438,
+  "pdf_page": 20
+ },
+ "KRCS.SOGL.870": {
+  "liste_fiyati_eur": 1463,
+  "pdf_page": 20
+ },
+ "KRCS.SBE.470": {
+  "liste_fiyati_eur": 850,
+  "pdf_page": 21
+ },
+ "KRCS.SBE.870": {
+  "liste_fiyati_eur": 1200,
+  "pdf_page": 21
+ },
+ "KRCS.FOE.870": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 21
+ },
+ "KRCS.FOE.1270": {
+  "liste_fiyati_eur": 3025,
+  "pdf_page": 21
+ },
+ "KRCS.GSKZE.870": {
+  "liste_fiyati_eur": 2925,
+  "pdf_page": 21
+ },
+ "KRCS.FOG.870": {
+  "liste_fiyati_eur": 2580,
+  "pdf_page": 22
+ },
+ "KRCS.FOGL.870": {
+  "liste_fiyati_eur": 2605,
+  "pdf_page": 22
+ },
+ "KRCS.FOGL.1270": {
+  "liste_fiyati_eur": 3595,
+  "pdf_page": 22
+ },
+ "KRCS.FOG.1270": {
+  "liste_fiyati_eur": 3570,
+  "pdf_page": 22
+ },
+ "KRCS.SNAT.470": {
+  "liste_fiyati_eur": 313,
+  "pdf_page": 22
+ },
+ "KRCS.SNAT.870": {
+  "liste_fiyati_eur": 406,
+  "pdf_page": 22
+ },
+ "KRCS.SAD.470": {
+  "liste_fiyati_eur": 325,
+  "pdf_page": 23
+ },
+ "KRCS.SAD.870": {
+  "liste_fiyati_eur": 425,
+  "pdf_page": 23
+ },
+ "KRCS.SAD.1270": {
+  "liste_fiyati_eur": 700,
+  "pdf_page": 23
+ },
+ "KRCS.ESFE.470": {
+  "liste_fiyati_eur": 1275,
+  "pdf_page": 23
+ },
+ "KRCS.ESFE.870": {
+  "liste_fiyati_eur": 2125,
+  "pdf_page": 23
+ },
+ "KRCS.ESFG.470": {
+  "liste_fiyati_eur": 1675,
+  "pdf_page": 23
+ },
+ "KRCS.ESFGL.470": {
+  "liste_fiyati_eur": 1700,
+  "pdf_page": 23
+ },
+ "KRCS.ESFG.870": {
+  "liste_fiyati_eur": 2723,
+  "pdf_page": 24
+ },
+ "KRCS.ESFGL.870": {
+  "liste_fiyati_eur": 2748,
+  "pdf_page": 24
+ },
+ "KRCS.EIZPE.470": {
+  "liste_fiyati_eur": 950,
+  "pdf_page": 24
+ },
+ "KRCS.EIZPG.470": {
+  "liste_fiyati_eur": 1050,
+  "pdf_page": 24
+ },
+ "KRCS.EIZPGL.470": {
+  "liste_fiyati_eur": 1075,
+  "pdf_page": 24
+ },
+ "KRCS.EIZPE.870": {
+  "liste_fiyati_eur": 1400,
+  "pdf_page": 24
+ },
+ "KRCS.EIZPG.870": {
+  "liste_fiyati_eur": 1475,
+  "pdf_page": 25
+ },
+ "KRCS.EIZPGL.870": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 25
+ },
+ "KRCS.EIZPG.1270": {
+  "liste_fiyati_eur": 2375,
+  "pdf_page": 25
+ },
+ "KRCS.EIZPGL.1270": {
+  "liste_fiyati_eur": 2400,
+  "pdf_page": 25
+ },
+ "KRCS.EIZYG.870": {
+  "liste_fiyati_eur": 1525,
+  "pdf_page": 25
+ },
+ "KRCS.EIZYGL.870": {
+  "liste_fiyati_eur": 1550,
+  "pdf_page": 25
+ },
+ "KRCS.EIZYE.870": {
+  "liste_fiyati_eur": 1425,
+  "pdf_page": 25
+ },
+ "KRCS.EIZYGL.1270": {
+  "liste_fiyati_eur": 2450,
+  "pdf_page": 26
+ },
+ "KRCS.EIZYG.1270": {
+  "liste_fiyati_eur": 2425,
+  "pdf_page": 26
+ },
+ "KRCS.EIZLDG.870": {
+  "liste_fiyati_eur": 1725,
+  "pdf_page": 26
+ },
+ "KRCS.EIZLDGL.870": {
+  "liste_fiyati_eur": 1750,
+  "pdf_page": 26
+ },
+ "KRCS.EIZLDG.470": {
+  "liste_fiyati_eur": 1175,
+  "pdf_page": 26
+ },
+ "KRCS.EIZLDGL.470": {
+  "liste_fiyati_eur": 1200,
+  "pdf_page": 26
+ },
+ "KRCS.EIZLDG.1270": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 27
+ },
+ "KRCS.EIZLDGL.1270": {
+  "liste_fiyati_eur": 2575,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDG.1270": {
+  "liste_fiyati_eur": 2525,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDGL.1270": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDG.870": {
+  "liste_fiyati_eur": 1990,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDGL.870": {
+  "liste_fiyati_eur": 2015,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDG.470": {
+  "liste_fiyati_eur": 1300,
+  "pdf_page": 27
+ },
+ "KRCS.EIZSDGL.470": {
+  "liste_fiyati_eur": 1325,
+  "pdf_page": 27
+ },
+ "KRCS.EIZTE.470": {
+  "liste_fiyati_eur": 975,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTE.870": {
+  "liste_fiyati_eur": 1438,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTG.470": {
+  "liste_fiyati_eur": 1055,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTGL.470": {
+  "liste_fiyati_eur": 1080,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTG.1270": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTGL.1270": {
+  "liste_fiyati_eur": 2575,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTG.870": {
+  "liste_fiyati_eur": 1525,
+  "pdf_page": 28
+ },
+ "KRCS.EIZTGL.870": {
+  "liste_fiyati_eur": 1550,
+  "pdf_page": 28
+ },
+ "KRCS.ESWOG.470": {
+  "liste_fiyati_eur": 1010,
+  "pdf_page": 29
+ },
+ "KRCS.ESWOGL.470": {
+  "liste_fiyati_eur": 1035,
+  "pdf_page": 29
+ },
+ "KRCS.ESWOG.870": {
+  "liste_fiyati_eur": 1675,
+  "pdf_page": 29
+ },
+ "KRCS.ESWOGL.870": {
+  "liste_fiyati_eur": 1700,
+  "pdf_page": 29
+ },
+ "KRCS.ESOE.470": {
+  "liste_fiyati_eur": 725,
+  "pdf_page": 29
+ },
+ "KRCS.ESOE.870": {
+  "liste_fiyati_eur": 1110,
+  "pdf_page": 29
+ },
+ "KRCS.ESOE.1270": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 29
+ },
+ "KRCS.ESOG.470": {
+  "liste_fiyati_eur": 900,
+  "pdf_page": 29
+ },
+ "KRCS.ESOGL.470": {
+  "liste_fiyati_eur": 925,
+  "pdf_page": 29
+ },
+ "KRCS.ESOG.870": {
+  "liste_fiyati_eur": 1488,
+  "pdf_page": 30
+ },
+ "KRCS.ESOGL.870": {
+  "liste_fiyati_eur": 1513,
+  "pdf_page": 30
+ },
+ "KRCS.ESOG.1270": {
+  "liste_fiyati_eur": 2175,
+  "pdf_page": 30
+ },
+ "KRCS.ESOGL.1270": {
+  "liste_fiyati_eur": 2200,
+  "pdf_page": 30
+ },
+ "KRCS.EFOE.870": {
+  "liste_fiyati_eur": 2600,
+  "pdf_page": 30
+ },
+ "KRCS.EFOE.1270": {
+  "liste_fiyati_eur": 3075,
+  "pdf_page": 30
+ },
+ "KRCS.EFOG.870": {
+  "liste_fiyati_eur": 2630,
+  "pdf_page": 30
+ },
+ "KRCS.EFOGL.870": {
+  "liste_fiyati_eur": 2655,
+  "pdf_page": 30
+ },
+ "KRCS.EFOG.1270": {
+  "liste_fiyati_eur": 3620,
+  "pdf_page": 31
+ },
+ "KRCS.EFOGL.1270": {
+  "liste_fiyati_eur": 3645,
+  "pdf_page": 31
+ },
+ "KRCS.ESMHE.470": {
+  "liste_fiyati_eur": 1220,
+  "pdf_page": 31
+ },
+ "KRCS.ESPDE.470": {
+  "liste_fiyati_eur": 650,
+  "pdf_page": 31
+ },
+ "KRCS.ESBE.470": {
+  "liste_fiyati_eur": 900,
+  "pdf_page": 32
+ },
+ "KRCS.ESBE.870": {
+  "liste_fiyati_eur": 1250,
+  "pdf_page": 32
+ },
+ "KRCS.ESNAT.470": {
+  "liste_fiyati_eur": 363,
+  "pdf_page": 32
+ },
+ "KRCS.ESNAT.870": {
+  "liste_fiyati_eur": 455,
+  "pdf_page": 32
+ },
+ "KRCS.ESAD.470": {
+  "liste_fiyati_eur": 375,
+  "pdf_page": 32
+ },
+ "KRCS.ESAD.870": {
+  "liste_fiyati_eur": 475,
+  "pdf_page": 32
+ },
+ "KRCS.ESAD.1270": {
+  "liste_fiyati_eur": 700,
+  "pdf_page": 32
+ },
+ "KRCS.DFE.490": {
+  "liste_fiyati_eur": 2026,
+  "pdf_page": 34
+ },
+ "KRCS.DFE.890": {
+  "liste_fiyati_eur": 3390,
+  "pdf_page": 34
+ },
+ "KRCS.DFG.490": {
+  "liste_fiyati_eur": 2566,
+  "pdf_page": 34
+ },
+ "KRCS.DFGL.890": {
+  "liste_fiyati_eur": 4375,
+  "pdf_page": 34
+ },
+ "KRCS.DFG.890": {
+  "liste_fiyati_eur": 4350,
+  "pdf_page": 34
+ },
+ "KRCS.DFGL.490": {
+  "liste_fiyati_eur": 2591,
+  "pdf_page": 34
+ },
+ "KRCS.IZDPE.490": {
+  "liste_fiyati_eur": 1336,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPG.490": {
+  "liste_fiyati_eur": 1410,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPGL.490": {
+  "liste_fiyati_eur": 1435,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPGL.890": {
+  "liste_fiyati_eur": 2185,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPG.890": {
+  "liste_fiyati_eur": 2160,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPE.1290": {
+  "liste_fiyati_eur": 2746,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPE.890": {
+  "liste_fiyati_eur": 2130,
+  "pdf_page": 35
+ },
+ "KRCS.IZDPGL.1290": {
+  "liste_fiyati_eur": 3235,
+  "pdf_page": 36
+ },
+ "KRCS.IZDPG.1290": {
+  "liste_fiyati_eur": 3210,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYE.890": {
+  "liste_fiyati_eur": 2176,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYE.1290": {
+  "liste_fiyati_eur": 2782,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYGL.890": {
+  "liste_fiyati_eur": 2215,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYG.890": {
+  "liste_fiyati_eur": 2190,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYGL.1290": {
+  "liste_fiyati_eur": 3325,
+  "pdf_page": 36
+ },
+ "KRCS.IZDYG.1290": {
+  "liste_fiyati_eur": 3300,
+  "pdf_page": 36
+ },
+ "KRCS.IZDTE.1290": {
+  "liste_fiyati_eur": 2836,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTG.490": {
+  "liste_fiyati_eur": 1456,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTGL.490": {
+  "liste_fiyati_eur": 1481,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTE.490": {
+  "liste_fiyati_eur": 1366,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTE.890": {
+  "liste_fiyati_eur": 2206,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTGL.890": {
+  "liste_fiyati_eur": 2215,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTG.890": {
+  "liste_fiyati_eur": 2190,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTG.1290": {
+  "liste_fiyati_eur": 3360,
+  "pdf_page": 37
+ },
+ "KRCS.IZDTGL.1290": {
+  "liste_fiyati_eur": 3385,
+  "pdf_page": 37
+ },
+ "KRCS.IZDLDG.490": {
+  "liste_fiyati_eur": 1470,
+  "pdf_page": 38
+ },
+ "KRCS.IZDLDGL.490": {
+  "liste_fiyati_eur": 1495,
+  "pdf_page": 38
+ },
+ "KRCS.IZDLDGL.890": {
+  "liste_fiyati_eur": 2291,
+  "pdf_page": 38
+ },
+ "KRCS.IZDLDG.890": {
+  "liste_fiyati_eur": 2266,
+  "pdf_page": 38
+ },
+ "KRCS.IZDLDGL.1290": {
+  "liste_fiyati_eur": 3475,
+  "pdf_page": 38
+ },
+ "KRCS.IZDLDG.1290": {
+  "liste_fiyati_eur": 3450,
+  "pdf_page": 38
+ },
+ "KRCS.IZDSDG.490": {
+  "liste_fiyati_eur": 1906,
+  "pdf_page": 38
+ },
+ "KRCS.IZDSDGL.490": {
+  "liste_fiyati_eur": 1931,
+  "pdf_page": 38
+ },
+ "KRCS.IZDSDGL.890": {
+  "liste_fiyati_eur": 2875,
+  "pdf_page": 39
+ },
+ "KRCS.IZDSDG.890": {
+  "liste_fiyati_eur": 2850,
+  "pdf_page": 39
+ },
+ "KRCS.IZDSDGL.1290": {
+  "liste_fiyati_eur": 3791,
+  "pdf_page": 39
+ },
+ "KRCS.IZDSDG.1290": {
+  "liste_fiyati_eur": 3766,
+  "pdf_page": 39
+ },
+ "KRCS.DWOG.490": {
+  "liste_fiyati_eur": 1416,
+  "pdf_page": 39
+ },
+ "KRCS.DWOGL.890": {
+  "liste_fiyati_eur": 2201,
+  "pdf_page": 39
+ },
+ "KRCS.DWOGL.490": {
+  "liste_fiyati_eur": 1441,
+  "pdf_page": 39
+ },
+ "KRCS.DWOG.890": {
+  "liste_fiyati_eur": 2176,
+  "pdf_page": 39
+ },
+ "KRCS.DOE.490": {
+  "liste_fiyati_eur": 1800,
+  "pdf_page": 40
+ },
+ "KRCS.DOE.890": {
+  "liste_fiyati_eur": 2400,
+  "pdf_page": 40
+ },
+ "KRCS.DOE.1290": {
+  "liste_fiyati_eur": 3360,
+  "pdf_page": 40
+ },
+ "KRCS.DOG.490": {
+  "liste_fiyati_eur": 1470,
+  "pdf_page": 40
+ },
+ "KRCS.DOGL.890": {
+  "liste_fiyati_eur": 2485,
+  "pdf_page": 40
+ },
+ "KRCS.DOG.890": {
+  "liste_fiyati_eur": 2460,
+  "pdf_page": 40
+ },
+ "KRCS.DOGL.490": {
+  "liste_fiyati_eur": 1495,
+  "pdf_page": 40
+ },
+ "KRCS.DOG.1290": {
+  "liste_fiyati_eur": 3420,
+  "pdf_page": 41
+ },
+ "KRCS.DOGL.1290": {
+  "liste_fiyati_eur": 3445,
+  "pdf_page": 41
+ },
+ "KRCS.DMHE.490": {
+  "liste_fiyati_eur": 1920,
+  "pdf_page": 41
+ },
+ "KRCS.DPE.490": {
+  "liste_fiyati_eur": 1290,
+  "pdf_page": 41
+ },
+ "KRCS.DBE.490": {
+  "liste_fiyati_eur": 1380,
+  "pdf_page": 42
+ },
+ "KRCS.DBE.890": {
+  "liste_fiyati_eur": 2160,
+  "pdf_page": 42
+ },
+ "KRCS.DNAT.890": {
+  "liste_fiyati_eur": 1080,
+  "pdf_page": 42
+ },
+ "KRCS.DNAT.490": {
+  "liste_fiyati_eur": 750,
+  "pdf_page": 42
+ },
+ "KRCS.IZPE.490": {
+  "liste_fiyati_eur": 960,
+  "pdf_page": 42
+ },
+ "KRCS.IZPE.890": {
+  "liste_fiyati_eur": 1636,
+  "pdf_page": 42
+ },
+ "KRCS.IZPE.1290": {
+  "liste_fiyati_eur": 2326,
+  "pdf_page": 42
+ },
+ "KRCS.IZPG.490": {
+  "liste_fiyati_eur": 1156,
+  "pdf_page": 43
+ },
+ "KRCS.IZPGL.490": {
+  "liste_fiyati_eur": 1181,
+  "pdf_page": 43
+ },
+ "KRCS.IZPGL.890": {
+  "liste_fiyati_eur": 1721,
+  "pdf_page": 43
+ },
+ "KRCS.IZPG.890": {
+  "liste_fiyati_eur": 1696,
+  "pdf_page": 43
+ },
+ "KRCS.IZPGL.1290": {
+  "liste_fiyati_eur": 2681,
+  "pdf_page": 43
+ },
+ "KRCS.IZPG.1290": {
+  "liste_fiyati_eur": 2656,
+  "pdf_page": 43
+ },
+ "KRCS.IZYGL.890": {
+  "liste_fiyati_eur": 1945,
+  "pdf_page": 44
+ },
+ "KRCS.IZYG.890": {
+  "liste_fiyati_eur": 1920,
+  "pdf_page": 44
+ },
+ "KRCS.IZYGL.1290": {
+  "liste_fiyati_eur": 2711,
+  "pdf_page": 44
+ },
+ "KRCS.IZYG.1290": {
+  "liste_fiyati_eur": 2686,
+  "pdf_page": 44
+ },
+ "KRCS.IZYE.890": {
+  "liste_fiyati_eur": 1666,
+  "pdf_page": 44
+ },
+ "KRCS.IZYE.1290": {
+  "liste_fiyati_eur": 2386,
+  "pdf_page": 44
+ },
+ "KRCS.IZTE.490": {
+  "liste_fiyati_eur": 990,
+  "pdf_page": 44
+ },
+ "KRCS.IZTE.890": {
+  "liste_fiyati_eur": 1696,
+  "pdf_page": 44
+ },
+ "KRCS.IZTE.1290": {
+  "liste_fiyati_eur": 2416,
+  "pdf_page": 44
+ },
+ "KRCS.IZTG.1290": {
+  "liste_fiyati_eur": 2956,
+  "pdf_page": 45
+ },
+ "KRCS.IZTGL.1290": {
+  "liste_fiyati_eur": 2981,
+  "pdf_page": 45
+ },
+ "KRCS.IZTG.890": {
+  "liste_fiyati_eur": 1986,
+  "pdf_page": 45
+ },
+ "KRCS.IZTGL.890": {
+  "liste_fiyati_eur": 2011,
+  "pdf_page": 45
+ },
+ "KRCS.IZTG.490": {
+  "liste_fiyati_eur": 1036,
+  "pdf_page": 45
+ },
+ "KRCS.IZTGL.490": {
+  "liste_fiyati_eur": 1061,
+  "pdf_page": 45
+ },
+ "KRCS.IZLDG.490": {
+  "liste_fiyati_eur": 1320,
+  "pdf_page": 45
+ },
+ "KRCS.IZLDGL.490": {
+  "liste_fiyati_eur": 1345,
+  "pdf_page": 45
+ },
+ "KRCS.IZLDGL.890": {
+  "liste_fiyati_eur": 1975,
+  "pdf_page": 46
+ },
+ "KRCS.IZLDG.890": {
+  "liste_fiyati_eur": 1950,
+  "pdf_page": 46
+ },
+ "KRCS.IZLDGL.1290": {
+  "liste_fiyati_eur": 2951,
+  "pdf_page": 46
+ },
+ "KRCS.IZLDG.1290": {
+  "liste_fiyati_eur": 2926,
+  "pdf_page": 46
+ },
+ "KRCS.IZSDG.490": {
+  "liste_fiyati_eur": 1620,
+  "pdf_page": 46
+ },
+ "KRCS.IZSDGL.490": {
+  "liste_fiyati_eur": 1645,
+  "pdf_page": 46
+ },
+ "KRCS.IZSDGL.890": {
+  "liste_fiyati_eur": 2455,
+  "pdf_page": 46
+ },
+ "KRCS.IZSDG.890": {
+  "liste_fiyati_eur": 2430,
+  "pdf_page": 46
+ },
+ "KRCS.IZSDGL.1290": {
+  "liste_fiyati_eur": 3205,
+  "pdf_page": 47
+ },
+ "KRCS.IZSDG.1290": {
+  "liste_fiyati_eur": 3180,
+  "pdf_page": 47
+ },
+ "KRCS.SWOG.490": {
+  "liste_fiyati_eur": 1156,
+  "pdf_page": 47
+ },
+ "KRCS.SWOGL.490": {
+  "liste_fiyati_eur": 1181,
+  "pdf_page": 47
+ },
+ "KRCS.SWOGL.890": {
+  "liste_fiyati_eur": 1975,
+  "pdf_page": 47
+ },
+ "KRCS.SWOG.890": {
+  "liste_fiyati_eur": 1950,
+  "pdf_page": 47
+ },
+ "KRCS.SOE.490": {
+  "liste_fiyati_eur": 1440,
+  "pdf_page": 48
+ },
+ "KRCS.SOE.890": {
+  "liste_fiyati_eur": 1920,
+  "pdf_page": 48
+ },
+ "KRCS.SOE.1290": {
+  "liste_fiyati_eur": 2910,
+  "pdf_page": 48
+ },
+ "KRCS.SOG.490": {
+  "liste_fiyati_eur": 1096,
+  "pdf_page": 48
+ },
+ "KRCS.SOGL.490": {
+  "liste_fiyati_eur": 1121,
+  "pdf_page": 48
+ },
+ "KRCS.SOGL.890": {
+  "liste_fiyati_eur": 2051,
+  "pdf_page": 48
+ },
+ "KRCS.SOG.890": {
+  "liste_fiyati_eur": 2026,
+  "pdf_page": 48
+ },
+ "KRCS.SOG.1290": {
+  "liste_fiyati_eur": 2956,
+  "pdf_page": 49
+ },
+ "KRCS.SOGL.1290": {
+  "liste_fiyati_eur": 2981,
+  "pdf_page": 49
+ },
+ "KRCS.SNAT.890": {
+  "liste_fiyati_eur": 856,
+  "pdf_page": 49
+ },
+ "KRCS.SNAT.490": {
+  "liste_fiyati_eur": 586,
+  "pdf_page": 49
+ },
+ "KRCS.SPDE.490": {
+  "liste_fiyati_eur": 990,
+  "pdf_page": 49
+ },
+ "KRCS.FOE.890": {
+  "liste_fiyati_eur": 3300,
+  "pdf_page": 50
+ },
+ "KRCS.FOE.1290": {
+  "liste_fiyati_eur": 4200,
+  "pdf_page": 50
+ },
+ "KRCS.GSKZE.890": {
+  "liste_fiyati_eur": 3600,
+  "pdf_page": 50
+ },
+ "KRCS.FOGL.1290": {
+  "liste_fiyati_eur": 4075,
+  "pdf_page": 50
+ },
+ "KRCS.FOG.890": {
+  "liste_fiyati_eur": 3210,
+  "pdf_page": 50
+ },
+ "KRCS.FOG.1290": {
+  "liste_fiyati_eur": 4050,
+  "pdf_page": 50
+ },
+ "KRCS.FOGL.890": {
+  "liste_fiyati_eur": 3235,
+  "pdf_page": 50
+ },
+ "KRCS.EKT.890": {
+  "liste_fiyati_eur": 8379,
+  "pdf_page": 51
+ },
+ "KRCS.EKT.1290": {
+  "liste_fiyati_eur": 11466,
+  "pdf_page": 51
+ },
+ "KRCS.GKT.890": {
+  "liste_fiyati_eur": 8600,
+  "pdf_page": 51
+ },
+ "KRCS.GKT.1290": {
+  "liste_fiyati_eur": 11687,
+  "pdf_page": 51
+ },
+ "KRCS.GKTL.890": {
+  "liste_fiyati_eur": 8625,
+  "pdf_page": 51
+ },
+ "KRCS.GKTL.1290": {
+  "liste_fiyati_eur": 11712,
+  "pdf_page": 51
+ },
+ "KRCS.EDT.890": {
+  "liste_fiyati_eur": 5292,
+  "pdf_page": 52
+ },
+ "KRCS.EDT.1290": {
+  "liste_fiyati_eur": 7497,
+  "pdf_page": 52
+ },
+ "KRCS.GDT.890": {
+  "liste_fiyati_eur": 5513,
+  "pdf_page": 52
+ },
+ "KRCS.GDT.1290": {
+  "liste_fiyati_eur": 7718,
+  "pdf_page": 52
+ },
+ "KRCS.GDTL.890": {
+  "liste_fiyati_eur": 5538,
+  "pdf_page": 52
+ },
+ "KRCS.GDTL.1290": {
+  "liste_fiyati_eur": 7743,
+  "pdf_page": 52
+ },
+ "KRCS.EDFE.490": {
+  "liste_fiyati_eur": 2086,
+  "pdf_page": 53
+ },
+ "KRCS.EDFE.890": {
+  "liste_fiyati_eur": 3450,
+  "pdf_page": 53
+ },
+ "KRCS.EIZDPG.490": {
+  "liste_fiyati_eur": 1470,
+  "pdf_page": 54
+ },
+ "KRCS.EIZDPGL.490": {
+  "liste_fiyati_eur": 1495,
+  "pdf_page": 54
+ },
+ "KRCS.EIZDPE.490": {
+  "liste_fiyati_eur": 1396,
+  "pdf_page": 54
+ },
+ "KRCS.EIZDPE.890": {
+  "liste_fiyati_eur": 2190,
+  "pdf_page": 54
+ },
+ "KRCS.EDFG.490": {
+  "liste_fiyati_eur": 2626,
+  "pdf_page": 54
+ },
+ "KRCS.EDFGL.890": {
+  "liste_fiyati_eur": 4435,
+  "pdf_page": 54
+ },
+ "KRCS.EDFG.890": {
+  "liste_fiyati_eur": 4410,
+  "pdf_page": 54
+ },
+ "KRCS.EDFGL.490": {
+  "liste_fiyati_eur": 2651,
+  "pdf_page": 54
+ },
+ "KRCS.EIZDYE.890": {
+  "liste_fiyati_eur": 2236,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDYG.890": {
+  "liste_fiyati_eur": 2250,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDYGL.890": {
+  "liste_fiyati_eur": 2275,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDPG.890": {
+  "liste_fiyati_eur": 2220,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDPGL.890": {
+  "liste_fiyati_eur": 2245,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDPG.1290": {
+  "liste_fiyati_eur": 3270,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDPGL.1290": {
+  "liste_fiyati_eur": 3295,
+  "pdf_page": 55
+ },
+ "KRCS.EIZDLDG.890": {
+  "liste_fiyati_eur": 2326,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDLDGL.890": {
+  "liste_fiyati_eur": 2351,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDLDG.1290": {
+  "liste_fiyati_eur": 3510,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDLDGL.1290": {
+  "liste_fiyati_eur": 3535,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDYG.1290": {
+  "liste_fiyati_eur": 3360,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDYGL.1290": {
+  "liste_fiyati_eur": 3385,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDLDG.490": {
+  "liste_fiyati_eur": 1530,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDLDGL.490": {
+  "liste_fiyati_eur": 1555,
+  "pdf_page": 56
+ },
+ "KRCS.EIZDSDG.490": {
+  "liste_fiyati_eur": 1966,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDSDGL.490": {
+  "liste_fiyati_eur": 1991,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDSDG.890": {
+  "liste_fiyati_eur": 2910,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDSDGL.890": {
+  "liste_fiyati_eur": 2935,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDSDG.1290": {
+  "liste_fiyati_eur": 3826,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDSDGL.1290": {
+  "liste_fiyati_eur": 3851,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDTE.490": {
+  "liste_fiyati_eur": 1426,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDTE.890": {
+  "liste_fiyati_eur": 2266,
+  "pdf_page": 57
+ },
+ "KRCS.EIZDTG.490": {
+  "liste_fiyati_eur": 1516,
+  "pdf_page": 58
+ },
+ "KRCS.EIZDTGL.490": {
+  "liste_fiyati_eur": 1541,
+  "pdf_page": 58
+ },
+ "KRCS.EIZDTG.890": {
+  "liste_fiyati_eur": 2250,
+  "pdf_page": 58
+ },
+ "KRCS.EIZDTGL.890": {
+  "liste_fiyati_eur": 2275,
+  "pdf_page": 58
+ },
+ "KRCS.EDWOG.490": {
+  "liste_fiyati_eur": 1476,
+  "pdf_page": 58
+ },
+ "KRCS.EDWOGL.490": {
+  "liste_fiyati_eur": 1501,
+  "pdf_page": 58
+ },
+ "KRCS.EIZDTG.1290": {
+  "liste_fiyati_eur": 3420,
+  "pdf_page": 58
+ },
+ "KRCS.EIZDTGL.1290": {
+  "liste_fiyati_eur": 3445,
+  "pdf_page": 58
+ },
+ "KRCS.EDWOG.890": {
+  "liste_fiyati_eur": 2236,
+  "pdf_page": 59
+ },
+ "KRCS.EDWOGL.890": {
+  "liste_fiyati_eur": 2261,
+  "pdf_page": 59
+ },
+ "KRCS.EDOE.490": {
+  "liste_fiyati_eur": 1860,
+  "pdf_page": 59
+ },
+ "KRCS.EDOE.890": {
+  "liste_fiyati_eur": 2460,
+  "pdf_page": 59
+ },
+ "KRCS.EDOE.1290": {
+  "liste_fiyati_eur": 3420,
+  "pdf_page": 59
+ },
+ "KRCS.EDOG.490": {
+  "liste_fiyati_eur": 1530,
+  "pdf_page": 59
+ },
+ "KRCS.EDOGL.490": {
+  "liste_fiyati_eur": 1555,
+  "pdf_page": 59
+ },
+ "KRCS.EDOG.890": {
+  "liste_fiyati_eur": 2520,
+  "pdf_page": 59
+ },
+ "KRCS.EDOGL.890": {
+  "liste_fiyati_eur": 2545,
+  "pdf_page": 59
+ },
+ "KRCS.EFOG.890": {
+  "liste_fiyati_eur": 3270,
+  "pdf_page": 60
+ },
+ "KRCS.EFOGL.890": {
+  "liste_fiyati_eur": 3295,
+  "pdf_page": 60
+ },
+ "KRCS.EFOG.1290": {
+  "liste_fiyati_eur": 4110,
+  "pdf_page": 60
+ },
+ "KRCS.EFOGL.1290": {
+  "liste_fiyati_eur": 4135,
+  "pdf_page": 60
+ },
+ "KRCS.EDOG.1290": {
+  "liste_fiyati_eur": 3480,
+  "pdf_page": 60
+ },
+ "KRCS.EDOGL.1290": {
+  "liste_fiyati_eur": 3505,
+  "pdf_page": 60
+ },
+ "KRCS.EFOE.890": {
+  "liste_fiyati_eur": 3360,
+  "pdf_page": 60
+ },
+ "KRCS.EFOE.1290": {
+  "liste_fiyati_eur": 4260,
+  "pdf_page": 60
+ },
+ "KRCS.EDBE.490": {
+  "liste_fiyati_eur": 1440,
+  "pdf_page": 61
+ },
+ "KRCS.EDBE.890": {
+  "liste_fiyati_eur": 2220,
+  "pdf_page": 61
+ },
+ "KRCS.EDNAT.890": {
+  "liste_fiyati_eur": 1140,
+  "pdf_page": 61
+ },
+ "KRCS.EDNAT.490": {
+  "liste_fiyati_eur": 810,
+  "pdf_page": 61
+ },
+ "KRCS.EDMHE.490": {
+  "liste_fiyati_eur": 1980,
+  "pdf_page": 61
+ },
+ "KRCS.EDPE.490": {
+  "liste_fiyati_eur": 1290,
+  "pdf_page": 61
+ },
+ "KRCS.DKZE.1460.CE": {
+  "liste_fiyati_eur": 2370,
+  "pdf_page": 63
+ },
+ "KRCS.DKZE.1060.CE": {
+  "liste_fiyati_eur": 1755,
+  "pdf_page": 63
+ },
+ "KRCS.DKZE.880.CE": {
+  "liste_fiyati_eur": 2625,
+  "pdf_page": 63
+ },
+ "KRCS.DKZE.1510.CE": {
+  "liste_fiyati_eur": 3780,
+  "pdf_page": 63
+ },
+ "KRCS.SDKZ.880.CE": {
+  "liste_fiyati_eur": 886,
+  "pdf_page": 63
+ },
+ "KRCS.SDKZL.880.CE": {
+  "liste_fiyati_eur": 910,
+  "pdf_page": 63
+ },
+ "KRCS.SDKZL.1010.CE": {
+  "liste_fiyati_eur": 1135,
+  "pdf_page": 63
+ },
+ "KRCS.SDKZ.1010.CE": {
+  "liste_fiyati_eur": 1110,
+  "pdf_page": 63
+ },
+ "KRCS.DKZE.1010.CE": {
+  "liste_fiyati_eur": 3125,
+  "pdf_page": 63
+ },
+ "KRCS.SDKZ.1510.CE": {
+  "liste_fiyati_eur": 1560,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZL.2010.CE": {
+  "liste_fiyati_eur": 1960,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZ.2010.CE": {
+  "liste_fiyati_eur": 1936,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZL.1510.CE": {
+  "liste_fiyati_eur": 1585,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZ.1060.CE": {
+  "liste_fiyati_eur": 736,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZL.1460.CE": {
+  "liste_fiyati_eur": 970,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZ.1460.CE": {
+  "liste_fiyati_eur": 946,
+  "pdf_page": 64
+ },
+ "KRCS.SDKZL.1060.CE": {
+  "liste_fiyati_eur": 761,
+  "pdf_page": 64
+ },
+ "KRCS.KZE.1460.CE": {
+  "liste_fiyati_eur": 3000,
+  "pdf_page": 65
+ },
+ "KRCS.KZE.880.CE": {
+  "liste_fiyati_eur": 3240,
+  "pdf_page": 65
+ },
+ "KRCS.KZE.1010.CE": {
+  "liste_fiyati_eur": 3390,
+  "pdf_page": 65
+ },
+ "KRCS.KZG.880.CE": {
+  "liste_fiyati_eur": 1276,
+  "pdf_page": 65
+ },
+ "KRCS.KZGL.1010.CE": {
+  "liste_fiyati_eur": 1465,
+  "pdf_page": 65
+ },
+ "KRCS.KZG.1010.CE": {
+  "liste_fiyati_eur": 1440,
+  "pdf_page": 65
+ },
+ "KRCS.KZGL.880.CE": {
+  "liste_fiyati_eur": 1300,
+  "pdf_page": 65
+ },
+ "KRCS.KZE.1510.CE": {
+  "liste_fiyati_eur": 4500,
+  "pdf_page": 65
+ },
+ "KRCS.KZE.1060.CE": {
+  "liste_fiyati_eur": 2670,
+  "pdf_page": 65
+ },
+ "KRCS.KZG.1510.CE": {
+  "liste_fiyati_eur": 1906,
+  "pdf_page": 66
+ },
+ "KRCS.KZGL.2010.CE": {
+  "liste_fiyati_eur": 2675,
+  "pdf_page": 66
+ },
+ "KRCS.KZG.2010.CE": {
+  "liste_fiyati_eur": 2650,
+  "pdf_page": 66
+ },
+ "KRCS.KZGL.1510.CE": {
+  "liste_fiyati_eur": 1930,
+  "pdf_page": 66
+ },
+ "KRCS.KZG.1060.CE": {
+  "liste_fiyati_eur": 1050,
+  "pdf_page": 66
+ },
+ "KRCS.KZGL.1460.CE": {
+  "liste_fiyati_eur": 1270,
+  "pdf_page": 66
+ },
+ "KRCS.KZGL.1060.CE": {
+  "liste_fiyati_eur": 1075,
+  "pdf_page": 66
+ },
+ "KRCS.KZG.1460.CE": {
+  "liste_fiyati_eur": 1246,
+  "pdf_page": 66
+ },
+ "KRCS.SOE.560": {
+  "liste_fiyati_eur": 436,
+  "pdf_page": 67
+ },
+ "KRCS.SOE.990": {
+  "liste_fiyati_eur": 1366,
+  "pdf_page": 67
+ },
+ "KRCS.SOE.1460": {
+  "liste_fiyati_eur": 1200,
+  "pdf_page": 67
+ },
+ "KRCS.SOE.1010": {
+  "liste_fiyati_eur": 1410,
+  "pdf_page": 67
+ },
+ "KRCS.SOG.560.CE": {
+  "liste_fiyati_eur": 286,
+  "pdf_page": 67
+ },
+ "KRCS.SOGL.990.CE": {
+  "liste_fiyati_eur": 760,
+  "pdf_page": 67
+ },
+ "KRCS.SOG.990.CE": {
+  "liste_fiyati_eur": 736,
+  "pdf_page": 67
+ },
+ "KRCS.SOGL.560.CE": {
+  "liste_fiyati_eur": 310,
+  "pdf_page": 67
+ },
+ "KRCS.SOE.1060": {
+  "liste_fiyati_eur": 780,
+  "pdf_page": 67
+ },
+ "KRCS.SOG.1010.CE": {
+  "liste_fiyati_eur": 766,
+  "pdf_page": 68
+ },
+ "KRCS.SOGL.1010.CE": {
+  "liste_fiyati_eur": 790,
+  "pdf_page": 68
+ },
+ "KRCS.SOG.1060.CE": {
+  "liste_fiyati_eur": 450,
+  "pdf_page": 68
+ },
+ "KRCS.SOGL.1060.CE": {
+  "liste_fiyati_eur": 475,
+  "pdf_page": 68
+ },
+ "KRCS.SOG.1460.CE": {
+  "liste_fiyati_eur": 616,
+  "pdf_page": 68
+ },
+ "KRCS.SOGL.1510.CE": {
+  "liste_fiyati_eur": 1105,
+  "pdf_page": 68
+ },
+ "KRCS.SOGL.1460.CE": {
+  "liste_fiyati_eur": 640,
+  "pdf_page": 68
+ },
+ "KRCS.SOG.1510.CE": {
+  "liste_fiyati_eur": 1080,
+  "pdf_page": 68
+ },
+ "KRCS.TROE.560": {
+  "liste_fiyati_eur": 480,
+  "pdf_page": 69
+ },
+ "KRCS.TROE.990": {
+  "liste_fiyati_eur": 1470,
+  "pdf_page": 69
+ },
+ "KRCS.TROE.1060": {
+  "liste_fiyati_eur": 856,
+  "pdf_page": 69
+ },
+ "KRCS.TROE.1460": {
+  "liste_fiyati_eur": 1222,
+  "pdf_page": 69
+ },
+ "KRCS.TROE.1510": {
+  "liste_fiyati_eur": 2220,
+  "pdf_page": 69
+ },
+ "KRCS.TROE.1010": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 69
+ },
+ "KRCS.TROG.560.CE": {
+  "liste_fiyati_eur": 354,
+  "pdf_page": 70
+ },
+ "KRCS.TROGL.560.CE": {
+  "liste_fiyati_eur": 379,
+  "pdf_page": 70
+ },
+ "KRCS.TROG.990.CE": {
+  "liste_fiyati_eur": 826,
+  "pdf_page": 70
+ },
+ "KRCS.TROGL.990.CE": {
+  "liste_fiyati_eur": 851,
+  "pdf_page": 70
+ },
+ "KRCS.TROG.1010.CE": {
+  "liste_fiyati_eur": 870,
+  "pdf_page": 70
+ },
+ "KRCS.TROGL.1010.CE": {
+  "liste_fiyati_eur": 895,
+  "pdf_page": 70
+ },
+ "KRCS.TROG.1060.CE": {
+  "liste_fiyati_eur": 570,
+  "pdf_page": 70
+ },
+ "KRCS.TROGL.1060.CE": {
+  "liste_fiyati_eur": 595,
+  "pdf_page": 70
+ },
+ "KRCS.TROG.1460.CE": {
+  "liste_fiyati_eur": 744,
+  "pdf_page": 71
+ },
+ "KRCS.TROGL.1460.CE": {
+  "liste_fiyati_eur": 769,
+  "pdf_page": 71
+ },
+ "KRCS.TROG.1510.CE": {
+  "liste_fiyati_eur": 1230,
+  "pdf_page": 71
+ },
+ "KRCS.TROGL.1510.CE": {
+  "liste_fiyati_eur": 1255,
+  "pdf_page": 71
+ },
+ "KRCS.TROG.2010.CE": {
+  "liste_fiyati_eur": 1740,
+  "pdf_page": 71
+ },
+ "KRCS.TROGL.2010.CE": {
+  "liste_fiyati_eur": 1765,
+  "pdf_page": 71
+ },
+ "KRCS.SUKBO.770": {
+  "liste_fiyati_eur": 1260,
+  "pdf_page": 71
+ },
+ "KRCS.SUKBOL.770": {
+  "liste_fiyati_eur": 1285,
+  "pdf_page": 71
+ },
+ "KRCS.SUKBOL.1470": {
+  "liste_fiyati_eur": 2515,
+  "pdf_page": 72
+ },
+ "KRCS.SUKBO.1470": {
+  "liste_fiyati_eur": 2490,
+  "pdf_page": 72
+ },
+ "KRCS.TRKBO.770": {
+  "liste_fiyati_eur": 1426,
+  "pdf_page": 72
+ },
+ "KRCS.TRKBOL.1470": {
+  "liste_fiyati_eur": 2800,
+  "pdf_page": 72
+ },
+ "KRCS.TRKBO.1470": {
+  "liste_fiyati_eur": 2776,
+  "pdf_page": 72
+ },
+ "KRCS.TRKBOL.770": {
+  "liste_fiyati_eur": 1451,
+  "pdf_page": 72
+ },
+ "KRCS.DKBO.770": {
+  "liste_fiyati_eur": 1740,
+  "pdf_page": 72
+ },
+ "KRCS.DKBOL.770": {
+  "liste_fiyati_eur": 1765,
+  "pdf_page": 72
+ },
+ "KRCS.DKBO.1470": {
+  "liste_fiyati_eur": 3196,
+  "pdf_page": 73
+ },
+ "KRCS.DKBOL.1470": {
+  "liste_fiyati_eur": 3220,
+  "pdf_page": 73
+ },
+ "KRCS.YOE.670": {
+  "liste_fiyati_eur": 886,
+  "pdf_page": 73
+ },
+ "KRCS.YOG.450": {
+  "liste_fiyati_eur": 300,
+  "pdf_page": 73
+ },
+ "KRCS.YOGL.770": {
+  "liste_fiyati_eur": 655,
+  "pdf_page": 73
+ },
+ "KRCS.YOGL.450": {
+  "liste_fiyati_eur": 325,
+  "pdf_page": 73
+ },
+ "KRCS.YOG.770": {
+  "liste_fiyati_eur": 630,
+  "pdf_page": 73
+ },
+ "KRCS.YOG.670": {
+  "liste_fiyati_eur": 450,
+  "pdf_page": 74
+ },
+ "KRCS.YOGL.990": {
+  "liste_fiyati_eur": 875,
+  "pdf_page": 74
+ },
+ "KRCS.YOG.990": {
+  "liste_fiyati_eur": 850,
+  "pdf_page": 74
+ },
+ "KRCS.YOGL.670": {
+  "liste_fiyati_eur": 475,
+  "pdf_page": 74
+ },
+ "KRCS.KPFE.91102M": {
+  "liste_fiyati_eur": 9078,
+  "pdf_page": 76
+ },
+ "KRCS.MKDFE.10M": {
+  "liste_fiyati_eur": 10620,
+  "pdf_page": 76
+ },
+ "KRCS.MKDFE.10": {
+  "liste_fiyati_eur": 10800,
+  "pdf_page": 76
+ },
+ "KRCS.DKPFE.10": {
+  "liste_fiyati_eur": 10440,
+  "pdf_page": 76
+ },
+ "KRCS.MKDFG.10": {
+  "liste_fiyati_eur": 10920,
+  "pdf_page": 76
+ },
+ "KRCS.MKDFGL.10": {
+  "liste_fiyati_eur": 10945,
+  "pdf_page": 76
+ },
+ "KRCS.PTSSFE.665": {
+  "liste_fiyati_eur": 2460,
+  "pdf_page": 77
+ },
+ "KRCS.PTSSFE.873": {
+  "liste_fiyati_eur": 2850,
+  "pdf_page": 77
+ },
+ "KRCS.MPTSFE.665": {
+  "liste_fiyati_eur": 2100,
+  "pdf_page": 77
+ },
+ "KRCS.MPTSFE.873": {
+  "liste_fiyati_eur": 2610,
+  "pdf_page": 77
+ },
+ "KRCS.KPFE.91101": {
+  "liste_fiyati_eur": 5550,
+  "pdf_page": 77
+ },
+ "KRCS.KPFE.10760": {
+  "liste_fiyati_eur": 3420,
+  "pdf_page": 77
+ },
+ "KRCS.MKPFE.91101": {
+  "liste_fiyati_eur": 4800,
+  "pdf_page": 77
+ },
+ "KRCS.MKPFE.10760": {
+  "liste_fiyati_eur": 3120,
+  "pdf_page": 77
+ },
+ "KRCS.MY.6": {
+  "liste_fiyati_eur": 1096,
+  "pdf_page": 78
+ },
+ "KRCS.FST.10": {
+  "liste_fiyati_eur": 660,
+  "pdf_page": 78
+ },
+ "KRCS.FST.4060": {
+  "liste_fiyati_eur": 660,
+  "pdf_page": 78
+ },
+ "KRCS.FST.6": {
+  "liste_fiyati_eur": 600,
+  "pdf_page": 78
+ },
+ "KRCS.MY.10": {
+  "liste_fiyati_eur": 1170,
+  "pdf_page": 78
+ },
+ "KRCS.MY.4060": {
+  "liste_fiyati_eur": 1170,
+  "pdf_page": 78
+ },
+ "KRCS.KPFE.4060": {
+  "liste_fiyati_eur": 5550,
+  "pdf_page": 78
+ },
+ "KRCS.MKPFE.4060": {
+  "liste_fiyati_eur": 4800,
+  "pdf_page": 78
+ },
+ "KRCS.PFD.4": {
+  "liste_fiyati_eur": 1560,
+  "pdf_page": 79
+ },
+ "KRCS.PFD.6": {
+  "liste_fiyati_eur": 2040,
+  "pdf_page": 79
+ },
+ "KRCS.PFD.8": {
+  "liste_fiyati_eur": 2716,
+  "pdf_page": 79
+ },
+ "KRCS.PFD.12": {
+  "liste_fiyati_eur": 3420,
+  "pdf_page": 79
+ },
+ "KRCS.PFE.4": {
+  "liste_fiyati_eur": 1200,
+  "pdf_page": 79
+ },
+ "KRCS.PFE.6": {
+  "liste_fiyati_eur": 1680,
+  "pdf_page": 79
+ },
+ "KRCS.PFE.8": {
+  "liste_fiyati_eur": 1996,
+  "pdf_page": 79
+ },
+ "KRCS.PFE.12": {
+  "liste_fiyati_eur": 2700,
+  "pdf_page": 79
+ },
+ "KRCS.PFG.4": {
+  "liste_fiyati_eur": 1800,
+  "pdf_page": 80
+ },
+ "KRCS.PFGL.6": {
+  "liste_fiyati_eur": 2785,
+  "pdf_page": 80
+ },
+ "KRCS.PFG.6": {
+  "liste_fiyati_eur": 2760,
+  "pdf_page": 80
+ },
+ "KRCS.PFGL.4": {
+  "liste_fiyati_eur": 1825,
+  "pdf_page": 80
+ },
+ "KRCS.PFG.8": {
+  "liste_fiyati_eur": 3750,
+  "pdf_page": 80
+ },
+ "KRCS.PFGL.12": {
+  "liste_fiyati_eur": 4525,
+  "pdf_page": 80
+ },
+ "KRCS.PFG.12": {
+  "liste_fiyati_eur": 4500,
+  "pdf_page": 80
+ },
+ "KRCS.PFSE.4": {
+  "liste_fiyati_eur": 436,
+  "pdf_page": 81
+ },
+ "KRCS.PFSG.4": {
+  "liste_fiyati_eur": 496,
+  "pdf_page": 81
+ },
+ "KRCS.PFSE.6": {
+  "liste_fiyati_eur": 464,
+  "pdf_page": 81
+ },
+ "KRCS.PFSG.6": {
+  "liste_fiyati_eur": 570,
+  "pdf_page": 81
+ },
+ "KRCS.SPBFG.7575.CE": {
+  "liste_fiyati_eur": 1650,
+  "pdf_page": 81
+ },
+ "KRCS.SPBFGL.9090.CE": {
+  "liste_fiyati_eur": 1885,
+  "pdf_page": 81
+ },
+ "KRCS.SPBFG.9090.CE": {
+  "liste_fiyati_eur": 1860,
+  "pdf_page": 81
+ },
+ "KRCS.SPBFGL.7575.CE": {
+  "liste_fiyati_eur": 1675,
+  "pdf_page": 81
+ },
+ "KRCS.SPBFG.7516": {
+  "liste_fiyati_eur": 1260,
+  "pdf_page": 82
+ },
+ "KRCS.SPBFGL.7516": {
+  "liste_fiyati_eur": 1285,
+  "pdf_page": 82
+ },
+ "KRCS.SPBFG.1010": {
+  "liste_fiyati_eur": 1500,
+  "pdf_page": 82
+ },
+ "KRCS.SPBFGL.1010": {
+  "liste_fiyati_eur": 1525,
+  "pdf_page": 82
+ },
+ "KRCS.SPBFGL.8016": {
+  "liste_fiyati_eur": 1345,
+  "pdf_page": 82
+ },
+ "KRCS.SPBFG.8016": {
+  "liste_fiyati_eur": 1320,
+  "pdf_page": 82
+ },
+ "KRCS.SFE.5": {
+  "liste_fiyati_eur": 294,
+  "pdf_page": 84
+ },
+ "KRCS.SFE.8": {
+  "liste_fiyati_eur": 396,
+  "pdf_page": 84
+ },
+ "KRCS.SFE.33": {
+  "liste_fiyati_eur": 450,
+  "pdf_page": 84
+ },
+ "KRCS.SFE.55": {
+  "liste_fiyati_eur": 474,
+  "pdf_page": 84
+ },
+ "KRCS.SIZPE.357": {
+  "liste_fiyati_eur": 294,
+  "pdf_page": 84
+ },
+ "KRCS.SIZPE.557": {
+  "liste_fiyati_eur": 366,
+  "pdf_page": 84
+ },
+ "KRCS.SIZPG.357": {
+  "liste_fiyati_eur": 330,
+  "pdf_page": 85
+ },
+ "KRCS.SIZPGL.557": {
+  "liste_fiyati_eur": 391,
+  "pdf_page": 85
+ },
+ "KRCS.SIZPG.557": {
+  "liste_fiyati_eur": 366,
+  "pdf_page": 85
+ },
+ "KRCS.SIZPGL.357": {
+  "liste_fiyati_eur": 355,
+  "pdf_page": 85
+ },
+ "KRCS.SIZDE.357": {
+  "liste_fiyati_eur": 318,
+  "pdf_page": 85
+ },
+ "KRCS.SIZDE.557": {
+  "liste_fiyati_eur": 390,
+  "pdf_page": 85
+ },
+ "KRCS.SIZDG.357": {
+  "liste_fiyati_eur": 354,
+  "pdf_page": 86
+ },
+ "KRCS.SIZDGL.557": {
+  "liste_fiyati_eur": 427,
+  "pdf_page": 86
+ },
+ "KRCS.SIZDG.557": {
+  "liste_fiyati_eur": 402,
+  "pdf_page": 86
+ },
+ "KRCS.SIZDGL.357": {
+  "liste_fiyati_eur": 379,
+  "pdf_page": 86
+ },
+ "KRCS.SPOE.357": {
+  "liste_fiyati_eur": 396,
+  "pdf_page": 86
+ },
+ "KRCS.SPOE.557": {
+  "liste_fiyati_eur": 558,
+  "pdf_page": 86
+ },
+ "KRCS.SOG.357.CE": {
+  "liste_fiyati_eur": 342,
+  "pdf_page": 87
+ },
+ "KRCS.SOGL.557.CE": {
+  "liste_fiyati_eur": 523,
+  "pdf_page": 87
+ },
+ "KRCS.SOG.557.CE": {
+  "liste_fiyati_eur": 498,
+  "pdf_page": 87
+ },
+ "KRCS.SOGL.357.CE": {
+  "liste_fiyati_eur": 367,
+  "pdf_page": 87
+ },
+ "KRCS.SSE.3": {
+  "liste_fiyati_eur": 304,
+  "pdf_page": 87
+ },
+ "KRCS.SSE.1": {
+  "liste_fiyati_eur": 256,
+  "pdf_page": 87
+ },
+ "KRCS.SPDE.35": {
+  "liste_fiyati_eur": 342,
+  "pdf_page": 87
+ },
+ "KRCS.SCTU.70": {
+  "liste_fiyati_eur": 1140,
+  "pdf_page": 88
+ },
+ "KRCS.SCTU.90": {
+  "liste_fiyati_eur": 1350,
+  "pdf_page": 88
+ },
+ "KRCS.SUBE.660": {
+  "liste_fiyati_eur": 300,
+  "pdf_page": 88
+ },
+ "KRCS.SUBE.1060": {
+  "liste_fiyati_eur": 450,
+  "pdf_page": 88
+ },
+ "KRCS.SUBE.860": {
+  "liste_fiyati_eur": 350,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.3": {
+  "liste_fiyati_eur": 130,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.5": {
+  "liste_fiyati_eur": 160,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.8": {
+  "liste_fiyati_eur": 175,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.33": {
+  "liste_fiyati_eur": 233,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.55": {
+  "liste_fiyati_eur": 250,
+  "pdf_page": 88
+ },
+ "KRCS.EFE.88": {
+  "liste_fiyati_eur": 316,
+  "pdf_page": 88
+ },
+ "KRCS.EFG.5": {
+  "liste_fiyati_eur": 180,
+  "pdf_page": 89
+ },
+ "KRCS.EFG.55": {
+  "liste_fiyati_eur": 300,
+  "pdf_page": 89
+ },
+ "KRCS.EFG.8": {
+  "liste_fiyati_eur": 210,
+  "pdf_page": 89
+ },
+ "KRCS.EFG.88": {
+  "liste_fiyati_eur": 346,
+  "pdf_page": 89
+ },
+ "KRCS.EFGL.8": {
+  "liste_fiyati_eur": 235,
+  "pdf_page": 89
+ },
+ "KRCS.EFGL.88": {
+  "liste_fiyati_eur": 370,
+  "pdf_page": 89
+ },
+ "KRCS.EFGL.5": {
+  "liste_fiyati_eur": 205,
+  "pdf_page": 89
+ },
+ "KRCS.EFGL.55": {
+  "liste_fiyati_eur": 325,
+  "pdf_page": 89
+ },
+ "KRCS.EOG.1": {
+  "liste_fiyati_eur": 163,
+  "pdf_page": 90
+ },
+ "KRCS.EOG.2": {
+  "liste_fiyati_eur": 288,
+  "pdf_page": 90
+ },
+ "KRCS.EOG.4": {
+  "liste_fiyati_eur": 510,
+  "pdf_page": 90
+ },
+ "KRCS.EOG.6": {
+  "liste_fiyati_eur": 720,
+  "pdf_page": 90
+ },
+ "KRCS.EOGL.1": {
+  "liste_fiyati_eur": 188,
+  "pdf_page": 90
+ },
+ "KRCS.EOGL.2": {
+  "liste_fiyati_eur": 313,
+  "pdf_page": 90
+ },
+ "KRCS.EOGL.4": {
+  "liste_fiyati_eur": 535,
+  "pdf_page": 90
+ },
+ "KRCS.EOGL.6": {
+  "liste_fiyati_eur": 745,
+  "pdf_page": 90
+ },
+ "KRCS.EOG.3": {
+  "liste_fiyati_eur": 405,
+  "pdf_page": 90
+ },
+ "KRCS.EOGL.3": {
+  "liste_fiyati_eur": 430,
+  "pdf_page": 90
+ },
+ "KRCS.TME.12": {
+  "liste_fiyati_eur": 228,
+  "pdf_page": 91
+ },
+ "KRCS.TME.8": {
+  "liste_fiyati_eur": 188,
+  "pdf_page": 91
+ },
+ "KRCS.TME.20": {
+  "liste_fiyati_eur": 270,
+  "pdf_page": 91
+ },
+ "KRCS.YTME.12": {
+  "liste_fiyati_eur": 346,
+  "pdf_page": 91
+ },
+ "KRCS.TMG.12": {
+  "liste_fiyati_eur": 285,
+  "pdf_page": 91
+ },
+ "KRCS.TMG.20": {
+  "liste_fiyati_eur": 330,
+  "pdf_page": 91
+ },
+ "KRCS.TMGL.12": {
+  "liste_fiyati_eur": 310,
+  "pdf_page": 91
+ },
+ "KRCS.TMGL.20": {
+  "liste_fiyati_eur": 355,
+  "pdf_page": 91
+ },
+ "KRCS.TME88": {
+  "liste_fiyati_eur": 375,
+  "pdf_page": 91
+ },
+ "KRCS.EIZDE.30": {
+  "liste_fiyati_eur": 160,
+  "pdf_page": 92
+ },
+ "KRCS.WMCE.1": {
+  "liste_fiyati_eur": 270,
+  "pdf_page": 92
+ },
+ "KRCS.WMPE.1": {
+  "liste_fiyati_eur": 270,
+  "pdf_page": 92
+ },
+ "KRCS.WMKE.1": {
+  "liste_fiyati_eur": 270,
+  "pdf_page": 92
+ },
+ "KRCS.WMCE.2": {
+  "liste_fiyati_eur": 500,
+  "pdf_page": 92
+ },
+ "KRCS.WMPE.2": {
+  "liste_fiyati_eur": 500,
+  "pdf_page": 92
+ },
+ "KRCS.WMKE.2": {
+  "liste_fiyati_eur": 500,
+  "pdf_page": 92
+ },
+ "KRCS.EIZDE.50": {
+  "liste_fiyati_eur": 280,
+  "pdf_page": 92
+ },
+ "KRCS.EIZDE.70": {
+  "liste_fiyati_eur": 330,
+  "pdf_page": 92
+ },
+ "KRCS.EIZDG.70": {
+  "liste_fiyati_eur": 420,
+  "pdf_page": 93
+ },
+ "KRCS.EIZDGL.70": {
+  "liste_fiyati_eur": 445,
+  "pdf_page": 93
+ },
+ "KRCS.EIZPE.30": {
+  "liste_fiyati_eur": 150,
+  "pdf_page": 93
+ },
+ "KRCS.EIZPE.70": {
+  "liste_fiyati_eur": 255,
+  "pdf_page": 93
+ },
+ "KRCS.EIZPE.50": {
+  "liste_fiyati_eur": 195,
+  "pdf_page": 93
+ },
+ "KRCS.EIZDG.30": {
+  "liste_fiyati_eur": 200,
+  "pdf_page": 93
+ },
+ "KRCS.EIZDG.50": {
+  "liste_fiyati_eur": 305,
+  "pdf_page": 93
+ },
+ "KRCS.EIZDGL.30": {
+  "liste_fiyati_eur": 225,
+  "pdf_page": 93
+ },
+ "KRCS.EIZDGL.50": {
+  "liste_fiyati_eur": 330,
+  "pdf_page": 93
+ },
+ "KRCS.EIZPG.30": {
+  "liste_fiyati_eur": 195,
+  "pdf_page": 94
+ },
+ "KRCS.EIZPG.70": {
+  "liste_fiyati_eur": 340,
+  "pdf_page": 94
+ },
+ "KRCS.EIZPG.50": {
+  "liste_fiyati_eur": 255,
+  "pdf_page": 94
+ },
+ "KRCS.EIZPGL.30": {
+  "liste_fiyati_eur": 220,
+  "pdf_page": 94
+ },
+ "KRCS.EIZPGL.70": {
+  "liste_fiyati_eur": 365,
+  "pdf_page": 94
+ },
+ "KRCS.EIZPGL.50": {
+  "liste_fiyati_eur": 280,
+  "pdf_page": 94
+ },
+ "KRCS.FKRPE.1": {
+  "liste_fiyati_eur": 385,
+  "pdf_page": 94
+ },
+ "KRCS.PNKE": {
+  "liste_fiyati_eur": 355,
+  "pdf_page": 94
+ },
+ "KRCS.FKRPG.1": {
+  "liste_fiyati_eur": 375,
+  "pdf_page": 95
+ },
+ "KRCS.PNKGL": {
+  "liste_fiyati_eur": 380,
+  "pdf_page": 95
+ },
+ "KRCS.FKRPGL.1": {
+  "liste_fiyati_eur": 400,
+  "pdf_page": 95
+ },
+ "KRCS.PNKG": {
+  "liste_fiyati_eur": 355,
+  "pdf_page": 95
+ },
+ "KRCS.KRPE.1": {
+  "liste_fiyati_eur": 285,
+  "pdf_page": 95
+ },
+ "KRCS.KRPE.2": {
+  "liste_fiyati_eur": 505,
+  "pdf_page": 95
+ },
+ "KRCS.KRPG.1": {
+  "liste_fiyati_eur": 263,
+  "pdf_page": 96
+ },
+ "KRCS.KRPGL.2": {
+  "liste_fiyati_eur": 530,
+  "pdf_page": 96
+ },
+ "KRCS.KRPGL.1": {
+  "liste_fiyati_eur": 288,
+  "pdf_page": 96
+ },
+ "KRCS.KRPG.2": {
+  "liste_fiyati_eur": 505,
+  "pdf_page": 96
+ },
+ "KRCS.COM.120": {
+  "liste_fiyati_eur": 204,
+  "pdf_page": 96
+ },
+ "KRCS.COM.60": {
+  "liste_fiyati_eur": 168,
+  "pdf_page": 96
+ },
+ "KRCS.COM.80": {
+  "liste_fiyati_eur": 183,
+  "pdf_page": 96
+ },
+ "KRCS.COM": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 97,
+  "adaylar": [
+   216,
+   249,
+   384
+  ]
+ },
+ "KRCS.CM.01": {
+  "liste_fiyati_eur": 318,
+  "pdf_page": 97
+ },
+ "KRCS.CM.02": {
+  "liste_fiyati_eur": 366,
+  "pdf_page": 97
+ },
+ "KRCS.KKME.1": {
+  "liste_fiyati_eur": 246,
+  "pdf_page": 98
+ },
+ "KRCS.KKME.2": {
+  "liste_fiyati_eur": 496,
+  "pdf_page": 98
+ },
+ "KRCS.SIE.2": {
+  "liste_fiyati_eur": 510,
+  "pdf_page": 99
+ },
+ "KRCS.SIG.2": {
+  "liste_fiyati_eur": 586,
+  "pdf_page": 99
+ },
+ "KRCS.SIG.3": {
+  "liste_fiyati_eur": 676,
+  "pdf_page": 99
+ },
+ "KRCS.SIGL.3": {
+  "liste_fiyati_eur": 701,
+  "pdf_page": 99
+ },
+ "KRCS.SIGL.2": {
+  "liste_fiyati_eur": 611,
+  "pdf_page": 99
+ },
+ "KRCS.HSIE.2": {
+  "liste_fiyati_eur": 875,
+  "pdf_page": 99
+ },
+ "KRCS.DOE.3": {
+  "liste_fiyati_eur": 621,
+  "pdf_page": 100
+ },
+ "KRCS.DOE.4": {
+  "liste_fiyati_eur": 713,
+  "pdf_page": 100
+ },
+ "KRCS.DOE.5": {
+  "liste_fiyati_eur": 814,
+  "pdf_page": 100
+ },
+ "KRCS.DOE.2": {
+  "liste_fiyati_eur": 532,
+  "pdf_page": 100
+ },
+ "KRCS.SDOG.1": {
+  "liste_fiyati_eur": 286,
+  "pdf_page": 100
+ },
+ "KRCS.SDOGL.1": {
+  "liste_fiyati_eur": 299,
+  "pdf_page": 100
+ },
+ "KRCS.SDOG.2": {
+  "liste_fiyati_eur": 454,
+  "pdf_page": 100
+ },
+ "KRCS.SDOGL.2": {
+  "liste_fiyati_eur": 479,
+  "pdf_page": 100
+ },
+ "KRCS.SDOG.3": {
+  "liste_fiyati_eur": 541,
+  "pdf_page": 101
+ },
+ "KRCS.SDOG.4": {
+  "liste_fiyati_eur": 647,
+  "pdf_page": 101
+ },
+ "KRCS.SDOGL.4": {
+  "liste_fiyati_eur": 672,
+  "pdf_page": 101
+ },
+ "KRCS.SDOGL.3": {
+  "liste_fiyati_eur": 566,
+  "pdf_page": 101
+ },
+ "KRCS.SDOG.5": {
+  "liste_fiyati_eur": 748,
+  "pdf_page": 101
+ },
+ "KRCS.SDOGL.5": {
+  "liste_fiyati_eur": 773,
+  "pdf_page": 101
+ },
+ "KRCS.SDOGL.8": {
+  "liste_fiyati_eur": 1679,
+  "pdf_page": 101
+ },
+ "KRCS.SDOG.8": {
+  "liste_fiyati_eur": 1654,
+  "pdf_page": 101
+ },
+ "KRCS.SDOGL.10": {
+  "liste_fiyati_eur": 1966,
+  "pdf_page": 102
+ },
+ "KRCS.SDOG.10": {
+  "liste_fiyati_eur": 1941,
+  "pdf_page": 102
+ },
+ "KRCS.UMDOE.3": {
+  "liste_fiyati_eur": 699,
+  "pdf_page": 102
+ },
+ "KRCS.UMDOE.5": {
+  "liste_fiyati_eur": 880,
+  "pdf_page": 102
+ },
+ "KRCS.UMDOE.4": {
+  "liste_fiyati_eur": 794,
+  "pdf_page": 102
+ },
+ "KRCS.UMSDOG.3": {
+  "liste_fiyati_eur": 705,
+  "pdf_page": 103
+ },
+ "KRCS.UMSDOGL.3": {
+  "liste_fiyati_eur": 730,
+  "pdf_page": 103
+ },
+ "KRCS.UMSDOG.4": {
+  "liste_fiyati_eur": 791,
+  "pdf_page": 103
+ },
+ "KRCS.UMSDOGL.4": {
+  "liste_fiyati_eur": 816,
+  "pdf_page": 103
+ },
+ "KRCS.UMSDOG.5": {
+  "liste_fiyati_eur": 877,
+  "pdf_page": 103
+ },
+ "KRCS.UMSDOGL.5": {
+  "liste_fiyati_eur": 902,
+  "pdf_page": 103
+ },
+ "KRCS.AMDOE.4": {
+  "liste_fiyati_eur": 1014,
+  "pdf_page": 104
+ },
+ "KRCS.AMSDOG.3": {
+  "liste_fiyati_eur": 878,
+  "pdf_page": 104
+ },
+ "KRCS.AMSDOGL.3": {
+  "liste_fiyati_eur": 903,
+  "pdf_page": 104
+ },
+ "KRCS.AMSDOG.4": {
+  "liste_fiyati_eur": 975,
+  "pdf_page": 104
+ },
+ "KRCS.AMSDOGL.4": {
+  "liste_fiyati_eur": 1000,
+  "pdf_page": 104
+ },
+ "KRCS.AMDOE.5": {
+  "liste_fiyati_eur": 1140,
+  "pdf_page": 104
+ },
+ "KRCS.AMDOE.3": {
+  "liste_fiyati_eur": 910,
+  "pdf_page": 104
+ },
+ "KRCS.AMSDOG.5": {
+  "liste_fiyati_eur": 1112,
+  "pdf_page": 105
+ },
+ "KRCS.AMSDOGL.5": {
+  "liste_fiyati_eur": 1137,
+  "pdf_page": 105
+ },
+ "KRCS.AMSDOG.8": {
+  "liste_fiyati_eur": 2194,
+  "pdf_page": 105
+ },
+ "KRCS.AMSDOGL.8": {
+  "liste_fiyati_eur": 2219,
+  "pdf_page": 105
+ },
+ "KRCS.AMSDOG.10": {
+  "liste_fiyati_eur": 2662,
+  "pdf_page": 105
+ },
+ "KRCS.AMSDOGL.10": {
+  "liste_fiyati_eur": 2687,
+  "pdf_page": 105
+ },
+ "KRCS.DOLG.3": {
+  "liste_fiyati_eur": 2603,
+  "pdf_page": 105
+ },
+ "KRCS.DOLG.4": {
+  "liste_fiyati_eur": 3468,
+  "pdf_page": 105
+ },
+ "KRCS.PLCDE.3": {
+  "liste_fiyati_eur": 1294,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDE.2": {
+  "liste_fiyati_eur": 1150,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDE.4": {
+  "liste_fiyati_eur": 1366,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDG.3": {
+  "liste_fiyati_eur": 1294,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDG.2": {
+  "liste_fiyati_eur": 1150,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDG.4": {
+  "liste_fiyati_eur": 1366,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDGL.3": {
+  "liste_fiyati_eur": 1319,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDGL.2": {
+  "liste_fiyati_eur": 1175,
+  "pdf_page": 106
+ },
+ "KRCS.PLCDGL.4": {
+  "liste_fiyati_eur": 1391,
+  "pdf_page": 106
+ },
+ "KRCS.KFE.2": {
+  "liste_fiyati_eur": 1890,
+  "pdf_page": 107
+ },
+ "KRCS.KFE.3": {
+  "liste_fiyati_eur": 2115,
+  "pdf_page": 107
+ },
+ "KRCS.KFG.3": {
+  "liste_fiyati_eur": 1800,
+  "pdf_page": 107
+ },
+ "KRCS.KFG.2": {
+  "liste_fiyati_eur": 1665,
+  "pdf_page": 107
+ },
+ "KRCS.KFGL.3": {
+  "liste_fiyati_eur": 1825,
+  "pdf_page": 107
+ },
+ "KRCS.KFGL.2": {
+  "liste_fiyati_eur": 1690,
+  "pdf_page": 107
+ },
+ "KRCS.UKM.12": {
+  "liste_fiyati_eur": 1692,
+  "pdf_page": 112
+ },
+ "KRCS.UKM.22M": {
+  "liste_fiyati_eur": 2267,
+  "pdf_page": 112
+ },
+ "KRCS.UKM.22T": {
+  "liste_fiyati_eur": 2267,
+  "pdf_page": 112
+ },
+ "KRCS.UKM.32M": {
+  "liste_fiyati_eur": 2639,
+  "pdf_page": 112
+ },
+ "KRCS.UKM.32T": {
+  "liste_fiyati_eur": 2639,
+  "pdf_page": 112
+ },
+ "KRCS.UKM.12P": {
+  "liste_fiyati_eur": 2267,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.22PM": {
+  "liste_fiyati_eur": 3353,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.22PT": {
+  "liste_fiyati_eur": 3353,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.32PM": {
+  "liste_fiyati_eur": 3835,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.32PT": {
+  "liste_fiyati_eur": 3835,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.42PTA": {
+  "liste_fiyati_eur": 10619,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.42PT": {
+  "liste_fiyati_eur": 9827,
+  "pdf_page": 113
+ },
+ "KRCS.UKM.130PT": {
+  "liste_fiyati_eur": 27014,
+  "pdf_page": 113
+ },
+ "KRCS.UKMS.22M": {
+  "liste_fiyati_eur": 3384,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.22T": {
+  "liste_fiyati_eur": 3384,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.32T": {
+  "liste_fiyati_eur": 3912,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.32M": {
+  "liste_fiyati_eur": 3912,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.22PM": {
+  "liste_fiyati_eur": 4331,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.22PT": {
+  "liste_fiyati_eur": 4331,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.32PT": {
+  "liste_fiyati_eur": 4813,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.32PM": {
+  "liste_fiyati_eur": 4813,
+  "pdf_page": 114
+ },
+ "KRCS.UKMS.42PTA": {
+  "liste_fiyati_eur": 11783,
+  "pdf_page": 115
+ },
+ "KRCS.UKMS.42PT": {
+  "liste_fiyati_eur": 10805,
+  "pdf_page": 115
+ },
+ "KRCS.UKMS.130PTS": {
+  "liste_fiyati_eur": 30014,
+  "pdf_page": 115
+ },
+ "KRCS.UKMS.22PMY": {
+  "liste_fiyati_eur": 5682,
+  "pdf_page": 115
+ },
+ "KRCS.UKMS.32PMY": {
+  "liste_fiyati_eur": 6163,
+  "pdf_page": 115
+ },
+ "KRCS.UKMS.22PTY": {
+  "liste_fiyati_eur": 5682,
+  "pdf_page": 116
+ },
+ "KRCS.UKMS.32PTY": {
+  "liste_fiyati_eur": 6163,
+  "pdf_page": 116
+ },
+ "KRCS.UKMO.32P": {
+  "liste_fiyati_eur": 2763,
+  "pdf_page": 116
+ },
+ "KRCS.UKMO.32": {
+  "liste_fiyati_eur": 2080,
+  "pdf_page": 116
+ },
+ "KRCS.UKT.01M": {
+  "liste_fiyati_eur": 4010,
+  "pdf_page": 117
+ },
+ "KRCS.UKT.02M": {
+  "liste_fiyati_eur": 2599,
+  "pdf_page": 117
+ },
+ "KRCS.UKT.01T": {
+  "liste_fiyati_eur": 4010,
+  "pdf_page": 117
+ },
+ "KRCS.UKT.02T": {
+  "liste_fiyati_eur": 2599,
+  "pdf_page": 117
+ },
+ "KRCS.UHM.10M": {
+  "liste_fiyati_eur": 1411,
+  "pdf_page": 117
+ },
+ "KRCS.UHM.10T": {
+  "liste_fiyati_eur": 1411,
+  "pdf_page": 117
+ },
+ "KRCS.UHM.15M": {
+  "liste_fiyati_eur": 1693,
+  "pdf_page": 117
+ },
+ "KRCS.UHM.15T": {
+  "liste_fiyati_eur": 1693,
+  "pdf_page": 117
+ },
+ "KRCS.UHM.25M": {
+  "liste_fiyati_eur": 1901,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.25T": {
+  "liste_fiyati_eur": 1901,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.35M": {
+  "liste_fiyati_eur": 2168,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.35T": {
+  "liste_fiyati_eur": 2168,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.50M": {
+  "liste_fiyati_eur": 3386,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.100M": {
+  "liste_fiyati_eur": 4945,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.100T": {
+  "liste_fiyati_eur": 4945,
+  "pdf_page": 118
+ },
+ "KRCS.UHM.50T": {
+  "liste_fiyati_eur": 3386,
+  "pdf_page": 118
+ },
+ "KRCS.UHMK.10M": {
+  "liste_fiyati_eur": 1693,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.10T": {
+  "liste_fiyati_eur": 1693,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.15M": {
+  "liste_fiyati_eur": 2079,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.15T": {
+  "liste_fiyati_eur": 2079,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.25M": {
+  "liste_fiyati_eur": 2346,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.25T": {
+  "liste_fiyati_eur": 2346,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.35M": {
+  "liste_fiyati_eur": 2703,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.35T": {
+  "liste_fiyati_eur": 2703,
+  "pdf_page": 119
+ },
+ "KRCS.UHMK.50M": {
+  "liste_fiyati_eur": 4010,
+  "pdf_page": 120
+ },
+ "KRCS.UHMK.100M": {
+  "liste_fiyati_eur": 5762,
+  "pdf_page": 120
+ },
+ "KRCS.UHMK.100T": {
+  "liste_fiyati_eur": 5762,
+  "pdf_page": 120
+ },
+ "KRCS.UHMK.50T": {
+  "liste_fiyati_eur": 4010,
+  "pdf_page": 120
+ },
+ "KRCS.USH.10": {
+  "liste_fiyati_eur": 3757,
+  "pdf_page": 120
+ },
+ "KRCS.USH.15": {
+  "liste_fiyati_eur": 4470,
+  "pdf_page": 120
+ },
+ "KRCS.USH.25": {
+  "liste_fiyati_eur": 8465,
+  "pdf_page": 121
+ },
+ "KRCS.USH.50": {
+  "liste_fiyati_eur": 16439,
+  "pdf_page": 121
+ },
+ "KRCS.USH.35": {
+  "liste_fiyati_eur": 8925,
+  "pdf_page": 121
+ },
+ "KRCS.UPM.20M": {
+  "liste_fiyati_eur": 5643,
+  "pdf_page": 121
+ },
+ "KRCS.UPM.40M": {
+  "liste_fiyati_eur": 8227,
+  "pdf_page": 121
+ },
+ "KRCS.UPM.60M": {
+  "liste_fiyati_eur": 8702,
+  "pdf_page": 121
+ },
+ "KRCS.UPM.30M": {
+  "liste_fiyati_eur": 6772,
+  "pdf_page": 121
+ },
+ "KRCS.UPM.20T-2": {
+  "liste_fiyati_eur": 4707,
+  "pdf_page": 122
+ },
+ "KRCS.UPM.60T-2": {
+  "liste_fiyati_eur": 7707,
+  "pdf_page": 122
+ },
+ "KRCS.UPM.30T-2": {
+  "liste_fiyati_eur": 5836,
+  "pdf_page": 122
+ },
+ "KRCS.UPM.40T-2": {
+  "liste_fiyati_eur": 7291,
+  "pdf_page": 122
+ },
+ "KRCS.UPS.10M": {
+  "liste_fiyati_eur": 2732,
+  "pdf_page": 122
+ },
+ "KRCS.UPS.25M": {
+  "liste_fiyati_eur": 3490,
+  "pdf_page": 122
+ },
+ "KRCS.UPS.10T": {
+  "liste_fiyati_eur": 2732,
+  "pdf_page": 122
+ },
+ "KRCS.UPS.25T": {
+  "liste_fiyati_eur": 3490,
+  "pdf_page": 122
+ },
+ "KRCS.UPS.35M": {
+  "liste_fiyati_eur": 3950,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.50": {
+  "liste_fiyati_eur": 7707,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.35T": {
+  "liste_fiyati_eur": 3950,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.10FM": {
+  "liste_fiyati_eur": 3490,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.25FM": {
+  "liste_fiyati_eur": 4321,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.10FT": {
+  "liste_fiyati_eur": 3490,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.25FT": {
+  "liste_fiyati_eur": 4321,
+  "pdf_page": 123
+ },
+ "KRCS.UPS.35FM": {
+  "liste_fiyati_eur": 4707,
+  "pdf_page": 124
+ },
+ "KRCS.UPS.50F": {
+  "liste_fiyati_eur": 8643,
+  "pdf_page": 124
+ },
+ "KRCS.UPS.35FT": {
+  "liste_fiyati_eur": 4707,
+  "pdf_page": 124
+ },
+ "KRCS.UHA.30": {
+  "liste_fiyati_eur": 1886,
+  "pdf_page": 124
+ },
+ "KRCS.UHA.40": {
+  "liste_fiyati_eur": 2168,
+  "pdf_page": 124
+ },
+ "KRCS.UHA.30Y": {
+  "liste_fiyati_eur": 1886,
+  "pdf_page": 124
+ },
+ "KRCS.UHA.40Y": {
+  "liste_fiyati_eur": 2168,
+  "pdf_page": 124
+ },
+ "KRCS.UEK.01": {
+  "liste_fiyati_eur": 2732,
+  "pdf_page": 125
+ },
+ "KRCS.UEK.02T": {
+  "liste_fiyati_eur": 3297,
+  "pdf_page": 125
+ },
+ "KRCS.UZK.01M": {
+  "liste_fiyati_eur": 3757,
+  "pdf_page": 125
+ },
+ "KRCS.UZK.01T": {
+  "liste_fiyati_eur": 3757,
+  "pdf_page": 125
+ },
+ "KRCS.UZK.02M": {
+  "liste_fiyati_eur": 3207,
+  "pdf_page": 126
+ },
+ "KRCS.UZK.02T": {
+  "liste_fiyati_eur": 3207,
+  "pdf_page": 126
+ },
+ "KRCS.USD.01": {
+  "liste_fiyati_eur": 1975,
+  "pdf_page": 126
+ },
+ "KRCS.USD.02T": {
+  "liste_fiyati_eur": 2213,
+  "pdf_page": 126
+ },
+ "KRCS.UZK.03M": {
+  "liste_fiyati_eur": 2079,
+  "pdf_page": 126
+ },
+ "KRCS.UZK.03T": {
+  "liste_fiyati_eur": 2079,
+  "pdf_page": 126
+ },
+ "KRCS.STK.02": {
+  "liste_fiyati_eur": 100,
+  "pdf_page": 127
+ },
+ "KRCS.STM.03": {
+  "liste_fiyati_eur": 798,
+  "pdf_page": 127
+ },
+ "KRCS.BSM.10": {
+  "liste_fiyati_eur": 316,
+  "pdf_page": 127
+ },
+ "KRCS.BSM.20": {
+  "liste_fiyati_eur": 496,
+  "pdf_page": 127
+ },
+ "KRCS.SDM.01": {
+  "liste_fiyati_eur": 900,
+  "pdf_page": 128
+ },
+ "KRCS.DO.01": {
+  "liste_fiyati_eur": 1100,
+  "pdf_page": 128
+ },
+ "KRCS.SMPD.27": {
+  "liste_fiyati_eur": 315,
+  "pdf_page": 129
+ },
+ "KRCS.AMPD.28": {
+  "liste_fiyati_eur": 315,
+  "pdf_page": 129
+ },
+ "KRCS.SMPD.30": {
+  "liste_fiyati_eur": 243,
+  "pdf_page": 129
+ },
+ "KRCS.SMPD.32": {
+  "liste_fiyati_eur": 285,
+  "pdf_page": 129
+ },
+ "KRCS.BRD.1000": {
+  "liste_fiyati_eur": 2140,
+  "pdf_page": 130
+ },
+ "KRCS.BYM.500": {
+  "liste_fiyati_eur": 2550,
+  "pdf_page": 130
+ },
+ "KRCS.KKEMP.2000": {
+  "liste_fiyati_eur": 16500,
+  "pdf_page": 130
+ },
+ "KRCS.BYM.1000": {
+  "liste_fiyati_eur": 3852,
+  "pdf_page": 130
+ },
+ "KRCS.DKE.50": {
+  "liste_fiyati_eur": 376,
+  "pdf_page": 131
+ },
+ "KRCS.APKE": {
+  "liste_fiyati_eur": 676,
+  "pdf_page": 131
+ },
+ "KRCS.TB.050": {
+  "liste_fiyati_eur": 1392,
+  "pdf_page": 131
+ },
+ "KRCS.TB.051": {
+  "liste_fiyati_eur": 1608,
+  "pdf_page": 131
+ },
+ "KRCS.TB.053": {
+  "liste_fiyati_eur": 1776,
+  "pdf_page": 131
+ },
+ "KRCS.TB.054": {
+  "liste_fiyati_eur": 1914,
+  "pdf_page": 131
+ },
+ "KRCS.TB.055": {
+  "liste_fiyati_eur": 2154,
+  "pdf_page": 131
+ },
+ "KRCS.SPRD.1": {
+  "liste_fiyati_eur": 226,
+  "pdf_page": 132
+ },
+ "KRCS.SPRD.2": {
+  "liste_fiyati_eur": 256,
+  "pdf_page": 132
+ },
+ "KRCS.SPRT.1": {
+  "liste_fiyati_eur": 226,
+  "pdf_page": 132
+ },
+ "KRCS.SPRT.2": {
+  "liste_fiyati_eur": 256,
+  "pdf_page": 132
+ },
+ "KRCS.ESTUE.1570-430-N": {
+  "liste_fiyati_eur": 990,
+  "pdf_page": 134
+ },
+ "KRCS.ESTUE.1570-430": {
+  "liste_fiyati_eur": 1050,
+  "pdf_page": 134
+ },
+ "KRCS.STUE.1570-304-N": {
+  "liste_fiyati_eur": 1200,
+  "pdf_page": 134
+ },
+ "KRCS.STUE.1570-304": {
+  "liste_fiyati_eur": 1230,
+  "pdf_page": 134
+ },
+ "KRCS.STUE.1870-304": {
+  "liste_fiyati_eur": 1440,
+  "pdf_page": 134
+ },
+ "KRCS.ESTUE.1870-430": {
+  "liste_fiyati_eur": 1230,
+  "pdf_page": 134
+ },
+ "KRCS.ESTUE.2170-304": {
+  "liste_fiyati_eur": 1666,
+  "pdf_page": 134
+ },
+ "KRCS.ESTUE.2170-430": {
+  "liste_fiyati_eur": 1396,
+  "pdf_page": 134
+ },
+ "KRCS.STUG.990": {
+  "liste_fiyati_eur": 1458,
+  "pdf_page": 135
+ },
+ "KRCS.STUG.1290": {
+  "liste_fiyati_eur": 1996,
+  "pdf_page": 135
+ },
+ "KRCS.STUG.1690": {
+  "liste_fiyati_eur": 2430,
+  "pdf_page": 135
+ },
+ "KRCS.STUG.2390": {
+  "liste_fiyati_eur": 3570,
+  "pdf_page": 135
+ },
+ "KRCS.STUG.2090": {
+  "liste_fiyati_eur": 3106,
+  "pdf_page": 135
+ },
+ "KRCS.STUG.2890": {
+  "liste_fiyati_eur": 4200,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.990": {
+  "liste_fiyati_eur": 1483,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.1290": {
+  "liste_fiyati_eur": 2021,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.1690": {
+  "liste_fiyati_eur": 2455,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.2390": {
+  "liste_fiyati_eur": 3595,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.2090": {
+  "liste_fiyati_eur": 3131,
+  "pdf_page": 135
+ },
+ "KRCS.STUGL.2890": {
+  "liste_fiyati_eur": 4225,
+  "pdf_page": 135
+ },
+ "KRCS.SSUT.1270": {
+  "liste_fiyati_eur": 366,
+  "pdf_page": 136
+ },
+ "KRCS.SSUT.1570-N": {
+  "liste_fiyati_eur": 436,
+  "pdf_page": 136
+ },
+ "KRCS.SSUT.1570": {
+  "liste_fiyati_eur": 480,
+  "pdf_page": 136
+ },
+ "KRCS.SSUT.1250": {
+  "liste_fiyati_eur": 324,
+  "pdf_page": 136
+ },
+ "KRCS.SSUT.1050": {
+  "liste_fiyati_eur": 286,
+  "pdf_page": 136
+ },
+ "KRCS.NSU.870": {
+  "liste_fiyati_eur": 600,
+  "pdf_page": 136
+ },
+ "KRCS.NSU.1270": {
+  "liste_fiyati_eur": 796,
+  "pdf_page": 136
+ },
+ "KRCS.NSU.1070": {
+  "liste_fiyati_eur": 706,
+  "pdf_page": 136
+ },
+ "KRCS.NSU.1470": {
+  "liste_fiyati_eur": 900,
+  "pdf_page": 136
+ },
+ "KRCS.NSU.1670": {
+  "liste_fiyati_eur": 1050,
+  "pdf_page": 136
+ },
+ "KRCS.SSUT.857": {
+  "liste_fiyati_eur": 330,
+  "pdf_page": 136
+ },
+ "KRCS.KASU.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.KU.870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.KASU.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.BU.870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.2060": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TSCT.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.2060": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.TRCT.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 137
+ },
+ "KRCS.DACT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2060": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2160": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2170": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DACT.2470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2060": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2160": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2170": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.DABCT.2470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1480": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1680": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.HCT.1980": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TSTECT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 138
+ },
+ "KRCS.TRTECT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TRTECT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TS2ECT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.DTECT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.D2ECT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 139
+ },
+ "KRCS.TSHCT.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1370": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1770": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TSHCT.1970": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1360": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1560": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1760": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.KYT.1960": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.840": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1040": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1240": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1440": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1540": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1640": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.1840": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.AKSSD.2040": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.840": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1040": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1240": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1440": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1540": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1640": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.1840": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.DSSD.2040": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 140
+ },
+ "KRCS.TDR.1030": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.TDR.1430": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.TDR.1630": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.TDR.1830": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.TDR.2030": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.630": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.830": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.1030": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.1230": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.1430": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.1630": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.1830": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.CDR.2030": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1245": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1250": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1260": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1445": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1450": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1460": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1470": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1645": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1650": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1845": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1850": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1860": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.IR.1870": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.YTA.660": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 141
+ },
+ "KRCS.SA.855-2": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.SA.855-3": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.TTA.670": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.TTA.1270": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.10100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.1070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.12120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.15100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.20100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.20120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.25120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSD.30120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.10100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.1070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.12120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.15100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.1570": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.20100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.20120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.2070": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.25120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFD.30120": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 142
+ },
+ "KRCS.DFSO.1513": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.1518": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.1522": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2013": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2018": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2413": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2418": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.2422": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.3022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFSO.4022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.1513": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.1518": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.1522": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2013": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2018": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2513": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2518": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.2522": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3013": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3018": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3513": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3518": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.3522": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.4013": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.4018": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "KRCS.DFO.4022": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 143
+ },
+ "CS.DBN.1200": {
+  "liste_fiyati_eur": 2755,
+  "pdf_page": 146
+ },
+ "CS.DBNK.600": {
+  "liste_fiyati_eur": 2300,
+  "pdf_page": 146
+ },
+ "CS.DBN.600": {
+  "liste_fiyati_eur": 1967,
+  "pdf_page": 146
+ },
+ "CS.DBNK.1200": {
+  "liste_fiyati_eur": 3220,
+  "pdf_page": 146
+ },
+ "CS.DBL.1200": {
+  "liste_fiyati_eur": 3272,
+  "pdf_page": 146
+ },
+ "CS.DBLK.1200": {
+  "liste_fiyati_eur": 3761,
+  "pdf_page": 146
+ },
+ "CS.DBL.600": {
+  "liste_fiyati_eur": 2456,
+  "pdf_page": 146
+ },
+ "CS.DBLK.600": {
+  "liste_fiyati_eur": 2686,
+  "pdf_page": 146
+ },
+ "CS.DBNK.1200.C": {
+  "liste_fiyati_eur": 4048,
+  "pdf_page": 147
+ },
+ "CS.DBNK.600.C": {
+  "liste_fiyati_eur": 2755,
+  "pdf_page": 147
+ },
+ "CS.DBN.600.C": {
+  "liste_fiyati_eur": 2398,
+  "pdf_page": 147
+ },
+ "CS.DBN.1200.C": {
+  "liste_fiyati_eur": 3462,
+  "pdf_page": 147
+ },
+ "CS.DBL.600.C": {
+  "liste_fiyati_eur": 2870,
+  "pdf_page": 147
+ },
+ "CS.DBLK.1200.C": {
+  "liste_fiyati_eur": 4393,
+  "pdf_page": 147
+ },
+ "CS.DBL.1200.C": {
+  "liste_fiyati_eur": 4278,
+  "pdf_page": 147
+ },
+ "CS.DBLK.600.C": {
+  "liste_fiyati_eur": 3186,
+  "pdf_page": 147
+ },
+ "CS.DBN.1400": {
+  "liste_fiyati_eur": 2750,
+  "pdf_page": 148
+ },
+ "CS.DBNK.1400": {
+  "liste_fiyati_eur": 3261,
+  "pdf_page": 148
+ },
+ "CS.DBN.700": {
+  "liste_fiyati_eur": 2088,
+  "pdf_page": 148
+ },
+ "CS.DBNK.700": {
+  "liste_fiyati_eur": 2338,
+  "pdf_page": 148
+ },
+ "CS.DBLK.1400": {
+  "liste_fiyati_eur": 3975,
+  "pdf_page": 148
+ },
+ "CS.DBL.700": {
+  "liste_fiyati_eur": 2425,
+  "pdf_page": 148
+ },
+ "CS.DBLK.700": {
+  "liste_fiyati_eur": 2725,
+  "pdf_page": 148
+ },
+ "CS.DBL.1400": {
+  "liste_fiyati_eur": 3538,
+  "pdf_page": 148
+ },
+ "CS.DBN.1400.KR": {
+  "liste_fiyati_eur": 3000,
+  "pdf_page": 149
+ },
+ "CS.DBNK.1400.KR": {
+  "liste_fiyati_eur": 3513,
+  "pdf_page": 149
+ },
+ "CS.DBLK.1400.KR": {
+  "liste_fiyati_eur": 4225,
+  "pdf_page": 149
+ },
+ "CS.DBL.700.KR": {
+  "liste_fiyati_eur": 2675,
+  "pdf_page": 149
+ },
+ "CS.DBLK.700.KR": {
+  "liste_fiyati_eur": 2975,
+  "pdf_page": 149
+ },
+ "CS.DBL.1400.KR": {
+  "liste_fiyati_eur": 3788,
+  "pdf_page": 149
+ },
+ "CS.DBN.700.KR": {
+  "liste_fiyati_eur": 2338,
+  "pdf_page": 149
+ },
+ "CS.DBNK.700.KR": {
+  "liste_fiyati_eur": 2588,
+  "pdf_page": 149
+ },
+ "CS.DBL.1400.C": {
+  "liste_fiyati_eur": 4554,
+  "pdf_page": 150
+ },
+ "CS.DBLK.1400.C": {
+  "liste_fiyati_eur": 4842,
+  "pdf_page": 150
+ },
+ "CS.DBL.700.C": {
+  "liste_fiyati_eur": 3048,
+  "pdf_page": 150
+ },
+ "CS.DBLK.700.C": {
+  "liste_fiyati_eur": 3375,
+  "pdf_page": 150
+ },
+ "CS.DBN.1400.C": {
+  "liste_fiyati_eur": 3588,
+  "pdf_page": 150
+ },
+ "CS.DBNK.1400.C": {
+  "liste_fiyati_eur": 4209,
+  "pdf_page": 150
+ },
+ "CS.DBN.700.C": {
+  "liste_fiyati_eur": 2427,
+  "pdf_page": 150
+ },
+ "CS.DBNK.700.C": {
+  "liste_fiyati_eur": 2777,
+  "pdf_page": 150
+ },
+ "CS.DBLK.700.T": {
+  "liste_fiyati_eur": 3318,
+  "pdf_page": 151
+ },
+ "CS.DBLK.1400.T": {
+  "liste_fiyati_eur": 4720,
+  "pdf_page": 151
+ },
+ "CS.DBL.700.T": {
+  "liste_fiyati_eur": 2927,
+  "pdf_page": 151
+ },
+ "CS.DBL.1400.T": {
+  "liste_fiyati_eur": 4180,
+  "pdf_page": 151
+ },
+ "CS.DBN.1400.T": {
+  "liste_fiyati_eur": 3893,
+  "pdf_page": 151
+ },
+ "CS.DBN.700.T": {
+  "liste_fiyati_eur": 2800,
+  "pdf_page": 151
+ },
+ "CS.DBNK.700.T": {
+  "liste_fiyati_eur": 3203,
+  "pdf_page": 151
+ },
+ "CS.DBNK.1400.T": {
+  "liste_fiyati_eur": 4422,
+  "pdf_page": 151
+ },
+ "CS.DBN.1400.ST": {
+  "liste_fiyati_eur": 3243,
+  "pdf_page": 152
+ },
+ "CS.DBN.700.ST": {
+  "liste_fiyati_eur": 2410,
+  "pdf_page": 152
+ },
+ "CS.DBNK.700.ST": {
+  "liste_fiyati_eur": 2725,
+  "pdf_page": 152
+ },
+ "CS.DBNK.1400.ST": {
+  "liste_fiyati_eur": 3646,
+  "pdf_page": 152
+ },
+ "CS.DBN.1400.ST.T": {
+  "liste_fiyati_eur": 3818,
+  "pdf_page": 152
+ },
+ "CS.DBN.700.ST.T": {
+  "liste_fiyati_eur": 2858,
+  "pdf_page": 152
+ },
+ "CS.DBNK.700.ST.T": {
+  "liste_fiyati_eur": 3300,
+  "pdf_page": 152
+ },
+ "CS.DBNK.1400.ST.T": {
+  "liste_fiyati_eur": 4307,
+  "pdf_page": 152
+ },
+ "CS.DBLK.700.M.KR": {
+  "liste_fiyati_eur": 3050,
+  "pdf_page": 153
+ },
+ "CS.DBL.700.M.KR": {
+  "liste_fiyati_eur": 2750,
+  "pdf_page": 153
+ },
+ "CS.DBL.1400.M.KR": {
+  "liste_fiyati_eur": 3863,
+  "pdf_page": 153
+ },
+ "CS.DBLK.1400.M.KR": {
+  "liste_fiyati_eur": 4300,
+  "pdf_page": 153
+ },
+ "CS.DBN.700.M.KR": {
+  "liste_fiyati_eur": 2413,
+  "pdf_page": 153
+ },
+ "CS.DBN.1400.M.KR": {
+  "liste_fiyati_eur": 3075,
+  "pdf_page": 153
+ },
+ "CS.DBNK.700.M.KR": {
+  "liste_fiyati_eur": 2663,
+  "pdf_page": 153
+ },
+ "CS.DBNK.1400.M.KR": {
+  "liste_fiyati_eur": 3588,
+  "pdf_page": 153
+ },
+ "CS.DBN.700.PN.AK": {
+  "liste_fiyati_eur": 4025,
+  "pdf_page": 154
+ },
+ "CS.DBNK.700.PN.AK": {
+  "liste_fiyati_eur": 4335,
+  "pdf_page": 154
+ },
+ "CS.DBN.700.AK": {
+  "liste_fiyati_eur": 2621,
+  "pdf_page": 154
+ },
+ "CS.DBNK.700.AK": {
+  "liste_fiyati_eur": 2815,
+  "pdf_page": 154
+ },
+ "CS.DBL.700.AK": {
+  "liste_fiyati_eur": 2900,
+  "pdf_page": 154
+ },
+ "CS.DBLK.700.AK": {
+  "liste_fiyati_eur": 3197,
+  "pdf_page": 154
+ },
+ "CS.DBNL.2100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 155,
+  "adaylar": [
+   6405,
+   6653,
+   7383,
+   8000
+  ]
+ },
+ "CS.DBNLK.2100": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 155,
+  "adaylar": [
+   7020,
+   7095,
+   8682,
+   9280
+  ]
+ },
+ "CS.DBNK.700.CM": {
+  "liste_fiyati_eur": 3508,
+  "pdf_page": 156
+ },
+ "CS.DBLK.700.CM": {
+  "liste_fiyati_eur": 3836,
+  "pdf_page": 156
+ },
+ "CS.DBL.700.CM": {
+  "liste_fiyati_eur": 3577,
+  "pdf_page": 156
+ },
+ "CS.DBN.700.CM": {
+  "liste_fiyati_eur": 3325,
+  "pdf_page": 156
+ },
+ "CS.DBNL.702": {
+  "liste_fiyati_eur": 3485,
+  "pdf_page": 157
+ },
+ "CS.DBNLK.702": {
+  "liste_fiyati_eur": 3750,
+  "pdf_page": 157
+ },
+ "CS.DBNL.1400": {
+  "liste_fiyati_eur": 4180,
+  "pdf_page": 157
+ },
+ "CS.DBNLK.1400": {
+  "liste_fiyati_eur": 4623,
+  "pdf_page": 157
+ },
+ "CS.BNK.700.SO": {
+  "liste_fiyati_eur": 2225,
+  "pdf_page": 157
+ },
+ "CS.DBN.600.SRP": {
+  "liste_fiyati_eur": 4025,
+  "pdf_page": 157
+ },
+ "CS.BNK.700.KSI.P": {
+  "liste_fiyati_eur": 2125,
+  "pdf_page": 158
+ },
+ "CS.ABA.6.2/1": {
+  "liste_fiyati_eur": 2190,
+  "pdf_page": 158
+ },
+ "CS.BNK.700.USI.P": {
+  "liste_fiyati_eur": 2050,
+  "pdf_page": 158
+ },
+ "CS.ABA.15.1/1": {
+  "liste_fiyati_eur": 2375,
+  "pdf_page": 158
+ },
+ "CS.TEZ.3.600": {
+  "liste_fiyati_eur": 2375,
+  "pdf_page": 159
+ },
+ "CS.TEZ.2.600": {
+  "liste_fiyati_eur": 1888,
+  "pdf_page": 159
+ },
+ "CS.TEZ.2D.600": {
+  "liste_fiyati_eur": 2335,
+  "pdf_page": 159
+ },
+ "CS.TEZ.3D.600": {
+  "liste_fiyati_eur": 2910,
+  "pdf_page": 159
+ },
+ "CS.TEZ.4.600": {
+  "liste_fiyati_eur": 3000,
+  "pdf_page": 159
+ },
+ "CS.TEZ.4D.600": {
+  "liste_fiyati_eur": 4037,
+  "pdf_page": 159
+ },
+ "CS.TEK.3.600": {
+  "liste_fiyati_eur": 2668,
+  "pdf_page": 160
+ },
+ "CS.TEK.2.600": {
+  "liste_fiyati_eur": 2191,
+  "pdf_page": 160
+ },
+ "CS.TEK.2D.600": {
+  "liste_fiyati_eur": 2772,
+  "pdf_page": 160
+ },
+ "CS.TEK.4D.600": {
+  "liste_fiyati_eur": 4380,
+  "pdf_page": 160
+ },
+ "CS.TEK.3D.600": {
+  "liste_fiyati_eur": 3283,
+  "pdf_page": 160
+ },
+ "CS.TEK.4.600": {
+  "liste_fiyati_eur": 3306,
+  "pdf_page": 160
+ },
+ "CS.TEZ.4.600.C": {
+  "liste_fiyati_eur": 3387,
+  "pdf_page": 165
+ },
+ "CS.TEZ.2.600.C": {
+  "liste_fiyati_eur": 2208,
+  "pdf_page": 165
+ },
+ "CS.TEZ.3.600.C": {
+  "liste_fiyati_eur": 2674,
+  "pdf_page": 165
+ },
+ "CS.TEK.4.600.C": {
+  "liste_fiyati_eur": 3847,
+  "pdf_page": 165
+ },
+ "CS.TEK.2.600.C": {
+  "liste_fiyati_eur": 2496,
+  "pdf_page": 165
+ },
+ "CS.TEK.3.600.C": {
+  "liste_fiyati_eur": 3117,
+  "pdf_page": 165
+ },
+ "CS.TEZ.1.700": {
+  "liste_fiyati_eur": 1840,
+  "pdf_page": 168
+ },
+ "CS.TEZ.1D.700": {
+  "liste_fiyati_eur": 2286,
+  "pdf_page": 168
+ },
+ "CS.TEK.1.700": {
+  "liste_fiyati_eur": 2128,
+  "pdf_page": 168
+ },
+ "CS.TEK.1D.700": {
+  "liste_fiyati_eur": 2732,
+  "pdf_page": 168
+ },
+ "CS.TEZ.3.700": {
+  "liste_fiyati_eur": 2500,
+  "pdf_page": 169
+ },
+ "CS.TEZ.2.700": {
+  "liste_fiyati_eur": 1950,
+  "pdf_page": 169
+ },
+ "CS.TEZ.2D.700": {
+  "liste_fiyati_eur": 2400,
+  "pdf_page": 169
+ },
+ "CS.TEZ.4D.700": {
+  "liste_fiyati_eur": 3775,
+  "pdf_page": 169
+ },
+ "CS.TEZ.3D.700": {
+  "liste_fiyati_eur": 2913,
+  "pdf_page": 169
+ },
+ "CS.TEZ.4.700": {
+  "liste_fiyati_eur": 3075,
+  "pdf_page": 169
+ },
+ "CS.TEK.3.700": {
+  "liste_fiyati_eur": 2755,
+  "pdf_page": 170
+ },
+ "CS.TEK.2D.700": {
+  "liste_fiyati_eur": 2944,
+  "pdf_page": 170
+ },
+ "CS.TEK.2.700": {
+  "liste_fiyati_eur": 2327,
+  "pdf_page": 170
+ },
+ "CS.TEK.3D.700": {
+  "liste_fiyati_eur": 3358,
+  "pdf_page": 170
+ },
+ "CS.TEK.4.700": {
+  "liste_fiyati_eur": 3433,
+  "pdf_page": 170
+ },
+ "CS.TEK.4D.700": {
+  "liste_fiyati_eur": 4192,
+  "pdf_page": 170
+ },
+ "CS.TEZ.4.700.C": {
+  "liste_fiyati_eur": 3473,
+  "pdf_page": 175
+ },
+ "CS.TEZ.2.700.C": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 175,
+  "adaylar": [
+   2156,
+   2243
+  ]
+ },
+ "CS.TEZ.3.700.C": {
+  "liste_fiyati_eur": 2766,
+  "pdf_page": 175
+ },
+ "CS.TEK.4.700.C": {
+  "liste_fiyati_eur": 4008,
+  "pdf_page": 175
+ },
+ "CS.TEK.2.700.C": {
+  "liste_fiyati_eur": null,
+  "pdf_page": 175,
+  "adaylar": [
+   2657,
+   2800
+  ]
+ },
+ "CS.TEK.3.700.C": {
+  "liste_fiyati_eur": 3215,
+  "pdf_page": 175
+ },
+ "CS.TEK.2.700.KMPK": {
+  "liste_fiyati_eur": 3738,
+  "pdf_page": 178
+ },
+ "CS.TEK.3.700.KMPK": {
+  "liste_fiyati_eur": 4375,
+  "pdf_page": 178
+ },
+ "CS.TEK.4.700.KMPK": {
+  "liste_fiyati_eur": 5238,
+  "pdf_page": 178
+ },
+ "CS.TEZ.2.700.KMPK": {
+  "liste_fiyati_eur": 3468,
+  "pdf_page": 178
+ },
+ "CS.TEZ.3.700.KMPK": {
+  "liste_fiyati_eur": 3940,
+  "pdf_page": 178
+ },
+ "CS.TEZ.4.700.KMPK": {
+  "liste_fiyati_eur": 4893,
+  "pdf_page": 178
+ },
+ "CS.CIK.4.700.AK": {
+  "liste_fiyati_eur": 3445,
+  "pdf_page": 179
+ },
+ "CS.CIK.3.700.AK": {
+  "liste_fiyati_eur": 2970,
+  "pdf_page": 179
+ },
+ "CS.CIK.2.700.AK": {
+  "liste_fiyati_eur": 2260,
+  "pdf_page": 179
+ },
+ "CS.CIH.4.700.AK": {
+  "liste_fiyati_eur": 3145,
+  "pdf_page": 179
+ },
+ "CS.CIH.3.700.AK": {
+  "liste_fiyati_eur": 2670,
+  "pdf_page": 179
+ },
+ "CS.CIH.2.700.AK": {
+  "liste_fiyati_eur": 2085,
+  "pdf_page": 179
+ },
+ "CS.CIK.4.700.SH.AK": {
+  "liste_fiyati_eur": 3845,
+  "pdf_page": 180
+ },
+ "CS.CIK.3.700.SH.AK": {
+  "liste_fiyati_eur": 3310,
+  "pdf_page": 180
+ },
+ "CS.CIK.2.700.SH.AK": {
+  "liste_fiyati_eur": 2535,
+  "pdf_page": 180
+ },
+ "CS.CIH.4.700.SH.AK": {
+  "liste_fiyati_eur": 3470,
+  "pdf_page": 180
+ },
+ "CS.CIH.3.700.SH.AK": {
+  "liste_fiyati_eur": 2995,
+  "pdf_page": 180
+ },
+ "CS.CIH.2.700.SH.AK": {
+  "liste_fiyati_eur": 2385,
+  "pdf_page": 180
+ },
+ "CS.CIH.3.600": {
+  "liste_fiyati_eur": 2254,
+  "pdf_page": 181
+ },
+ "CS.CIH.2.600": {
+  "liste_fiyati_eur": 2018,
+  "pdf_page": 181
+ },
+ "CS.CIH.2D.600": {
+  "liste_fiyati_eur": 2438,
+  "pdf_page": 181
+ },
+ "CS.CIH.4D.600": {
+  "liste_fiyati_eur": 3375,
+  "pdf_page": 181
+ },
+ "CS.CIH.3D.600": {
+  "liste_fiyati_eur": 2685,
+  "pdf_page": 181
+ },
+ "CS.CIH.4.600": {
+  "liste_fiyati_eur": 2737,
+  "pdf_page": 181
+ },
+ "CS.CIK.3.600": {
+  "liste_fiyati_eur": 2496,
+  "pdf_page": 182
+ },
+ "CS.CIK.2.600": {
+  "liste_fiyati_eur": 2150,
+  "pdf_page": 182
+ },
+ "CS.CIK.2D.600": {
+  "liste_fiyati_eur": 2732,
+  "pdf_page": 182
+ },
+ "CS.CIK.4D.600": {
+  "liste_fiyati_eur": 3692,
+  "pdf_page": 182
+ },
+ "CS.CIK.3D.600": {
+  "liste_fiyati_eur": 2870,
+  "pdf_page": 182
+ },
+ "CS.CIK.4.600": {
+  "liste_fiyati_eur": 2985,
+  "pdf_page": 182
+ },
+ "CS.CIH.2.600.120CM": {
+  "liste_fiyati_eur": 1943,
+  "pdf_page": 183
+ },
+ "CS.CIH.2.600.150CM": {
+  "liste_fiyati_eur": 2093,
+  "pdf_page": 183
+ },
+ "CS.CIH.2.600.160CM": {
+  "liste_fiyati_eur": 2143,
+  "pdf_page": 183
+ },
+ "CS.CIH.2D.600.120CM": {
+  "liste_fiyati_eur": 2363,
+  "pdf_page": 183
+ },
+ "CS.CIH.2D.600.150CM": {
+  "liste_fiyati_eur": 2513,
+  "pdf_page": 183
+ },
+ "CS.CIH.2D.600.160CM": {
+  "liste_fiyati_eur": 2563,
+  "pdf_page": 183
+ },
+ "CS.CIK.2.600.120CM": {
+  "liste_fiyati_eur": 2075,
+  "pdf_page": 183
+ },
+ "CS.CIK.2.600.150CM": {
+  "liste_fiyati_eur": 2225,
+  "pdf_page": 183
+ },
+ "CS.CIK.2.600.160CM": {
+  "liste_fiyati_eur": 2275,
+  "pdf_page": 183
+ },
+ "CS.CIK.2D.600.120CM": {
+  "liste_fiyati_eur": 2658,
+  "pdf_page": 183
+ },
+ "CS.CIK.2D.600.150CM": {
+  "liste_fiyati_eur": 2808,
+  "pdf_page": 183
+ },
+ "CS.CIK.2D.600.160CM": {
+  "liste_fiyati_eur": 2858,
+  "pdf_page": 183
+ },
+ "CS.CIH.3.600.200CM": {
+  "liste_fiyati_eur": 2330,
+  "pdf_page": 184
+ },
+ "CS.CIK.3.600.200CM": {
+  "liste_fiyati_eur": 2570,
+  "pdf_page": 184
+ },
+ "CS.CIH.3D.600.200CM": {
+  "liste_fiyati_eur": 2760,
+  "pdf_page": 184
+ },
+ "CS.CIK.3D.600.200CM": {
+  "liste_fiyati_eur": 2945,
+  "pdf_page": 184
+ },
+ "CS.CIK.4D.600.240CM": {
+  "liste_fiyati_eur": 3768,
+  "pdf_page": 184
+ },
+ "CS.CIH.4.600.240CM": {
+  "liste_fiyati_eur": 2788,
+  "pdf_page": 184
+ },
+ "CS.CIK.4.600.240CM": {
+  "liste_fiyati_eur": 3035,
+  "pdf_page": 184
+ },
+ "CS.CIH.4D.600.240CM": {
+  "liste_fiyati_eur": 3425,
+  "pdf_page": 184
+ },
+ "CS.CIH.3.700": {
+  "liste_fiyati_eur": 2496,
+  "pdf_page": 185
+ },
+ "CS.CIH.2.700": {
+  "liste_fiyati_eur": 2053,
+  "pdf_page": 185
+ },
+ "CS.CIH.2D.700": {
+  "liste_fiyati_eur": 2438,
+  "pdf_page": 185
+ },
+ "CS.CIH.4D.700": {
+  "liste_fiyati_eur": 3416,
+  "pdf_page": 185
+ },
+ "CS.CIH.3D.700": {
+  "liste_fiyati_eur": 2697,
+  "pdf_page": 185
+ },
+ "CS.CIH.4.700": {
+  "liste_fiyati_eur": 3117,
+  "pdf_page": 185
+ },
+ "CS.CIK.3.700": {
+  "liste_fiyati_eur": 2685,
+  "pdf_page": 186
+ },
+ "CS.CIK.2.700": {
+  "liste_fiyati_eur": 2225,
+  "pdf_page": 186
+ },
+ "CS.CIK.2D.700": {
+  "liste_fiyati_eur": 2783,
+  "pdf_page": 186
+ },
+ "CS.CIK.4D.700": {
+  "liste_fiyati_eur": 3749,
+  "pdf_page": 186
+ },
+ "CS.CIK.3D.700": {
+  "liste_fiyati_eur": 3030,
+  "pdf_page": 186
+ },
+ "CS.CIK.4.700": {
+  "liste_fiyati_eur": 3404,
+  "pdf_page": 186
+ },
+ "CS.CIH.2.700.120CM": {
+  "liste_fiyati_eur": 1978,
+  "pdf_page": 187
+ },
+ "CS.CIH.2.700.150CM": {
+  "liste_fiyati_eur": 2128,
+  "pdf_page": 187
+ },
+ "CS.CIH.2.700.160CM": {
+  "liste_fiyati_eur": 2178,
+  "pdf_page": 187
+ },
+ "CS.CIH.2D.700.120CM": {
+  "liste_fiyati_eur": 2363,
+  "pdf_page": 187
+ },
+ "CS.CIH.2D.700.150CM": {
+  "liste_fiyati_eur": 2513,
+  "pdf_page": 187
+ },
+ "CS.CIH.2D.700.160CM": {
+  "liste_fiyati_eur": 2563,
+  "pdf_page": 187
+ },
+ "CS.CIK.2.700.120CM": {
+  "liste_fiyati_eur": 2150,
+  "pdf_page": 187
+ },
+ "CS.CIK.2.700.150CM": {
+  "liste_fiyati_eur": 2300,
+  "pdf_page": 187
+ },
+ "CS.CIK.2.700.160CM": {
+  "liste_fiyati_eur": 2350,
+  "pdf_page": 187
+ },
+ "CS.CIK.2D.700.120CM": {
+  "liste_fiyati_eur": 2708,
+  "pdf_page": 187
+ },
+ "CS.CIK.2D.700.150CM": {
+  "liste_fiyati_eur": 2858,
+  "pdf_page": 187
+ },
+ "CS.CIK.2D.700.160CM": {
+  "liste_fiyati_eur": 2908,
+  "pdf_page": 187
+ },
+ "CS.CIH.3.700.200CM": {
+  "liste_fiyati_eur": 2570,
+  "pdf_page": 188
+ },
+ "CS.CIH.3D.700.200CM": {
+  "liste_fiyati_eur": 2773,
+  "pdf_page": 188
+ },
+ "CS.CIK.3.700.200CM": {
+  "liste_fiyati_eur": 2760,
+  "pdf_page": 188
+ },
+ "CS.CIK.3D.700.200CM": {
+  "liste_fiyati_eur": 3105,
+  "pdf_page": 188
+ },
+ "CS.CIK.4D.700.240CM": {
+  "liste_fiyati_eur": 3875,
+  "pdf_page": 188
+ },
+ "CS.CIH.4D.700.240CM": {
+  "liste_fiyati_eur": 3465,
+  "pdf_page": 188
+ },
+ "CS.CIH.4.700.240CM": {
+  "liste_fiyati_eur": 3168,
+  "pdf_page": 188
+ },
+ "CS.CIK.4.700.240CM": {
+  "liste_fiyati_eur": 3530,
+  "pdf_page": 188
+ },
+ "CS.TEK.3.600.E": {
+  "liste_fiyati_eur": 3013,
+  "pdf_page": 189
+ },
+ "CS.TEK.2D.600.E": {
+  "liste_fiyati_eur": 3100,
+  "pdf_page": 189
+ },
+ "CS.TEK.2.600.E": {
+  "liste_fiyati_eur": 2495,
+  "pdf_page": 189
+ },
+ "CS.TEK.4D.600.E": {
+  "liste_fiyati_eur": 4646,
+  "pdf_page": 189
+ },
+ "CS.TEK.4.600.E": {
+  "liste_fiyati_eur": 3700,
+  "pdf_page": 189
+ },
+ "CS.TEK.3D.600.E": {
+  "liste_fiyati_eur": 3496,
+  "pdf_page": 189
+ },
+ "CS.TEK.3.700.E": {
+  "liste_fiyati_eur": 3215,
+  "pdf_page": 190
+ },
+ "CS.TEK.2.700.E": {
+  "liste_fiyati_eur": 2657,
+  "pdf_page": 190
+ },
+ "CS.TEK.2D.700.E": {
+  "liste_fiyati_eur": 3473,
+  "pdf_page": 190
+ },
+ "CS.TEK.4D.700.E": {
+  "liste_fiyati_eur": 4795,
+  "pdf_page": 190
+ },
+ "CS.TEK.3D.700.E": {
+  "liste_fiyati_eur": 3605,
+  "pdf_page": 190
+ },
+ "CS.TEK.4.700.E": {
+  "liste_fiyati_eur": 3805,
+  "pdf_page": 190
+ },
+ "CS.KBP.2K.800.AC": {
+  "liste_fiyati_eur": 3530,
+  "pdf_page": 191
+ },
+ "CS.KBP.3.800.AC": {
+  "liste_fiyati_eur": 4094,
+  "pdf_page": 191
+ },
+ "CS.KBP.3K.800.AC": {
+  "liste_fiyati_eur": 4307,
+  "pdf_page": 191
+ },
+ "CS.KBP.2.800.AC": {
+  "liste_fiyati_eur": 3347,
+  "pdf_page": 191
+ },
+ "CS.TEK.3.700.CM.EBL": {
+  "liste_fiyati_eur": 3415,
+  "pdf_page": 191
+ },
+ "CS.TEZ.4.700.CM.EBL": {
+  "liste_fiyati_eur": 4135,
+  "pdf_page": 191
+ },
+ "CS.TEK.4.700.CM.EBL": {
+  "liste_fiyati_eur": 4295,
+  "pdf_page": 191
+ },
+ "CS.TEZ.3.700.CM.EBL": {
+  "liste_fiyati_eur": 3243,
+  "pdf_page": 191
+ },
+ "CS.TEZ.4.700.YM": {
+  "liste_fiyati_eur": 3916,
+  "pdf_page": 192
+ },
+ "CS.TEZ.2.700.YM": {
+  "liste_fiyati_eur": 2610,
+  "pdf_page": 192
+ },
+ "CS.TEZ.3.700.YM": {
+  "liste_fiyati_eur": 3283,
+  "pdf_page": 192
+ },
+ "CS.TEK.4.700.YM": {
+  "liste_fiyati_eur": 4278,
+  "pdf_page": 192
+ },
+ "CS.TEK.2.700.YM": {
+  "liste_fiyati_eur": 2880,
+  "pdf_page": 192
+ },
+ "CS.TEK.3.700.YM": {
+  "liste_fiyati_eur": 3542,
+  "pdf_page": 192
+ },
+ "CS.TEZ.4.700.MAKE.UP": {
+  "liste_fiyati_eur": 3732,
+  "pdf_page": 193
+ },
+ "CS.TEZ.2.700.MAKE.UP": {
+  "liste_fiyati_eur": 2887,
+  "pdf_page": 193
+ },
+ "CS.TEZ.3.700.MAKE.UP": {
+  "liste_fiyati_eur": 3070,
+  "pdf_page": 193
+ },
+ "CS.TEK.4.700.MAKE.UP": {
+  "liste_fiyati_eur": 4077,
+  "pdf_page": 193
+ },
+ "CS.TEK.2.700.MAKE.UP": {
+  "liste_fiyati_eur": 3157,
+  "pdf_page": 193
+ },
+ "CS.TEK.3.700.MAKE.UP": {
+  "liste_fiyati_eur": 3502,
+  "pdf_page": 193
+ },
+ "CS.TEZ.4.700.SH": {
+  "liste_fiyati_eur": 3634,
+  "pdf_page": 194
+ },
+ "CS.TEZ.2.700.SH": {
+  "liste_fiyati_eur": 2525,
+  "pdf_page": 194
+ },
+ "CS.TEZ.3.700.SH": {
+  "liste_fiyati_eur": 3185,
+  "pdf_page": 194
+ },
+ "CS.TEK.4.700.SH": {
+  "liste_fiyati_eur": 4135,
+  "pdf_page": 194
+ },
+ "CS.TEK.2.700.SH": {
+  "liste_fiyati_eur": 2840,
+  "pdf_page": 194
+ },
+ "CS.TEK.3.700.SH": {
+  "liste_fiyati_eur": 3542,
+  "pdf_page": 194
+ },
+ "CS.TEZ.4.700.SHS": {
+  "liste_fiyati_eur": 3560,
+  "pdf_page": 195
+ },
+ "CS.TEZ.2.700.SHS": {
+  "liste_fiyati_eur": 2540,
+  "pdf_page": 195
+ },
+ "CS.TEZ.3.700.SHS": {
+  "liste_fiyati_eur": 3070,
+  "pdf_page": 195
+ },
+ "CS.TEK.4.700.SHS": {
+  "liste_fiyati_eur": 3862,
+  "pdf_page": 195
+ },
+ "CS.TEK.2.700.SHS": {
+  "liste_fiyati_eur": 2668,
+  "pdf_page": 195
+ },
+ "CS.TEK.3.700.SHS": {
+  "liste_fiyati_eur": 3456,
+  "pdf_page": 195
+ },
+ "CS.KRP.2.700": {
+  "liste_fiyati_eur": 3070,
+  "pdf_page": 196
+ },
+ "CS.PIK.150": {
+  "liste_fiyati_eur": 3717,
+  "pdf_page": 196
+ },
+ "CS.PIZ.200": {
+  "liste_fiyati_eur": 4220,
+  "pdf_page": 196
+ },
+ "CS.PIK.200": {
+  "liste_fiyati_eur": 4433,
+  "pdf_page": 196
+ },
+ "CS.PIZ.150": {
+  "liste_fiyati_eur": 3530,
+  "pdf_page": 196
+ },
+ "CS.GRN.186": {
+  "liste_fiyati_eur": 1460,
+  "pdf_page": 197
+ },
+ "CS.GRN.210": {
+  "liste_fiyati_eur": 1541,
+  "pdf_page": 197
+ },
+ "CS.GRN.141": {
+  "liste_fiyati_eur": 1311,
+  "pdf_page": 197
+ },
+ "CS.GRN.120": {
+  "liste_fiyati_eur": 1277,
+  "pdf_page": 197
+ },
+ "CS.GRNK.186": {
+  "liste_fiyati_eur": 1553,
+  "pdf_page": 197
+ },
+ "CS.GRNK.210": {
+  "liste_fiyati_eur": 1610,
+  "pdf_page": 197
+ },
+ "CS.GRNK.141": {
+  "liste_fiyati_eur": 1380,
+  "pdf_page": 197
+ },
+ "CS.GRNK.120": {
+  "liste_fiyati_eur": 1357,
+  "pdf_page": 197
+ },
+ "CS.GRNK.151": {
+  "liste_fiyati_eur": 1438,
+  "pdf_page": 197
+ },
+ "CS.GRN.151": {
+  "liste_fiyati_eur": 1363,
+  "pdf_page": 197
+ },
+ "CS.B.350": {
+  "liste_fiyati_eur": 2153,
+  "pdf_page": 198
+ },
+ "CS.B.250": {
+  "liste_fiyati_eur": 1675,
+  "pdf_page": 198
+ },
+ "CS.B.150": {
+  "liste_fiyati_eur": 1175,
+  "pdf_page": 198
+ },
+ "CS.B.350.SK": {
+  "liste_fiyati_eur": 2254,
+  "pdf_page": 198
+ },
+ "CS.B.250.SK": {
+  "liste_fiyati_eur": 1765,
+  "pdf_page": 198
+ },
+ "CS.ARN.40": {
+  "liste_fiyati_eur": 2075,
+  "pdf_page": 200
+ },
+ "CS.SBL.4562": {
+  "liste_fiyati_eur": 1553,
+  "pdf_page": 200
+ },
+ "_meta": {
+  "kaynak": "CSA_KATALOG_2025_GUNCEL.pdf",
+  "para_birimi": "EUR",
+  "iskonto_yuzde": 58,
+  "kar_yuzde": 10,
+  "not": "Satış = liste × 0.42 × 1.10, üzerine KDV %20 (TCMB efektif satış)",
+  "cakisan_kodlar": {
+   "KRCS.COM": [
+    216,
+    249,
+    384
+   ],
+   "CS.DBNL.2100": [
+    6405,
+    6653,
+    7383,
+    8000
+   ],
+   "CS.DBNLK.2100": [
+    7020,
+    7095,
+    8682,
+    9280
+   ],
+   "CS.TEZ.2.700.C": [
+    2156,
+    2243
+   ],
+   "CS.TEK.2.700.C": [
+    2657,
+    2800
+   ]
+  }
+ }
+}
