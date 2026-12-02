@@ -1,0 +1,1199 @@
+{
+ "inoks": [],
+ "cafemarkt": [],
+ "kariyer": [],
+ "kardes": [],
+ "uretici_kodu": [],
+ "bulunamadi": [
+  {
+   "sku": "KRCS.UKMO.32",
+   "ad": "Karacasan Eko Serisi Et Kıyma Makinası, 240x560x360 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UKMO.32P",
+   "ad": "Karacasan Eko Serisi Et Kıyma Makinası, 240x560x360 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.AMPD.28",
+   "ad": "Karacasan Blender, 27x18x28 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.APKE",
+   "ad": "Karacasan Dizden Kumandalı Evye, 500x500x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.CM.01",
+   "ad": "Karacasan Çorba Makinası",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.CM.02",
+   "ad": "Karacasan Çorba Makinası",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.DKE.50",
+   "ad": "Karacasan Dizden Kumandalı Evye, 500x500x350 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.DKPFE.10",
+   "ad": "Karacasan 10 Tepsi Dijital Pattesserie Dönerli Fırın, 1020x1020x1080 mm",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.DO.01",
+   "ad": "Karacasan Devirmeli Öğütücü",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.DOLG.3",
+   "ad": "Karacasan Gazlı Lavataş Döner Ocağı, 520x750x930 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.DOLG.4",
+   "ad": "Karacasan Gazlı Lavataş Döner Ocağı, 520x750x1200 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDBE.490",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Sos Benmari, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDBE.890",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Sos Benmari, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFE.490",
+   "ad": "Karacasan 900 Edge Serisi Edge Elektrikli Fritöz, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFE.890",
+   "ad": "Karacasan 900 Edge Serisi Edge Elektrikli Fritöz, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Fritöz, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Fritöz, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Fritöz, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDFGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Fritöz, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDMHE.490",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Makarna Haşlama, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDNAT.490",
+   "ad": "Karacasan 900 Edge Serisi Nötr Ara Tezgah, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDNAT.890",
+   "ad": "Karacasan 900 Edge Serisi Nötr Ara Tezgah, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOE.1290",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Ocak, 1200x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOE.490",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Ocak, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOE.890",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Ocak, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDOGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Ocak, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDPE.490",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Patates Dinlendirme, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDWOG.490",
+   "ad": "Karacasan 900 Edge Serisi Wok Ocağı, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDWOG.890",
+   "ad": "Karacasan 900 Edge Serisi Wok Ocağı, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDWOGL.490",
+   "ad": "Karacasan 900 Edge Serisi Wok Ocağı, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EDWOGL.890",
+   "ad": "Karacasan 900 Edge Serisi Wok Ocağı, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFG.5",
+   "ad": "Karacasan Gazlı Tekli Ekonomik Fritöz, 270x430x350 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFG.55",
+   "ad": "Karacasan Gazlı Çiftli Ekonomik Fritöz, 540x430x350 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFG.8",
+   "ad": "Karacasan Gazlı Tekli Ekonomik Fritöz, 350x430x350 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFG.88",
+   "ad": "Karacasan Gazlı Çiftli Ekonomik Fritöz, 700x430x350 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFGL.5",
+   "ad": "Karacasan Gazlı Tekli Ekonomik Fritöz, 270x430x350 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFGL.55",
+   "ad": "Karacasan Gazlı Çiftli Ekonomik Fritöz, 540x430x350 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFGL.8",
+   "ad": "Karacasan Gazlı Tekli Ekonomik Fritöz, 350x430x350 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFGL.88",
+   "ad": "Karacasan Gazlı Çiftli Ekonomik Fritöz, 700x430x350 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOE.1270",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Kuzine, 1200x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOE.1290",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Kuzine, 1200x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Kuzine, 800x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOE.890",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Kuzine, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Kuzine, 1200x700x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Kuzine, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Kuzine, 800x700x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Kuzine, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Kuzine, 1200x700x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Kuzine, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Kuzine, 800x700x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EFOGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Kuzine, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDLDGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPE.490",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Düz Pleyt Izgara, 400x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPE.890",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Düz Pleyt Izgara, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDPGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Düz Pleyt Izgara, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDSDGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTE.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTE.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Sulu Döküm Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTG.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTGL.490",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDTGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDYE.890",
+   "ad": "Karacasan 900 Edge Serisi Elektrikli Yarı Kanallı Izgara, 800x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDYG.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDYG.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Yarı Kanallı Izgara, 800x900x850 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDYGL.1290",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZDYGL.890",
+   "ad": "Karacasan 900 Edge Serisi Gazlı Yarı Kanallı Izgara, 800x900x850 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Lavataş Izgara, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDG.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Lavataş Izgara, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDGL.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZLDGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Dökümlü Lavataş Izgara, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Düz Pleyt Izgara, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Düz Pleyt Izgara, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPG.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPGL.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZPGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDG.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDGL.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZSDGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Sulu Izgara, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Tam Kanallı Izgara, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Tam Kanallı Izgara, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTG.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTGL.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZTGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Tam Kanallı Izgara, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZYE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Yarı Kanallı Izgara, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZYG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZYG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Yarı Kanallı Izgara, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZYGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.EIZYGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Yarı Kanallı Izgara, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESAD.1270",
+   "ad": "Karacasan 700 Edge Serisi Set Altı Dolap, 1200x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESAD.470",
+   "ad": "Karacasan 700 Edge Serisi Set Altı Dolap, 400x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESAD.870",
+   "ad": "Karacasan 700 Edge Serisi Set Altı Dolap, 800x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESBE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Sos Benmari, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESBE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Sos Benmari, 635x510x200 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESMHE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Makarna Haşlama, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESNAT.470",
+   "ad": "Karacasan 700 Edge Serisi Nötr Ara Tezgah, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESNAT.870",
+   "ad": "Karacasan 700 Edge Serisi Nötr Ara Tezgah, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOE.1270",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Ocak, 1200x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Ocak, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOE.870",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Ocak, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOG.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 1200x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOG.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOG.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOGL.1270",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 1200x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOGL.470",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESOGL.870",
+   "ad": "Karacasan 700 Edge Serisi Gazlı Ocak, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESPDE.470",
+   "ad": "Karacasan 700 Edge Serisi Elektrikli Patates Dinlendirme, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESWOG.470",
+   "ad": "Karacasan 700 Edge Serisi Wok Ocağı, 400x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESWOG.870",
+   "ad": "Karacasan 700 Edge Serisi Wok Ocağı, 800x700x300 mm, Doğalgazlı",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESWOGL.470",
+   "ad": "Karacasan 700 Edge Serisi Wok Ocağı, 400x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.ESWOGL.870",
+   "ad": "Karacasan 700 Edge Serisi Wok Ocağı, 800x700x300 mm, LPG",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.IZDYE.1290",
+   "ad": "Karacasan 900 Serisi Elektrikli Yarı Kanallı Izgara, 1200x900x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.IZPG.1290",
+   "ad": "Karacasan 900 Serisi Üç Hazneli Gazlı Düz Pleyt Izgara, 1200x900x300 mm, Doğalgazlı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZPG.890",
+   "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Düz Pleyt Izgara, 800x900x300 mm, Doğalgazlı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZPGL.1290",
+   "ad": "Karacasan 900 Serisi Üç Hazneli Gazlı Düz Pleyt Izgara, 1200x900x300 mm, LPG",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZPGL.890",
+   "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Düz Pleyt Izgara, 800x900x300 mm, LPG",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZSE.470",
+   "ad": "Karacasan 700 Serisi Elektrikli Sulu Izgara, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.IZSE.870",
+   "ad": "Karacasan 700 Serisi Elektrikli Sulu Izgara, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.IZTE.1270",
+   "ad": "Karacasan 700 Serisi Elektrikli Tam Kanallı Izgara, 1200x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.IZTG.1290",
+   "ad": "Karacasan 900 Serisi Üç Hazneli Gazlı Tam Kanallı Izgara, 1200x900x300 mm, Doğalgazlı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZTG.490",
+   "ad": "Karacasan 900 Serisi Tek Hazneli Gazlı Tam Kanallı Izgara, 400x900x300 mm, Doğalgazlı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZTG.890",
+   "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Tam Kanallı Izgara, 800x900x300 mm, Doğalgazlı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZTGL.1290",
+   "ad": "Karacasan 900 Serisi Üç Hazneli Gazlı Tam Kanallı Izgara, 1200x900x300 mm, LPG",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZTGL.490",
+   "ad": "Karacasan 900 Serisi Tek Hazneli Gazlı Tam Kanallı Izgara, 400x900x300 mm, LPG",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.IZTGL.890",
+   "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Tam Kanallı Izgara, 800x900x300 mm, LPG",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.SAD.1270",
+   "ad": "Karacasan 700 Serisi Set Altı Dolap, 1200x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SAD.470",
+   "ad": "Karacasan 700 Serisi Set Altı Dolap, 400x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SAD.870",
+   "ad": "Karacasan 700 Serisi Set Altı Dolap, 800x700x500 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SDM.01",
+   "ad": "Karacasan Soğan Doğrama Makinası",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SMPD.27",
+   "ad": "Karacasan Blender, 37x27x37 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SMPD.30",
+   "ad": "Karacasan Streç Makinası, 15x20x30 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SMPD.32",
+   "ad": "Karacasan Streç Makinası, 27x22x40 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SNAT.470",
+   "ad": "Karacasan 700 Serisi Nötr Ara Tezgah, 400x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SNAT.870",
+   "ad": "Karacasan 700 Serisi Nötr Ara Tezgah, 800x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SOE.1270",
+   "ad": "Karacasan 700 Serisi Elektrikli Ocak, 1200x700x300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.SPRD.1",
+   "ad": "Karacasan Duvardan Çıkışlı Su Spreyi",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.SPRD.2",
+   "ad": "Karacasan Duvardan Çıkışlı Su Spreyi",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.SPRT.1",
+   "ad": "Karacasan Tezgahtan Çıkışlı Su Spreyi",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.SPRT.2",
+   "ad": "Karacasan Tezgahtan Çıkışlı Su Spreyi",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.SSUT.1270",
+   "ad": "Karacasan Set Üstü Sıcak Servis Ünitesi, 1200x700x350 mm",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.STK.02",
+   "ad": "Karacasan Portakal Sıkma Makinası",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.STM.03",
+   "ad": "Karacasan Portakal Sıkma Makinası",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.STUE.1570-304",
+   "ad": "Karacasan Elektrikli Benmari",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.STUE.1870-304",
+   "ad": "Karacasan Elektrikli Benmari",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.TB.050",
+   "ad": "Karacasan Tabak Isıtıcı, 1200x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.TB.051",
+   "ad": "Karacasan Tabak Isıtıcı, 1400x700x850 mm",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.TB.053",
+   "ad": "Karacasan Tabak Isıtıcı, 1600x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.TB.054",
+   "ad": "Karacasan Tabak Isıtıcı, 1800x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.TB.055",
+   "ad": "Karacasan Tabak Isıtıcı, 2000x700x850 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UEK.01",
+   "ad": "Karacasan Bread Slıcıng Machıne (regular), 720x770x1090 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UKT.01M",
+   "ad": "Karacasan Et Tavuk Kesme Testeresi, 360x550x920 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UKT.01T",
+   "ad": "Karacasan Et Tavuk Kesme Testeresi, 360x550x920 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UKT.02M",
+   "ad": "Karacasan Et Tavuk Kesme Testeresi, 360x550x920 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UKT.02T",
+   "ad": "Karacasan Et Tavuk Kesme Testeresi, 360x550x920 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UPM.20T-2",
+   "ad": "Karacasan Planetary Mıxer (double Cycle), 590x700x1020 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UPM.30T-2",
+   "ad": "Karacasan (çift Devirli), 700x900x1300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UPM.40T-2",
+   "ad": "Karacasan Planetary Mıxer (double Cycle), 700x900x1300 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UPM.60T-2",
+   "ad": "Karacasan (çift Devirli), 700x940x1360 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USD.02T",
+   "ad": "Karacasan Ayaklı Sebze Doğrama, 490x660x400 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USH.10",
+   "ad": "Karacasan Spıral Dough Kneader (1, 670x640x400 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USH.15",
+   "ad": "Karacasan Spıral Dough Kneader (1 Engı-, 430x710x800 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USH.25",
+   "ad": "Karacasan Spıral Dough Kneader (2, 530x1050x1060 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USH.35",
+   "ad": "Karacasan (2 Motorlu 2 Devirli), 630x1140x1100 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.USH.50",
+   "ad": "Karacasan (2 Motorlu 2 Devirli), 740x1180x1360 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.01M",
+   "ad": "Karacasan Ayaklı Zırh Makinası(220 V), 470x660x1000 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.01T",
+   "ad": "Karacasan Ayaklı Zırh Makinası(380v), 470x660x1000 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.02M",
+   "ad": "Karacasan Zırh Makinası(220 V), 490x660x400 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.02T",
+   "ad": "Karacasan Zırh Makinası(380 V), 490x660x400 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.03M",
+   "ad": "Karacasan Zırh Makinası(220 V), 410x610x350 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.UZK.03T",
+   "ad": "Karacasan Zırh Makinası(380 V), 410x610x350 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.CIH.2.600.150CM",
+   "ad": "CSA CS-CIH 2-600-150CM 2 Kapılı 150 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.2.700.150CM",
+   "ad": "CSA CS-CIH 2-700-150CM 2 Kapılı 150 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.2.700.SH.AK",
+   "ad": "CSA CS-CIH 2-700-SH-AK 2 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.2D.600.150CM",
+   "ad": "CSA CS-CIH 2D-600-150CM 2 Kapılı 150 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.2D.700.150CM",
+   "ad": "CSA CS-CIH 2D-700-150CM 2 Kapılı 150 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.3.600.200CM",
+   "ad": "CSA CS-CIH 3-600-200CM 3 Kapılı 200 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.3.700.200CM",
+   "ad": "CSA CS-CIH 3-700-200CM 3 Kapılı 200 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.3.700.SH.AK",
+   "ad": "CSA CS-CIH 3-700-SH-AK 3 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.3D.600.200CM",
+   "ad": "CSA CS-CIH 3D-600-200CM 3 Kapılı 200 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.3D.700.200CM",
+   "ad": "CSA CS-CIH 3D-700-200CM 3 Kapılı 200 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIH.4.700.SH.AK",
+   "ad": "CSA CS-CIH 4-700-SH-AK 4 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.2.600.150CM",
+   "ad": "CSA CS-CIK 2-600-150CM 2 Kapılı 150 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.2.700.150CM",
+   "ad": "CSA CS-CIK 2-700-150CM 2 Kapılı 150 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.2.700.SH.AK",
+   "ad": "CSA CS-CIK 2-700-SH-AK 2 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.2D.600.150CM",
+   "ad": "CSA CS-CIK 2D-600-150CM 2 Kapılı 150 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.2D.700.150CM",
+   "ad": "CSA CS-CIK 2D-700-150CM 2 Kapılı 150 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.3.600.200CM",
+   "ad": "CSA CS-CIK 3-600-200CM 3 Kapılı 200 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.3.700.200CM",
+   "ad": "CSA CS-CIK 3-700-200CM 3 Kapılı 200 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.3.700.SH.AK",
+   "ad": "CSA CS-CIK 3-700-SH-AK 3 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.3D.600.200CM",
+   "ad": "CSA CS-CIK 3D-600-200CM 3 Kapılı 200 cm Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.3D.700.200CM",
+   "ad": "CSA CS-CIK 3D-700-200CM 3 Kapılı 200 cm Derin Cihaz Altı Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.CIK.4.700.SH.AK",
+   "ad": "CSA CS-CIK 4-700-SH-AK 4 Kapılı Hazırlık Üstlü Alttan Motorlu Yatay Buzdolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.DBL.700.CM",
+   "ad": "CSA CS-DBL 700-CM Dikey Çekmeceli Derin Dondurucu, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBLK.700.CM",
+   "ad": "CSA CS-DBLK 700-CM Dikey Çekmeceli Derin Dondurucu, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBN.600.SRP",
+   "ad": "CSA CS-DBN 600-SRP Şarap Dolabı, 70x71x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBN.700.CM",
+   "ad": "CSA CS-DBN 700-CM Çekmeceli Dikey Buzdolabı, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBN.700.PN.AK",
+   "ad": "CSA CS-DBN 700-PN-AK Dikey Buzdolabı, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBNK.700.CM",
+   "ad": "CSA CS-DBNK 700-CM Çekmeceli Dikey Buzdolabı, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.DBNK.700.PN.AK",
+   "ad": "CSA CS-DBNK 700-PN-AK Dikey Buzdolabı, 70x81x207 cm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "CS.TEK.4.700.CM.EBL",
+   "ad": "CSA CS-TEK 4-700-CM-EBL 4 Kapılı Çift Bölmeli Et & Balık Dolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "CS.TEZ.4.700.CM.EBL",
+   "ad": "CSA CS-TEZ 4-700-CM-EBL 4 Kapılı Çift Bölmeli Et & Balık Dolabı",
+   "onceki": "noimg"
+  },
+  {
+   "sku": "KRCS.BRD.1000",
+   "ad": "Karacasan Bulaşık Makinesi, 475x525x745 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.BYM.1000",
+   "ad": "Karacasan Bulaşık Makinesi, 720x830x1480 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.BYM.500",
+   "ad": "Karacasan Bulaşık Makinesi, 600x650x810 mm",
+   "onceki": "pdf"
+  },
+  {
+   "sku": "KRCS.KKEMP.2000",
+   "ad": "Karacasan Bulaşık Makinesi, 1900x837x2000 mm",
+   "onceki": "pdf"
+  }
+ ]
+}

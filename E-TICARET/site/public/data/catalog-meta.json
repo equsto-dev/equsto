@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-02T14-23-33",
-  "rebuiltAt": "2026-12-02T14:23:33.292Z",
-  "ekipmanlar": 17288,
-  "withImage": 17105,
+  "version": "2026-12-02T14-29-25",
+  "rebuiltAt": "2026-12-02T14:29:25.179Z",
+  "ekipmanlar": 17289,
+  "withImage": 17122,
   "brands": 135,
   "deptCounts": {
     "araba": 92,
@@ -17,7 +17,7 @@
     "pisirme": 5097,
     "servis": 520,
     "set-ustu-mutfak": 1510,
-    "sogutma": 2444,
+    "sogutma": 2445,
     "tasima": 173,
     "tezgah": 566,
     "yikama": 913
@@ -26,5 +26,5 @@
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1629
+  "productsEnStale": 1630
 }

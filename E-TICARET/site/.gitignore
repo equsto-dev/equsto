@@ -176,4 +176,6 @@ scripts/seo/input/**/*.csv
 !public/images/catalog/csa/web/**
 !public/images/catalog/csa/pdf/
 !public/images/catalog/csa/pdf/**
+!public/images/catalog/csa/web2/
+!public/images/catalog/csa/web2/**
 !public/images/catalog/pimak/**

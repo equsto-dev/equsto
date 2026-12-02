@@ -1,24 +1,8 @@
 {
-  "kur": 55.5636,
+  "kur": 55.3261,
   "silinen_katalogda_yok": [],
   "tekrar_silinen": [],
   "eklenen": [
-    {
-      "sku": "CS.ABA.15.1/1",
-      "ad": "CSA CS-ABA 15-1/1 Elektrikli Banket Arabası, 59x87x155 cm",
-      "dept": "sogutma",
-      "liste": 2375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "CS.ABA.6.2/1",
-      "ad": "CSA CS-ABA 6-2/1 Elektrikli Banket Arabası, 84x92x109 cm",
-      "dept": "sogutma",
-      "liste": 2190,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
     {
       "sku": "CS.CIH.2.600.150CM",
       "ad": "CSA CS-CIH 2-600-150CM 2 Kapılı 150 cm Cihaz Altı Buzdolabı",
@@ -252,14 +236,6 @@
       "gorsel": 1
     },
     {
-      "sku": "CS.TEK.3.700.SHS",
-      "ad": "CSA CS-TEK 3-700-SHS 3 Kapılı Havuzlu Salad Bar",
-      "dept": "sogutma",
-      "liste": 3456,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
       "sku": "CS.TEK.4.700.CM.EBL",
       "ad": "CSA CS-TEK 4-700-CM-EBL 4 Kapılı Çift Bölmeli Et & Balık Dolabı",
       "dept": "sogutma",
@@ -268,12 +244,12 @@
       "gorsel": 0
     },
     {
-      "sku": "CS.TEZ.3.700.SHS",
-      "ad": "CSA CS-TEZ 3-700-SHS 3 Kapılı Havuzlu Salad Bar",
+      "sku": "CS.TEZ.2.700.C",
+      "ad": "CSA CS-TEZ 2-700-C 2 Kapılı Camlı Derin Tezgah Tipi Buzdolabı",
       "dept": "sogutma",
-      "liste": 3070,
+      "liste": 2243,
       "kaynak": "resmi-site",
-      "gorsel": 0
+      "gorsel": 3
     },
     {
       "sku": "CS.TEZ.4.700.CM.EBL",
@@ -288,38 +264,6 @@
       "ad": "Karacasan Blender, 27x18x28 cm",
       "dept": "pisirme",
       "liste": 315,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOG.10",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2662,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOG.8",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1080 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2194,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOGL.10",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2687,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOGL.8",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1080 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2219,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -372,62 +316,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.COM.120",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 204,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.60",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.80",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 183,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.DKBO.1470",
-      "ad": "Karacasan Double Cupboard",
-      "dept": "pisirme",
-      "liste": 3196,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBO.770",
-      "ad": "Karacasan Wıth Cupboard",
-      "dept": "pisirme",
-      "liste": 1740,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBOL.1470",
-      "ad": "Karacasan Elektrikli Yer Ocağı",
-      "dept": "pisirme",
-      "liste": 3220,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBOL.770",
-      "ad": "Karacasan Wıth Cupboard",
-      "dept": "pisirme",
-      "liste": 1765,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.DKE.50",
       "ad": "Karacasan Dizden Kumandalı Evye, 500x500x350 mm",
       "dept": "pisirme",
@@ -444,106 +332,10 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.DKZE.1010.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1060.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 1755,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1460.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 2370,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1510.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3780,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.880.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 800x800x850 mm",
-      "dept": "pisirme",
-      "liste": 2625,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DNAT.490",
-      "ad": "Karacasan 900 Serisi Nötr Ara Tezgah, 400x900x850 mm",
-      "dept": "pisirme",
-      "liste": 750,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DNAT.890",
-      "ad": "Karacasan 900 Serisi Nötr Ara Tezgah, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1080,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.DO.01",
       "ad": "Karacasan Devirmeli Öğütücü",
       "dept": "pisirme",
       "liste": 1100,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Ocak, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 3360,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3420,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3445,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1495,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2485,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -560,30 +352,6 @@
       "ad": "Karacasan Gazlı Lavataş Döner Ocağı, 520x750x1200 mm, Doğalgazlı",
       "dept": "pisirme",
       "liste": 3468,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOG.890",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 800x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2176,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1441,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2201,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -1476,14 +1244,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.EOG.6",
-      "ad": "Karacasan Gazlı Ekonomik Ocak, 800x600x180 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 720,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
       "sku": "KRCS.ESAD.1270",
       "ad": "Karacasan 700 Edge Serisi Set Altı Dolap, 1200x700x500 mm",
       "dept": "pisirme",
@@ -1520,54 +1280,6 @@
       "ad": "Karacasan 700 Edge Serisi Elektrikli Sos Benmari, 635x510x200 mm",
       "dept": "pisirme",
       "liste": 1250,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFE.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Elektrikli Fritöz, 400x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1275,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFE.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Elektrikli Fritöz, 800x700x300 mm",
-      "dept": "pisirme",
-      "liste": 2125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFG.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1675,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFG.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 800x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2723,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFGL.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1700,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFGL.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2748,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -1708,322 +1420,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.FKRPE.1",
-      "ad": "Karacasan Elektrikli Krep Ve Pancake, 400x400x150 mm",
-      "dept": "pisirme",
-      "liste": 385,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.FKRPGL.1",
-      "ad": "Karacasan Gazlı Krep Ve Pancake, 400x400x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 400,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.FOE.1270",
-      "ad": "Karacasan 700 Serisi Elektrikli Gemi Kuzine, 1200x700x850 mm",
-      "dept": "pisirme",
-      "liste": 3025,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.FOGL.1290",
-      "ad": "Karacasan 900 Serisi 6 Göz Gazlı Kuzine, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 4075,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.FST.4060",
-      "ad": "Karacasan Fırın Alt Standı - 10 Tepsi Kızaklı (40x60), 910x1010x850 mm",
-      "dept": "pisirme",
-      "liste": 660,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.GSKZE.870",
-      "ad": "Karacasan 700 Serisi Elektrikli Gemi Kuzine, 800x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2925,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.HSIE.2",
-      "ad": "Karacasan Elektrikli Salamander, 600x700x550 mm",
-      "dept": "pisirme",
-      "liste": 875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDG.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3475,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.490",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1495,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.890",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2291,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Düz Pleyt Izgara, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2746,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPE.890",
-      "ad": "Karacasan 900 Serisi Elektrikli Düz Pleyt Izgara, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2130,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3210,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3235,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1435,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2185,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3766,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3791,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1931,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2836,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTE.490",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 400x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZDTE.890",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2206,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3360,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.490",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1456,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.890",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2190,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3385,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1481,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2215,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZDYE.1290",
       "ad": "Karacasan 900 Serisi Elektrikli Yarı Kanallı Izgara, 1200x900x850 mm",
       "dept": "pisirme",
       "liste": 2782,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3300,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3325,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2215,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDG.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2926,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2525,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2951,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1700,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPE.870",
-      "ad": "Karacasan 700 Serisi Elektrikli Düz Pleyt Izgara, 800x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1350,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -2036,28 +1436,12 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.IZPG.870",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1426,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZPG.890",
       "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Düz Pleyt Izgara, 800x900x300 mm, Doğalgazlı",
       "dept": "pisirme",
       "liste": 1696,
       "kaynak": "resmi-site",
       "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZPGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2350,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
     },
     {
       "sku": "KRCS.IZPGL.1290",
@@ -2068,52 +1452,12 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.IZPGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1025,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZPGL.890",
       "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Düz Pleyt Izgara, 800x900x300 mm, LPG",
       "dept": "pisirme",
       "liste": 1721,
       "kaynak": "resmi-site",
       "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZSDGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZSDGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1275,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZSDGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1965,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
     },
     {
       "sku": "KRCS.IZSE.470",
@@ -2136,14 +1480,6 @@
       "ad": "Karacasan 700 Serisi Elektrikli Tam Kanallı Izgara, 1200x700x300 mm",
       "dept": "pisirme",
       "liste": 2400,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZTE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 1290x900x300 mm",
-      "dept": "pisirme",
-      "liste": 2416,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -2172,28 +1508,12 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.IZTGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2525,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZTGL.1290",
       "ad": "Karacasan 900 Serisi Üç Hazneli Gazlı Tam Kanallı Izgara, 1200x900x300 mm, LPG",
       "dept": "pisirme",
       "liste": 2981,
       "kaynak": "resmi-site",
       "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZTGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1030,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
     },
     {
       "sku": "KRCS.IZTGL.490",
@@ -2204,14 +1524,6 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.IZTGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZTGL.890",
       "ad": "Karacasan 900 Serisi Çift Hazneli Gazlı Tam Kanallı Izgara, 800x900x300 mm, LPG",
       "dept": "pisirme",
@@ -2220,314 +1532,10 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.IZYG.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZYGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2400,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZYGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFE.2",
-      "ad": "Karacasan Elektrikli Kumpir Makinesi, 500x700x750 mm",
-      "dept": "pisirme",
-      "liste": 1890,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFE.3",
-      "ad": "Karacasan Elektrikli Kumpir Makinesi, 500x700x980 mm",
-      "dept": "pisirme",
-      "liste": 2115,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFG.2",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x950 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1665,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFG.3",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x1200 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFGL.2",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x950 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1690,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFGL.3",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x1200 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1825,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.KKEMP.2000",
       "ad": "Karacasan Bulaşık Makinesi, 1900x837x2000 mm",
       "dept": "yikama",
       "liste": 16500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KKME.1",
-      "ad": "Karacasan Kumda Kahve Makinası",
-      "dept": "pisirme",
-      "liste": 246,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KKME.2",
-      "ad": "Karacasan Kumda Kahve Makinası",
-      "dept": "pisirme",
-      "liste": 496,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KPFE.4060",
-      "ad": "Karacasan Dijital/manuel Patısserıe Fırını, 820x1160x1040 mm",
-      "dept": "pisirme",
-      "liste": 5550,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPG.1",
-      "ad": "Karacasan Gazlı Krep, 360x460x150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 263,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPG.2",
-      "ad": "Karacasan Gazlı Krep, 750x460x150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 505,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPGL.1",
-      "ad": "Karacasan Gazlı Krep, 360x460x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 288,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPGL.2",
-      "ad": "Karacasan Gazlı Krep, 750x460x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 530,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1010.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3390,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1060.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 2670,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1460.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 3000,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1510.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 4500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.880.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 800x800x850 mm",
-      "dept": "pisirme",
-      "liste": 3240,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1060.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1050,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1460.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1246,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1510.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1906,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZGL.1060.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1000x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1075,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZGL.1510.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1500x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1930,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.MKDFE.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Fırın Dijital, 1000x1387x1967 mm",
-      "dept": "pisirme",
-      "liste": 10800,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFE.10M",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Fırın Manuel, 1000x1387x1967 mm",
-      "dept": "pisirme",
-      "liste": 10620,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFG.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Dijital Gazlı Fırın, 1000x1547x1967 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 10920,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFGL.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Dijital Gazlı Fırın, 1000x1547x1967 mm, LPG",
-      "dept": "pisirme",
-      "liste": 10945,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKPFE.10760",
-      "ad": "Karacasan Manuel Patısserıe Fırını, 1030x760x740 mm",
-      "dept": "pisirme",
-      "liste": 3120,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.MKPFE.4060",
-      "ad": "Karacasan Dijital/manuel Patısserıe Fırını, 820x1160x1040 mm",
-      "dept": "pisirme",
-      "liste": 4800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.MY.4060",
-      "ad": "Karacasan Mayalandırma Kabini - 10 Tepsi (40x60), 910x1010x850 mm",
-      "dept": "pisirme",
-      "liste": 1170,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.PLCDG.2",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 840x500x670 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.2",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 840x500x670 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1175,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.3",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 900x500x800 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1319,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.4",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 1005x500x800 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1391,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PNKGL",
-      "ad": "Karacasan Gazlı Krep Ve Pancake, 40x40x20 cm, LPG",
-      "dept": "pisirme",
-      "liste": 380,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -2556,290 +1564,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SDKZ.1460.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 946,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZ.2010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1936,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1135,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1060.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 761,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1460.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 970,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1510.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1585,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.2010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1960,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.880.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 800x800x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 910,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.SDM.01",
       "ad": "Karacasan Soğan Doğrama Makinası",
       "dept": "pisirme",
       "liste": 900,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOG.10",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x1140 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1941,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOG.8",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x970 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1654,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.1",
-      "ad": "Karacasan Gazlı Döner Ocağı, 400x475x440 mm, LPG",
-      "dept": "pisirme",
-      "liste": 299,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.10",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x1140 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1966,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.2",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x700 mm, LPG",
-      "dept": "pisirme",
-      "liste": 479,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.3",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 566,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.4",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x970 mm, LPG",
-      "dept": "pisirme",
-      "liste": 672,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.5",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x1140 mm, LPG",
-      "dept": "pisirme",
-      "liste": 773,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.8",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x970 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1679,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFE.5",
-      "ad": "Karacasan Elektrikli Fritöz, 300x570x290 mm",
-      "dept": "pisirme",
-      "liste": 294,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFE.8",
-      "ad": "Karacasan Elektrikli Fritöz, 350x570x290 mm",
-      "dept": "pisirme",
-      "liste": 396,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Fritöz, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1650,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Fritöz, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2698,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIE.2",
-      "ad": "Karacasan Elektrikli Salamander, 600x700x550 mm",
-      "dept": "pisirme",
-      "liste": 510,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIGL.2",
-      "ad": "Karacasan Gazlı Salamander, 600x700x550 mm, LPG",
-      "dept": "pisirme",
-      "liste": 611,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIGL.3",
-      "ad": "Karacasan Gazlı Salamander, 800x700x550 mm, LPG",
-      "dept": "pisirme",
-      "liste": 701,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDG.357",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 300x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 354,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDG.557",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 500x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 402,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDGL.357",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 300x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 379,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDGL.557",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 427,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPE.357",
-      "ad": "Karacasan Elektrikli Snack Seri Pleyt Izgara, 300x570x290 mm",
-      "dept": "pisirme",
-      "liste": 294,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPE.557",
-      "ad": "Karacasan Elektrikli Snack Seri Pleyt Izgara, 500x570x290 mm",
-      "dept": "pisirme",
-      "liste": 366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPG.357",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 300x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 330,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPG.557",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 500x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPGL.357",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 300x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 355,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPGL.557",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 391,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SMHE.470",
-      "ad": "Karacasan 700 Serisi Elektrikli Makarna Haşlama, 400x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1170,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -2884,162 +1612,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SOE.1010",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1000x1000x250 mm",
-      "dept": "pisirme",
-      "liste": 1410,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.1060",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1000x600x250 mm",
-      "dept": "pisirme",
-      "liste": 780,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.SOE.1270",
       "ad": "Karacasan 700 Serisi Elektrikli Ocak, 1200x700x300 mm",
       "dept": "pisirme",
       "liste": 1450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.1460",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1400x600x250 mm",
-      "dept": "pisirme",
-      "liste": 1200,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.560",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 500x600x250 mm",
-      "dept": "pisirme",
-      "liste": 436,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1010.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x1000x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 766,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1060.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x600x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 1200x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1460.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1400x600x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 616,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1010.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x1000x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 790,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1060.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 475,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1460.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1400x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 640,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1510.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1500x1000x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1105,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.357.CE",
-      "ad": "Karacasan Gazlı Snack Seri Ocak, 350x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 367,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.557.CE",
-      "ad": "Karacasan Gazlı Snack Seri Ocak, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 523,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.560.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 500x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 310,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1463,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.990.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 900x900x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 760,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -3116,78 +1692,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SUBE.1060",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 1000x600x550 mm",
-      "dept": "pisirme",
-      "liste": 450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUBE.660",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 600x600x550 mm",
-      "dept": "pisirme",
-      "liste": 300,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUBE.860",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 800x600x550 mm",
-      "dept": "pisirme",
-      "liste": 350,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBO.1470",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 1400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBO.770",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 700x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1260,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBOL.1470",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 1400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2515,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBOL.770",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 700x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1285,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SWOGL.470",
-      "ad": "Karacasan 700 Serisi Wok Ocağı, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 985,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SWOGL.870",
-      "ad": "Karacasan 700 Serisi Wok Ocağı, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1650,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.TB.050",
       "ad": "Karacasan Tabak Isıtıcı, 1200x700x850 mm",
       "dept": "pisirme",
@@ -3228,562 +1732,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.TME88",
-      "ad": "Karacasan Elektrikli Tost Makinesi, 645x365x300 mm",
-      "dept": "pisirme",
-      "liste": 375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TMGL.12",
-      "ad": "Karacasan Gazlı Tost Makinesi, 410x410x240 mm, LPG",
-      "dept": "pisirme",
-      "liste": 310,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TMGL.20",
-      "ad": "Karacasan Gazlı Tost Makinesi, 515x440x260 mm, LPG",
-      "dept": "pisirme",
-      "liste": 355,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBO.1470",
-      "ad": "Karacasan Wıth Base Shelf, 1400x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2776,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBO.770",
-      "ad": "Karacasan Wıth Base Shelf, 700x700x850 mm",
-      "dept": "pisirme",
-      "liste": 1426,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBOL.1470",
-      "ad": "Karacasan Wıth Base Shelf, 1400x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBOL.770",
-      "ad": "Karacasan Wıth Base Shelf, 700x700x850 mm",
-      "dept": "pisirme",
-      "liste": 1451,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1010",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1060",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 856,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1460",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 1222,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1510",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 2220,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.560",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 500x600x850 mm",
-      "dept": "pisirme",
-      "liste": 480,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.990",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 900x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1470,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 870,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1060.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 570,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1460.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 744,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1510.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1230,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.2010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1740,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.560.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 500x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 354,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.990.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 900x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 826,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 895,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1060.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 595,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1460.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1400x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 769,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1510.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1500x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1255,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.2010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 2000x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1765,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.560.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 500x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 379,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.990.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 900x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 851,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UEK.01",
       "ad": "Karacasan Bread Slıcıng Machıne (regular), 720x770x1090 mm",
       "dept": "pisirme",
       "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UEK.02T",
-      "ad": "Karacasan (trabzon Ekmeği), 790x890x1090 mm",
-      "dept": "pisirme",
-      "liste": 3297,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.30",
-      "ad": "Karacasan Hamur Açma Makinası, 420x450x600 mm",
-      "dept": "pisirme",
-      "liste": 1886,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.30Y",
-      "ad": "Karacasan Hamur Açma Makinası, 420x450x600 mm",
-      "dept": "pisirme",
-      "liste": 1886,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.40",
-      "ad": "Karacasan Hamur Açma Makinası, 500x510x600 mm",
-      "dept": "pisirme",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.40Y",
-      "ad": "Karacasan Hamur Açma Makinası, 500x510x600 mm",
-      "dept": "pisirme",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.100M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 4945,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.100T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 4945,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.10M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1411,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.10T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1411,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.15M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.15T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.25M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 1901,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.25T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 1901,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.35M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.35T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.50M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 3386,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.50T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 3386,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.100M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 5762,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.100T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 5762,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.10M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.10T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.15M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 2079,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.15T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 2079,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.25M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 2346,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.25T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 2346,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.35M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2703,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.35T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2703,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.50M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 4010,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.50T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 4010,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.12",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 270x610x320 mm",
-      "dept": "hazirlik",
-      "liste": 1692,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.12P",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 270x610x320 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.130PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 27014,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22M",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.22PM",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 3353,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 3353,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22T",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32M",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 2639,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32PM",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 3835,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 3835,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32T",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 2639,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.42PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 470x1010x470 mm",
-      "dept": "hazirlik",
-      "liste": 9827,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.42PTA",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 500x1010x1220 mm",
-      "dept": "hazirlik",
-      "liste": 10619,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -3800,126 +1752,6 @@
       "ad": "Karacasan Eko Serisi Et Kıyma Makinası, 240x560x360 mm",
       "dept": "hazirlik",
       "liste": 2763,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.130PTS",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 30014,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22M",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 3384,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PM",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 4331,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PMY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 290x970x400 mm",
-      "dept": "hazirlik",
-      "liste": 5682,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 4331,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PTY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 290x970x400 mm",
-      "dept": "hazirlik",
-      "liste": 5682,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22T",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 3384,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32M",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 3912,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PM",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 4813,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PMY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x1100x410 mm",
-      "dept": "hazirlik",
-      "liste": 6163,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 4813,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PTY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x1100x410 mm",
-      "dept": "hazirlik",
-      "liste": 6163,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32T",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 3912,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.42PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 470x1010x470 mm",
-      "dept": "hazirlik",
-      "liste": 10805,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.42PTA",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 500x1010x1220 mm",
-      "dept": "hazirlik",
-      "liste": 11783,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -3956,26 +1788,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.20M",
-      "ad": "Karacasan Planet Mikser Makinaları, 590x700x1020 mm",
-      "dept": "pisirme",
-      "liste": 5643,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.20T-2",
       "ad": "Karacasan Planetary Mıxer (double Cycle), 590x700x1020 mm",
       "dept": "pisirme",
       "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPM.30M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x900x1300 mm",
-      "dept": "pisirme",
-      "liste": 6772,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -3988,14 +1804,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.40M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x900x1300 mm",
-      "dept": "pisirme",
-      "liste": 8227,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.40T-2",
       "ad": "Karacasan Planetary Mıxer (double Cycle), 700x900x1300 mm",
       "dept": "pisirme",
@@ -4004,138 +1812,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.60M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x940x1360 mm",
-      "dept": "pisirme",
-      "liste": 8702,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.60T-2",
       "ad": "Karacasan (çift Devirli), 700x940x1360 mm",
       "dept": "pisirme",
       "liste": 7707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10FM",
-      "ad": "Karacasan Patates Soyma Makinası, 460x740x1000 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10FT",
-      "ad": "Karacasan Patates Soyma Makinası, 460x740x1000 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10M",
-      "ad": "Karacasan Patates Soyma Makinası, 420x740x870 mm",
-      "dept": "hazirlik",
-      "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10T",
-      "ad": "Karacasan Patates Soyma Makinası, 420x740x870 mm",
-      "dept": "hazirlik",
-      "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25FM",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 4321,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25FT",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 4321,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25M",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25T",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35FM",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35FT",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35M",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 3950,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35T",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 3950,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.50",
-      "ad": "Karacasan Patates Soyma Makinası, 630x840x990 mm",
-      "dept": "hazirlik",
-      "liste": 7707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.50F",
-      "ad": "Karacasan Patates Soyma Makinası, 630x840x990 mm",
-      "dept": "hazirlik",
-      "liste": 8643,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.USD.01",
-      "ad": "Karacasan Set Üstü Sebze Doğrama, 350x600x400 mm",
-      "dept": "pisirme",
-      "liste": 1975,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -4232,30 +1912,6 @@
       "ad": "Karacasan Zırh Makinası(380 V), 410x610x350 mm",
       "dept": "pisirme",
       "liste": 2079,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.WMCE.2",
-      "ad": "Karacasan Elektrikli Waffle, 555x400x240 mm",
-      "dept": "pisirme",
-      "liste": 500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.WMPE.2",
-      "ad": "Karacasan Elektrikli Waffle, 555x400x240 mm",
-      "dept": "pisirme",
-      "liste": 500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.YTME.12",
-      "ad": "Karacasan Elektrikli Tost Makinesi, 400x400x250 mm",
-      "dept": "pisirme",
-      "liste": 346,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     }
@@ -4438,26 +2094,10 @@
       "gorsel": 0
     },
     {
-      "sku": "CS.TEK.3.700.SHS",
-      "ad": "CSA CS-TEK 3-700-SHS 3 Kapılı Havuzlu Salad Bar",
-      "dept": "sogutma",
-      "liste": 3456,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
       "sku": "CS.TEK.4.700.CM.EBL",
       "ad": "CSA CS-TEK 4-700-CM-EBL 4 Kapılı Çift Bölmeli Et & Balık Dolabı",
       "dept": "sogutma",
       "liste": 4295,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "CS.TEZ.3.700.SHS",
-      "ad": "CSA CS-TEZ 3-700-SHS 3 Kapılı Havuzlu Salad Bar",
-      "dept": "sogutma",
-      "liste": 3070,
       "kaynak": "resmi-site",
       "gorsel": 0
     },
@@ -4470,67 +2110,11 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.COM.120",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 204,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.60",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.80",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 183,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
       "sku": "KRCS.DKPFE.10",
       "ad": "Karacasan 10 Tepsi Dijital Pattesserie Dönerli Fırın, 1020x1020x1080 mm",
       "dept": "pisirme",
       "liste": 10440,
       "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.EOG.6",
-      "ad": "Karacasan Gazlı Ekonomik Ocak, 800x600x180 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 720,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.FOGL.1290",
-      "ad": "Karacasan 900 Serisi 6 Göz Gazlı Kuzine, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 4075,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.FST.4060",
-      "ad": "Karacasan Fırın Alt Standı - 10 Tepsi Kızaklı (40x60), 910x1010x850 mm",
-      "dept": "pisirme",
-      "liste": 660,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZDTE.490",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 400x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1366,
-      "kaynak": "katalog-pdf",
       "gorsel": 0
     },
     {
@@ -4614,46 +2198,6 @@
       "gorsel": 0
     },
     {
-      "sku": "KRCS.MKDFE.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Fırın Dijital, 1000x1387x1967 mm",
-      "dept": "pisirme",
-      "liste": 10800,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFE.10M",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Fırın Manuel, 1000x1387x1967 mm",
-      "dept": "pisirme",
-      "liste": 10620,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFG.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Dijital Gazlı Fırın, 1000x1547x1967 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 10920,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MKDFGL.10",
-      "ad": "Karacasan 10 Tepsi Mayalandırma Fırınlı Konveksiyonel Dönerli Dijital Gazlı Fırın, 1000x1547x1967 mm, LPG",
-      "dept": "pisirme",
-      "liste": 10945,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.MY.4060",
-      "ad": "Karacasan Mayalandırma Kabini - 10 Tepsi (40x60), 910x1010x850 mm",
-      "dept": "pisirme",
-      "liste": 1170,
-      "kaynak": "resmi-site",
-      "gorsel": 0
-    },
-    {
       "sku": "KRCS.SPRD.1",
       "ad": "Karacasan Duvardan Çıkışlı Su Spreyi",
       "dept": "pisirme",
@@ -4700,41 +2244,9 @@
       "liste": 1608,
       "kaynak": "katalog-pdf",
       "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.12",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 270x610x320 mm",
-      "dept": "hazirlik",
-      "liste": 1692,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.22M",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
     }
   ],
   "pdf_kartindan_eklenen": [
-    {
-      "sku": "CS.ABA.15.1/1",
-      "ad": "CSA CS-ABA 15-1/1 Elektrikli Banket Arabası, 59x87x155 cm",
-      "dept": "sogutma",
-      "liste": 2375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "CS.ABA.6.2/1",
-      "ad": "CSA CS-ABA 6-2/1 Elektrikli Banket Arabası, 84x92x109 cm",
-      "dept": "sogutma",
-      "liste": 2190,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
     {
       "sku": "CS.DBL.700.CM",
       "ad": "CSA CS-DBL 700-CM Dikey Çekmeceli Derin Dondurucu, 70x81x207 cm",
@@ -4800,38 +2312,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.AMSDOG.10",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2662,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOG.8",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1080 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2194,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOGL.10",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2687,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.AMSDOGL.8",
-      "ad": "Karacasan Alttan Motorlu Gazlı Döner Ocağı, 990x910x1080 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2219,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.APKE",
       "ad": "Karacasan Dizden Kumandalı Evye, 500x500x850 mm",
       "dept": "pisirme",
@@ -4880,62 +2360,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.COM.120",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 204,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.60",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.COM.80",
-      "ad": "Karacasan Elektrikli Çay Makinesi",
-      "dept": "pisirme",
-      "liste": 183,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.DKBO.1470",
-      "ad": "Karacasan Double Cupboard",
-      "dept": "pisirme",
-      "liste": 3196,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBO.770",
-      "ad": "Karacasan Wıth Cupboard",
-      "dept": "pisirme",
-      "liste": 1740,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBOL.1470",
-      "ad": "Karacasan Elektrikli Yer Ocağı",
-      "dept": "pisirme",
-      "liste": 3220,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKBOL.770",
-      "ad": "Karacasan Wıth Cupboard",
-      "dept": "pisirme",
-      "liste": 1765,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.DKE.50",
       "ad": "Karacasan Dizden Kumandalı Evye, 500x500x350 mm",
       "dept": "pisirme",
@@ -4944,106 +2368,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.DKZE.1010.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1060.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 1755,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1460.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 2370,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.1510.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3780,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DKZE.880.CE",
-      "ad": "Karacasan Elektrikli Dolaplı Ocak, 800x800x850 mm",
-      "dept": "pisirme",
-      "liste": 2625,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DNAT.490",
-      "ad": "Karacasan 900 Serisi Nötr Ara Tezgah, 400x900x850 mm",
-      "dept": "pisirme",
-      "liste": 750,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DNAT.890",
-      "ad": "Karacasan 900 Serisi Nötr Ara Tezgah, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1080,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.DO.01",
       "ad": "Karacasan Devirmeli Öğütücü",
       "dept": "pisirme",
       "liste": 1100,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Ocak, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 3360,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3420,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3445,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1495,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DOGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Ocak, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2485,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -5060,30 +2388,6 @@
       "ad": "Karacasan Gazlı Lavataş Döner Ocağı, 520x750x1200 mm, Doğalgazlı",
       "dept": "pisirme",
       "liste": 3468,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOG.890",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 800x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2176,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1441,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.DWOGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Wok Ocağı, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2201,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -5976,14 +3280,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.EOG.6",
-      "ad": "Karacasan Gazlı Ekonomik Ocak, 800x600x180 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 720,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
       "sku": "KRCS.ESAD.1270",
       "ad": "Karacasan 700 Edge Serisi Set Altı Dolap, 1200x700x500 mm",
       "dept": "pisirme",
@@ -6020,54 +3316,6 @@
       "ad": "Karacasan 700 Edge Serisi Elektrikli Sos Benmari, 635x510x200 mm",
       "dept": "pisirme",
       "liste": 1250,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFE.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Elektrikli Fritöz, 400x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1275,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFE.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Elektrikli Fritöz, 800x700x300 mm",
-      "dept": "pisirme",
-      "liste": 2125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFG.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1675,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFG.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 800x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2723,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFGL.470",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1700,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.ESFGL.870",
-      "ad": "Karacasan 700 Edge Serisi Edge Gazlı Fritöz, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2748,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -6208,362 +3456,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.FKRPE.1",
-      "ad": "Karacasan Elektrikli Krep Ve Pancake, 400x400x150 mm",
-      "dept": "pisirme",
-      "liste": 385,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.FKRPGL.1",
-      "ad": "Karacasan Gazlı Krep Ve Pancake, 400x400x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 400,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.FOE.1270",
-      "ad": "Karacasan 700 Serisi Elektrikli Gemi Kuzine, 1200x700x850 mm",
-      "dept": "pisirme",
-      "liste": 3025,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.GSKZE.870",
-      "ad": "Karacasan 700 Serisi Elektrikli Gemi Kuzine, 800x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2925,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.HSIE.2",
-      "ad": "Karacasan Elektrikli Salamander, 600x700x550 mm",
-      "dept": "pisirme",
-      "liste": 875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDG.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3475,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.490",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1495,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDLDGL.890",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2291,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Düz Pleyt Izgara, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2746,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPE.890",
-      "ad": "Karacasan 900 Serisi Elektrikli Düz Pleyt Izgara, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2130,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3210,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3235,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1435,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDPGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Düz Pleyt Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2185,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3766,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3791,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1931,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDSDGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Sulu Döküm Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 1200x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2836,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTE.490",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 400x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.IZDTE.890",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 800x900x850 mm",
-      "dept": "pisirme",
-      "liste": 2206,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3360,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.490",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1456,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTG.890",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2190,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3385,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.490",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 400x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1481,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDTGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Tam Kanallı Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2215,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.IZDYE.1290",
       "ad": "Karacasan 900 Serisi Elektrikli Yarı Kanallı Izgara, 1200x900x850 mm",
       "dept": "pisirme",
       "liste": 2782,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYG.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 3300,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYGL.1290",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 1200x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 3325,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZDYGL.890",
-      "ad": "Karacasan 900 Serisi Gazlı Yarı Kanallı Izgara, 800x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2215,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDG.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2926,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2525,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.1290",
-      "ad": "Karacasan 900 Serisi Döküm Lavataş Izgara, 1200x900x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2951,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZLDGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Dökümlü Lavataş Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1700,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPE.870",
-      "ad": "Karacasan 700 Serisi Elektrikli Düz Pleyt Izgara, 800x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1350,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPG.870",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1426,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2350,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1025,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZPGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Düz Pleyt Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZSDGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZSDGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1275,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZSDGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Sulu Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1965,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -6592,306 +3488,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.IZTE.1290",
-      "ad": "Karacasan 900 Serisi Elektrikli Tam Kanallı Izgara, 1290x900x300 mm",
-      "dept": "pisirme",
-      "liste": 2416,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZTGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2525,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZTGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1030,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZTGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Tam Kanallı Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZYG.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZYGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2400,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.IZYGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Yarı Kanallı Izgara, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFE.2",
-      "ad": "Karacasan Elektrikli Kumpir Makinesi, 500x700x750 mm",
-      "dept": "pisirme",
-      "liste": 1890,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFE.3",
-      "ad": "Karacasan Elektrikli Kumpir Makinesi, 500x700x980 mm",
-      "dept": "pisirme",
-      "liste": 2115,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFG.2",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x950 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1665,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFG.3",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x1200 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFGL.2",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x950 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1690,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KFGL.3",
-      "ad": "Karacasan Gazlı Kumpir Makinesi, 500x700x1200 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1825,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.KKEMP.2000",
       "ad": "Karacasan Bulaşık Makinesi, 1900x837x2000 mm",
       "dept": "yikama",
       "liste": 16500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KKME.1",
-      "ad": "Karacasan Kumda Kahve Makinası",
-      "dept": "pisirme",
-      "liste": 246,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KKME.2",
-      "ad": "Karacasan Kumda Kahve Makinası",
-      "dept": "pisirme",
-      "liste": 496,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KPFE.4060",
-      "ad": "Karacasan Dijital/manuel Patısserıe Fırını, 820x1160x1040 mm",
-      "dept": "pisirme",
-      "liste": 5550,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPG.1",
-      "ad": "Karacasan Gazlı Krep, 360x460x150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 263,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPG.2",
-      "ad": "Karacasan Gazlı Krep, 750x460x150 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 505,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPGL.1",
-      "ad": "Karacasan Gazlı Krep, 360x460x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 288,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KRPGL.2",
-      "ad": "Karacasan Gazlı Krep, 750x460x150 mm, LPG",
-      "dept": "pisirme",
-      "liste": 530,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1010.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 3390,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1060.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 2670,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1460.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 3000,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.1510.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 4500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZE.880.CE",
-      "ad": "Karacasan Elektrikli Fırınlı Ocak, 800x800x850 mm",
-      "dept": "pisirme",
-      "liste": 3240,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1060.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1050,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1460.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1246,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZG.1510.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1906,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZGL.1060.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1000x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1075,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.KZGL.1510.CE",
-      "ad": "Karacasan Gazlı Fırınlı Ocak, 1500x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1930,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.MKPFE.10760",
-      "ad": "Karacasan Manuel Patısserıe Fırını, 1030x760x740 mm",
-      "dept": "pisirme",
-      "liste": 3120,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.MKPFE.4060",
-      "ad": "Karacasan Dijital/manuel Patısserıe Fırını, 820x1160x1040 mm",
-      "dept": "pisirme",
-      "liste": 4800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDG.2",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 840x500x670 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.2",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 840x500x670 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1175,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.3",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 900x500x800 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1319,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PLCDGL.4",
-      "ad": "Karacasan Gazlı Piliç Çevirme Makinesi, 1005x500x800 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1391,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.PNKGL",
-      "ad": "Karacasan Gazlı Krep Ve Pancake, 40x40x20 cm, LPG",
-      "dept": "pisirme",
-      "liste": 380,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -6920,290 +3520,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SDKZ.1460.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 946,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZ.2010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1936,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1135,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1060.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 761,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1460.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 970,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.1510.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1585,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.2010.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1960,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDKZL.880.CE",
-      "ad": "Karacasan Gazlı Dolaplı Ocak, 800x800x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 910,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.SDM.01",
       "ad": "Karacasan Soğan Doğrama Makinası",
       "dept": "pisirme",
       "liste": 900,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOG.10",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x1140 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1941,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOG.8",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x970 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1654,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.1",
-      "ad": "Karacasan Gazlı Döner Ocağı, 400x475x440 mm, LPG",
-      "dept": "pisirme",
-      "liste": 299,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.10",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x1140 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1966,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.2",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x700 mm, LPG",
-      "dept": "pisirme",
-      "liste": 479,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.3",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 566,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.4",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x970 mm, LPG",
-      "dept": "pisirme",
-      "liste": 672,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.5",
-      "ad": "Karacasan Gazlı Döner Ocağı, 540x785x1140 mm, LPG",
-      "dept": "pisirme",
-      "liste": 773,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SDOGL.8",
-      "ad": "Karacasan Gazlı Döner Ocağı, 660x785x970 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1679,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFE.5",
-      "ad": "Karacasan Elektrikli Fritöz, 300x570x290 mm",
-      "dept": "pisirme",
-      "liste": 294,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFE.8",
-      "ad": "Karacasan Elektrikli Fritöz, 350x570x290 mm",
-      "dept": "pisirme",
-      "liste": 396,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Fritöz, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1650,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SFGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Fritöz, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2698,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIE.2",
-      "ad": "Karacasan Elektrikli Salamander, 600x700x550 mm",
-      "dept": "pisirme",
-      "liste": 510,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIGL.2",
-      "ad": "Karacasan Gazlı Salamander, 600x700x550 mm, LPG",
-      "dept": "pisirme",
-      "liste": 611,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIGL.3",
-      "ad": "Karacasan Gazlı Salamander, 800x700x550 mm, LPG",
-      "dept": "pisirme",
-      "liste": 701,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDG.357",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 300x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 354,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDG.557",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 500x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 402,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDGL.357",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 300x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 379,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZDGL.557",
-      "ad": "Karacasan Gazlı Snack Seri Izgara, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 427,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPE.357",
-      "ad": "Karacasan Elektrikli Snack Seri Pleyt Izgara, 300x570x290 mm",
-      "dept": "pisirme",
-      "liste": 294,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPE.557",
-      "ad": "Karacasan Elektrikli Snack Seri Pleyt Izgara, 500x570x290 mm",
-      "dept": "pisirme",
-      "liste": 366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPG.357",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 300x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 330,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPG.557",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 500x570x290 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 366,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPGL.357",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 300x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 355,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SIZPGL.557",
-      "ad": "Karacasan Gazlı Snack Seri Pleyt Izgara, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 391,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SMHE.470",
-      "ad": "Karacasan 700 Serisi Elektrikli Makarna Haşlama, 400x700x300 mm",
-      "dept": "pisirme",
-      "liste": 1170,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -7248,162 +3568,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SOE.1010",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1000x1000x250 mm",
-      "dept": "pisirme",
-      "liste": 1410,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.1060",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1000x600x250 mm",
-      "dept": "pisirme",
-      "liste": 780,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.SOE.1270",
       "ad": "Karacasan 700 Serisi Elektrikli Ocak, 1200x700x300 mm",
       "dept": "pisirme",
       "liste": 1450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.1460",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 1400x600x250 mm",
-      "dept": "pisirme",
-      "liste": 1200,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOE.560",
-      "ad": "Karacasan Elektrikli Set Üstü Ocak, 500x600x250 mm",
-      "dept": "pisirme",
-      "liste": 436,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1010.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x1000x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 766,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1060.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x600x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 1200x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2125,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOG.1460.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1400x600x250 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 616,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1010.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x1000x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 790,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1060.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1000x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 475,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1270",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 1200x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 2150,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1460.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1400x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 640,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.1510.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 1500x1000x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1105,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.357.CE",
-      "ad": "Karacasan Gazlı Snack Seri Ocak, 350x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 367,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.470",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 875,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.557.CE",
-      "ad": "Karacasan Gazlı Snack Seri Ocak, 500x570x290 mm, LPG",
-      "dept": "pisirme",
-      "liste": 523,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.560.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 500x600x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 310,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.870",
-      "ad": "Karacasan 700 Serisi Gazlı Ocak, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1463,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SOGL.990.CE",
-      "ad": "Karacasan Gazlı Set Üstü Ocak, 900x900x250 mm, LPG",
-      "dept": "pisirme",
-      "liste": 760,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -7480,78 +3648,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.SUBE.1060",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 1000x600x550 mm",
-      "dept": "pisirme",
-      "liste": 450,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUBE.660",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 600x600x550 mm",
-      "dept": "pisirme",
-      "liste": 300,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUBE.860",
-      "ad": "Karacasan Elektrikli Set Üstü Böreklik, 800x600x550 mm",
-      "dept": "pisirme",
-      "liste": 350,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBO.1470",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 1400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBO.770",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 700x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1260,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBOL.1470",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 1400x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 2515,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SUKBOL.770",
-      "ad": "Karacasan Gazlı Set Üstü Künefe Ve Börek Ocağı, 700x700x300 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1285,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SWOGL.470",
-      "ad": "Karacasan 700 Serisi Wok Ocağı, 400x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 985,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.SWOGL.870",
-      "ad": "Karacasan 700 Serisi Wok Ocağı, 800x700x300 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1650,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.TB.050",
       "ad": "Karacasan Tabak Isıtıcı, 1200x700x850 mm",
       "dept": "pisirme",
@@ -7592,562 +3688,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.TME88",
-      "ad": "Karacasan Elektrikli Tost Makinesi, 645x365x300 mm",
-      "dept": "pisirme",
-      "liste": 375,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TMGL.12",
-      "ad": "Karacasan Gazlı Tost Makinesi, 410x410x240 mm, LPG",
-      "dept": "pisirme",
-      "liste": 310,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TMGL.20",
-      "ad": "Karacasan Gazlı Tost Makinesi, 515x440x260 mm, LPG",
-      "dept": "pisirme",
-      "liste": 355,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBO.1470",
-      "ad": "Karacasan Wıth Base Shelf, 1400x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2776,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBO.770",
-      "ad": "Karacasan Wıth Base Shelf, 700x700x850 mm",
-      "dept": "pisirme",
-      "liste": 1426,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBOL.1470",
-      "ad": "Karacasan Wıth Base Shelf, 1400x700x850 mm",
-      "dept": "pisirme",
-      "liste": 2800,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TRKBOL.770",
-      "ad": "Karacasan Wıth Base Shelf, 700x700x850 mm",
-      "dept": "pisirme",
-      "liste": 1451,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1010",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1000x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 1500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1060",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1000x600x850 mm",
-      "dept": "pisirme",
-      "liste": 856,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1460",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1400x600x850 mm",
-      "dept": "pisirme",
-      "liste": 1222,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.1510",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 1500x1000x850 mm",
-      "dept": "pisirme",
-      "liste": 2220,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.560",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 500x600x850 mm",
-      "dept": "pisirme",
-      "liste": 480,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROE.990",
-      "ad": "Karacasan Elektrikli Taban Raflı Ocak, 900x900x850 mm",
-      "dept": "pisirme",
-      "liste": 1470,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 870,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1060.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 570,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1460.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1400x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 744,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.1510.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1500x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1230,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.2010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 2000x1000x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 1740,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.560.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 500x600x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 354,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROG.990.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 900x900x850 mm, Doğalgazlı",
-      "dept": "pisirme",
-      "liste": 826,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 895,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1060.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1000x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 595,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1460.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1400x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 769,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.1510.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 1500x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1255,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.2010.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 2000x1000x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 1765,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.560.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 500x600x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 379,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.TROGL.990.CE",
-      "ad": "Karacasan Gazlı Taban Raflı Ocak, 900x900x850 mm, LPG",
-      "dept": "pisirme",
-      "liste": 851,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UEK.01",
       "ad": "Karacasan Bread Slıcıng Machıne (regular), 720x770x1090 mm",
       "dept": "pisirme",
       "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UEK.02T",
-      "ad": "Karacasan (trabzon Ekmeği), 790x890x1090 mm",
-      "dept": "pisirme",
-      "liste": 3297,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.30",
-      "ad": "Karacasan Hamur Açma Makinası, 420x450x600 mm",
-      "dept": "pisirme",
-      "liste": 1886,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.30Y",
-      "ad": "Karacasan Hamur Açma Makinası, 420x450x600 mm",
-      "dept": "pisirme",
-      "liste": 1886,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.40",
-      "ad": "Karacasan Hamur Açma Makinası, 500x510x600 mm",
-      "dept": "pisirme",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHA.40Y",
-      "ad": "Karacasan Hamur Açma Makinası, 500x510x600 mm",
-      "dept": "pisirme",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.100M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 4945,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.100T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 4945,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.10M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1411,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.10T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1411,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.15M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.15T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.25M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 1901,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.25T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 1901,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.35M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.35T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2168,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.50M",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 3386,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHM.50T",
-      "ad": "Karacasan Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 3386,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.100M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 5762,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.100T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 900x1300x1050 mm",
-      "dept": "hazirlik",
-      "liste": 5762,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.10M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.10T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 450x620x560 mm",
-      "dept": "hazirlik",
-      "liste": 1693,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.15M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 2079,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.15T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x750x650 mm",
-      "dept": "hazirlik",
-      "liste": 2079,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.25M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 2346,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.25T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 550x850x750 mm",
-      "dept": "hazirlik",
-      "liste": 2346,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.35M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2703,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.35T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 650x950x780 mm",
-      "dept": "hazirlik",
-      "liste": 2703,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.50M",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 4010,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UHMK.50T",
-      "ad": "Karacasan Kafesli Hamur Yoğurma Makinası, 800x1150x900 mm",
-      "dept": "hazirlik",
-      "liste": 4010,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.12",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 270x610x320 mm",
-      "dept": "hazirlik",
-      "liste": 1692,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.12P",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 270x610x320 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.130PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 27014,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22M",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 0
-    },
-    {
-      "sku": "KRCS.UKM.22PM",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 3353,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 3353,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.22T",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 290x740x400 mm",
-      "dept": "hazirlik",
-      "liste": 2267,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32M",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 2639,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32PM",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 3835,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 3835,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.32T",
-      "ad": "Karacasan Et Kıyma Makinası Döküm Kafa, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 2639,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.42PT",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 470x1010x470 mm",
-      "dept": "hazirlik",
-      "liste": 9827,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKM.42PTA",
-      "ad": "Karacasan Et Kıyma Makinası Paslanmaz Kafa, 500x1010x1220 mm",
-      "dept": "hazirlik",
-      "liste": 10619,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -8164,126 +3708,6 @@
       "ad": "Karacasan Eko Serisi Et Kıyma Makinası, 240x560x360 mm",
       "dept": "hazirlik",
       "liste": 2763,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.130PTS",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x870x410 mm",
-      "dept": "hazirlik",
-      "liste": 30014,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22M",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 3384,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PM",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 4331,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PMY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 290x970x400 mm",
-      "dept": "hazirlik",
-      "liste": 5682,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 4331,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22PTY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 290x970x400 mm",
-      "dept": "hazirlik",
-      "liste": 5682,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.22T",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x790x460 mm",
-      "dept": "hazirlik",
-      "liste": 3384,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32M",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 3912,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PM",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 4813,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PMY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x1100x410 mm",
-      "dept": "hazirlik",
-      "liste": 6163,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 4813,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32PTY",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 320x1100x410 mm",
-      "dept": "hazirlik",
-      "liste": 6163,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.32T",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 360x880x480 mm",
-      "dept": "hazirlik",
-      "liste": 3912,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.42PT",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 470x1010x470 mm",
-      "dept": "hazirlik",
-      "liste": 10805,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UKMS.42PTA",
-      "ad": "Karacasan Et Kıyma Makinası Soğutmalı, 500x1010x1220 mm",
-      "dept": "hazirlik",
-      "liste": 11783,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -8320,26 +3744,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.20M",
-      "ad": "Karacasan Planet Mikser Makinaları, 590x700x1020 mm",
-      "dept": "pisirme",
-      "liste": 5643,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.20T-2",
       "ad": "Karacasan Planetary Mıxer (double Cycle), 590x700x1020 mm",
       "dept": "pisirme",
       "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPM.30M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x900x1300 mm",
-      "dept": "pisirme",
-      "liste": 6772,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -8352,14 +3760,6 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.40M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x900x1300 mm",
-      "dept": "pisirme",
-      "liste": 8227,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.40T-2",
       "ad": "Karacasan Planetary Mıxer (double Cycle), 700x900x1300 mm",
       "dept": "pisirme",
@@ -8368,138 +3768,10 @@
       "gorsel": 1
     },
     {
-      "sku": "KRCS.UPM.60M",
-      "ad": "Karacasan Planet Mikser Makinaları, 700x940x1360 mm",
-      "dept": "pisirme",
-      "liste": 8702,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
       "sku": "KRCS.UPM.60T-2",
       "ad": "Karacasan (çift Devirli), 700x940x1360 mm",
       "dept": "pisirme",
       "liste": 7707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10FM",
-      "ad": "Karacasan Patates Soyma Makinası, 460x740x1000 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10FT",
-      "ad": "Karacasan Patates Soyma Makinası, 460x740x1000 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10M",
-      "ad": "Karacasan Patates Soyma Makinası, 420x740x870 mm",
-      "dept": "hazirlik",
-      "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.10T",
-      "ad": "Karacasan Patates Soyma Makinası, 420x740x870 mm",
-      "dept": "hazirlik",
-      "liste": 2732,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25FM",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 4321,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25FT",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 4321,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25M",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.25T",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x960 mm",
-      "dept": "hazirlik",
-      "liste": 3490,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35FM",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35FT",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 4707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35M",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 3950,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.35T",
-      "ad": "Karacasan Patates Soyma Makinası, 520x830x1090 mm",
-      "dept": "hazirlik",
-      "liste": 3950,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.50",
-      "ad": "Karacasan Patates Soyma Makinası, 630x840x990 mm",
-      "dept": "hazirlik",
-      "liste": 7707,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.UPS.50F",
-      "ad": "Karacasan Patates Soyma Makinası, 630x840x990 mm",
-      "dept": "hazirlik",
-      "liste": 8643,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.USD.01",
-      "ad": "Karacasan Set Üstü Sebze Doğrama, 350x600x400 mm",
-      "dept": "pisirme",
-      "liste": 1975,
       "kaynak": "katalog-pdf",
       "gorsel": 1
     },
@@ -8598,33 +3870,75 @@
       "liste": 2079,
       "kaynak": "katalog-pdf",
       "gorsel": 1
-    },
-    {
-      "sku": "KRCS.WMCE.2",
-      "ad": "Karacasan Elektrikli Waffle, 555x400x240 mm",
-      "dept": "pisirme",
-      "liste": 500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.WMPE.2",
-      "ad": "Karacasan Elektrikli Waffle, 555x400x240 mm",
-      "dept": "pisirme",
-      "liste": 500,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
-    },
-    {
-      "sku": "KRCS.YTME.12",
-      "ad": "Karacasan Elektrikli Tost Makinesi, 400x400x250 mm",
-      "dept": "pisirme",
-      "liste": 346,
-      "kaynak": "katalog-pdf",
-      "gorsel": 1
     }
   ],
   "cafemarkt_gorseli_kalan": [
+    "KRCS.UHM.100M",
+    "KRCS.UHM.100T",
+    "KRCS.UHM.10M",
+    "KRCS.UHM.10T",
+    "KRCS.UHM.15M",
+    "KRCS.UHM.15T",
+    "KRCS.UHM.25M",
+    "KRCS.UHM.25T",
+    "KRCS.UHM.35M",
+    "KRCS.UHM.35T",
+    "KRCS.UHM.50M",
+    "KRCS.UHM.50T",
+    "KRCS.UHMK.100M",
+    "KRCS.UHMK.100T",
+    "KRCS.UHMK.10M",
+    "KRCS.UHMK.10T",
+    "KRCS.UHMK.15M",
+    "KRCS.UHMK.15T",
+    "KRCS.UHMK.25M",
+    "KRCS.UHMK.25T",
+    "KRCS.UHMK.35M",
+    "KRCS.UHMK.35T",
+    "KRCS.UHMK.50M",
+    "KRCS.UHMK.50T",
+    "KRCS.UKM.12",
+    "KRCS.UKM.12P",
+    "KRCS.UKM.130PT",
+    "KRCS.UKM.22M",
+    "KRCS.UKM.22PM",
+    "KRCS.UKM.22PT",
+    "KRCS.UKM.22T",
+    "KRCS.UKM.32M",
+    "KRCS.UKM.32PM",
+    "KRCS.UKM.32PT",
+    "KRCS.UKM.32T",
+    "KRCS.UKM.42PT",
+    "KRCS.UKM.42PTA",
+    "KRCS.UKMS.22M",
+    "KRCS.UKMS.22PM",
+    "KRCS.UKMS.22PMY",
+    "KRCS.UKMS.22PT",
+    "KRCS.UKMS.22PTY",
+    "KRCS.UKMS.22T",
+    "KRCS.UKMS.32M",
+    "KRCS.UKMS.32PM",
+    "KRCS.UKMS.32PMY",
+    "KRCS.UKMS.32PT",
+    "KRCS.UKMS.32PTY",
+    "KRCS.UKMS.32T",
+    "KRCS.UKMS.42PT",
+    "KRCS.UKMS.42PTA",
+    "KRCS.UPS.10T",
+    "KRCS.UPS.25T",
+    "KRCS.UKMS.130PTS",
+    "KRCS.UPS.10FM",
+    "KRCS.UPS.10FT",
+    "KRCS.UPS.10M",
+    "KRCS.UPS.25FM",
+    "KRCS.UPS.25FT",
+    "KRCS.UPS.25M",
+    "KRCS.UPS.35FM",
+    "KRCS.UPS.35FT",
+    "KRCS.UPS.35M",
+    "KRCS.UPS.35T",
+    "KRCS.UPS.50",
+    "KRCS.UPS.50F",
     "KRCS.EIZPE.50",
     "KRCS.SOG.560.CE",
     "KRCS.EOG.1.CE.DG",
@@ -8796,6 +4110,230 @@
     "KRCS.EOG.3.CE.DG",
     "KRCS.SDKZ.1060CE",
     "KRCS.SDKZ.1510CE",
+    "KRCS.AMSDOG.10",
+    "KRCS.AMSDOG.8",
+    "KRCS.AMSDOGL.10",
+    "KRCS.AMSDOGL.8",
+    "KRCS.COM.120",
+    "KRCS.COM.60",
+    "KRCS.COM.80",
+    "KRCS.DKBO.1470",
+    "KRCS.DKBO.770",
+    "KRCS.DKBOL.1470",
+    "KRCS.DKBOL.770",
+    "KRCS.DKZE.1010.CE",
+    "KRCS.DKZE.1060.CE",
+    "KRCS.DKZE.1460.CE",
+    "KRCS.DKZE.1510.CE",
+    "KRCS.DKZE.880.CE",
+    "KRCS.DNAT.490",
+    "KRCS.DNAT.890",
+    "KRCS.DOE.1290",
+    "KRCS.DOG.1290",
+    "KRCS.DOGL.1290",
+    "KRCS.DOGL.490",
+    "KRCS.DOGL.890",
+    "KRCS.DWOG.890",
+    "KRCS.DWOGL.490",
+    "KRCS.DWOGL.890",
+    "KRCS.EOG.6",
+    "KRCS.ESFE.470",
+    "KRCS.ESFE.870",
+    "KRCS.ESFG.470",
+    "KRCS.ESFG.870",
+    "KRCS.ESFGL.470",
+    "KRCS.ESFGL.870",
+    "KRCS.FKRPE.1",
+    "KRCS.FKRPGL.1",
+    "KRCS.FOE.1270",
+    "KRCS.FOGL.1290",
+    "KRCS.FST.4060",
+    "KRCS.GSKZE.870",
+    "KRCS.HSIE.2",
+    "KRCS.IZDLDG.1290",
+    "KRCS.IZDLDGL.1290",
+    "KRCS.IZDLDGL.490",
+    "KRCS.IZDLDGL.890",
+    "KRCS.IZDPE.1290",
+    "KRCS.IZDPE.890",
+    "KRCS.IZDPG.1290",
+    "KRCS.IZDPGL.1290",
+    "KRCS.IZDPGL.490",
+    "KRCS.IZDPGL.890",
+    "KRCS.IZDSDG.1290",
+    "KRCS.IZDSDGL.1290",
+    "KRCS.IZDSDGL.490",
+    "KRCS.IZDSDGL.890",
+    "KRCS.IZDTE.1290",
+    "KRCS.IZDTE.490",
+    "KRCS.IZDTE.890",
+    "KRCS.IZDTG.1290",
+    "KRCS.IZDTG.490",
+    "KRCS.IZDTG.890",
+    "KRCS.IZDTGL.1290",
+    "KRCS.IZDTGL.490",
+    "KRCS.IZDTGL.890",
+    "KRCS.IZDYG.1290",
+    "KRCS.IZDYGL.1290",
+    "KRCS.IZDYGL.890",
+    "KRCS.IZLDG.1290",
+    "KRCS.IZLDGL.1270",
+    "KRCS.IZLDGL.1290",
+    "KRCS.IZLDGL.470",
+    "KRCS.IZLDGL.870",
+    "KRCS.IZPE.870",
+    "KRCS.IZPG.870",
+    "KRCS.IZPGL.1270",
+    "KRCS.IZPGL.470",
+    "KRCS.IZPGL.870",
+    "KRCS.IZSDGL.1270",
+    "KRCS.IZSDGL.470",
+    "KRCS.IZSDGL.870",
+    "KRCS.IZTE.1290",
+    "KRCS.IZTGL.1270",
+    "KRCS.IZTGL.470",
+    "KRCS.IZTGL.870",
+    "KRCS.IZYG.1270",
+    "KRCS.IZYGL.1270",
+    "KRCS.IZYGL.870",
+    "KRCS.KFE.2",
+    "KRCS.KFE.3",
+    "KRCS.KFG.2",
+    "KRCS.KFG.3",
+    "KRCS.KFGL.2",
+    "KRCS.KFGL.3",
+    "KRCS.KKME.1",
+    "KRCS.KKME.2",
+    "KRCS.KPFE.4060",
+    "KRCS.KRPG.1",
+    "KRCS.KRPG.2",
+    "KRCS.KRPGL.1",
+    "KRCS.KRPGL.2",
+    "KRCS.KZE.1010.CE",
+    "KRCS.KZE.1060.CE",
+    "KRCS.KZE.1460.CE",
+    "KRCS.KZE.1510.CE",
+    "KRCS.KZE.880.CE",
+    "KRCS.KZG.1060.CE",
+    "KRCS.KZG.1460.CE",
+    "KRCS.KZG.1510.CE",
+    "KRCS.KZGL.1060.CE",
+    "KRCS.KZGL.1510.CE",
+    "KRCS.MKDFE.10",
+    "KRCS.MKDFE.10M",
+    "KRCS.MKDFG.10",
+    "KRCS.MKDFGL.10",
+    "KRCS.MKPFE.10760",
+    "KRCS.MKPFE.4060",
+    "KRCS.MY.4060",
+    "KRCS.PLCDG.2",
+    "KRCS.PLCDGL.2",
+    "KRCS.PLCDGL.3",
+    "KRCS.PLCDGL.4",
+    "KRCS.PNKGL",
+    "KRCS.SDKZ.1460.CE",
+    "KRCS.SDKZ.2010.CE",
+    "KRCS.SDKZL.1010.CE",
+    "KRCS.SDKZL.1060.CE",
+    "KRCS.SDKZL.1460.CE",
+    "KRCS.SDKZL.1510.CE",
+    "KRCS.SDKZL.2010.CE",
+    "KRCS.SDKZL.880.CE",
+    "KRCS.SDOG.10",
+    "KRCS.SDOG.8",
+    "KRCS.SDOGL.1",
+    "KRCS.SDOGL.10",
+    "KRCS.SDOGL.2",
+    "KRCS.SDOGL.3",
+    "KRCS.SDOGL.4",
+    "KRCS.SDOGL.5",
+    "KRCS.SDOGL.8",
+    "KRCS.SFE.5",
+    "KRCS.SFE.8",
+    "KRCS.SFGL.470",
+    "KRCS.SFGL.870",
+    "KRCS.SIE.2",
+    "KRCS.SIGL.2",
+    "KRCS.SIGL.3",
+    "KRCS.SIZDG.357",
+    "KRCS.SIZDG.557",
+    "KRCS.SIZDGL.357",
+    "KRCS.SIZDGL.557",
+    "KRCS.SIZPE.357",
+    "KRCS.SIZPE.557",
+    "KRCS.SIZPG.357",
+    "KRCS.SIZPG.557",
+    "KRCS.SIZPGL.357",
+    "KRCS.SIZPGL.557",
+    "KRCS.SMHE.470",
+    "KRCS.SOE.1010",
+    "KRCS.SOE.1060",
+    "KRCS.SOE.1460",
+    "KRCS.SOE.560",
+    "KRCS.SOG.1010.CE",
+    "KRCS.SOG.1060.CE",
+    "KRCS.SOG.1270",
+    "KRCS.SOG.1460.CE",
+    "KRCS.SOGL.1010.CE",
+    "KRCS.SOGL.1060.CE",
+    "KRCS.SOGL.1270",
+    "KRCS.SOGL.1460.CE",
+    "KRCS.SOGL.1510.CE",
+    "KRCS.SOGL.357.CE",
+    "KRCS.SOGL.470",
+    "KRCS.SOGL.557.CE",
+    "KRCS.SOGL.560.CE",
+    "KRCS.SOGL.870",
+    "KRCS.SOGL.990.CE",
+    "KRCS.SUBE.1060",
+    "KRCS.SUBE.660",
+    "KRCS.SUBE.860",
+    "KRCS.SUKBO.1470",
+    "KRCS.SUKBO.770",
+    "KRCS.SUKBOL.1470",
+    "KRCS.SUKBOL.770",
+    "KRCS.SWOGL.470",
+    "KRCS.SWOGL.870",
+    "KRCS.TME88",
+    "KRCS.TMGL.12",
+    "KRCS.TMGL.20",
+    "KRCS.TRKBO.1470",
+    "KRCS.TRKBO.770",
+    "KRCS.TRKBOL.1470",
+    "KRCS.TRKBOL.770",
+    "KRCS.TROE.1010",
+    "KRCS.TROE.1060",
+    "KRCS.TROE.1460",
+    "KRCS.TROE.1510",
+    "KRCS.TROE.560",
+    "KRCS.TROE.990",
+    "KRCS.TROG.1010.CE",
+    "KRCS.TROG.1060.CE",
+    "KRCS.TROG.1460.CE",
+    "KRCS.TROG.1510.CE",
+    "KRCS.TROG.2010.CE",
+    "KRCS.TROG.560.CE",
+    "KRCS.TROG.990.CE",
+    "KRCS.TROGL.1010.CE",
+    "KRCS.TROGL.1060.CE",
+    "KRCS.TROGL.1460.CE",
+    "KRCS.TROGL.1510.CE",
+    "KRCS.TROGL.2010.CE",
+    "KRCS.TROGL.560.CE",
+    "KRCS.TROGL.990.CE",
+    "KRCS.UEK.02T",
+    "KRCS.UHA.30",
+    "KRCS.UHA.30Y",
+    "KRCS.UHA.40",
+    "KRCS.UHA.40Y",
+    "KRCS.UPM.20M",
+    "KRCS.UPM.30M",
+    "KRCS.UPM.40M",
+    "KRCS.UPM.60M",
+    "KRCS.USD.01",
+    "KRCS.WMCE.2",
+    "KRCS.WMPE.2",
+    "KRCS.YTME.12",
     "KRCS.SCTU.70",
     "KRCS.SCTU.90",
     "CS.CIH.3.700.3CEK",
@@ -8932,6 +4470,10 @@
     "CS.TEZ.4.600.8CEK",
     "CS.CIH.4.700.8CEK",
     "CS.TEZ.3.700.9CEK",
+    "CS.ABA.15.1/1",
+    "CS.ABA.6.2/1",
+    "CS.TEK.3.700.SHS",
+    "CS.TEZ.3.700.SHS",
     "KRCS.BSM.10",
     "KRCS.BSM.20"
   ]

@@ -4961,12 +4961,13 @@
   "pdf_page": 175
  },
  "CS.TEZ.2.700.C": {
-  "liste_fiyati_eur": null,
+  "liste_fiyati_eur": 2243,
   "pdf_page": 175,
   "adaylar": [
    2156,
    2243
-  ]
+  ],
+  "dogrulama": "inoksendustriyel.com 1010 EUR + KDV (liste x 0.45) ile aday secildi"
  },
  "CS.TEZ.3.700.C": {
   "liste_fiyati_eur": 2766,
@@ -4977,12 +4978,13 @@
   "pdf_page": 175
  },
  "CS.TEK.2.700.C": {
-  "liste_fiyati_eur": null,
+  "liste_fiyati_eur": 2657,
   "pdf_page": 175,
   "adaylar": [
    2657,
    2800
-  ]
+  ],
+  "dogrulama": "inoksendustriyel.com 1195 EUR + KDV (liste x 0.45) ile aday secildi"
  },
  "CS.TEK.3.700.C": {
   "liste_fiyati_eur": 3215,
