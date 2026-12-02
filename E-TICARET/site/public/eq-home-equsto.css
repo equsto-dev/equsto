@@ -2219,6 +2219,13 @@ body.eq-home .eq-rail-tabs {
   border-bottom: 1px solid var(--home-line, #e5e7eb);
 }
 
+body.eq-home .eq-rail-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
 body.eq-home .eq-rail-tab {
   appearance: none;
   border: none;
