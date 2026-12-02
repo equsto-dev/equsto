@@ -171,3 +171,6 @@ scripts/seo/input/**/*.csv
 
 # Stale static GMC feed — canlıda Next route kullanılır
 /public/feeds/google-products.xml
+!public/images/catalog/csa/
+!public/images/catalog/csa/web/
+!public/images/catalog/csa/web/**

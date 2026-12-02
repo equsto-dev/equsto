@@ -85,6 +85,8 @@ export function skuPathSlug(sku) {
 }
 
 export function catalogSlug(row) {
+  const urlSlug = String(row.url_slug || "").trim().toLowerCase();
+  if (urlSlug) return urlSlug;
   const sku = String(row.sku || row.model || row.urun_kodu || row.stok_no || "")
     .trim()
     .replace(/^KEF25-/i, "");

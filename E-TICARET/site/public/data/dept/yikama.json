@@ -54888,10 +54888,10 @@
   },
   {
     "category": "bulasik-makineleri",
-    "brand": "Karacasan",
-    "name": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli",
+    "brand": "CSA Inox",
+    "name": "CSA Bıçak Sterilizatörü, 10 Bıçak Kapasiteli",
     "price": "₺9.734,00 KDV dahil",
-    "specs": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli\n\nÜrün kodu: KRCS.BSM.10\nListe fiyatı (EUR): 316\nSatış: 145.99 EUR + KDV %20\nKur: 1 EUR = 55.5636 TRY\nKDV dahil: ₺9.734,00\nKaynak: CSA Katalog 2025",
+    "specs": "CSA Bıçak Sterilizatörü, 10 Bıçak Kapasiteli\n\nÜrün kodu: KRCS.BSM.10\nListe fiyatı (EUR): 316\nSatış: 145.99 EUR + KDV %20\nKur: 1 EUR = 55.5636 TRY\nKDV dahil: ₺9.734,00\nKaynak: CSA Katalog 2025\n\nKaracasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli\n\nÖlçü: 495x120x600 mm\nKapasite: 10 Adet\nGüç: 1 kW\nEnerji: 220V-50 Hz\nElektrik voltaj: 220 V",
     "images": [
       "images/catalog/cafemarkt/ef811502e14ef9c7.jpg"
     ],
@@ -54900,13 +54900,11 @@
     "fiyat_tl": 9734,
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_kaynak": "csa-katalog-2025",
-    "cafemarkt_id": "20733",
-    "cafemarkt_url": "https://www.cafemarkt.com/karacasan-bicak-sterilizator-10-bicakli",
-    "oem_brand": "Karacasan",
+    "oem_brand": "CSA Inox",
     "dept": "yikama",
     "id": "karacasan__krcs-bsm-10",
     "equsto_kod": "EQ-KARACASAN.KRCS.BSM.10",
-    "marka_kodu": "KARACASAN",
+    "marka_kodu": "CSAINOX",
     "marka_urun_kodu": "KRCS.BSM.10",
     "urun_kategori": "Yıkama",
     "urun_alt_kategori": "Yıkama",
@@ -54917,7 +54915,6 @@
       "yikama"
     ],
     "teknik_ozellikler": [
-      "Stok: KRCS.BSM.10",
       "Ölçü: 495x120x600 mm",
       "Kapasite: 10 Adet",
       "Güç: 1 kW",
@@ -54925,11 +54922,9 @@
       "Elektrik voltaj: 220 V"
     ],
     "keywords": [
-      "Karacasan",
-      "Karacasan",
+      "CSA Inox",
       "KRCS.BSM.10",
-      "136.KRCS.BSM.10",
-      "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli"
+      "CSA Bıçak Sterilizatörü, 10 Bıçak Kapasiteli"
     ],
     "description": "Karacasan Bıçak Sterilizatörü, 10 Bıçak Kapasiteli",
     "image": "images/catalog/cafemarkt/ef811502e14ef9c7.jpg",
@@ -54948,14 +54943,15 @@
     "kur_eur_try": 55.5636,
     "kdv_oran": 20,
     "fiyat_tl_net": 8112,
-    "para_birimi": "EUR"
+    "para_birimi": "EUR",
+    "url_slug": "csa-bicak-sterilizatoru-10-bicak-kapasiteli"
   },
   {
     "category": "bulasik-makineleri",
-    "brand": "Karacasan",
-    "name": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli",
+    "brand": "CSA Inox",
+    "name": "CSA Bıçak Sterilizatörü, 20 Bıçak Kapasiteli",
     "price": "₺15.278,00 KDV dahil",
-    "specs": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli\n\nÜrün kodu: KRCS.BSM.20\nListe fiyatı (EUR): 496\nSatış: 229.15 EUR + KDV %20\nKur: 1 EUR = 55.5636 TRY\nKDV dahil: ₺15.278,00\nKaynak: CSA Katalog 2025",
+    "specs": "CSA Bıçak Sterilizatörü, 20 Bıçak Kapasiteli\n\nÜrün kodu: KRCS.BSM.20\nListe fiyatı (EUR): 496\nSatış: 229.15 EUR + KDV %20\nKur: 1 EUR = 55.5636 TRY\nKDV dahil: ₺15.278,00\nKaynak: CSA Katalog 2025\n\nKaracasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli\n\nÖlçü: 960x160x600 mm\nKapasite: 20 Adet\nGüç: 32 kW\nEnerji: 220V-50 Hz\nElektrik voltaj: 220 V",
     "images": [
       "images/catalog/cafemarkt/87cfbfbd1c16f5d4.jpg"
     ],
@@ -54964,13 +54960,11 @@
     "fiyat_tl": 15278,
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_kaynak": "csa-katalog-2025",
-    "cafemarkt_id": "20734",
-    "cafemarkt_url": "https://www.cafemarkt.com/karacasan-bicak-sterilizator-20-bicakli",
-    "oem_brand": "Karacasan",
+    "oem_brand": "CSA Inox",
     "dept": "yikama",
     "id": "karacasan__krcs-bsm-20",
     "equsto_kod": "EQ-KARACASAN.KRCS.BSM.20",
-    "marka_kodu": "KARACASAN",
+    "marka_kodu": "CSAINOX",
     "marka_urun_kodu": "KRCS.BSM.20",
     "urun_kategori": "Yıkama",
     "urun_alt_kategori": "Yıkama",
@@ -54981,7 +54975,6 @@
       "yikama"
     ],
     "teknik_ozellikler": [
-      "Stok: KRCS.BSM.20",
       "Ölçü: 960x160x600 mm",
       "Kapasite: 20 Adet",
       "Güç: 32 kW",
@@ -54989,11 +54982,9 @@
       "Elektrik voltaj: 220 V"
     ],
     "keywords": [
-      "Karacasan",
-      "Karacasan",
+      "CSA Inox",
       "KRCS.BSM.20",
-      "136.KRCS.BSM.20",
-      "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli"
+      "CSA Bıçak Sterilizatörü, 20 Bıçak Kapasiteli"
     ],
     "description": "Karacasan Bıçak Sterilizatörü, 20 Bıçak Kapasiteli",
     "image": "images/catalog/cafemarkt/87cfbfbd1c16f5d4.jpg",
@@ -55012,7 +55003,8 @@
     "kur_eur_try": 55.5636,
     "kdv_oran": 20,
     "fiyat_tl_net": 12732,
-    "para_birimi": "EUR"
+    "para_birimi": "EUR",
+    "url_slug": "csa-bicak-sterilizatoru-20-bicak-kapasiteli"
   },
   {
     "category": "bulasik-makineleri",

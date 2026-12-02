@@ -86562,7 +86562,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be-m037-3k-bain-marieler-kuru-sulu-tip"
   },
   {
     "id": "pimak__be-m037-3s-gazli-sulu-tip-bain-marie",
@@ -86627,7 +86628,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be-m037-3s-gazli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__be-m037-4k-bain-marieler-kuru-sulu-tip",
@@ -86692,7 +86694,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be-m037-4k-bain-marieler-kuru-sulu-tip"
   },
   {
     "id": "pimak__be-m037-4s-gazli-sulu-tip-bain-marie",
@@ -86757,7 +86760,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be-m037-4s-gazli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__be1-m037-5k-bain-marieler-kuru-sulu-tip",
@@ -86822,7 +86826,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be1-m037-5k-bain-marieler-kuru-sulu-tip"
   },
   {
     "id": "pimak__be1-m037-5s-gazli-sulu-tip-bain-marie",
@@ -86887,7 +86892,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be1-m037-5s-gazli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__be1-m037-6k-bain-marieler-kuru-sulu-tip",
@@ -86952,7 +86958,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be1-m037-6k-bain-marieler-kuru-sulu-tip"
   },
   {
     "id": "pimak__be1-m037-6s-gazli-sulu-tip-bain-marie",
@@ -87017,7 +87024,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "be1-m037-6s-gazli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__e-ss37-10-soguk-servis-unitesi",
@@ -87081,7 +87089,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "e-ss37-10-soguk-servis-unitesi"
   },
   {
     "id": "pimak__e-ss37-3-sogutmali-teshir-unitesi",
@@ -87145,7 +87154,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "e-ss37-3-sogutmali-teshir-unitesi"
   },
   {
     "id": "pimak__e-ss37-4-sogutmali-teshir-unitesi",
@@ -87209,7 +87219,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "e-ss37-4-sogutmali-teshir-unitesi"
   },
   {
     "id": "pimak__e-ss37-6-sogutmali-teshir-unitesi",
@@ -87273,7 +87284,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "e-ss37-6-sogutmali-teshir-unitesi"
   },
   {
     "id": "pimak__e-ss37-8-soguk-servis-unitesi",
@@ -87337,7 +87349,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "e-ss37-8-soguk-servis-unitesi"
   },
   {
     "id": "pimak__m037-3se-elektrikli-sulu-tip-bain-marie",
@@ -87401,7 +87414,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "m037-3se-elektrikli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__m037-4se-elektrikli-sulu-tip-bain-marie",
@@ -87465,7 +87479,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "m037-4se-elektrikli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__m037-5se-elektrikli-sulu-tip-bain-marie",
@@ -87529,7 +87544,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "m037-5se-elektrikli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__m037-6se-elektrikli-sulu-tip-bain-marie",
@@ -87593,7 +87609,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "m037-6se-elektrikli-sulu-tip-bain-marie"
   },
   {
     "id": "pimak__mx037-1-mbl-notr-tezgah",
@@ -87653,7 +87670,8 @@
     ],
     "equsto_site_markup": 0.0388,
     "kdv_oran": 20,
-    "description": "Komple paslanmaz çelikten imal edilmiştir"
+    "description": "Komple paslanmaz çelikten imal edilmiştir",
+    "url_slug": "mx037-1-mbl-notr-tezgah"
   },
   {
     "id": "pimak__mx037-2-mbl-notr-tezgah",
@@ -87715,7 +87733,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "mx037-2-mbl-notr-tezgah"
   },
   {
     "id": "pimak__mx037-3-mbl-notr-tezgah",
@@ -87777,7 +87796,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "mx037-3-mbl-notr-tezgah"
   },
   {
     "id": "pimak__mx037-4-mbl-notr-tezgah",
@@ -87839,7 +87859,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "mx037-4-mbl-notr-tezgah"
   },
   {
     "id": "pimak__pvk100-kuver-unitesi",
@@ -87902,7 +87923,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pvk100-kuver-unitesi"
   },
   {
     "id": "pimak__pvk60-kuver-unitesi",
@@ -87965,7 +87987,8 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pvk60-kuver-unitesi"
   },
   {
     "id": "pimak__pvk80-kuver-unitesi",
@@ -88028,6 +88051,7 @@
     "oem_brand": "Pimak",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pvk80-kuver-unitesi"
   }
 ]

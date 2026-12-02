@@ -3207,7 +3207,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-150-d-1-ikili-gn-kuvet-tasima-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-gn-150-d-2-ikili-gn-kuvet-tasima-arabasi-150-2-yani-kapali",
@@ -3255,7 +3256,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-150-d-2-ikili-gn-kuvet-tasima-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-gn-150-s-1-tekli-gn-kuvet-tasima-arabasi-150-etrafi-acik",
@@ -3309,7 +3311,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-150-s-1-tekli-gn-kuvet-tasima-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-gn-150-s-2-tekli-gn-kuvet-tasima-arabasi-150-2-yani-kapali",
@@ -3363,7 +3366,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-150-s-2-tekli-gn-kuvet-tasima-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-gn-75-d-1-ikili-gn-kuvet-tasima-arabasi-75-etrafi-acik",
@@ -3417,7 +3421,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-75-d-1-ikili-gn-kuvet-tasima-arabasi-75-etrafi-acik"
   },
   {
     "id": "pimak__g-gn-75-d-2-ikili-gn-kuvet-tasima-arabasi-75-2-yani-kapali",
@@ -3471,7 +3476,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-75-d-2-ikili-gn-kuvet-tasima-arabasi-75-2-yani-kapali"
   },
   {
     "id": "pimak__g-gn-75-s-1-tekli-gn-kuvet-tasima-arabasi-75-etrafi-acik",
@@ -3525,7 +3531,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-75-s-1-tekli-gn-kuvet-tasima-arabasi-75-etrafi-acik"
   },
   {
     "id": "pimak__g-gn-75-s-2-tekli-gn-kuvet-tasima-arabasi-75-2-yani-kapali",
@@ -3579,7 +3586,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-gn-75-s-2-tekli-gn-kuvet-tasima-arabasi-75-2-yani-kapali"
   },
   {
     "id": "pimak__g-md-100-25-d-ikili-hastane-tepsi-arabasi-100-25-isitmali-notr",
@@ -3633,7 +3641,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-md-100-25-d-ikili-hastane-tepsi-arabasi-100-25-isitmali+notr"
   },
   {
     "id": "pimak__g-md-100-25-s-tekli-hastane-tepsi-arabasi-100-25-isitmali-notr",
@@ -3687,7 +3696,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-md-100-25-s-tekli-hastane-tepsi-arabasi-100-25-isitmali+notr"
   },
   {
     "id": "pimak__g-ss-150-d-1-ikili-self-servis-arabasi-150-etrafi-acik",
@@ -3735,7 +3745,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-ss-150-d-1-ikili-self-servis-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-ss-150-d-2-ikili-self-servis-arabasi-150-2-yani-kapali",
@@ -3783,7 +3794,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-ss-150-d-2-ikili-self-servis-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-ss-150-s-1-tekli-self-servis-arabasi-150-etrafi-acik",
@@ -3831,7 +3843,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-ss-150-s-1-tekli-self-servis-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-ss-150-s-2-tekli-self-servis-arabasi-150-2-yani-kapali",
@@ -3879,7 +3892,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-ss-150-s-2-tekli-self-servis-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-st-150-d-1-ikili-servis-tepsi-arabasi-150-etrafi-acik",
@@ -3927,7 +3941,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-d-1-ikili-servis-tepsi-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-st-150-d-2-ikili-servis-tepsi-arabasi-150-2-yani-kapali",
@@ -3975,7 +3990,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-d-2-ikili-servis-tepsi-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-st-150-d-3-ikili-servis-tepsi-arabasi-150-2-yani-kapali-arka-kapali",
@@ -4023,7 +4039,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-d-3-ikili-servis-tepsi-arabasi-150-2-yani-kapali+arka-kapali"
   },
   {
     "id": "pimak__g-st-150-d-4-ikili-servis-tepsi-arabasi-150-2-yani-kapali-arka-kapali-kapili",
@@ -4071,7 +4088,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-d-4-ikili-servis-tepsi-arabasi-150-2-yani-kapali+arka-kapali+-kapili"
   },
   {
     "id": "pimak__g-st-150-s-1-tekli-servis-tepsi-arabasi-150-etrafi-acik",
@@ -4119,7 +4137,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-s-1-tekli-servis-tepsi-arabasi-150-etrafi-acik"
   },
   {
     "id": "pimak__g-st-150-s-2-tekli-servis-tepsi-arabasi-150-2-yani-kapali",
@@ -4167,7 +4186,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-s-2-tekli-servis-tepsi-arabasi-150-2-yani-kapali"
   },
   {
     "id": "pimak__g-st-150-s-3-tekli-servis-tepsi-arabasi-150-2-yani-arka-kapali",
@@ -4215,7 +4235,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-s-3-tekli-servis-tepsi-arabasi-150-2-yani-+-arka-kapali"
   },
   {
     "id": "pimak__g-st-150-s-4-tekli-servis-tepsi-arabasi-150-2-yani-arka-kapali-kapili",
@@ -4263,7 +4284,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-150-s-4-tekli-servis-tepsi-arabasi-150-2-yani-+-arka-kapali-+-kapili"
   },
   {
     "id": "pimak__g-st-75-d-1-tepsi-tasima-arabalari-ikili-75",
@@ -4317,7 +4339,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-d-1-tepsi-tasima-arabalari-ikili-75"
   },
   {
     "id": "pimak__g-st-75-d-2-ikili-servis-tepsi-arabasi-75-2-yani-kapali",
@@ -4371,7 +4394,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-d-2-ikili-servis-tepsi-arabasi-75-2-yani-kapali"
   },
   {
     "id": "pimak__g-st-75-d-3-ikili-servis-tepsi-arabasi-75-2-yani-kapali-arka-kapali",
@@ -4425,7 +4449,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-d-3-ikili-servis-tepsi-arabasi-75-2-yani-kapali+arka-kapali"
   },
   {
     "id": "pimak__g-st-75-d-4-ikili-servis-tepsi-arabasi-75-2-yani-kapali-arka-kapali-kapili",
@@ -4479,7 +4504,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-d-4-ikili-servis-tepsi-arabasi-75-2-yani-kapali+arka-kapali+-kapili"
   },
   {
     "id": "pimak__g-st-75-s-1-tekli-servis-tepsi-arabasi-75-etrafi-acik",
@@ -4539,7 +4565,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-s-1-tekli-servis-tepsi-arabasi-75-etrafi-acik"
   },
   {
     "id": "pimak__g-st-75-s-2-tekli-servis-tepsi-arabasi-75-2-yani-kapali",
@@ -4599,7 +4626,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-s-2-tekli-servis-tepsi-arabasi-75-2-yani-kapali"
   },
   {
     "id": "pimak__g-st-75-s-3-tekli-servis-tepsi-arabasi-75-2-yani-arka-kapali",
@@ -4659,7 +4687,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-s-3-tekli-servis-tepsi-arabasi-75-2-yani-+-arka-kapali"
   },
   {
     "id": "pimak__g-st-75-s-4-tekli-servis-tepsi-arabasi-75-2-yani-arka-kapali-kapili",
@@ -4719,7 +4748,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "g-st-75-s-4-tekli-servis-tepsi-arabasi-75-2-yani-+-arka-kapali-+-kapili"
   },
   {
     "id": "pimak__fc-100-un-seker-arabasi",
@@ -4777,7 +4807,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "fc-100-un-seker-arabasi"
   },
   {
     "id": "pimak__pdb-75-tepsi",
@@ -4828,7 +4859,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pdb-75-tepsi"
   },
   {
     "id": "pimak__pdb-100-tepsi",
@@ -4879,7 +4911,8 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pdb-100-tepsi"
   },
   {
     "id": "pimak__pdb-l-tepsi-kapagi",
@@ -4924,6 +4957,7 @@
     "marka_kodu": "GASTROLLEY",
     "satis_oran": 0.55,
     "para_birimi": "EUR",
-    "fiyat_kaynak": "pimak-katalog-55"
+    "fiyat_kaynak": "pimak-katalog-55",
+    "url_slug": "pdb-l-tepsi-kapagi"
   }
 ]

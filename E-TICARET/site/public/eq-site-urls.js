@@ -277,6 +277,8 @@
   /** PLP + product.html — vitrin slug (lib/catalog-product-slug.ts ile uyumlu). */
   window.eqProductSlug = function (row) {
     if (!row) return "";
+    var urlSlug = String(row.url_slug || "").trim().toLowerCase();
+    if (urlSlug) return urlSlug;
     var sku = String(row.sku || row.model || row.urun_kodu || row.stok_no || "")
       .trim()
       .replace(/^KEF25-/i, "");

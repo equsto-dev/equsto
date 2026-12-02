@@ -109,6 +109,9 @@ export function publicCatalogCode(value: string): string {
 
 /** Vitrin PDP slug — stok kodu öncelikli (marka öneki yok). */
 export function catalogUrlSlug(row: Record<string, unknown>): string {
+  /* Ürün adından üretilmiş adres (Pimak ailesi, CSA Inox) — katalogda `url_slug`. */
+  const urlSlug = String(row.url_slug || "").trim().toLowerCase();
+  if (urlSlug) return urlSlug;
   const sku = publicCatalogCode(
     String(row.sku || row.model || row.urun_kodu || row.stok_no || ""),
   );
