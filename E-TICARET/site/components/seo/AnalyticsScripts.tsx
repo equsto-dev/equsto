@@ -2,8 +2,8 @@ import Script from "next/script";
 
 const ga4 = process.env.NEXT_PUBLIC_GA4_ID?.trim() || "";
 /**
- * 2026-12-02: Google Ads (AW-18196463568) kapatıldı. Geri açmak için NEXT_PUBLIC_ENABLE_GOOGLE_ADS=1.
- * Kapalıyken yalnızca GA4 (doğrudan gtag) çalışır.
+ * Google Ads (AW-18196463568). Kapamak için build arg NEXT_PUBLIC_ENABLE_GOOGLE_ADS=0.
+ * docker-compose varsayılanı 1. Kapalıyken yalnızca GA4 çalışır.
  */
 const adsEnabled = process.env.NEXT_PUBLIC_ENABLE_GOOGLE_ADS === "1";
 const adsId = adsEnabled ? process.env.NEXT_PUBLIC_GOOGLE_ADS_ID?.trim() || "" : "";
