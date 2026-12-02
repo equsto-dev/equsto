@@ -1,4 +1,9 @@
-const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "";
+/**
+ * 2026-12-02: Ads kullanılmıyor; konteyner (GTM-N8JZVNTW) yalnızca Google Ads etiketleri içeriyordu
+ * (AW-18573007103). Geri açmak için NEXT_PUBLIC_ENABLE_GTM=1 (build arg) verin.
+ */
+const gtmEnabled = process.env.NEXT_PUBLIC_ENABLE_GTM === "1";
+const gtmId = gtmEnabled ? process.env.NEXT_PUBLIC_GTM_ID?.trim() || "" : "";
 
 /**
  * AdresGezgini snippet'i: noscript + script, <body> açılışının hemen ardından.
