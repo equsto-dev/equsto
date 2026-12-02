@@ -11,9 +11,11 @@ export default function ShopBodyClass({
   className: string;
   dataDept?: string;
 }) {
+  /* PDP: filtre kolonu bos olunca nav.js gizliyor; ilk boyamada da gizli olsun (CLS) */
+  const allClasses = /(^|\s)eq-pdp-page(\s|$)/.test(className) ? className + " eq-filter-aside-empty" : className;
   useLayoutEffect(() => {
     const prevDept = document.body.getAttribute("data-eq-dept");
-    const classes = className.split(/\s+/).filter(Boolean);
+    const classes = allClasses.split(/\s+/).filter(Boolean);
     for (const c of classes) document.body.classList.add(c);
     if (dataDept) document.body.setAttribute("data-eq-dept", dataDept);
     else document.body.removeAttribute("data-eq-dept");
@@ -40,9 +42,16 @@ export default function ShopBodyClass({
       if (prevDept) document.body.setAttribute("data-eq-dept", prevDept);
       else document.body.removeAttribute("data-eq-dept");
     };
-  }, [className, dataDept]);
+  }, [allClasses, dataDept]);
 
-  return null;
+  /* Sinif hidrasyon beklemeden, HTML ayristirilirken eklensin: gec gelen body sinifi buyuk layout kaymasina yol aciyordu */
+  return (
+    <script
+      dangerouslySetInnerHTML={{
+        __html: `(function(){try{var b=document.body;if(b)b.classList.add.apply(b.classList,${JSON.stringify(allClasses.split(/\s+/).filter(Boolean))});}catch(e){}})();`,
+      }}
+    />
+  );
 }
 
 declare global {

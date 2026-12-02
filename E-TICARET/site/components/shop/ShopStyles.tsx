@@ -26,7 +26,7 @@ export default function ShopStyles({ variant = "plp" }: { variant?: "plp" | "pro
           {/* eslint-disable-next-line @next/next/no-css-tags */}
           <link rel="stylesheet" href={`/eq-home-equsto.css?v=${v}&m=20260918-seo-paths`} />
           {/* eslint-disable-next-line @next/next/no-css-tags */}
-          <link rel="stylesheet" href={`/eq-product-page.css?v=${pdpCssV}`} />
+          <link rel="stylesheet" href={`/eq-product-page.css?v=${pdpCssV}&m=20261203-hero-min`} />
           {/* eslint-disable-next-line @next/next/no-css-tags */}
           <link rel="stylesheet" href={`/eq-cart.css?v=${pdpCssV}`} />
         </>

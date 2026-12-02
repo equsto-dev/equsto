@@ -42,6 +42,12 @@ export default function PfosScripts() {
 
   return (
     <>
+      {/* Body sınıfı hidrasyonu beklemeden eklensin: geç gelince üst krom yeniden dizilip CLS yapıyordu */}
+      <script
+        dangerouslySetInnerHTML={{
+          __html: '(function(){try{document.body.classList.add("eq-shop","eq-pfos-public")}catch(e){}})();',
+        }}
+      />
       <Script src={`/theme.js?v=${v}`} strategy="beforeInteractive" />
       <AssetCdnConfigScript />
       <Script src={`/eq-site-urls.js?v=${v}`} strategy="beforeInteractive" />

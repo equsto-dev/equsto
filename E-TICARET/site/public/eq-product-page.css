@@ -1976,3 +1976,10 @@ body.bd-page.besos:has(.eq-epdp) .eq-product-main {
 .eq-dept-plp-crawl-links__list a:hover {
   text-decoration: underline;
 }
+
+/* CLS: gorsel yuklenmeden once hero alani 0 yukseklikte kaliyor, metin blogu ~280px asagi kayiyordu (mobil) */
+@media (max-width: 960px) {
+  .eq-epdp-hero .eq-product-hero-wrap {
+    min-height: 220px;
+  }
+}
