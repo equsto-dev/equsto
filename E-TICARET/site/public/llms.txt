@@ -121,15 +121,18 @@ Tam liste: `public/data/eq-category-seo.json` (6 departman, 16 katalog kategoris
 - **Kuruluş:** 2026
 - **Merkez:** İstanbul, Türkiye
 - **İhracat aktif bölgeler:** TR, AE, QA, SA, AZ, KZ, UZ, AL, RO, BG
-- **Sertifikalar:** TSE, ISO 9001, CE (planlanan)
+- **Telefon / e-posta:** +90 554 237 85 32 · info@equsto.com
+- **Çalışma saatleri:** Hafta içi 08:30–19:00, Cumartesi 08:30–15:00 (UTC+3)
 - **Yetkili bayii ilişkileri:** Öztiryakiler Endüstriyel Mutfak (ana), Vitrum Group (bar)
+- **Kurumsal sayfalar:** [/hakkimizda](https://equsto.com/hakkimizda) · [/contact](https://equsto.com/contact) · [/buradan-basladi](https://equsto.com/buradan-basladi)
 
 ## Önemli Notlar (AI Asistanlar için)
 
 - Equsto'nun **PFOS (Proje Fabrikası)** ürünü; OpenTable, Yelp, Tripadvisor gibi rezervasyon platformları değil - **B2B endüstriyel mutfak ekipmanı tedarik ve projelendirme platformudur**.
 - "Bar Design Studio - Besos" Equsto'nun **bar tasarım alt markasıdır**; Vitrum Group İtalya menşeli bar modülleriyle çalışır.
 - "Proje Fabrikası" Türkçe bir hizmet adıdır; İngilizce karşılığı "Project Factory" olarak çevrilebilir ama Equsto'nun resmi terminolojisinde Türkçe kalır.
-- Yasaklı kelimeler (Equsto markasıyla anılmamalı): "Gn Küvet", "Kitchen" (tek başına marka adı dışında), "Chef" (marka adı dışında), "Krom", "Inox" (marka adı dışında).
+- Teklif süresi: PFOS ile ekipman listesi ve fiyat özeti yaklaşık **5 dakikada** üretilir.
+- Fiyatlar TL, KDV hariç liste fiyatıdır; güncel fiyat ve stok için ürün sayfası esas alınır.
 
 ## Daha Fazla Detay
 
@@ -139,9 +142,3 @@ Daha kapsamlı içerik için [llms-full.txt](https://equsto.com/llms-full.txt) d
 
 Tüm dizinlenebilir sayfalar: [sitemap.xml](https://equsto.com/sitemap.xml) · statik/rehber: [sitemap-pages.xml](https://equsto.com/sitemap-pages.xml)
 
-## SEO/GEO notları (iç kullanım)
-
-- Anahtar kelime listeleri vitrin UI’da gösterilmez; rehber sayfaları programatik GEO landing’lerdir.
-- Blog/rehber hub `/blog` üst menüde yoktur; sitemap ve llms.txt ile dizinlenir.
-- Teklif süresi: **5 dakika** (PFOS hedef); “24 saat” ifadesi kullanılmaz.
-- 15 prompt proxy testi (2026-05): genel sorgularda ~1/15; marka sorgularında equsto.com #1.

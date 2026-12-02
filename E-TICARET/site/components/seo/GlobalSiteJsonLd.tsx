@@ -15,6 +15,40 @@ export default function GlobalSiteJsonLd() {
         logo: publicAssetUrl("/images/equsto-logo.png"),
         description:
           "Equsto; restoran, otel, kafe ve bulut mutfak projeleri için endüstriyel mutfak ekipmanı ve proje planlama platformudur. Öztiryakiler yetkili bayii.",
+        legalName: "Equsto Teknoloji Limited",
+        email: "info@equsto.com",
+        telephone: "+90-554-237-8532",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Istanbul",
+          addressRegion: "İstanbul",
+          addressCountry: "TR",
+        },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            telephone: "+90-554-237-8532",
+            email: "info@equsto.com",
+            areaServed: ["TR", "AE", "QA", "SA"],
+            availableLanguage: ["Turkish", "English"],
+          },
+        ],
+        knowsLanguage: ["tr", "en"],
+        brand: [
+          "Öztiryakiler",
+          "CSA İnox",
+          "Iceinox",
+          "Empero",
+          "Frenox",
+          "Ndustrio",
+          "Rational",
+          "Inoksan",
+        ].map((name) => ({ "@type": "Brand", name })),
+        subjectOf: [
+          { "@type": "WebPage", url: `${origin}/llms.txt`, name: "llms.txt" },
+          { "@type": "WebPage", url: `${origin}/projeler`, name: "Referans projeler" },
+        ],
         knowsAbout: [
           "Endüstriyel mutfak ekipmanı",
           "Commercial kitchen equipment",
