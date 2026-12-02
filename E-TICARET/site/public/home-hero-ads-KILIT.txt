@@ -61,3 +61,5 @@ YASAK (onay olmadan):
   Canlı /: üç kart yan yana, eşit 4:3 görsel kutusu, PFOS eskiz sol kutuda
 
 ═══════════════════════════════════════════════════════════════════════════
+
+2026-12-02 · Kullanıcının açık onayıyla (AÇIK ONAY): /images/pfos/pfos_gorsel.jpeg performans için yeniden boyutlandırıldı ve CloudFront önbelleği (1 yıl, temizleme yetkisi yok) nedeniyle YENİ ADLA yayınlandı: /images/pfos/pfos_gorsel-1200.jpeg. lib/home-content.ts heroPillars[pfos].image buna işaret eder. Boyut: (2370×1792, 3,3 MB → 1200×907, ~250 KB; Google'ın istediği ≥1200 px genişlik korunur, 495×394 kartta 2x ekranı karşılar). Dosya yolu, en-boy oranı ve görünüm aynı; imageWidth/imageHeight ipuçları değişmedi. Orijinal git geçmişinde (commit öncesi sürüm) durur.

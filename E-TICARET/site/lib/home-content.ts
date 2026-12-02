@@ -25,7 +25,7 @@ export const heroPillars = [
     pitch: "Adım adım soru-cevap ile ekipman listeniz ve anlık teklif.",
     cta: null,
     visual: "pfos" as const,
-    image: "/images/pfos/pfos_gorsel.jpeg",
+    image: "/images/pfos/pfos_gorsel-1200.jpeg",
     imageWidth: 495,
     imageHeight: 394,
   },

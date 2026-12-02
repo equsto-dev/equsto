@@ -385,7 +385,7 @@ export const NAME_WORDS = [
   ["ALIS", "purchase"],
   ["SATIŞ", "sale"],
   ["SATIS", "sale"],
-  ["KAR", "margin"],
+  ["KAR BUZ", "flake ice"],
   ["KALAN", "remaining"],
   ["ORAN", "rate"],
   ["ÖDEME", "payment"],

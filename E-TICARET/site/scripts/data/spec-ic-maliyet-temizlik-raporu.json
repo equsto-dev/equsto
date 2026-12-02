@@ -1,0 +1,32 @@
+{
+ "stats": {
+  "tr_urun": 3133,
+  "tr_satir": 3537,
+  "en_regex": 1071,
+  "en_hizali": 754,
+  "en_kayit_yok": 1307
+ },
+ "kalip": {
+  "^Bayi net \\(": 575,
+  "^Equsto net": 393,
+  "^Mutbex kod: .*satis": 3,
+  "^Satış fiyatı \\(EUR": 233,
+  "^Yüksel referans": 60,
+  "^TCMB çevrim": 133,
+  "^katalog %\\d+ iskonto": 648,
+  "^Katalog liste fiyatı \\(EUR\\)": 17,
+  "^Satış oranı: %\\d+ \\(katalog listesi": 17,
+  "^Liste \\(EUR\\):": 6,
+  "^Satış EUR": 107,
+  "^%\\d+ iskonto → satış (USD|EUR)": 138,
+  "^Kur \\((USD|EUR)/TRY\\)": 239,
+  "^KEF Katalog \\d+ · liste": 439,
+  "^liste × %\\d+ \\(alış": 1,
+  "^[^:]{0,40}site indirimi:": 84,
+  "^Para birimi: TL \\(kur çevrimi yok": 103,
+  "^Equsto fiyatı \\(%\\d+ iskonto": 25,
+  "^Rational liste \\(": 32,
+  "^s\\.\\d+[–-]\\d+ %\\d+ iskonto": 189,
+  "^Fiyat: daha sonra eklenecek": 95
+ }
+}
