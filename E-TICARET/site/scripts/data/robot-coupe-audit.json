@@ -1,0 +1,1445 @@
+{
+ "kur": "55.3261",
+ "sonuc": [
+  {
+   "id": "yukselsatis__robot-coupe-el-mikseri-mp-450-combi-ultra",
+   "dept": "hazirlik",
+   "sku": "TM34870L",
+   "ref": "34870L",
+   "name": "ROBOT COUPE – EL MİKSERİ – MP 450 COMBI ULTRA",
+   "site_liste": 1239,
+   "fiyat_tl": 50094,
+   "site_net_tl": 41745,
+   "site_net_eur": 749.6,
+   "pdf": [
+    {
+     "ref": "34870L",
+     "des": "MP450 ULTRA COMBI LED 220-240/50-60",
+     "liste": "1239.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1239.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 749.6,
+   "beklenen_tl_bugunku_kur": 49766,
+   "site_ima_kur": 55.6897
+  },
+  {
+   "id": "yukselsatis__robot-coupe-kati-meyve-sikacagi-j-100",
+   "dept": "hazirlik",
+   "sku": "TM56100B",
+   "ref": "56100B",
+   "name": "ROBOT COUPE – KATI MEYVE SIKACAĞI – J 100",
+   "site_liste": 2835,
+   "fiyat_tl": 114620,
+   "site_net_tl": 95517,
+   "site_net_eur": 1715.18,
+   "pdf": [
+    {
+     "ref": "56100B",
+     "des": "J100 230/50/1",
+     "liste": "2835.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 2835.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1715.18,
+   "beklenen_tl_bugunku_kur": 113873,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-el-mikseri-mp-800-turbo",
+   "dept": "hazirlik",
+   "sku": "TM34890L",
+   "ref": "34890L",
+   "name": "ROBOT COUPE – EL MİKSERİ – MP 800 TURBO",
+   "site_liste": 1711.5,
+   "fiyat_tl": 69197,
+   "site_net_tl": 57664,
+   "site_net_eur": 1035.46,
+   "pdf": [
+    {
+     "ref": "34890L",
+     "des": "MP800T LED 220-240/50-60",
+     "liste": "1711.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1711.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1035.46,
+   "beklenen_tl_bugunku_kur": 68746,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-el-mikseri-mp-450-fw-ultra",
+   "dept": "hazirlik",
+   "sku": "TM34880L",
+   "ref": "34880L",
+   "name": "ROBOT COUPE – EL MİKSERİ – MP 450 FW ULTRA",
+   "site_liste": 987,
+   "fiyat_tl": 39905,
+   "site_net_tl": 33254,
+   "site_net_eur": 597.14,
+   "pdf": [
+    {
+     "ref": "34880L",
+     "des": "MP450 ULTRA FW LED 220-240/50-60",
+     "liste": "987.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 987.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 597.14,
+   "beklenen_tl_bugunku_kur": 39644,
+   "site_ima_kur": 55.6888
+  },
+  {
+   "id": "yukselsatis__robot-coupe-blixer-3",
+   "dept": "hazirlik",
+   "sku": "TM33197",
+   "ref": "33197",
+   "name": "ROBOT COUPE – BLIXER 3",
+   "site_liste": 2325.8,
+   "fiyat_tl": 94033,
+   "site_net_tl": 78361,
+   "site_net_eur": 1407.11,
+   "pdf": [
+    {
+     "ref": "33197",
+     "des": "BLIXER 3D 230/50/1",
+     "liste": "2325.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2325.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1407.11,
+   "beklenen_tl_bugunku_kur": 93420,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-cl-50-ultra",
+   "dept": "hazirlik",
+   "sku": "TM24465",
+   "ref": "24465",
+   "name": "ROBOT COUPE – CL 50 ULTRA",
+   "site_liste": 2530.5,
+   "fiyat_tl": 102309,
+   "site_net_tl": 85257,
+   "site_net_eur": 1530.95,
+   "pdf": [
+    {
+     "ref": "24465",
+     "des": "CL50E ULTRA 230/50/1",
+     "liste": "2530.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2530.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1530.95,
+   "beklenen_tl_bugunku_kur": 101641,
+   "site_ima_kur": 55.689
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp160-vv",
+   "dept": "hazirlik",
+   "sku": "9860.MP160.VV",
+   "ref": "34740",
+   "name": "ROBOT COUPE EL BLENDER MİNİ MP 160 V.V.",
+   "site_liste": 383.3,
+   "fiyat_tl": 15497,
+   "site_net_tl": 12914,
+   "site_net_eur": 231.9,
+   "pdf": [
+    {
+     "ref": "34740",
+     "des": "MINI MP160VV.A 230/50 EUR",
+     "liste": "383.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 383.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 231.9,
+   "beklenen_tl_bugunku_kur": 15396,
+   "site_ima_kur": 55.6878
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp190-vv",
+   "dept": "hazirlik",
+   "sku": "9860.MP190.VV",
+   "ref": "34750",
+   "name": "ROBOT COUPE EL BLENDER MİNİ MP 190 V.V.",
+   "site_liste": 483,
+   "fiyat_tl": 19528,
+   "site_net_tl": 16273,
+   "site_net_eur": 292.22,
+   "pdf": [
+    {
+     "ref": "34750",
+     "des": "MINI MP190VV.A 230/50 EUR",
+     "liste": "483.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 483.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 292.22,
+   "beklenen_tl_bugunku_kur": 19400,
+   "site_ima_kur": 55.6875
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp190-c0",
+   "dept": "hazirlik",
+   "sku": "9860.MP190.C0",
+   "ref": "34770",
+   "name": "ROBOT COUPE EL BLENDER MİNİ MP 190 COMBİ",
+   "site_liste": 698.3,
+   "fiyat_tl": 28232,
+   "site_net_tl": 23527,
+   "site_net_eur": 422.47,
+   "pdf": [
+    {
+     "ref": "34770",
+     "des": "MINI MP190 Combi.A 230/50 EUR",
+     "liste": "698.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 698.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 422.47,
+   "beklenen_tl_bugunku_kur": 28049,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp240-vv",
+   "dept": "hazirlik",
+   "sku": "9860.MP240.VV",
+   "ref": "34760",
+   "name": "ROBOT COUPE EL BLENDER MİNİ MP 240 V.V.",
+   "site_liste": 525,
+   "fiyat_tl": 21226,
+   "site_net_tl": 17689,
+   "site_net_eur": 317.63,
+   "pdf": [
+    {
+     "ref": "34760",
+     "des": "MINI MP240VV.A 230/50 EUR",
+     "liste": "525.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 525.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 317.63,
+   "beklenen_tl_bugunku_kur": 21088,
+   "site_ima_kur": 55.6906
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp250-c0",
+   "dept": "hazirlik",
+   "sku": "9860.MP250.C0",
+   "ref": "34300B",
+   "name": "ROBOT COUPE EL BLENDERI CMP250 KOMBI",
+   "site_liste": 929.3,
+   "fiyat_tl": 37572,
+   "site_net_tl": 31310,
+   "site_net_eur": 562.23,
+   "pdf": [
+    {
+     "ref": "34300B",
+     "des": "CMP250COMBI EasyPlug 230/50/1 EU",
+     "liste": "929.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 929.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 562.23,
+   "beklenen_tl_bugunku_kur": 37327,
+   "site_ima_kur": 55.689
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9810-mp350-u0",
+   "dept": "hazirlik",
+   "sku": "9810.MP350.U0",
+   "ref": "34800L",
+   "name": "ROBOT COUPE EL BLENDERI  MP350 Ultra 230/50/1",
+   "site_liste": 740.3,
+   "fiyat_tl": 29930,
+   "site_net_tl": 24942,
+   "site_net_eur": 447.88,
+   "pdf": [
+    {
+     "ref": "34800L",
+     "des": "MP350 ULTRA LED 220-240/50-60",
+     "liste": "740.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 740.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 447.88,
+   "beklenen_tl_bugunku_kur": 29735,
+   "site_ima_kur": 55.689
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9810-mp350-cu",
+   "dept": "hazirlik",
+   "sku": "9810.MP350.CU",
+   "ref": "34860L",
+   "name": "ROBOT COUPE EL BLENDERI MP350 COMBI Ultra 230/50",
+   "site_liste": 1144.5,
+   "fiyat_tl": 46272,
+   "site_net_tl": 38560,
+   "site_net_eur": 692.42,
+   "pdf": [
+    {
+     "ref": "34860L",
+     "des": "MP350 ULTRA COMBI LED 220-240/50-60",
+     "liste": "1144.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1144.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 692.42,
+   "beklenen_tl_bugunku_kur": 45971,
+   "site_ima_kur": 55.6887
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9810-mp450-ul",
+   "dept": "hazirlik",
+   "sku": "9810.MP450.UL",
+   "ref": "34810L",
+   "name": "ROBOT COUPE EL BLENDERI MP450 ULTRA",
+   "site_liste": 819,
+   "fiyat_tl": 33113,
+   "site_net_tl": 27594,
+   "site_net_eur": 495.5,
+   "pdf": [
+    {
+     "ref": "34810L",
+     "des": "MP450 ULTRA LED 220-240/50-60",
+     "liste": "819.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 819.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 495.5,
+   "beklenen_tl_bugunku_kur": 32897,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-mp450-c0",
+   "dept": "hazirlik",
+   "sku": "9860.MP450.C0",
+   "ref": "34870L",
+   "name": "ROBOT COUPE EL BLENDERI IKI KAFALI MP 450 COMBİ ULTRA",
+   "site_liste": 1239,
+   "fiyat_tl": 50094,
+   "site_net_tl": 41745,
+   "site_net_eur": 749.6,
+   "pdf": [
+    {
+     "ref": "34870L",
+     "des": "MP450 ULTRA COMBI LED 220-240/50-60",
+     "liste": "1239.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1239.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 749.6,
+   "beklenen_tl_bugunku_kur": 49766,
+   "site_ima_kur": 55.6897
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9810-mp800-ul",
+   "dept": "hazirlik",
+   "sku": "9810.MP800.UL",
+   "ref": "34890L",
+   "name": "ROBOT COUPE MIKSER  MP800 ULTRA",
+   "site_liste": 1711.5,
+   "fiyat_tl": 69197,
+   "site_net_tl": 57664,
+   "site_net_eur": 1035.46,
+   "pdf": [
+    {
+     "ref": "34890L",
+     "des": "MP800T LED 220-240/50-60",
+     "liste": "1711.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1711.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1035.46,
+   "beklenen_tl_bugunku_kur": 68746,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-cl50d-00",
+   "dept": "hazirlik",
+   "sku": "9840.CL50D.00",
+   "ref": "24440",
+   "name": "ROBOT COUPE SEBZE DOGRAMA MAKINASI CL50 BICAKSIZ",
+   "site_liste": 2378.3,
+   "fiyat_tl": 96155,
+   "site_net_tl": 80130,
+   "site_net_eur": 1438.87,
+   "pdf": [
+    {
+     "ref": "24440",
+     "des": "CL50E 230/50/1",
+     "liste": "2378.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2378.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1438.87,
+   "beklenen_tl_bugunku_kur": 95528,
+   "site_ima_kur": 55.6895
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-cl52d-00",
+   "dept": "hazirlik",
+   "sku": "9840.CL52D.00",
+   "ref": "24490",
+   "name": "ROBOT COUPE SEBZE DOGRAMA MAKINESI CL52 BICAKSIZ İTME KAFALI",
+   "site_liste": 4042.5,
+   "fiyat_tl": 163440,
+   "site_net_tl": 136200,
+   "site_net_eur": 2445.71,
+   "pdf": [
+    {
+     "ref": "24490",
+     "des": "CL52E 230/50/1",
+     "liste": "4042.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 4042.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2445.71,
+   "beklenen_tl_bugunku_kur": 162374,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-cl55d-00",
+   "dept": "hazirlik",
+   "sku": "9840.CL55D.00",
+   "ref": "2245",
+   "name": "ROBOT COUPE SEBZE DOGRAMA MAKINESI CL55 BICAKSIZ İTME KAFALI",
+   "site_liste": 7187.3,
+   "fiyat_tl": 290585,
+   "site_net_tl": 242154,
+   "site_net_eur": 4348.32,
+   "pdf": [
+    {
+     "ref": "2245",
+     "des": "CL55E PUSHER 230/50/1",
+     "liste": "7187.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 7187.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 4348.32,
+   "beklenen_tl_bugunku_kur": 288691,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-cl60d-00",
+   "dept": "hazirlik",
+   "sku": "9840.CL60D.00",
+   "ref": "2325F",
+   "name": "ROBOT COUPE SEBZE DOGRAMA MAKINASI CL60 BIÇAKSIZ OTOMATIK KAFALI",
+   "site_liste": 14773.5,
+   "fiyat_tl": 597298,
+   "site_net_tl": 497748,
+   "site_net_eur": 8937.97,
+   "pdf": [
+    {
+     "ref": "2325F",
+     "des": "CL60F AUTO+PUSHER STAINLESS STEEL 400/5",
+     "liste": "14773.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 14773.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 8937.97,
+   "beklenen_tl_bugunku_kur": 593404,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-r201e-00",
+   "dept": "hazirlik",
+   "sku": "9840.R201E.00",
+   "ref": "2129D",
+   "name": "ROBOT COUPE SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ R211 XL",
+   "site_liste": 1491,
+   "fiyat_tl": 60282,
+   "site_net_tl": 50235,
+   "site_net_eur": 902.06,
+   "pdf": [
+    {
+     "ref": "2129D",
+     "des": "R211XLD 230/50/1",
+     "liste": "1491.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1491.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 902.06,
+   "beklenen_tl_bugunku_kur": 59888,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9840-r301c-00",
+   "dept": "hazirlik",
+   "sku": "9840.R301C.00",
+   "ref": "2525",
+   "name": "ROBOT COUPE SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ R301",
+   "site_liste": 1837.5,
+   "fiyat_tl": 74291,
+   "site_net_tl": 61909,
+   "site_net_eur": 1111.69,
+   "pdf": [
+    {
+     "ref": "2525",
+     "des": "R301D 230/50/1",
+     "liste": "1837.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 1837.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1111.69,
+   "beklenen_tl_bugunku_kur": 73806,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-000r2-00",
+   "dept": "hazirlik",
+   "sku": "9860.000R2.00",
+   "ref": "22100D",
+   "name": "ROBOT COUPE MUTFAK ROBOTU R2, 2,5 LTR",
+   "site_liste": 1538.3,
+   "fiyat_tl": 62194,
+   "site_net_tl": 51828,
+   "site_net_eur": 930.67,
+   "pdf": [
+    {
+     "ref": "22100D",
+     "des": "R2AD 230/50/1",
+     "liste": "1538.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1538.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 930.67,
+   "beklenen_tl_bugunku_kur": 61788,
+   "site_ima_kur": 55.6889
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-000r5-00",
+   "dept": "hazirlik",
+   "sku": "9860.000R5.00",
+   "ref": "24608M",
+   "name": "ROBOT COUPE MUTFAK ROBOTU R5, 5,5 LTR",
+   "site_liste": 3207.8,
+   "fiyat_tl": 129693,
+   "site_net_tl": 108077,
+   "site_net_eur": 1940.72,
+   "pdf": [
+    {
+     "ref": "24608M",
+     "des": "R5G 230/50/1 Minéral+",
+     "liste": "3207.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 3207.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1940.72,
+   "beklenen_tl_bugunku_kur": 128846,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2319f",
+   "dept": "hazirlik",
+   "sku": "TM2319F",
+   "ref": "2319F",
+   "name": "ROBOT COUPE CL 60 SEBZE DOĞRAMA MAKİNESİ, İTME KAFALI, 400 V",
+   "site_liste": 11182.5,
+   "fiyat_tl": 452112,
+   "site_net_tl": 376760,
+   "site_net_eur": 6765.41,
+   "pdf": [
+    {
+     "ref": "2319F",
+     "des": "CL60F PUSHER FEED HEAD STAINLESS STEEL",
+     "liste": "11182.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 11182.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 6765.41,
+   "beklenen_tl_bugunku_kur": 449165,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34900",
+   "dept": "hazirlik",
+   "sku": "TM34900",
+   "ref": "34900",
+   "name": "ROBOT COUPE MİCROMİX EL BLENDER",
+   "site_liste": 325.5,
+   "fiyat_tl": 13160,
+   "site_net_tl": 10967,
+   "site_net_eur": 196.93,
+   "pdf": [
+    {
+     "ref": "34900",
+     "des": "MICROMIX 230/50 EUR",
+     "liste": "325.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 325.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 196.93,
+   "beklenen_tl_bugunku_kur": 13074,
+   "site_ima_kur": 55.6898
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2214",
+   "dept": "hazirlik",
+   "sku": "TM2214",
+   "ref": "2214",
+   "name": "ROBOT COUPE CL 55 SEBZE DOĞRAMA MAKİNESİ, İTME KAFALI, 400 V",
+   "site_liste": 7187.3,
+   "fiyat_tl": 290585,
+   "site_net_tl": 242154,
+   "site_net_eur": 4348.32,
+   "pdf": [
+    {
+     "ref": "2214",
+     "des": "CL55E2V PUSHER 400/50/3",
+     "liste": "7187.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 7187.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 4348.32,
+   "beklenen_tl_bugunku_kur": 288691,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34240b",
+   "dept": "hazirlik",
+   "sku": "TM34240B",
+   "ref": "34240B",
+   "name": "ROBOT COUPE CMP 250 V.V. EL BLENDER",
+   "site_liste": 619.5,
+   "fiyat_tl": 25047,
+   "site_net_tl": 20872,
+   "site_net_eur": 374.8,
+   "pdf": [
+    {
+     "ref": "34240B",
+     "des": "CMP250VV EasyPlug 230/50/1 EU",
+     "liste": "619.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 619.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 374.8,
+   "beklenen_tl_bugunku_kur": 24883,
+   "site_ima_kur": 55.6884
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm24614m",
+   "dept": "hazirlik",
+   "sku": "TM24614M",
+   "ref": "24614M",
+   "name": "ROBOT COUPE R 5 PLUS 2V SET ÜSTÜ PARÇALAMA MAKİNESİ, 5.9 L, 400 V",
+   "site_liste": 3207.8,
+   "fiyat_tl": 129693,
+   "site_net_tl": 108077,
+   "site_net_eur": 1940.72,
+   "pdf": [
+    {
+     "ref": "24614M",
+     "des": "R5G 400/50/3 Minéral+",
+     "liste": "3207.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 3207.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1940.72,
+   "beklenen_tl_bugunku_kur": 128846,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm47010a",
+   "dept": "hazirlik",
+   "sku": "TM47010A",
+   "ref": "47010A",
+   "name": "ROBOT COUPE BL 3 PASLANMAZ ÇELİK HAZNELİ PROFESYONEL MUTFAK BLENDER, 3 L, 1100 W",
+   "site_liste": 2236.5,
+   "fiyat_tl": 90422,
+   "site_net_tl": 75352,
+   "site_net_eur": 1353.08,
+   "pdf": [
+    {
+     "ref": "47010A",
+     "des": "BL 3A 230/50/1 EU",
+     "liste": "2236.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 2236.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1353.08,
+   "beklenen_tl_bugunku_kur": 89833,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm47000a",
+   "dept": "hazirlik",
+   "sku": "TM47000A",
+   "ref": "47000A",
+   "name": "ROBOT COUPE BL 5 PASLANMAZ ÇELİK HAZNELİ PROFESYONEL MUTFAK BLENDER, 5 L, 1200 W",
+   "site_liste": 2772,
+   "fiyat_tl": 112073,
+   "site_net_tl": 93394,
+   "site_net_eur": 1677.06,
+   "pdf": [
+    {
+     "ref": "47000A",
+     "des": "BL 5A 230/50/1 EU",
+     "liste": "2772.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 2772.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1677.06,
+   "beklenen_tl_bugunku_kur": 111342,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2211",
+   "dept": "hazirlik",
+   "sku": "TM2211",
+   "ref": "2211",
+   "name": "ROBOT COUPE CL 55 SEBZE DOĞRAMA MAKİNESİ, 2 KAFALI, 400 V",
+   "site_liste": 9156,
+   "fiyat_tl": 370180,
+   "site_net_tl": 308484,
+   "site_net_eur": 5539.38,
+   "pdf": [
+    {
+     "ref": "2211",
+     "des": "CL55E2V AUTO+PUSHER 400/50/3",
+     "liste": "9156.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 9156.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 5539.38,
+   "beklenen_tl_bugunku_kur": 367766,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm43000r",
+   "dept": "hazirlik",
+   "sku": "TM43000R",
+   "ref": "43000R",
+   "name": "ROBOT COUPE ROBOT COOK PROFESYONEL PİŞİRİCİ MUTFAK ROBOTU",
+   "site_liste": 3932.3,
+   "fiyat_tl": 158984,
+   "site_net_tl": 132487,
+   "site_net_eur": 2379.04,
+   "pdf": [
+    {
+     "ref": "43000R",
+     "des": "ROBOT COOK 230/50-60/1 R",
+     "liste": "3932.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 3932.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2379.04,
+   "beklenen_tl_bugunku_kur": 157948,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34250b",
+   "dept": "hazirlik",
+   "sku": "TM34250B",
+   "ref": "34250B",
+   "name": "ROBOT COUPE CMP 350 V.V. EL MİKSERİ",
+   "site_liste": 729.8,
+   "fiyat_tl": 29506,
+   "site_net_tl": 24588,
+   "site_net_eur": 441.53,
+   "pdf": [
+    {
+     "ref": "34250B",
+     "des": "CMP350VV EasyPlug 230/50/1 EU",
+     "liste": "729.8",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 729.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 441.53,
+   "beklenen_tl_bugunku_kur": 29314,
+   "site_ima_kur": 55.6882
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2547",
+   "dept": "hazirlik",
+   "sku": "TM2547",
+   "ref": "2547",
+   "name": "ROBOT COUPE R 301 ULTRA SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ",
+   "site_liste": 2341.5,
+   "fiyat_tl": 94668,
+   "site_net_tl": 78890,
+   "site_net_eur": 1416.61,
+   "pdf": [
+    {
+     "ref": "2547",
+     "des": "R301UD 230/50/1",
+     "liste": "2341.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2341.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1416.61,
+   "beklenen_tl_bugunku_kur": 94051,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm55040d",
+   "dept": "hazirlik",
+   "sku": "TM55040D",
+   "ref": "55040D",
+   "name": "ROBOT COUPE C 40 ÖZÜT VE NARENCİYE SIKMA MAKİNESİ",
+   "site_liste": 966,
+   "fiyat_tl": 39056,
+   "site_net_tl": 32546,
+   "site_net_eur": 584.43,
+   "pdf": [
+    {
+     "ref": "55040D",
+     "des": "C40D 230/50/1",
+     "liste": "966.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 966.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 584.43,
+   "beklenen_tl_bugunku_kur": 38801,
+   "site_ima_kur": 55.6884
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm24453",
+   "dept": "hazirlik",
+   "sku": "TM24453",
+   "ref": "24453",
+   "name": "ROBOT COUPE CL 50 GOURMET SEBZE DOĞRAMA MAKİNESİ",
+   "site_liste": 3795.8,
+   "fiyat_tl": 153466,
+   "site_net_tl": 127888,
+   "site_net_eur": 2296.46,
+   "pdf": [
+    {
+     "ref": "24453",
+     "des": "CL50 GOURMET A 230/50/1",
+     "liste": "3795.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 3795.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2296.46,
+   "beklenen_tl_bugunku_kur": 152465,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34840l",
+   "dept": "hazirlik",
+   "sku": "TM34840L",
+   "ref": "34840L",
+   "name": "ROBOT COUPE MP 350 V.V. ULTRA EL BLENDER",
+   "site_liste": 813.8,
+   "fiyat_tl": 32902,
+   "site_net_tl": 27419,
+   "site_net_eur": 492.35,
+   "pdf": [
+    {
+     "ref": "34840L",
+     "des": "MP350 ULTRA VV LED 220-240/50-60",
+     "liste": "813.8",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 813.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 492.35,
+   "beklenen_tl_bugunku_kur": 32688,
+   "site_ima_kur": 55.6901
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm24432",
+   "dept": "hazirlik",
+   "sku": "TM24432",
+   "ref": "24432",
+   "name": "ROBOT COUPE CL 30 BİSTRO SEBZE DOĞRAMA MAKİNESİ",
+   "site_liste": 1606.5,
+   "fiyat_tl": 64951,
+   "site_net_tl": 54126,
+   "site_net_eur": 971.93,
+   "pdf": [
+    {
+     "ref": "24432",
+     "des": "CL30 BISTRO 230/50/1",
+     "liste": "1606.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 1606.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 971.93,
+   "beklenen_tl_bugunku_kur": 64528,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2244",
+   "dept": "hazirlik",
+   "sku": "TM2244",
+   "ref": "2244",
+   "name": "ROBOT COUPE CL 55 SEBZE DOĞRAMA MAKİNESİ, 2 KAFALI, 230 V",
+   "site_liste": 9156,
+   "fiyat_tl": 370180,
+   "site_net_tl": 308484,
+   "site_net_eur": 5539.38,
+   "pdf": [
+    {
+     "ref": "2244",
+     "des": "CL55E AUTO+PUSHER 230/50/1",
+     "liste": "9156.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 9156.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 5539.38,
+   "beklenen_tl_bugunku_kur": 367766,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm22382",
+   "dept": "hazirlik",
+   "sku": "TM22382",
+   "ref": "22382",
+   "name": "ROBOT COUPE R3-1500 SET ÜSTÜ PARÇALAMA MAKİNESİ, 3.7 L",
+   "site_liste": 2026.5,
+   "fiyat_tl": 81932,
+   "site_net_tl": 68277,
+   "site_net_eur": 1226.03,
+   "pdf": [
+    {
+     "ref": "22382",
+     "des": "R3D 1500T 230/50/1",
+     "liste": "2026.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2026.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1226.03,
+   "beklenen_tl_bugunku_kur": 81397,
+   "site_ima_kur": 55.6895
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm24709m",
+   "dept": "hazirlik",
+   "sku": "TM24709M",
+   "ref": "24709M",
+   "name": "ROBOT COUPE R 7 V.V. SET ÜSTÜ PARÇALAMA MAKİNESİ, 7 L",
+   "site_liste": 4551.8,
+   "fiyat_tl": 184031,
+   "site_net_tl": 153359,
+   "site_net_eur": 2753.84,
+   "pdf": [
+    {
+     "ref": "24709M",
+     "des": "R7 VV 220-240/50-60/1 Minéral+",
+     "liste": "4551.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 4551.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2753.84,
+   "beklenen_tl_bugunku_kur": 182831,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm33266m",
+   "dept": "hazirlik",
+   "sku": "TM33266M",
+   "ref": "33266M",
+   "name": "ROBOT COUPE BLİXER 5 V.V.",
+   "site_liste": 4436.3,
+   "fiyat_tl": 179361,
+   "site_net_tl": 149468,
+   "site_net_eur": 2683.96,
+   "pdf": [
+    {
+     "ref": "33266M",
+     "des": "BLIXER 5VVG 220-240/50-60/1 Mineral+",
+     "liste": "4436.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 4436.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2683.96,
+   "beklenen_tl_bugunku_kur": 178192,
+   "site_ima_kur": 55.6894
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2390",
+   "dept": "hazirlik",
+   "sku": "TM2390",
+   "ref": "2390",
+   "name": "ROBOT COUPE R 502 V.V. SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ",
+   "site_liste": 4977,
+   "fiyat_tl": 201222,
+   "site_net_tl": 167685,
+   "site_net_eur": 3011.09,
+   "pdf": [
+    {
+     "ref": "2390",
+     "des": "R502VVG 220-240/50-60/1",
+     "liste": "4977.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 4977.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 3011.09,
+   "beklenen_tl_bugunku_kur": 199910,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm51491",
+   "dept": "hazirlik",
+   "sku": "TM51491",
+   "ref": "51491",
+   "name": "ROBOT COUPE R 15 DİK TİP PARÇALAYICI, 15 L",
+   "site_liste": 9324,
+   "fiyat_tl": 376973,
+   "site_net_tl": 314144,
+   "site_net_eur": 5641.02,
+   "pdf": [
+    {
+     "ref": "51491",
+     "des": "R15E 400/50/3",
+     "liste": "9324.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 9324.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 5641.02,
+   "beklenen_tl_bugunku_kur": 374515,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34780",
+   "dept": "hazirlik",
+   "sku": "TM34780",
+   "ref": "34780",
+   "name": "ROBOT COUPE MİNİ MP 240 COMBİ EL BLENDER",
+   "site_liste": 771.8,
+   "fiyat_tl": 31204,
+   "site_net_tl": 26004,
+   "site_net_eur": 466.94,
+   "pdf": [
+    {
+     "ref": "34780",
+     "des": "MINI MP240Combi.A 230/50 EUR",
+     "liste": "771.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 771.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 466.94,
+   "beklenen_tl_bugunku_kur": 31001,
+   "site_ima_kur": 55.6902
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm33215",
+   "dept": "hazirlik",
+   "sku": "TM33215",
+   "ref": "33215",
+   "name": "ROBOT COUPE BLİXER 4 TRİFAZE",
+   "site_liste": 2824.5,
+   "fiyat_tl": 114195,
+   "site_net_tl": 95163,
+   "site_net_eur": 1708.82,
+   "pdf": [
+    {
+     "ref": "33215",
+     "des": "BLIXER 4A TRI 400/50/3",
+     "liste": "2824.5",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2824.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1708.82,
+   "beklenen_tl_bugunku_kur": 113450,
+   "site_ima_kur": 55.6893
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34310b",
+   "dept": "hazirlik",
+   "sku": "TM34310B",
+   "ref": "34310B",
+   "name": "ROBOT COUPE CMP 300 COMBİ EL BLENDER",
+   "site_liste": 971.3,
+   "fiyat_tl": 39270,
+   "site_net_tl": 32725,
+   "site_net_eur": 587.64,
+   "pdf": [
+    {
+     "ref": "34310B",
+     "des": "CMP300 COMBI EasyPlug 230/50/1 EU",
+     "liste": "971.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 971.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 587.64,
+   "beklenen_tl_bugunku_kur": 39014,
+   "site_ima_kur": 55.6889
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34230b",
+   "dept": "hazirlik",
+   "sku": "TM34230B",
+   "ref": "34230B",
+   "name": "ROBOT COUPE CMP 300 V.V. EL BLENDER",
+   "site_liste": 693,
+   "fiyat_tl": 28019,
+   "site_net_tl": 23349,
+   "site_net_eur": 419.27,
+   "pdf": [
+    {
+     "ref": "34230B",
+     "des": "CMP300VV EasyPlug 230/50/1 EU",
+     "liste": "693.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 693.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 419.27,
+   "beklenen_tl_bugunku_kur": 27836,
+   "site_ima_kur": 55.6897
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2382",
+   "dept": "hazirlik",
+   "sku": "TM2382",
+   "ref": "2382",
+   "name": "ROBOT COUPE R 502 SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ, 400 V",
+   "site_liste": 4457.3,
+   "fiyat_tl": 180210,
+   "site_net_tl": 150175,
+   "site_net_eur": 2696.67,
+   "pdf": [
+    {
+     "ref": "2382",
+     "des": "R502G 400/50/3",
+     "liste": "4457.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 4457.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2696.67,
+   "beklenen_tl_bugunku_kur": 179035,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2433",
+   "dept": "hazirlik",
+   "sku": "TM2433",
+   "ref": "2433",
+   "name": "ROBOT COUPE R 402 KOMBİNE SEBZE DOĞRAMA VE PARÇALAMA MAKİNESİ, 400 V",
+   "site_liste": 3696,
+   "fiyat_tl": 149431,
+   "site_net_tl": 124526,
+   "site_net_eur": 2236.08,
+   "pdf": [
+    {
+     "ref": "2433",
+     "des": "R402A 400/50/3",
+     "liste": "3696.0",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 3696.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 2236.08,
+   "beklenen_tl_bugunku_kur": 148457,
+   "site_ima_kur": 55.6894
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm52331c",
+   "dept": "hazirlik",
+   "sku": "TM52331C",
+   "ref": "52331C",
+   "name": "ROBOT COUPE R 30 DİK TİP PARÇALAYICI, 28 L",
+   "site_liste": 18018,
+   "fiyat_tl": 728474,
+   "site_net_tl": 607062,
+   "site_net_eur": 10900.89,
+   "pdf": [
+    {
+     "ref": "52331C",
+     "des": "R30A 5400W 400/50/3 C",
+     "liste": "18018.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 18018.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 10900.89,
+   "beklenen_tl_bugunku_kur": 723725,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm53331c",
+   "dept": "hazirlik",
+   "sku": "TM53331C",
+   "ref": "53331C",
+   "name": "ROBOT COUPE R 45 DİK TİP PARÇALAYICI, 45 L",
+   "site_liste": 24239.3,
+   "fiyat_tl": 980004,
+   "site_net_tl": 816670,
+   "site_net_eur": 14664.78,
+   "pdf": [
+    {
+     "ref": "53331C",
+     "des": "R45A 10000W 400/50/3 C",
+     "liste": "24239.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 24239.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 14664.78,
+   "beklenen_tl_bugunku_kur": 973614,
+   "site_ima_kur": 55.6892
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm2115",
+   "dept": "hazirlik",
+   "sku": "TM2115",
+   "ref": "2115",
+   "name": "ROBOT COUPE R 752 V.V. KOMBİNE PARÇALAMA VE SEBZE DOĞRAMA MAKİNESİ",
+   "site_liste": 5843.3,
+   "fiyat_tl": 236247,
+   "site_net_tl": 196872,
+   "site_net_eur": 3535.2,
+   "pdf": [
+    {
+     "ref": "2115",
+     "des": "R752VV 220-240/50-60/1",
+     "liste": "5843.3",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 5843.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 3535.2,
+   "beklenen_tl_bugunku_kur": 234707,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm34850l",
+   "dept": "hazirlik",
+   "sku": "TM34850L",
+   "ref": "34850L",
+   "name": "ROBOT COUPE MP 450 ULTRA V.V. EL BLENDER",
+   "site_liste": 882,
+   "fiyat_tl": 35660,
+   "site_net_tl": 29716,
+   "site_net_eur": 533.61,
+   "pdf": [
+    {
+     "ref": "34850L",
+     "des": "MP450 ULTRA VV LED 220-240/50-60",
+     "liste": "882.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 882.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 533.61,
+   "beklenen_tl_bugunku_kur": 35428,
+   "site_ima_kur": 55.6886
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm22394",
+   "dept": "hazirlik",
+   "sku": "TM22394",
+   "ref": "22394",
+   "name": "ROBOT COUPE CL 20 SEBZE DOĞRAMA MAKİNESİ",
+   "site_liste": 1443.8,
+   "fiyat_tl": 58373,
+   "site_net_tl": 48645,
+   "site_net_eur": 873.5,
+   "pdf": [
+    {
+     "ref": "22394",
+     "des": "CL20D 230/50/1",
+     "liste": "1443.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 1443.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 873.5,
+   "beklenen_tl_bugunku_kur": 57992,
+   "site_ima_kur": 55.6898
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm22570d",
+   "dept": "hazirlik",
+   "sku": "TM22570D",
+   "ref": "22570D",
+   "name": "ROBOT COUPE R 201 XL SET ÜSTÜ SEBZE DOĞRAMA MAKİNESİ",
+   "site_liste": 1349.3,
+   "fiyat_tl": 54553,
+   "site_net_tl": 45461,
+   "site_net_eur": 816.33,
+   "pdf": [
+    {
+     "ref": "22570D",
+     "des": "R201XLD 230/50/1 +2D",
+     "liste": "1349.3",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 1349.3,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 816.33,
+   "beklenen_tl_bugunku_kur": 54197,
+   "site_ima_kur": 55.6895
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm33208",
+   "dept": "hazirlik",
+   "sku": "TM33208",
+   "ref": "33208",
+   "name": "ROBOT COUPE BLİXER 4 - 3000 MONOFAZ",
+   "site_liste": 2640.8,
+   "fiyat_tl": 106768,
+   "site_net_tl": 88974,
+   "site_net_eur": 1597.68,
+   "pdf": [
+    {
+     "ref": "33208",
+     "des": "BLIXER 4A MONO 230/50/1",
+     "liste": "2640.8",
+     "page": 11
+    }
+   ],
+   "pdf_liste": 2640.8,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1597.68,
+   "beklenen_tl_bugunku_kur": 106072,
+   "site_ima_kur": 55.6895
+  },
+  {
+   "id": "yukselsatis__robot-coupe-tm56200b",
+   "dept": "hazirlik",
+   "sku": "TM56200B",
+   "ref": "56200B",
+   "name": "ROBOT COUPE J 80 BUFFET OTOMATİK KATI MEYVE SIKACAĞI",
+   "site_liste": 2362.5,
+   "fiyat_tl": 95517,
+   "site_net_tl": 79597,
+   "site_net_eur": 1429.31,
+   "pdf": [
+    {
+     "ref": "56200B",
+     "des": "J80 BUFFET 230/50/1",
+     "liste": "2362.5",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 2362.5,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1429.31,
+   "beklenen_tl_bugunku_kur": 94894,
+   "site_ima_kur": 55.6891
+  },
+  {
+   "id": "oztiryakiler-endustriyel-mutfak__9860-00j80-00",
+   "dept": "set-ustu-mutfak",
+   "sku": "9860.00J80.00",
+   "ref": "56000B",
+   "name": "ROBOT COUPE KATI MEYVE PRESİ J80",
+   "site_liste": 2160,
+   "fiyat_tl": 87330,
+   "site_net_tl": 72775,
+   "site_net_eur": 1306.8,
+   "pdf": [
+    {
+     "ref": "56000B",
+     "des": "J80 230/50/1",
+     "liste": "2160.0",
+     "page": 12
+    }
+   ],
+   "pdf_liste": 2160.0,
+   "durum": "liste dogru",
+   "beklenen_net_eur": 1306.8,
+   "beklenen_tl_bugunku_kur": 86760,
+   "site_ima_kur": 55.6895
+  }
+ ]
+}
