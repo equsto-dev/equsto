@@ -141,6 +141,8 @@ def parse_dims(s: str) -> tuple[int, int, int] | None:
     if not m:
         return None
     a, b, c = (int(m.group(i)) for i in (1, 2, 3))
+    if a == 0 and b >= 1000:  # resmi sitede "000 x 1547 x 1967" yazim hatasi (1000)
+        a = 1000
     if min(a, b, c) < 100 and "." in s:
         return None
     return a, b, c
@@ -495,7 +497,7 @@ def main(mode: str) -> None:
         else:
             continue
         dept_label = {"sogutma": "Soğutma", "pisirme": "Pişirme", "hazirlik": "Hazırlık", "yikama": "Yıkama"}[dept]
-        name = f"{short_brand(code)} {name}".strip()
+        name = f"{short_brand(code)} {re.sub(r'^(CSA|Karacasan)\s+', '', name)}".strip()
         row = {
             "category": dept,
             "brand": brand,
@@ -546,7 +548,7 @@ def main(mode: str) -> None:
 
     for fp, text, data in files:
         pretty = text.startswith("[\n") or text.startswith("[\r\n")
-        body = json.dumps(data, ensure_ascii=False, indent=2 if pretty else None)
+        body = json.dumps(data, ensure_ascii=False, indent=2 if pretty else None, separators=None if pretty else (",", ":"))
         if not body.endswith("\n"):
             body += "\n"
         if body != text:
