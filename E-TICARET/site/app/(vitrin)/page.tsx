@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { HomeVitrinPortalsDynamic } from "@/components/home/HomeVitrinPortalsDynamic";
 import LegacyVitrinPage from "@/components/vitrin/LegacyVitrinPage";
+import { heroPillars } from "@/lib/home-content";
+import { publicAssetUrl } from "@/lib/public-asset-url";
 import { SHOP_ASSET_V } from "@/lib/shop/assets";
 import { IndexBodyHtml } from "@/lib/vitrin/bodies/index";
 import {
@@ -21,9 +23,15 @@ export const metadata: Metadata = {
   },
 };
 
+const PFOS_LCP_IMAGE = heroPillars.find((p) => p.visual === "pfos")?.image;
+
 export default function HomePage() {
   return (
     <>
+      {/* LCP görseli hero portalıyla sonradan eklendiği için ilk HTML'de keşfedilemiyor → head'de preload */}
+      {PFOS_LCP_IMAGE ? (
+        <link rel="preload" as="image" href={publicAssetUrl(PFOS_LCP_IMAGE)} fetchPriority="high" />
+      ) : null}
       {/* eslint-disable-next-line @next/next/no-css-tags */}
       <link rel="preload" href={`/theme.css?v=${SHOP_ASSET_V}&m=20261129-logo-align`} as="style" />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
