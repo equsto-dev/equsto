@@ -6,6 +6,7 @@ import {
   submitBesosSearch,
   toggleEqDrawer,
 } from "@/lib/besos/site-nav";
+import EqustoLogoLink from "@/components/shop/EqustoLogoLink";
 import LangSwitcherSlot from "@/components/shop/LangSwitcherSlot";
 import { CHROME_HDR, chromeLangFromPath } from "@/lib/shop/chrome-i18n";
 import { usePathname } from "next/navigation";
@@ -21,7 +22,8 @@ export default function PfosEqustoChrome() {
   return (
     <div className="eq-shop-chrome">
       <header className="hdr">
-        <a className="logo" href="/" aria-label="Equsto" />
+        {/* Boş <a> + equsto-logo.js hidrasyondan önce img ekleyip #418 üretiyordu; shop chrome ile aynı bileşen */}
+        <EqustoLogoLink />
         <div
           className="pg-inner hdr-pg-inner"
           style={{
@@ -111,11 +113,12 @@ export default function PfosEqustoChrome() {
               </span>
             </div>
           </div>
-          <a href="/login" className="eq-hdr-account" title={h.login_title} data-i18n-attr="title:common.login_title">
-            <span style={{ fontSize: 10, color: "var(--eq-text-muted)" }} data-i18n="common.my_account">
+          {/* equsto-member.js oturuma göre href/metni hidrasyondan önce yeniden yazar */}
+          <a href="/login" className="eq-hdr-account" title={h.login_title} data-i18n-attr="title:common.login_title" suppressHydrationWarning>
+            <span style={{ fontSize: 10, color: "var(--eq-text-muted)" }} data-i18n="common.my_account" suppressHydrationWarning>
               {h.my_account}
             </span>
-            <span className="eq-hdr-account-title" style={{ fontSize: 12, fontWeight: 600 }} data-i18n="common.account_projects">
+            <span className="eq-hdr-account-title" style={{ fontSize: 12, fontWeight: 600 }} data-i18n="common.account_projects" suppressHydrationWarning>
               {h.account_projects}
             </span>
           </a>
@@ -153,7 +156,9 @@ export default function PfosEqustoChrome() {
             }}
           >
             <span id="equsto-cart-count" style={{ fontSize: 10, color: "var(--eq-text-muted)" }} aria-hidden="true">
-              <span className="eq-hdr-cart-badge">0</span>
+              <span className="eq-hdr-cart-badge" aria-hidden="true" suppressHydrationWarning>
+                0
+              </span>
             </span>
             <span style={{ fontSize: 12, fontWeight: 600 }} data-i18n="common.cart">
               {h.cart}
@@ -227,6 +232,7 @@ export default function PfosEqustoChrome() {
             tabIndex={0}
             onClick={() => goEqDept("besos")}
             data-i18n="nav.bar_design"
+            suppressHydrationWarning
           >
             {h.nav_bar_design}
           </div>
