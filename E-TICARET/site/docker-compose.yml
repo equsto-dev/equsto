@@ -27,13 +27,17 @@ services:
         NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${NEXT_PUBLIC_GOOGLE_CLIENT_ID:-}
     image: equsto-app:latest
     restart: unless-stopped
+    # 4 GB host: uygulama tüm RAM'i yutunca çekirdek SSH'yi de öldürüyordu.
+    # Sınır aşılırsa yalnızca bu konteyner yeniden başlar.
+    mem_limit: 2200m
+    memswap_limit: 2800m
     env_file:
       - .env.production
     environment:
       NODE_ENV: production
       PORT: "3000"
       HOSTNAME: 0.0.0.0
-      NODE_OPTIONS: --max-old-space-size=2560
+      NODE_OPTIONS: --max-old-space-size=1536
       CHROMIUM_LOCAL_EXEC_PATH: /usr/bin/chromium
       HOME: /tmp
       # Ajanlar kaynak dosyalarını (app/components/lib) buradan okur
@@ -63,6 +67,8 @@ services:
   meilisearch:
     image: getmeili/meilisearch:v1.12.1
     restart: unless-stopped
+    mem_limit: 768m
+    memswap_limit: 768m
     environment:
       MEILI_ENV: production
       MEILI_MASTER_KEY: ${MEILISEARCH_MASTER_KEY:-equsto-prod-meili-key}
@@ -79,6 +85,8 @@ services:
   caddy:
     image: caddy:2-alpine
     restart: unless-stopped
+    mem_limit: 256m
+    memswap_limit: 256m
     ports:
       - "80:80"
       - "443:443"

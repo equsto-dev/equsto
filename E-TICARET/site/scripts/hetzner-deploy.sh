@@ -141,6 +141,10 @@ if [[ -f scripts/reprice-all-from-tcmb-kur.mjs ]]; then
   chown -R 1001:1001 public/data 2>/dev/null || true
 fi
 
+# Derleme, çalışan next-server ile aynı 4 GB RAM'de yarışınca host OOM oluyordu.
+echo "[hetzner-deploy] derleme için app durduruluyor (RAM)..."
+docker compose --env-file .env.production stop app || true
+
 docker compose --env-file .env.production build --pull --no-cache
 
 echo "[hetzner-deploy] eski app container adı çakışması temizliği..."
