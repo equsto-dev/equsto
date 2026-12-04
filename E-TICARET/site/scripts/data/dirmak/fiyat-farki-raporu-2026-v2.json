@@ -1,0 +1,1449 @@
+{
+ "olusturuldu": "2026-12-04T12:19:04.147Z",
+ "kaynak": "Dirmak Fiyat Listesi 2026 V2.pdf",
+ "formul": "liste € × 0.40 × 1.10 × kur × 1.20",
+ "iskonto_oran": 60,
+ "kar_oran": 10,
+ "kur_eur_try": 55.1742,
+ "kur_tarihi": "03.12.2026",
+ "ozet": {
+  "eski_urun": 99,
+  "yeni_urun": 152,
+  "eslesen": 83,
+  "yeni_eklenen": 69,
+  "kaldirilan": 16,
+  "eslesen_ortalama_fark_yuzde": -6.2,
+  "eslesen_artan": 5,
+  "eslesen_azalan": 78,
+  "eslesen_esit": 0
+ },
+ "eslesen": [
+  {
+   "sku": "IEK.500.S",
+   "kod": "IEK.500.S",
+   "ad": "Dirmak IEK 500 S Ekmek Dilimleme Makinesi, Maks. 500 mm Ekmek",
+   "eski_tl": 67380.17,
+   "yeni_tl": 95990,
+   "fark_tl": 28609.83,
+   "fark_yuzde": 42.5,
+   "liste_eur": 3295,
+   "eski_id": "dirmak__iek-500-s"
+  },
+  {
+   "sku": "ISM.60.32S.CR",
+   "kod": "ISM.60.32S.CR",
+   "ad": "Dirmak ISM 60-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 60 L",
+   "eski_tl": 236652.31,
+   "yeni_tl": 313897,
+   "fark_tl": 77244.69,
+   "fark_yuzde": 32.6,
+   "liste_eur": 10775,
+   "eski_id": "dirmak__ism-60-32s-cr"
+  },
+  {
+   "sku": "ISM.350.MMX",
+   "kod": "ISM.350.MMX",
+   "ad": "Dirmak ISM 350 MMX Mobil Spiral Mikser, Mobil Mikser, İki Devirli, Çift Yönlü Kazan, 350 L",
+   "eski_tl": 1686147.73,
+   "yeni_tl": 1913971,
+   "fark_tl": 227823.27000000002,
+   "fark_yuzde": 13.5,
+   "liste_eur": 65700,
+   "eski_id": "dirmak__ism-350-mmx"
+  },
+  {
+   "sku": "IBT.80.VE",
+   "kod": "IBT.80.VE",
+   "ad": "Dirmak IBT 80-VE Planet Mikser, Hız Kontrollü, 80 L",
+   "eski_tl": 382505.73,
+   "yeni_tl": 385416,
+   "fark_tl": 2910.2700000000186,
+   "fark_yuzde": 0.8,
+   "liste_eur": 13230,
+   "eski_id": "dirmak__ibt-80-ve"
+  },
+  {
+   "sku": "PET.50",
+   "kod": "PET.50",
+   "ad": "Dirmak PET 50 Çatal Mikser, Tek Devirli, 50 L",
+   "eski_tl": 94611.62,
+   "yeni_tl": 95407,
+   "fark_tl": 795.3800000000047,
+   "fark_yuzde": 0.8,
+   "liste_eur": 3275,
+   "eski_id": "dirmak__pet-50"
+  },
+  {
+   "sku": "IBT.42.33.CR",
+   "kod": "IBT.42.33.CR",
+   "ad": "Dirmak IBT 42-33 CR Planet Mikser, Üç Devirli, Paslanmaz Çelik, 40 L",
+   "eski_tl": 248484.93,
+   "yeni_tl": 240630,
+   "fark_tl": -7854.929999999993,
+   "fark_yuzde": -3.2,
+   "liste_eur": 8260,
+   "eski_id": "dirmak__ibt-42-33-cr"
+  },
+  {
+   "sku": "IBT.300.DC.CR",
+   "kod": "IBT.300.DC.CR",
+   "ad": "Dirmak IBT 300-DC CR Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, Paslanmaz Çelik, 300 L",
+   "eski_tl": 6014912.95,
+   "yeni_tl": 5768131,
+   "fark_tl": -246781.9500000002,
+   "fark_yuzde": -4.1,
+   "liste_eur": 198000,
+   "eski_id": "dirmak__ibt-300-dc-cr"
+  },
+  {
+   "sku": "ISM.50.32",
+   "kod": "ISM.50.32",
+   "ad": "Dirmak ISM 50-32 Spiral Mikser, İki Devirli, 50 L",
+   "eski_tl": 149222.43,
+   "yeni_tl": 143038,
+   "fark_tl": -6184.429999999993,
+   "fark_yuzde": -4.1,
+   "liste_eur": 4910,
+   "eski_id": "dirmak__ism-50-32"
+  },
+  {
+   "sku": "IEK.430.S",
+   "kod": "IEK.430.S",
+   "ad": "Dirmak IEK 430 S Ekmek Dilimleme Makinesi, Maks. 430 mm Ekmek",
+   "eski_tl": 90388.04,
+   "yeni_tl": 86668,
+   "fark_tl": -3720.0399999999936,
+   "fark_yuzde": -4.1,
+   "liste_eur": 2975,
+   "eski_id": "dirmak__iek-430-s"
+  },
+  {
+   "sku": "IBT.64.33",
+   "kod": "IBT.64.33",
+   "ad": "Dirmak IBT 64-33 Planet Mikser, Üç Devirli, 60 L",
+   "eski_tl": 208714.2,
+   "yeni_tl": 199846,
+   "fark_tl": -8868.200000000012,
+   "fark_yuzde": -4.2,
+   "liste_eur": 6860,
+   "eski_id": "dirmak__ibt-64-33"
+  },
+  {
+   "sku": "IBT.64.33.CR",
+   "kod": "IBT.64.33.CR",
+   "ad": "Dirmak IBT 64-33 CR Planet Mikser, Üç Devirli, Paslanmaz Çelik, 60 L",
+   "eski_tl": 253415.18,
+   "yeni_tl": 242669,
+   "fark_tl": -10746.179999999993,
+   "fark_yuzde": -4.2,
+   "liste_eur": 8330,
+   "eski_id": "dirmak__ibt-64-33-cr"
+  },
+  {
+   "sku": "IBT.64.VE.CR",
+   "kod": "IBT.64.VE.CR",
+   "ad": "Dirmak IBT 64-VE CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 60 L",
+   "eski_tl": 269192.01,
+   "yeni_tl": 257818,
+   "fark_tl": -11374.01000000001,
+   "fark_yuzde": -4.2,
+   "liste_eur": 8850,
+   "eski_id": "dirmak__ibt-64-ve-cr"
+  },
+  {
+   "sku": "IBT.80.VEL",
+   "kod": "IBT.80.VEL",
+   "ad": "Dirmak IBT 80-VEL Planet Mikser, Hız Kontrollü, 80 L",
+   "eski_tl": 433205.21,
+   "yeni_tl": 414839,
+   "fark_tl": -18366.21000000002,
+   "fark_yuzde": -4.2,
+   "liste_eur": 14240,
+   "eski_id": "dirmak__ibt-80-vel"
+  },
+  {
+   "sku": "IBT.100.VEL",
+   "kod": "IBT.100.VEL",
+   "ad": "Dirmak IBT 100-VEL Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 100 L",
+   "eski_tl": 940035.58,
+   "yeni_tl": 900178,
+   "fark_tl": -39857.57999999996,
+   "fark_yuzde": -4.2,
+   "liste_eur": 30900,
+   "eski_id": "dirmak__ibt-100-vel"
+  },
+  {
+   "sku": "ISM.50.VE",
+   "kod": "ISM.50.VE",
+   "ad": "Dirmak ISM 50-VE Spiral Mikser, Hız Kontrollü, 50 L",
+   "eski_tl": 171901.61,
+   "yeni_tl": 164596,
+   "fark_tl": -7305.609999999986,
+   "fark_yuzde": -4.2,
+   "liste_eur": 5650,
+   "eski_id": "dirmak__ism-50-ve"
+  },
+  {
+   "sku": "ISM.50.32.CR",
+   "kod": "ISM.50.32.CR",
+   "ad": "Dirmak ISM 50-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 50 L",
+   "eski_tl": 198196.31,
+   "yeni_tl": 189794,
+   "fark_tl": -8402.309999999998,
+   "fark_yuzde": -4.2,
+   "liste_eur": 6515,
+   "eski_id": "dirmak__ism-50-32-cr"
+  },
+  {
+   "sku": "ISM.50.VE.CR",
+   "kod": "ISM.50.VE.CR",
+   "ad": "Dirmak ISM 50-VE CR Spiral Mikser, Hız Kontrollü, Paslanmaz Çelik, 50 L",
+   "eski_tl": 220218.12,
+   "yeni_tl": 210916,
+   "fark_tl": -9302.119999999995,
+   "fark_yuzde": -4.2,
+   "liste_eur": 7240,
+   "eski_id": "dirmak__ism-50-ve-cr"
+  },
+  {
+   "sku": "ISM.75.32S.CR",
+   "kod": "ISM.75.32S.CR",
+   "ad": "Dirmak ISM 75-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 75 L",
+   "eski_tl": 337229.54,
+   "yeni_tl": 323074,
+   "fark_tl": -14155.539999999979,
+   "fark_yuzde": -4.2,
+   "liste_eur": 11090,
+   "eski_id": "dirmak__ism-75-32s-cr"
+  },
+  {
+   "sku": "PET.70",
+   "kod": "PET.70",
+   "ad": "Dirmak PET 70 Çatal Mikser, Tek Devirli, 70 L",
+   "eski_tl": 110109.07,
+   "yeni_tl": 105457,
+   "fark_tl": -4652.070000000007,
+   "fark_yuzde": -4.2,
+   "liste_eur": 3620,
+   "eski_id": "dirmak__pet-70"
+  },
+  {
+   "sku": "IEK.430.T",
+   "kod": "IEK.430.T",
+   "ad": "Dirmak IEK 430 T Ekmek Dilimleme Makinesi, Setüstü, Maks. 430 mm Ekmek",
+   "eski_tl": 85457.78,
+   "yeni_tl": 81860,
+   "fark_tl": -3597.779999999999,
+   "fark_yuzde": -4.2,
+   "liste_eur": 2810,
+   "eski_id": "dirmak__iek-430-t"
+  },
+  {
+   "sku": "IBT.42.33",
+   "kod": "IBT.42.33",
+   "ad": "Dirmak IBT 42-33 Planet Mikser, Üç Devirli, 40 L",
+   "eski_tl": 194580.79,
+   "yeni_tl": 186299,
+   "fark_tl": -8281.790000000008,
+   "fark_yuzde": -4.3,
+   "liste_eur": 6395,
+   "eski_id": "dirmak__ibt-42-33"
+  },
+  {
+   "sku": "IBT.42.VE",
+   "kod": "IBT.42.VE",
+   "ad": "Dirmak IBT 42-VE Planet Mikser, Hız Kontrollü, 40 L",
+   "eski_tl": 211014.98,
+   "yeni_tl": 202031,
+   "fark_tl": -8983.98000000001,
+   "fark_yuzde": -4.3,
+   "liste_eur": 6935,
+   "eski_id": "dirmak__ibt-42-ve"
+  },
+  {
+   "sku": "IBT.42.VE.CR",
+   "kod": "IBT.42.VE.CR",
+   "ad": "Dirmak IBT 42-VE CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 40 L",
+   "eski_tl": 264261.75,
+   "yeni_tl": 252865,
+   "fark_tl": -11396.75,
+   "fark_yuzde": -4.3,
+   "liste_eur": 8680,
+   "eski_id": "dirmak__ibt-42-ve-cr"
+  },
+  {
+   "sku": "IBT.64.VE",
+   "kod": "IBT.64.VE",
+   "ad": "Dirmak IBT 64-VE Planet Mikser, Hız Kontrollü, 60 L",
+   "eski_tl": 223833.65,
+   "yeni_tl": 214120,
+   "fark_tl": -9713.649999999994,
+   "fark_yuzde": -4.3,
+   "liste_eur": 7350,
+   "eski_id": "dirmak__ibt-64-ve"
+  },
+  {
+   "sku": "IBT.80.VE.CR",
+   "kod": "IBT.80.VE.CR",
+   "ad": "Dirmak IBT 80-VE CR Planet Mikser, Paslanmaz Çelik, Hız Kontrollü, 80 L",
+   "eski_tl": 493025.65,
+   "yeni_tl": 471938,
+   "fark_tl": -21087.650000000023,
+   "fark_yuzde": -4.3,
+   "liste_eur": 16200,
+   "eski_id": "dirmak__ibt-80-ve-cr"
+  },
+  {
+   "sku": "IBT.80.VEL.CR",
+   "kod": "IBT.80.VEL.CR",
+   "ad": "Dirmak IBT 80-VEL CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, Asansörlü, 80 L",
+   "eski_tl": 537397.96,
+   "yeni_tl": 514471,
+   "fark_tl": -22926.959999999963,
+   "fark_yuzde": -4.3,
+   "liste_eur": 17660,
+   "eski_id": "dirmak__ibt-80-vel-cr"
+  },
+  {
+   "sku": "IBT.100.VEL.CR",
+   "kod": "IBT.100.VEL.CR",
+   "ad": "Dirmak IBT 100-VEL CR Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Paslanmaz Çelik, Asansörlü, 100 L",
+   "eski_tl": 1242424.65,
+   "yeni_tl": 1188584,
+   "fark_tl": -53840.64999999991,
+   "fark_yuzde": -4.3,
+   "liste_eur": 40800,
+   "eski_id": "dirmak__ibt-100-vel-cr"
+  },
+  {
+   "sku": "IBT.140.VEL",
+   "kod": "IBT.140.VEL",
+   "ad": "Dirmak IBT 140-VEL Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 140 L",
+   "eski_tl": 1331169.26,
+   "yeni_tl": 1274524,
+   "fark_tl": -56645.26000000001,
+   "fark_yuzde": -4.3,
+   "liste_eur": 43750,
+   "eski_id": "dirmak__ibt-140-vel"
+  },
+  {
+   "sku": "IBT.140.VEL.CR",
+   "kod": "IBT.140.VEL.CR",
+   "ad": "Dirmak IBT 140-VEL CR Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, Paslanmaz Çelik, 140 L",
+   "eski_tl": 1722302.94,
+   "yeni_tl": 1648870,
+   "fark_tl": -73432.93999999994,
+   "fark_yuzde": -4.3,
+   "liste_eur": 56600,
+   "eski_id": "dirmak__ibt-140-vel-cr"
+  },
+  {
+   "sku": "IBT.200.VEL",
+   "kod": "IBT.200.VEL",
+   "ad": "Dirmak IBT 200-VEL Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 200 L",
+   "eski_tl": 2892417.16,
+   "yeni_tl": 2767538,
+   "fark_tl": -124879.16000000015,
+   "fark_yuzde": -4.3,
+   "liste_eur": 95000,
+   "eski_id": "dirmak__ibt-200-vel"
+  },
+  {
+   "sku": "ISM.75.32",
+   "kod": "ISM.75.32",
+   "ad": "Dirmak ISM 75-32 Spiral Mikser, İki Devirli, 75 L",
+   "eski_tl": 241582.57,
+   "yeni_tl": 231308,
+   "fark_tl": -10274.570000000007,
+   "fark_yuzde": -4.3,
+   "liste_eur": 7940,
+   "eski_id": "dirmak__ism-75-32"
+  },
+  {
+   "sku": "ISM.75.32S",
+   "kod": "ISM.75.32S",
+   "ad": "Dirmak ISM 75-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 75 L",
+   "eski_tl": 294829.34,
+   "yeni_tl": 282289,
+   "fark_tl": -12540.340000000026,
+   "fark_yuzde": -4.3,
+   "liste_eur": 9690,
+   "eski_id": "dirmak__ism-75-32s"
+  },
+  {
+   "sku": "ISM.75.32.CR",
+   "kod": "ISM.75.32.CR",
+   "ad": "Dirmak ISM 75-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 75 L",
+   "eski_tl": 283982.77,
+   "yeni_tl": 271801,
+   "fark_tl": -12181.770000000019,
+   "fark_yuzde": -4.3,
+   "liste_eur": 9330,
+   "eski_id": "dirmak__ism-75-32-cr"
+  },
+  {
+   "sku": "PET.50.32",
+   "kod": "PET.50.32",
+   "ad": "Dirmak PET 50-32 Çatal Mikser, İki Devirli, 50 L",
+   "eski_tl": 120955.63,
+   "yeni_tl": 115800,
+   "fark_tl": -5155.630000000005,
+   "fark_yuzde": -4.3,
+   "liste_eur": 3975,
+   "eski_id": "dirmak__pet-50-32"
+  },
+  {
+   "sku": "PET.70.32",
+   "kod": "PET.70.32",
+   "ad": "Dirmak PET 70-32 Çatal Mikser, İki Devirli, 70 L",
+   "eski_tl": 131473.51,
+   "yeni_tl": 125850,
+   "fark_tl": -5623.510000000009,
+   "fark_yuzde": -4.3,
+   "liste_eur": 4320,
+   "eski_id": "dirmak__pet-70-32"
+  },
+  {
+   "sku": "PET.125",
+   "kod": "PET.125",
+   "ad": "Dirmak PET 125 Çatal Mikser, Tek Devirli, 125 L",
+   "eski_tl": 149222.43,
+   "yeni_tl": 142747,
+   "fark_tl": -6475.429999999993,
+   "fark_yuzde": -4.3,
+   "liste_eur": 4900,
+   "eski_id": "dirmak__pet-125"
+  },
+  {
+   "sku": "PET.125.32",
+   "kod": "PET.125.32",
+   "ad": "Dirmak PET 125-32 Çatal Mikser, İki Devirli, 125 L",
+   "eski_tl": 174202.4,
+   "yeni_tl": 166634,
+   "fark_tl": -7568.399999999994,
+   "fark_yuzde": -4.3,
+   "liste_eur": 5720,
+   "eski_id": "dirmak__pet-125-32"
+  },
+  {
+   "sku": "PET.200.32",
+   "kod": "PET.200.32",
+   "ad": "Dirmak PET 200-32 Çatal Mikser, İki Devirli, 200 L",
+   "eski_tl": 319480.63,
+   "yeni_tl": 305886,
+   "fark_tl": -13594.630000000005,
+   "fark_yuzde": -4.3,
+   "liste_eur": 10500,
+   "eski_id": "dirmak__pet-200-32"
+  },
+  {
+   "sku": "PET.300.32",
+   "kod": "PET.300.32",
+   "ad": "Dirmak PET 300-32 Çatal Mikser, İki Devirli, 300 L",
+   "eski_tl": 345117.96,
+   "yeni_tl": 330356,
+   "fark_tl": -14761.960000000021,
+   "fark_yuzde": -4.3,
+   "liste_eur": 11340,
+   "eski_id": "dirmak__pet-300-32"
+  },
+  {
+   "sku": "PET.300.32.CR",
+   "kod": "PET.300.32.CR",
+   "ad": "Dirmak PET 300-32 CR Çatal Mikser, İki Devirli, Paslanmaz Çelik, 300 L",
+   "eski_tl": 468703.05,
+   "yeni_tl": 448632,
+   "fark_tl": -20071.04999999999,
+   "fark_yuzde": -4.3,
+   "liste_eur": 15400,
+   "eski_id": "dirmak__pet-300-32-cr"
+  },
+  {
+   "sku": "IEK.430.A",
+   "kod": "IEK.430.A",
+   "ad": "Dirmak IEK 430 A Ekmek Dilimleme Makinesi, Self Servis, Maks. 430 mm Ekmek",
+   "eski_tl": 182419.49,
+   "yeni_tl": 174647,
+   "fark_tl": -7772.489999999991,
+   "fark_yuzde": -4.3,
+   "liste_eur": 5995,
+   "eski_id": "dirmak__iek-430-a"
+  },
+  {
+   "sku": "IEK.500.BB",
+   "kod": "IEK.500.BB",
+   "ad": "Dirmak IEK 500 BB Ekmek Dilimleme Makinesi, Bantlı Ekmek Dilimleme Makinesi, Maks. 500 mm Ekmek",
+   "eski_tl": 476591.46,
+   "yeni_tl": 456206,
+   "fark_tl": -20385.46000000002,
+   "fark_yuzde": -4.3,
+   "liste_eur": 15660,
+   "eski_id": "dirmak__iek-500-bb"
+  },
+  {
+   "sku": "IBT.300.VEL",
+   "kod": "IBT.300.VEL",
+   "ad": "Dirmak IBT 300-VEL Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 300 L",
+   "eski_tl": 3352574.43,
+   "yeni_tl": 3204517,
+   "fark_tl": -148057.43000000017,
+   "fark_yuzde": -4.4,
+   "liste_eur": 110000,
+   "eski_id": "dirmak__ibt-300-vel"
+  },
+  {
+   "sku": "IEK.450.T",
+   "kod": "IEK.450.T",
+   "ad": "Dirmak IEK 450 T Ekmek Dilimleme Makinesi, Setüstü, Maks. 450 mm Ekmek",
+   "eski_tl": 95975.66,
+   "yeni_tl": 91765,
+   "fark_tl": -4210.6600000000035,
+   "fark_yuzde": -4.4,
+   "liste_eur": 3150,
+   "eski_id": "dirmak__iek-450-t"
+  },
+  {
+   "sku": "IBT.300.DC",
+   "kod": "IBT.300.DC",
+   "ad": "Dirmak IBT 300-DC Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 300 L",
+   "eski_tl": 4601572.75,
+   "yeni_tl": 4369796,
+   "fark_tl": -231776.75,
+   "fark_yuzde": -5,
+   "liste_eur": 150000,
+   "eski_id": "dirmak__ibt-300-dc"
+  },
+  {
+   "sku": "IBT.22.33.CR",
+   "kod": "IBT.22.33.CR",
+   "ad": "Dirmak IBT 22-33 CR Planet Mikser, Üç Devirli, Paslanmaz Çelik, 20 L",
+   "eski_tl": 176831.87,
+   "yeni_tl": 164596,
+   "fark_tl": -12235.869999999995,
+   "fark_yuzde": -6.9,
+   "liste_eur": 5650,
+   "eski_id": "dirmak__ibt-22-33-cr"
+  },
+  {
+   "sku": "IBT.22.VE.CR",
+   "kod": "IBT.22.VE.CR",
+   "ad": "Dirmak IBT 22-VE CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 20 L",
+   "eski_tl": 190307.91,
+   "yeni_tl": 177122,
+   "fark_tl": -13185.910000000003,
+   "fark_yuzde": -6.9,
+   "liste_eur": 6080,
+   "eski_id": "dirmak__ibt-22-ve-cr"
+  },
+  {
+   "sku": "IBT.32.33.CR",
+   "kod": "IBT.32.33.CR",
+   "ad": "Dirmak IBT 32-33 CR Planet Mikser, Üç Devirli, Paslanmaz Çelik, 30 L",
+   "eski_tl": 190307.91,
+   "yeni_tl": 177122,
+   "fark_tl": -13185.910000000003,
+   "fark_yuzde": -6.9,
+   "liste_eur": 6080,
+   "eski_id": "dirmak__ibt-32-33-cr"
+  },
+  {
+   "sku": "IBT.32.VE.CR",
+   "kod": "IBT.32.VE.CR",
+   "ad": "Dirmak IBT 32-VE CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 30 L",
+   "eski_tl": 203126.57,
+   "yeni_tl": 189066,
+   "fark_tl": -14060.570000000007,
+   "fark_yuzde": -6.9,
+   "liste_eur": 6490,
+   "eski_id": "dirmak__ibt-32-ve-cr"
+  },
+  {
+   "sku": "ISM.60.32S",
+   "kod": "ISM.60.32S",
+   "ad": "Dirmak ISM 60-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 60 L",
+   "eski_tl": 294829.34,
+   "yeni_tl": 274423,
+   "fark_tl": -20406.340000000026,
+   "fark_yuzde": -6.9,
+   "liste_eur": 9420,
+   "eski_id": "dirmak__ism-60-32s"
+  },
+  {
+   "sku": "ISM.250.32S",
+   "kod": "ISM.250.32S",
+   "ad": "Dirmak ISM 250-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 250 L",
+   "eski_tl": 599847.88,
+   "yeni_tl": 558169,
+   "fark_tl": -41678.880000000005,
+   "fark_yuzde": -6.9,
+   "liste_eur": 19160,
+   "eski_id": "dirmak__ism-250-32s"
+  },
+  {
+   "sku": "ISM.250.32S.CR",
+   "kod": "ISM.250.32S.CR",
+   "ad": "Dirmak ISM 250-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 250 L",
+   "eski_tl": 772406.85,
+   "yeni_tl": 718978,
+   "fark_tl": -53428.84999999998,
+   "fark_yuzde": -6.9,
+   "liste_eur": 24680,
+   "eski_id": "dirmak__ism-250-32s-cr"
+  },
+  {
+   "sku": "ISM.350.32S",
+   "kod": "ISM.350.32S",
+   "ad": "Dirmak ISM 350-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 350 L",
+   "eski_tl": 646192.29,
+   "yeni_tl": 601576,
+   "fark_tl": -44616.29000000004,
+   "fark_yuzde": -6.9,
+   "liste_eur": 20650,
+   "eski_id": "dirmak__ism-350-32s"
+  },
+  {
+   "sku": "ISM.350.32S.CR",
+   "kod": "ISM.350.32S.CR",
+   "ad": "Dirmak ISM 350-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 350 L",
+   "eski_tl": 813163.64,
+   "yeni_tl": 756848,
+   "fark_tl": -56315.640000000014,
+   "fark_yuzde": -6.9,
+   "liste_eur": 25980,
+   "eski_id": "dirmak__ism-350-32s-cr"
+  },
+  {
+   "sku": "ISM.10.32.CR",
+   "kod": "ISM.10.32.CR",
+   "ad": "Dirmak ISM 10-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 10 L",
+   "eski_tl": 85457.78,
+   "yeni_tl": 78073,
+   "fark_tl": -7384.779999999999,
+   "fark_yuzde": -8.6,
+   "liste_eur": 2680,
+   "eski_id": "dirmak__ism-10-32-cr"
+  },
+  {
+   "sku": "ISM.10.VE.CR",
+   "kod": "ISM.10.VE.CR",
+   "ad": "Dirmak ISM 10-VE CR Spiral Mikser, Hız Kontrollü, Paslanmaz Çelik, 10 L",
+   "eski_tl": 93674.88,
+   "yeni_tl": 85648,
+   "fark_tl": -8026.880000000005,
+   "fark_yuzde": -8.6,
+   "liste_eur": 2940,
+   "eski_id": "dirmak__ism-10-ve-cr"
+  },
+  {
+   "sku": "ISM.25.32",
+   "kod": "ISM.25.32",
+   "ad": "Dirmak ISM 25-32 Spiral Mikser, İki Devirli, 25 L",
+   "eski_tl": 111423.8,
+   "yeni_tl": 101816,
+   "fark_tl": -9607.800000000003,
+   "fark_yuzde": -8.6,
+   "liste_eur": 3495,
+   "eski_id": "dirmak__ism-25-32"
+  },
+  {
+   "sku": "ISM.25.VE",
+   "kod": "ISM.25.VE",
+   "ad": "Dirmak ISM 25-VE Spiral Mikser, Hız Kontrollü, 25 L",
+   "eski_tl": 132130.87,
+   "yeni_tl": 120752,
+   "fark_tl": -11378.869999999995,
+   "fark_yuzde": -8.6,
+   "liste_eur": 4145,
+   "eski_id": "dirmak__ism-25-ve"
+  },
+  {
+   "sku": "ISM.25.32.CR",
+   "kod": "ISM.25.32.CR",
+   "ad": "Dirmak ISM 25-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 25 L",
+   "eski_tl": 132130.87,
+   "yeni_tl": 120752,
+   "fark_tl": -11378.869999999995,
+   "fark_yuzde": -8.6,
+   "liste_eur": 4145,
+   "eski_id": "dirmak__ism-25-32-cr"
+  },
+  {
+   "sku": "ISM.25.VE.CR",
+   "kod": "ISM.25.VE.CR",
+   "ad": "Dirmak ISM 25-VE CR Spiral Mikser, Hız Kontrollü, Paslanmaz Çelik, 25 L",
+   "eski_tl": 152180.58,
+   "yeni_tl": 139105,
+   "fark_tl": -13075.579999999987,
+   "fark_yuzde": -8.6,
+   "liste_eur": 4775,
+   "eski_id": "dirmak__ism-25-ve-cr"
+  },
+  {
+   "sku": "ISM.35.VE",
+   "kod": "ISM.35.VE",
+   "ad": "Dirmak ISM 35-VE Spiral Mikser, Hız Kontrollü, 35 L",
+   "eski_tl": 152180.58,
+   "yeni_tl": 139105,
+   "fark_tl": -13075.579999999987,
+   "fark_yuzde": -8.6,
+   "liste_eur": 4775,
+   "eski_id": "dirmak__ism-35-ve"
+  },
+  {
+   "sku": "ISM.35.VE.CR",
+   "kod": "ISM.35.VE.CR",
+   "ad": "Dirmak ISM 35-VE CR Spiral Mikser, Hız Kontrollü, Paslanmaz Çelik, 35 L",
+   "eski_tl": 203126.57,
+   "yeni_tl": 185570,
+   "fark_tl": -17556.570000000007,
+   "fark_yuzde": -8.6,
+   "liste_eur": 6370,
+   "eski_id": "dirmak__ism-35-ve-cr"
+  },
+  {
+   "sku": "ISM.35.32",
+   "kod": "ISM.35.32",
+   "ad": "Dirmak ISM 35-32 Spiral Mikser, İki Devirli, 35 L",
+   "eski_tl": 130816.14,
+   "yeni_tl": 119441,
+   "fark_tl": -11375.14,
+   "fark_yuzde": -8.7,
+   "liste_eur": 4100,
+   "eski_id": "dirmak__ism-35-32"
+  },
+  {
+   "sku": "ISM.35.32.CR",
+   "kod": "ISM.35.32.CR",
+   "ad": "Dirmak ISM 35-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 35 L",
+   "eski_tl": 182419.49,
+   "yeni_tl": 166634,
+   "fark_tl": -15785.48999999999,
+   "fark_yuzde": -8.7,
+   "liste_eur": 5720,
+   "eski_id": "dirmak__ism-35-32-cr"
+  },
+  {
+   "sku": "ISM.100.32",
+   "kod": "ISM.100.32",
+   "ad": "Dirmak ISM 100-32 Spiral Mikser, İki Devirli, 100 L",
+   "eski_tl": 351691.63,
+   "yeni_tl": 320452,
+   "fark_tl": -31239.630000000005,
+   "fark_yuzde": -8.9,
+   "liste_eur": 11000,
+   "eski_id": "dirmak__ism-100-32"
+  },
+  {
+   "sku": "ISM.100.32S",
+   "kod": "ISM.100.32S",
+   "ad": "Dirmak ISM 100-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 100 L",
+   "eski_tl": 402308.93,
+   "yeni_tl": 361819,
+   "fark_tl": -40489.92999999999,
+   "fark_yuzde": -10.1,
+   "liste_eur": 12420,
+   "eski_id": "dirmak__ism-100-32s"
+  },
+  {
+   "sku": "IBT.12.VE",
+   "kod": "IBT.12.VE",
+   "ad": "Dirmak IBT 12-VE Planet Mikser, Hız Kontrollü, Setüstü, 10 L",
+   "eski_tl": 81842.26,
+   "yeni_tl": 72539,
+   "fark_tl": -9303.259999999995,
+   "fark_yuzde": -11.4,
+   "liste_eur": 2490,
+   "eski_id": "dirmak__ibt-12-ve"
+  },
+  {
+   "sku": "IBT.22.33",
+   "kod": "IBT.22.33",
+   "ad": "Dirmak IBT 22-33 Planet Mikser, Üç Devirli, 20 L",
+   "eski_tl": 137061.13,
+   "yeni_tl": 121481,
+   "fark_tl": -15580.130000000005,
+   "fark_yuzde": -11.4,
+   "liste_eur": 4170,
+   "eski_id": "dirmak__ibt-22-33"
+  },
+  {
+   "sku": "IBT.22.VE",
+   "kod": "IBT.22.VE",
+   "ad": "Dirmak IBT 22-VE Planet Mikser, Hız Kontrollü, 20 L",
+   "eski_tl": 149222.43,
+   "yeni_tl": 132259,
+   "fark_tl": -16963.429999999993,
+   "fark_yuzde": -11.4,
+   "liste_eur": 4540,
+   "eski_id": "dirmak__ibt-22-ve"
+  },
+  {
+   "sku": "IBT.32.33",
+   "kod": "IBT.32.33",
+   "ad": "Dirmak IBT 32-33 Planet Mikser, Üç Devirli, 30 L",
+   "eski_tl": 149222.43,
+   "yeni_tl": 132259,
+   "fark_tl": -16963.429999999993,
+   "fark_yuzde": -11.4,
+   "liste_eur": 4540,
+   "eski_id": "dirmak__ibt-32-33"
+  },
+  {
+   "sku": "IBT.32.VE",
+   "kod": "IBT.32.VE",
+   "ad": "Dirmak IBT 32-VE Planet Mikser, Hız Kontrollü, 30 L",
+   "eski_tl": 161383.73,
+   "yeni_tl": 143038,
+   "fark_tl": -18345.73000000001,
+   "fark_yuzde": -11.4,
+   "liste_eur": 4910,
+   "eski_id": "dirmak__ibt-32-ve"
+  },
+  {
+   "sku": "ISM.100.32.CR",
+   "kod": "ISM.100.32.CR",
+   "ad": "Dirmak ISM 100-32 CR Spiral Mikser, İki Devirli, Paslanmaz Çelik, 100 L",
+   "eski_tl": 397707.36,
+   "yeni_tl": 352496,
+   "fark_tl": -45211.359999999986,
+   "fark_yuzde": -11.4,
+   "liste_eur": 12100,
+   "eski_id": "dirmak__ism-100-32-cr"
+  },
+  {
+   "sku": "ISM.100.32S.CR",
+   "kod": "ISM.100.32S.CR",
+   "ad": "Dirmak ISM 100-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 100 L",
+   "eski_tl": 493025.65,
+   "yeni_tl": 436980,
+   "fark_tl": -56045.65000000002,
+   "fark_yuzde": -11.4,
+   "liste_eur": 15000,
+   "eski_id": "dirmak__ism-100-32s-cr"
+  },
+  {
+   "sku": "ISM.200.32S",
+   "kod": "ISM.200.32S",
+   "ad": "Dirmak ISM 200-32S Spiral Mikser, İki Devirli, Çift Yönlü Kazan, 200 L",
+   "eski_tl": 468703.05,
+   "yeni_tl": 415422,
+   "fark_tl": -53281.04999999999,
+   "fark_yuzde": -11.4,
+   "liste_eur": 14260,
+   "eski_id": "dirmak__ism-200-32s"
+  },
+  {
+   "sku": "ISM.200.32S.CR",
+   "kod": "ISM.200.32S.CR",
+   "ad": "Dirmak ISM 200-32S CR Spiral Mikser, İki Devirli, Çift Yönlü Kazan, Paslanmaz Çelik, 200 L",
+   "eski_tl": 557447.67,
+   "yeni_tl": 494078,
+   "fark_tl": -63369.67000000004,
+   "fark_yuzde": -11.4,
+   "liste_eur": 16960,
+   "eski_id": "dirmak__ism-200-32s-cr"
+  },
+  {
+   "sku": "DKT.50",
+   "kod": "DKT.50",
+   "ad": "Dirmak DKT 50 Hamur Kesme/Tartma Makinesi, Paslanmaz Çelik, 50 - 200 g",
+   "eski_tl": 543314.26,
+   "yeni_tl": 434066,
+   "fark_tl": -109248.26000000001,
+   "fark_yuzde": -20.1,
+   "liste_eur": 14900,
+   "eski_id": "dirmak__dkt-50"
+  },
+  {
+   "sku": "DKT.70",
+   "kod": "DKT.70",
+   "ad": "Dirmak DKT 70 Hamur Kesme/Tartma Makinesi, Paslanmaz Çelik, 80 - 450 g",
+   "eski_tl": 543314.26,
+   "yeni_tl": 434066,
+   "fark_tl": -109248.26000000001,
+   "fark_yuzde": -20.1,
+   "liste_eur": 14900,
+   "eski_id": "dirmak__dkt-70"
+  },
+  {
+   "sku": "DKT.100",
+   "kod": "DKT.100",
+   "ad": "Dirmak DKT 100 Hamur Kesme/Tartma Makinesi, Paslanmaz Çelik, 150 - 700 g",
+   "eski_tl": 543314.26,
+   "yeni_tl": 434066,
+   "fark_tl": -109248.26000000001,
+   "fark_yuzde": -20.1,
+   "liste_eur": 14900,
+   "eski_id": "dirmak__dkt-100"
+  },
+  {
+   "sku": "DKT.200",
+   "kod": "DKT.200",
+   "ad": "Dirmak DKT 200 Hamur Kesme/Tartma Makinesi, Paslanmaz Çelik, 200 - 1000 g",
+   "eski_tl": 543314.26,
+   "yeni_tl": 434066,
+   "fark_tl": -109248.26000000001,
+   "fark_yuzde": -20.1,
+   "liste_eur": 14900,
+   "eski_id": "dirmak__dkt-200"
+  },
+  {
+   "sku": "DHY.50",
+   "kod": "DHY.50",
+   "ad": "Dirmak DHY 50 Konik Yuvarlama Makinesi, Paslanmaz Çelik, 50 - 200 g",
+   "eski_tl": 327862.06,
+   "yeni_tl": 257818,
+   "fark_tl": -70044.06,
+   "fark_yuzde": -21.4,
+   "liste_eur": 8850,
+   "eski_id": "dirmak__dhy-50"
+  },
+  {
+   "sku": "DHY.100",
+   "kod": "DHY.100",
+   "ad": "Dirmak DHY 100 Konik Yuvarlama Makinesi, Paslanmaz Çelik, 80 - 450 g",
+   "eski_tl": 327862.06,
+   "yeni_tl": 257818,
+   "fark_tl": -70044.06,
+   "fark_yuzde": -21.4,
+   "liste_eur": 8850,
+   "eski_id": "dirmak__dhy-100"
+  },
+  {
+   "sku": "DHY.300",
+   "kod": "DHY.300",
+   "ad": "Dirmak DHY 300 Konik Yuvarlama Makinesi, Paslanmaz Çelik, 200 - 1000 g",
+   "eski_tl": 327862.06,
+   "yeni_tl": 257818,
+   "fark_tl": -70044.06,
+   "fark_yuzde": -21.4,
+   "liste_eur": 8850,
+   "eski_id": "dirmak__dhy-300"
+  },
+  {
+   "sku": "DKT.50.DP",
+   "kod": "DKT.50.DP",
+   "ad": "Dirmak DKT 50 - DP Hamur Kesme/Tartma Makinesi, Paslanmaz Çelik, Çift Pistonlu, 50 - 200 g",
+   "eski_tl": 608886.68,
+   "yeni_tl": 466111,
+   "fark_tl": -142775.68000000005,
+   "fark_yuzde": -23.4,
+   "liste_eur": 16000,
+   "eski_id": "dirmak__dkt-50-dp"
+  }
+ ],
+ "yeni": [
+  {
+   "sku": "IBT.12.VE.CR",
+   "ad": "Dirmak IBT 12-VE CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, Setüstü, 10 L",
+   "yeni_tl": 101380,
+   "liste_eur": 3480
+  },
+  {
+   "sku": "IBT.22.VES",
+   "ad": "Dirmak IBT 22-VES Planet Mikser, Hız Kontrollü, 20 L",
+   "yeni_tl": 151487,
+   "liste_eur": 5200
+  },
+  {
+   "sku": "IBT.22.VES.CR",
+   "ad": "Dirmak IBT 22-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 20 L",
+   "yeni_tl": 189066,
+   "liste_eur": 6490
+  },
+  {
+   "sku": "IBT.32.VES",
+   "ad": "Dirmak IBT 32-VES Planet Mikser, Hız Kontrollü, 30 L",
+   "yeni_tl": 162847,
+   "liste_eur": 5590
+  },
+  {
+   "sku": "IBT.32.VES.CR",
+   "ad": "Dirmak IBT 32-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 30 L",
+   "yeni_tl": 201593,
+   "liste_eur": 6920
+  },
+  {
+   "sku": "IBT.42.VES",
+   "ad": "Dirmak IBT 42-VES Planet Mikser, Hız Kontrollü, 40 L",
+   "yeni_tl": 223734,
+   "liste_eur": 7680
+  },
+  {
+   "sku": "IBT.42.VES.CR",
+   "ad": "Dirmak IBT 42-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 40 L",
+   "yeni_tl": 273840,
+   "liste_eur": 9400
+  },
+  {
+   "sku": "IBT.44.VES",
+   "ad": "Dirmak IBT 44-VES Planet Mikser, Hız Kontrollü, 40 L",
+   "yeni_tl": 260731,
+   "liste_eur": 8950
+  },
+  {
+   "sku": "IBT.44.VES.CR",
+   "ad": "Dirmak IBT 44-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 40 L",
+   "yeni_tl": 320452,
+   "liste_eur": 11000
+  },
+  {
+   "sku": "IBT.64.VES",
+   "ad": "Dirmak IBT 64-VES Planet Mikser, Hız Kontrollü, 60 L",
+   "yeni_tl": 241504,
+   "liste_eur": 8290
+  },
+  {
+   "sku": "IBT.64.VES.CR",
+   "ad": "Dirmak IBT 64-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 60 L",
+   "yeni_tl": 278794,
+   "liste_eur": 9570
+  },
+  {
+   "sku": "IBT.66.VES",
+   "ad": "Dirmak IBT 66-VES Planet Mikser, Hız Kontrollü, 60 L",
+   "yeni_tl": 280249,
+   "liste_eur": 9620
+  },
+  {
+   "sku": "IBT.66.VES.CR",
+   "ad": "Dirmak IBT 66-VES CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, 60 L",
+   "yeni_tl": 349584,
+   "liste_eur": 12000
+  },
+  {
+   "sku": "IBT.88.VEL.PLUS",
+   "ad": "Dirmak IBT 88-VEL+ Planet Mikser, Hız Kontrollü, Asansörlü, 80 L",
+   "yeni_tl": 582348,
+   "liste_eur": 19990
+  },
+  {
+   "sku": "IBT.88.VEL.PLUS.CR",
+   "ad": "Dirmak IBT 88-VEL+ CR Planet Mikser, Hız Kontrollü, Paslanmaz Çelik, Asansörlü, 80 L",
+   "yeni_tl": 777824,
+   "liste_eur": 26700
+  },
+  {
+   "sku": "IBT.100.E",
+   "ad": "Dirmak IBT 100 E Planet Mikser, Hız Kontrollü, Asansörlü, 100 L",
+   "yeni_tl": 660713,
+   "liste_eur": 22680
+  },
+  {
+   "sku": "IBT.120.E",
+   "ad": "Dirmak IBT 120 E Planet Mikser, Hız Kontrollü, Asansörlü, 120 L",
+   "yeni_tl": 713734,
+   "liste_eur": 24500
+  },
+  {
+   "sku": "IBT.120.VEL",
+   "ad": "Dirmak IBT 120-VEL Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, 120 L",
+   "yeni_tl": 951450,
+   "liste_eur": 32660
+  },
+  {
+   "sku": "IBT.120.VEL.CR",
+   "ad": "Dirmak IBT 120-VEL CR Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, Paslanmaz Çelik, 120 L",
+   "yeni_tl": 1274233,
+   "liste_eur": 43740
+  },
+  {
+   "sku": "IBT.150.DC.CR",
+   "ad": "Dirmak IBT 150 DC CR Planet Mikser, Hız Kontrollü, Dokunmatik Panelli, Asansörlü, Paslanmaz Çelik, 150 L",
+   "yeni_tl": 2738406,
+   "liste_eur": 94000
+  },
+  {
+   "sku": "ISM.55.32",
+   "ad": "Dirmak ISM 55-32 Spiral Mikser, İki Devirli, 50 L",
+   "yeni_tl": 184988,
+   "liste_eur": 6350
+  },
+  {
+   "sku": "ISM.35.32.P",
+   "ad": "Dirmak ISM 35-32 P Tezgah Altı Spiral Mikser, İki Devirli, 35 L",
+   "yeni_tl": 139250,
+   "liste_eur": 4780
+  },
+  {
+   "sku": "ISM.35.VE.P",
+   "ad": "Dirmak ISM 35-VE P Tezgah Altı Spiral Mikser, Hız Kontrollü, 35 L",
+   "yeni_tl": 159060,
+   "liste_eur": 5460
+  },
+  {
+   "sku": "ISM.50.32.P",
+   "ad": "Dirmak ISM 50-32 P Tezgah Altı Spiral Mikser, İki Devirli, 50 L",
+   "yeni_tl": 164596,
+   "liste_eur": 5650
+  },
+  {
+   "sku": "ISM.50.VE.P",
+   "ad": "Dirmak ISM 50-VE P Tezgah Altı Spiral Mikser, Hız Kontrollü, 50 L",
+   "yeni_tl": 186445,
+   "liste_eur": 6400
+  },
+  {
+   "sku": "ISM.20",
+   "ad": "Dirmak ISM 20 Spiral Mikser (Eco Serisi), Tek Devirli",
+   "yeni_tl": 69917,
+   "liste_eur": 2400
+  },
+  {
+   "sku": "ISM.30",
+   "ad": "Dirmak ISM 30 Spiral Mikser (Eco Serisi), Tek Devirli",
+   "yeni_tl": 80113,
+   "liste_eur": 2750
+  },
+  {
+   "sku": "ISM.40",
+   "ad": "Dirmak ISM 40 Spiral Mikser (Eco Serisi), Tek Devirli",
+   "yeni_tl": 87396,
+   "liste_eur": 3000
+  },
+  {
+   "sku": "ISM.50",
+   "ad": "Dirmak ISM 50 Spiral Mikser (Eco Serisi), Tek Devirli",
+   "yeni_tl": 91765,
+   "liste_eur": 3150
+  },
+  {
+   "sku": "ISM.1600",
+   "ad": "Dirmak ISM 1600 Kaldır Devirli Spiral Mikser",
+   "yeni_tl": 1109928,
+   "liste_eur": 38100
+  },
+  {
+   "sku": "SPARE.BOWL.ISM.350.MMX",
+   "ad": "Dirmak SPARE BOWL ISM 350 MMX Yedek Kazan",
+   "yeni_tl": 398234,
+   "liste_eur": 13670
+  },
+  {
+   "sku": "ISM.200.32S.SL",
+   "ad": "Dirmak ISM 200-32S SL Kaldır Devirli Spiral Mikser, İki Devirli, Çift Yönlü Kazan",
+   "yeni_tl": 1359589,
+   "liste_eur": 46670
+  },
+  {
+   "sku": "IEKS",
+   "ad": "Dirmak IEKS Ekmek Dilimleme Makinesi Standı",
+   "yeni_tl": 23305,
+   "liste_eur": 800
+  },
+  {
+   "sku": "DHM50050",
+   "ad": "Dirmak DHM50050 Setüstü Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 500 mm",
+   "yeni_tl": 174792,
+   "liste_eur": 6000
+  },
+  {
+   "sku": "DHM50075",
+   "ad": "Dirmak DHM50075 Setüstü Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 750 mm",
+   "yeni_tl": 168966,
+   "liste_eur": 5800
+  },
+  {
+   "sku": "DHM50100",
+   "ad": "Dirmak DHM50100 Setüstü Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 1000 mm",
+   "yeni_tl": 174792,
+   "liste_eur": 6000
+  },
+  {
+   "sku": "DHM50050.CR",
+   "ad": "Dirmak DHM50050 CR Setüstü Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 500 mm",
+   "yeni_tl": 211207,
+   "liste_eur": 7250
+  },
+  {
+   "sku": "DHM50075.CR",
+   "ad": "Dirmak DHM50075 CR Setüstü Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 750 mm",
+   "yeni_tl": 203924,
+   "liste_eur": 7000
+  },
+  {
+   "sku": "DHM50100.CR",
+   "ad": "Dirmak DHM50100 CR Setüstü Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 1000 mm",
+   "yeni_tl": 211207,
+   "liste_eur": 7250
+  },
+  {
+   "sku": "DHM61100",
+   "ad": "Dirmak DHM61100 Setüstü Hamur Açma Makinesi, Boyalı Gövde, Bant 600 mm, Bant Uzunluğu 1100 mm",
+   "yeni_tl": 186445,
+   "liste_eur": 6400
+  },
+  {
+   "sku": "DHM52075",
+   "ad": "Dirmak DHM52075 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 750 mm, Hız Kontrollü",
+   "yeni_tl": 180618,
+   "liste_eur": 6200
+  },
+  {
+   "sku": "DHM52100",
+   "ad": "Dirmak DHM52100 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 1000 mm, Hız Kontrollü",
+   "yeni_tl": 174792,
+   "liste_eur": 6000
+  },
+  {
+   "sku": "DHM52120",
+   "ad": "Dirmak DHM52120 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 500 mm, Bant Uzunluğu 1200 mm, Hız Kontrollü",
+   "yeni_tl": 180618,
+   "liste_eur": 6200
+  },
+  {
+   "sku": "DHM52075.CR",
+   "ad": "Dirmak DHM52075 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 750 mm, Hız Kontrollü",
+   "yeni_tl": 228686,
+   "liste_eur": 7850
+  },
+  {
+   "sku": "DHM52100.CR",
+   "ad": "Dirmak DHM52100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 1000 mm, Hız Kontrollü",
+   "yeni_tl": 218490,
+   "liste_eur": 7500
+  },
+  {
+   "sku": "DHM52120.CR",
+   "ad": "Dirmak DHM52120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 500 mm, Bant Uzunluğu 1200 mm, Hız Kontrollü",
+   "yeni_tl": 228686,
+   "liste_eur": 7850
+  },
+  {
+   "sku": "DHM62100",
+   "ad": "Dirmak DHM62100 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 600 mm, Bant Uzunluğu 1000 mm, Hız Kontrollü",
+   "yeni_tl": 212664,
+   "liste_eur": 7300
+  },
+  {
+   "sku": "DHM62120",
+   "ad": "Dirmak DHM62120 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 600 mm, Bant Uzunluğu 1200 mm, Hız Kontrollü",
+   "yeni_tl": 203924,
+   "liste_eur": 7000
+  },
+  {
+   "sku": "DHM62140",
+   "ad": "Dirmak DHM62140 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, Bant 600 mm, Bant Uzunluğu 1400 mm, Hız Kontrollü",
+   "yeni_tl": 212664,
+   "liste_eur": 7300
+  },
+  {
+   "sku": "DHM62100.CR",
+   "ad": "Dirmak DHM62100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1000 mm, Hız Kontrollü",
+   "yeni_tl": 247622,
+   "liste_eur": 8500
+  },
+  {
+   "sku": "DHM62120.CR",
+   "ad": "Dirmak DHM62120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1200 mm, Hız Kontrollü",
+   "yeni_tl": 238883,
+   "liste_eur": 8200
+  },
+  {
+   "sku": "DHM62140.CR",
+   "ad": "Dirmak DHM62140 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1400 mm, Hız Kontrollü",
+   "yeni_tl": 247622,
+   "liste_eur": 8500
+  },
+  {
+   "sku": "DHM60100.CR",
+   "ad": "Dirmak DHM60100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1000 mm, Hız Kontrollü",
+   "yeni_tl": 285493,
+   "liste_eur": 9800
+  },
+  {
+   "sku": "DHM60120.CR",
+   "ad": "Dirmak DHM60120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1200 mm, Hız Kontrollü",
+   "yeni_tl": 285493,
+   "liste_eur": 9800
+  },
+  {
+   "sku": "DHM60140.CR",
+   "ad": "Dirmak DHM60140 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Çelik, Bant 600 mm, Bant Uzunluğu 1400 mm, Hız Kontrollü",
+   "yeni_tl": 281124,
+   "liste_eur": 9650
+  },
+  {
+   "sku": "DFM.02M",
+   "ad": "Dirmak DFM 02M Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 46612,
+   "liste_eur": 1600
+  },
+  {
+   "sku": "DFM.04M",
+   "ad": "Dirmak DFM 04M Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 64091,
+   "liste_eur": 2200
+  },
+  {
+   "sku": "DFM.06M",
+   "ad": "Dirmak DFM 06M Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 115363,
+   "liste_eur": 3960
+  },
+  {
+   "sku": "DFM.10M",
+   "ad": "Dirmak DFM 10M Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 144203,
+   "liste_eur": 4950
+  },
+  {
+   "sku": "DFM.02",
+   "ad": "Dirmak DFM 02 Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 56807,
+   "liste_eur": 1950
+  },
+  {
+   "sku": "DFM.04",
+   "ad": "Dirmak DFM 04 Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 71665,
+   "liste_eur": 2460
+  },
+  {
+   "sku": "DFM.06",
+   "ad": "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 124976,
+   "liste_eur": 4290
+  },
+  {
+   "sku": "DFM.10",
+   "ad": "Dirmak DFM 10 Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "yeni_tl": 160226,
+   "liste_eur": 5500
+  },
+  {
+   "sku": "DLM",
+   "ad": "Dirmak DLM Lokma Tatlısı Makinesi",
+   "yeni_tl": 77783,
+   "liste_eur": 2670
+  },
+  {
+   "sku": "DTM",
+   "ad": "Dirmak DTM Tulumba Makinesi",
+   "yeni_tl": 159060,
+   "liste_eur": 5460
+  },
+  {
+   "sku": "DFM.1",
+   "ad": "Dirmak DFM 1 Tulumba/Lokma Pişirme Ünitesi (Tek Hazneli)",
+   "yeni_tl": 93514,
+   "liste_eur": 3210
+  },
+  {
+   "sku": "DFM.2",
+   "ad": "Dirmak DFM 2 Tulumba/Lokma Pişirme Ünitesi (Çift Hazneli)",
+   "yeni_tl": 149447,
+   "liste_eur": 5130
+  },
+  {
+   "sku": "DFM.3",
+   "ad": "Dirmak DFM 3 Tulumba/Lokma Pişirme Ünitesi (Çift Şerbetlikli)",
+   "yeni_tl": 143621,
+   "liste_eur": 4930
+  },
+  {
+   "sku": "DFM.H",
+   "ad": "Dirmak DFM H Lokma ve Tulumba Makinesi Taşıma Aparatı",
+   "yeni_tl": 28404,
+   "liste_eur": 975
+  }
+ ],
+ "kaldirilan": [
+  {
+   "sku": "DHM.60.PROCUT",
+   "ad": "Dirmak Kruvasan Kesme İstasyonlu Hamur Açma Makinesi, 135 cm, 380 V",
+   "eski_tl": 562049.25,
+   "eski_id": "dirmak__dhm-60-procut"
+  },
+  {
+   "sku": "DHM.50",
+   "ad": "Dirmak Setüstü Hamur Açma Makinesi, 50 cm, 380 V",
+   "eski_tl": 240432.18,
+   "eski_id": "dirmak__dhm-50"
+  },
+  {
+   "sku": "DHM.60",
+   "ad": "Dirmak Hamur Açma Makinesi, 60 cm, Boyalı Gövde, 380 V",
+   "eski_tl": 242930.17,
+   "eski_id": "dirmak__dhm-60"
+  },
+  {
+   "sku": "DHM.60.CR",
+   "ad": "Dirmak Paslanmaz Hamur Açma Makinesi, 60 cm, 380 V",
+   "eski_tl": 293843.29,
+   "eski_id": "dirmak__dhm-60-cr"
+  },
+  {
+   "sku": "IRK.300",
+   "ad": "Dirmak Sandviç Yarma Makinesi, 300 mm",
+   "eski_tl": 79623.65,
+   "eski_id": "dirmak__irk-300"
+  },
+  {
+   "sku": "PET.20",
+   "ad": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 20 L",
+   "eski_tl": 46837.43,
+   "eski_id": "dirmak__pet-20"
+  },
+  {
+   "sku": "ISM.60.32",
+   "ad": "Dirmak ISM Spiral Mikser, 2 Devirli, 60 L",
+   "eski_tl": 229503.44,
+   "eski_id": "dirmak__ism-60-32"
+  },
+  {
+   "sku": "ISM.30.VE.CR",
+   "ad": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 30 L",
+   "eski_tl": 134760.35,
+   "eski_id": "dirmak__ism-30-ve-cr"
+  },
+  {
+   "sku": "ISM.60.32.CR",
+   "ad": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 60 L",
+   "eski_tl": 203783.93,
+   "eski_id": "dirmak__ism-60-32-cr"
+  },
+  {
+   "sku": "ISM.350.32S.XCR",
+   "ad": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 2 Hız, 350 L",
+   "eski_tl": 868053.84,
+   "eski_id": "dirmak__ism-350-32s-xcr"
+  },
+  {
+   "sku": "ISM.250.32S.XCR",
+   "ad": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 2 Hız, 250 L",
+   "eski_tl": 830583.88,
+   "eski_id": "dirmak__ism-250-32s-xcr"
+  },
+  {
+   "sku": "ISM.30.32",
+   "ad": "Dirmak ISM Spiral Mikser, 2 Devirli, 30 L",
+   "eski_tl": 124275.33,
+   "eski_id": "dirmak__ism-30-32"
+  },
+  {
+   "sku": "ISM.30.VE",
+   "ad": "Dirmak ISM Hız Kontrollü Spiral Mikser, 30 L",
+   "eski_tl": 144571.56,
+   "eski_id": "dirmak__ism-30-ve"
+  },
+  {
+   "sku": "PET.40",
+   "ad": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 40 L",
+   "eski_tl": 71817.4,
+   "eski_id": "dirmak__pet-40"
+  },
+  {
+   "sku": "ISM.30.MMX",
+   "ad": "Dirmak ISM Çıkarılabilen Kazanlı Spiral Mikser, 2 Devirli, 30 L",
+   "eski_tl": 168614.77,
+   "eski_id": "dirmak__ism-30-mmx"
+  },
+  {
+   "sku": "ISM.30.32.CR",
+   "ad": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 30 L",
+   "eski_tl": 111752.48,
+   "eski_id": "dirmak__ism-30-32-cr"
+  }
+ ]
+}

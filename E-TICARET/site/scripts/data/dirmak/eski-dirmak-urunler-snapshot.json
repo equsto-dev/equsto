@@ -1,0 +1,992 @@
+[
+ {
+  "id": "dirmak__ism-100-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.100.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 100 L",
+  "fiyat_tl": 493025.65,
+  "price": "₺493.025,65 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c35d910e953c81f5.jpg"
+ },
+ {
+  "id": "dirmak__ism-75-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.75.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 75 L",
+  "fiyat_tl": 283982.77,
+  "price": "₺283.982,77 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/b0fe340f8ef4abf2.jpg"
+ },
+ {
+  "id": "dirmak__ism-50-32",
+  "dept": "hazirlik",
+  "sku": "ISM.50.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 50 L",
+  "fiyat_tl": 149222.43,
+  "price": "₺149.222,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/34ba7106584c5452.jpg"
+ },
+ {
+  "id": "dirmak__ism-250-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.250.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 250 L",
+  "fiyat_tl": 772406.85,
+  "price": "₺772.406,85 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/69fc471721e7188c.jpg"
+ },
+ {
+  "id": "dirmak__pet-70-32",
+  "dept": "hazirlik",
+  "sku": "PET.70.32",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 2 Devir, 70 L",
+  "fiyat_tl": 131473.51,
+  "price": "₺131.473,51 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/21a616b869d833a9.jpg"
+ },
+ {
+  "id": "dirmak__dhm-60-procut",
+  "dept": "hazirlik",
+  "sku": "DHM.60.PROCUT",
+  "name": "Dirmak Kruvasan Kesme İstasyonlu Hamur Açma Makinesi, 135 cm, 380 V",
+  "fiyat_tl": 562049.25,
+  "price": "₺562.049,25 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/6f40079f17e74414.jpg"
+ },
+ {
+  "id": "dirmak__pet-300-32-cr",
+  "dept": "hazirlik",
+  "sku": "PET.300.32.CR",
+  "name": "Dirmak Çatal Tip Paslanmaz Hamur Yoğurma Makinesi, 2 Devir, 300 L",
+  "fiyat_tl": 468703.05,
+  "price": "₺468.703,05 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/33b80b2babbef625.jpg"
+ },
+ {
+  "id": "dirmak__pet-200-32",
+  "dept": "hazirlik",
+  "sku": "PET.200.32",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 2 Devir, 200 L",
+  "fiyat_tl": 319480.63,
+  "price": "₺319.480,63 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/3707a9ce6f0e7f8a.jpg"
+ },
+ {
+  "id": "dirmak__ism-200-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.200.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 200 L",
+  "fiyat_tl": 468703.05,
+  "price": "₺468.703,05 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/83c7f717b3c03103.jpg"
+ },
+ {
+  "id": "dirmak__pet-300-32",
+  "dept": "hazirlik",
+  "sku": "PET.300.32",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 2 Devir, 300 L",
+  "fiyat_tl": 345117.96,
+  "price": "₺345.117,96 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/cacf6c93dc6815ce.jpg"
+ },
+ {
+  "id": "dirmak__pet-125-32",
+  "dept": "hazirlik",
+  "sku": "PET.125.32",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 2 Devir, 125 L",
+  "fiyat_tl": 174202.4,
+  "price": "₺174.202,40 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/5a419a90a3a80128.jpg"
+ },
+ {
+  "id": "dirmak__pet-50-32",
+  "dept": "hazirlik",
+  "sku": "PET.50.32",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 2 Devir, 50 L",
+  "fiyat_tl": 120955.63,
+  "price": "₺120.955,63 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/8bd93266ba7558f5.jpg"
+ },
+ {
+  "id": "dirmak__ism-100-32",
+  "dept": "hazirlik",
+  "sku": "ISM.100.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 100 L",
+  "fiyat_tl": 351691.63,
+  "price": "₺351.691,63 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/31c72a8d69384e64.jpg"
+ },
+ {
+  "id": "dirmak__ism-350-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.350.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 350 L",
+  "fiyat_tl": 813163.64,
+  "price": "₺813.163,64 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/1ff5ea6d73c27dcd.jpg"
+ },
+ {
+  "id": "dirmak__ism-25-ve-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.25.VE.CR",
+  "name": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 25 L",
+  "fiyat_tl": 152180.58,
+  "price": "₺152.180,58 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/7bf49b07af5c3afb.jpg"
+ },
+ {
+  "id": "dirmak__ism-100-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.100.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 100 L",
+  "fiyat_tl": 397707.36,
+  "price": "₺397.707,36 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/5730adf5a792c9d9.jpg"
+ },
+ {
+  "id": "dirmak__ism-25-32",
+  "dept": "hazirlik",
+  "sku": "ISM.25.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 25 L",
+  "fiyat_tl": 111423.8,
+  "price": "₺111.423,80 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/1daa547c247c448f.jpg"
+ },
+ {
+  "id": "dirmak__ism-100-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.100.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 100 L",
+  "fiyat_tl": 402308.93,
+  "price": "₺402.308,93 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/d0c3c99570d2bffa.jpg"
+ },
+ {
+  "id": "dirmak__ism-250-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.250.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 250 L",
+  "fiyat_tl": 599847.88,
+  "price": "₺599.847,88 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/45ffac0d36bb3f3d.jpg"
+ },
+ {
+  "id": "dirmak__ism-10-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.10.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 10 L",
+  "fiyat_tl": 85457.78,
+  "price": "₺85.457,78 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/aef5d85e90b3a2e9.jpg"
+ },
+ {
+  "id": "dirmak__ism-35-ve",
+  "dept": "hazirlik",
+  "sku": "ISM.35.VE",
+  "name": "Dirmak ISM Hız Kontrollü Spiral Mikser, 35 L",
+  "fiyat_tl": 152180.58,
+  "price": "₺152.180,58 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/f6c15afa0457f2f7.jpg"
+ },
+ {
+  "id": "dirmak__iek-500-bb",
+  "dept": "hazirlik",
+  "sku": "IEK.500.BB",
+  "name": "Dirmak IEK 500 BB Bantlı Ekmek Dilimleme Makinesi, 50 cm",
+  "fiyat_tl": 476591.46,
+  "price": "₺476.591,46 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/e01edb145c0f74fc.jpg"
+ },
+ {
+  "id": "dirmak__ism-35-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.35.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 35 L",
+  "fiyat_tl": 182419.49,
+  "price": "₺182.419,49 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c8df4a1a1368bc89.jpg"
+ },
+ {
+  "id": "dirmak__ism-75-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.75.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 75 L",
+  "fiyat_tl": 294829.34,
+  "price": "₺294.829,34 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/ac73a01260e4b462.jpg"
+ },
+ {
+  "id": "dirmak__ism-35-ve-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.35.VE.CR",
+  "name": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 35 L",
+  "fiyat_tl": 203126.57,
+  "price": "₺203.126,57 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/d31b7249154b4496.jpg"
+ },
+ {
+  "id": "dirmak__ism-35-32",
+  "dept": "hazirlik",
+  "sku": "ISM.35.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 35 L",
+  "fiyat_tl": 130816.14,
+  "price": "₺130.816,14 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/00939c99e2f33f97.jpg"
+ },
+ {
+  "id": "dirmak__dhm-50",
+  "dept": "hazirlik",
+  "sku": "DHM.50",
+  "name": "Dirmak Setüstü Hamur Açma Makinesi, 50 cm, 380 V",
+  "fiyat_tl": 240432.18,
+  "price": "₺240.432,18 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/ff910ac9b810f3ea.jpg"
+ },
+ {
+  "id": "dirmak__dhm-60",
+  "dept": "hazirlik",
+  "sku": "DHM.60",
+  "name": "Dirmak Hamur Açma Makinesi, 60 cm, Boyalı Gövde, 380 V",
+  "fiyat_tl": 242930.17,
+  "price": "₺242.930,17 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/355c36056f82d9ea.jpg"
+ },
+ {
+  "id": "dirmak__ibt-32-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.32.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 30 L",
+  "fiyat_tl": 161383.73,
+  "price": "₺161.383,73 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/aaadb352aef46c26.jpg"
+ },
+ {
+  "id": "dirmak__ibt-300-dc-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.300.DC.CR",
+  "name": "Dirmak IBT Köprü Tipi Paslanmaz Planet Mikser, Asansörlü, 300 L",
+  "fiyat_tl": 6014912.95,
+  "price": "₺6.014.912,95 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/01b1fad72b529226.jpg"
+ },
+ {
+  "id": "dirmak__ibt-300-dc",
+  "dept": "hazirlik",
+  "sku": "IBT.300.DC",
+  "name": "Dirmak IBT Köprü Tipi Planet Mikser, Asansörlü, 300 L",
+  "fiyat_tl": 4601572.75,
+  "price": "₺4.601.572,75 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/4c5fd3f6e957c62b.jpg"
+ },
+ {
+  "id": "dirmak__iek-430-t",
+  "dept": "hazirlik",
+  "sku": "IEK.430.T",
+  "name": "Dirmak IEK 430 T Set Üstü Ekmek Dilimleme Makinesi, 43 cm",
+  "fiyat_tl": 85457.78,
+  "price": "₺85.457,78 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/364c282c1d04d828.jpg"
+ },
+ {
+  "id": "dirmak__ism-350-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.350.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 350 L",
+  "fiyat_tl": 646192.29,
+  "price": "₺646.192,29 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/351d40ff42d373c9.jpg"
+ },
+ {
+  "id": "dirmak__iek-450-t",
+  "dept": "hazirlik",
+  "sku": "IEK.450.T",
+  "name": "Dirmak IEK 450 T Setüstü Ekmek Dilimleme Makinesi, 45 cm",
+  "fiyat_tl": 95975.66,
+  "price": "₺95.975,66 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/b54d7282e9529b4b.jpg"
+ },
+ {
+  "id": "dirmak__ibt-64-33",
+  "dept": "hazirlik",
+  "sku": "IBT.64.33",
+  "name": "Dirmak IBT Serisi Planet Mikser, 3 Hız, 60 L",
+  "fiyat_tl": 208714.2,
+  "price": "₺208.714,20 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/e1e14b848f8247e2.jpg"
+ },
+ {
+  "id": "dirmak__ibt-64-ve-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.64.VE.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, 60 L",
+  "fiyat_tl": 269192.01,
+  "price": "₺269.192,01 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/be370b888c3ffc4d.jpg"
+ },
+ {
+  "id": "dirmak__ism-50-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.50.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 50 L",
+  "fiyat_tl": 198196.31,
+  "price": "₺198.196,31 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/3c2c296ef12eeb02.jpg"
+ },
+ {
+  "id": "dirmak__ism-25-ve",
+  "dept": "hazirlik",
+  "sku": "ISM.25.VE",
+  "name": "Dirmak ISM Hız Kontrollü Spiral Mikser, 25 L",
+  "fiyat_tl": 132130.87,
+  "price": "₺132.130,87 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c368cdce59058619.jpg"
+ },
+ {
+  "id": "dirmak__ism-50-ve",
+  "dept": "hazirlik",
+  "sku": "ISM.50.VE",
+  "name": "Dirmak ISM Hız Kontrollü Spiral Mikser, 50 L",
+  "fiyat_tl": 171901.61,
+  "price": "₺171.901,61 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/e9cd070a6d73455b.jpg"
+ },
+ {
+  "id": "dirmak__pet-125",
+  "dept": "hazirlik",
+  "sku": "PET.125",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 125 L",
+  "fiyat_tl": 149222.43,
+  "price": "₺149.222,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/31e11e11c2cc2c74.jpg"
+ },
+ {
+  "id": "dirmak__ism-60-32s",
+  "dept": "hazirlik",
+  "sku": "ISM.60.32S",
+  "name": "Dirmak ISM 2 Yönlü Spiral Mikser, 2 Devirli, 60 L",
+  "fiyat_tl": 294829.34,
+  "price": "₺294.829,34 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/6f5831538ba672c3.jpg"
+ },
+ {
+  "id": "dirmak__ibt-64-33-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.64.33.CR",
+  "name": "Dirmak IBT Serisi Paslanmaz Planet Mikser, 3 Hız, 60 L",
+  "fiyat_tl": 253415.18,
+  "price": "₺253.415,18 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/4a15edb5a70c3db0.jpg"
+ },
+ {
+  "id": "dirmak__ibt-64-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.64.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 60 L",
+  "fiyat_tl": 223833.65,
+  "price": "₺223.833,65 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c6681ef8c42d0f49.jpg"
+ },
+ {
+  "id": "dirmak__ibt-100-vel-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.100.VEL.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, Asansörlü, 100 L",
+  "fiyat_tl": 1242424.65,
+  "price": "₺1.242.424,65 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/573890a2c9e115c5.jpg"
+ },
+ {
+  "id": "dirmak__ibt-22-33",
+  "dept": "hazirlik",
+  "sku": "IBT.22.33",
+  "name": "Dirmak IBT Serisi Planet Mikser, 3 Hız, 20 L",
+  "fiyat_tl": 137061.13,
+  "price": "₺137.061,13 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/6005150821ec947e.jpg"
+ },
+ {
+  "id": "dirmak__ism-200-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.200.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 200 L",
+  "fiyat_tl": 557447.67,
+  "price": "₺557.447,67 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/664cfe536b200119.jpg"
+ },
+ {
+  "id": "dirmak__ibt-42-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.42.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 40 L",
+  "fiyat_tl": 211014.98,
+  "price": "₺211.014,98 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/5f43525d7e94221e.jpg"
+ },
+ {
+  "id": "dirmak__ism-10-ve-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.10.VE.CR",
+  "name": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 10 L",
+  "fiyat_tl": 93674.88,
+  "price": "₺93.674,88 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/fa683ce50b6b3cb1.jpg"
+ },
+ {
+  "id": "dirmak__iek-500-s",
+  "dept": "hazirlik",
+  "sku": "IEK.500.S",
+  "name": "Dirmak IEK 500 S Ekmek Dilimleme Makinesi, 50 cm",
+  "fiyat_tl": 67380.17,
+  "price": "₺67.380,17 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/be2cbfd6493d5b26.jpg"
+ },
+ {
+  "id": "dirmak__ism-25-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.25.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 25 L",
+  "fiyat_tl": 132130.87,
+  "price": "₺132.130,87 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/41833ac95858f0ef.jpg"
+ },
+ {
+  "id": "dirmak__ibt-32-33",
+  "dept": "hazirlik",
+  "sku": "IBT.32.33",
+  "name": "Dirmak IBT Serisi Planet Mikser, 3 Hız, 30 L",
+  "fiyat_tl": 149222.43,
+  "price": "₺149.222,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c3144a9d3c5de6a0.jpg"
+ },
+ {
+  "id": "dirmak__ibt-300-vel",
+  "dept": "hazirlik",
+  "sku": "IBT.300.VEL",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, Asansörlü, 300 L",
+  "fiyat_tl": 3352574.43,
+  "price": "₺3.352.574,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/7440273eadbca1aa.jpg"
+ },
+ {
+  "id": "dirmak__ism-75-32",
+  "dept": "hazirlik",
+  "sku": "ISM.75.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 75 L",
+  "fiyat_tl": 241582.57,
+  "price": "₺241.582,57 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/1fb238acfbe38882.jpg"
+ },
+ {
+  "id": "dirmak__ibt-32-33-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.32.33.CR",
+  "name": "Dirmak IBT Serisi Paslanmaz Planet Mikser, 3 Hız, 30 L",
+  "fiyat_tl": 190307.91,
+  "price": "₺190.307,91 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/2b5a77ecee1fd9fd.jpg"
+ },
+ {
+  "id": "dirmak__dhm-60-cr",
+  "dept": "hazirlik",
+  "sku": "DHM.60.CR",
+  "name": "Dirmak Paslanmaz Hamur Açma Makinesi, 60 cm, 380 V",
+  "fiyat_tl": 293843.29,
+  "price": "₺293.843,29 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/ec7f378cf3efc893.jpg"
+ },
+ {
+  "id": "dirmak__ibt-42-33-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.42.33.CR",
+  "name": "Dirmak IBT Serisi Paslanmaz Planet Mikser, 3 Hız, 40 L",
+  "fiyat_tl": 248484.93,
+  "price": "₺248.484,93 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/43dc001b8491bbe5.jpg"
+ },
+ {
+  "id": "dirmak__pet-70",
+  "dept": "hazirlik",
+  "sku": "PET.70",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 70 L",
+  "fiyat_tl": 110109.07,
+  "price": "₺110.109,07 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/25ad8ec6f6f938aa.jpg"
+ },
+ {
+  "id": "dirmak__ism-50-ve-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.50.VE.CR",
+  "name": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 50 L",
+  "fiyat_tl": 220218.12,
+  "price": "₺220.218,12 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/9ca28b718e443654.jpg"
+ },
+ {
+  "id": "dirmak__ibt-42-33",
+  "dept": "hazirlik",
+  "sku": "IBT.42.33",
+  "name": "Dirmak IBT Serisi Planet Mikser, 3 Hız, 40 L",
+  "fiyat_tl": 194580.79,
+  "price": "₺194.580,79 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/44c5c6cc095012c9.jpg"
+ },
+ {
+  "id": "dirmak__ibt-140-vel-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.140.VEL.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, Asansörlü, 140 L",
+  "fiyat_tl": 1722302.94,
+  "price": "₺1.722.302,94 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/ae4d95030dbd63cc.jpg"
+ },
+ {
+  "id": "dirmak__ibt-22-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.22.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 20 L",
+  "fiyat_tl": 149222.43,
+  "price": "₺149.222,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/b7ae88d64be9c4fb.jpg"
+ },
+ {
+  "id": "dirmak__ibt-200-vel",
+  "dept": "hazirlik",
+  "sku": "IBT.200.VEL",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, Asansörlü, 200 L",
+  "fiyat_tl": 2892417.16,
+  "price": "₺2.892.417,16 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/c9971300bf6fe4f3.jpg"
+ },
+ {
+  "id": "dirmak__ibt-12-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.12.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 10 L",
+  "fiyat_tl": 81842.26,
+  "price": "₺81.842,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/a8b975f1f9ac37d7.jpg"
+ },
+ {
+  "id": "dirmak__ibt-80-vel-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.80.VEL.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, 80 L",
+  "fiyat_tl": 537397.96,
+  "price": "₺537.397,96 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/f6142d9ee906865a.jpg"
+ },
+ {
+  "id": "dirmak__iek-430-s",
+  "dept": "hazirlik",
+  "sku": "IEK.430.S",
+  "name": "Dirmak IEK 430 S Ekmek Dilimleme Makinesi, 43 cm",
+  "fiyat_tl": 90388.04,
+  "price": "₺90.388,04 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/31e882cb4c96dca8.jpg"
+ },
+ {
+  "id": "dirmak__ibt-140-vel",
+  "dept": "hazirlik",
+  "sku": "IBT.140.VEL",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, Asansörlü, 140 L",
+  "fiyat_tl": 1331169.26,
+  "price": "₺1.331.169,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/3930148def1f175a.jpg"
+ },
+ {
+  "id": "dirmak__ibt-42-ve-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.42.VE.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, 40 L",
+  "fiyat_tl": 264261.75,
+  "price": "₺264.261,75 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/e31a647e6e384c7a.jpg"
+ },
+ {
+  "id": "dirmak__ibt-80-ve-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.80.VE.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, Asansörlü, 80 L",
+  "fiyat_tl": 493025.65,
+  "price": "₺493.025,65 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/585487cb085fff1b.jpg"
+ },
+ {
+  "id": "dirmak__ibt-22-ve-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.22.VE.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, 20 L",
+  "fiyat_tl": 190307.91,
+  "price": "₺190.307,91 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/f1d15d27092bcf51.jpg"
+ },
+ {
+  "id": "dirmak__ibt-32-ve-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.32.VE.CR",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Paslanmaz Planet Mikser, 30 L",
+  "fiyat_tl": 203126.57,
+  "price": "₺203.126,57 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/27117e442c5a02e8.jpg"
+ },
+ {
+  "id": "dirmak__ibt-100-vel",
+  "dept": "hazirlik",
+  "sku": "IBT.100.VEL",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, Asansörlü, 100 L",
+  "fiyat_tl": 940035.58,
+  "price": "₺940.035,58 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/dc19629e31df7045.jpg"
+ },
+ {
+  "id": "dirmak__ibt-80-vel",
+  "dept": "hazirlik",
+  "sku": "IBT.80.VEL",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, Asansörlü, 80 L",
+  "fiyat_tl": 433205.21,
+  "price": "₺433.205,21 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/59698f0521f3bbde.jpg"
+ },
+ {
+  "id": "dirmak__ibt-22-33-cr",
+  "dept": "hazirlik",
+  "sku": "IBT.22.33.CR",
+  "name": "Dirmak IBT Serisi Paslanmaz Planet Mikser, 3 Hız, 20 L",
+  "fiyat_tl": 176831.87,
+  "price": "₺176.831,87 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/1f25efb74e85226a.jpg"
+ },
+ {
+  "id": "dirmak__irk-300",
+  "dept": "hazirlik",
+  "sku": "IRK.300",
+  "name": "Dirmak Sandviç Yarma Makinesi, 300 mm",
+  "fiyat_tl": 79623.65,
+  "price": "₺79.623,65 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/2c2756743cf276b0.jpg"
+ },
+ {
+  "id": "dirmak__dkt-100",
+  "dept": "hazirlik",
+  "sku": "DKT.100",
+  "name": "Dirmak DKT Seri Volumetrik Kestart Makinesi, 600 gr Kapasiteli",
+  "fiyat_tl": 543314.26,
+  "price": "₺543.314,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/71db3d34b778fba9.jpg"
+ },
+ {
+  "id": "dirmak__dkt-50",
+  "dept": "hazirlik",
+  "sku": "DKT.50",
+  "name": "Dirmak DKT Seri Volumetrik Kestart Makinesi, 250 gr Kapasiteli",
+  "fiyat_tl": 543314.26,
+  "price": "₺543.314,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/de4862e7c4fe3cea.jpg"
+ },
+ {
+  "id": "dirmak__dkt-200",
+  "dept": "hazirlik",
+  "sku": "DKT.200",
+  "name": "Dirmak DKT Seri Volumetrik Kestart Makinesi, 1000 gr Kapasiteli",
+  "fiyat_tl": 543314.26,
+  "price": "₺543.314,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/117404e9fb73606d.jpg"
+ },
+ {
+  "id": "dirmak__dhy-50",
+  "dept": "hazirlik",
+  "sku": "DHY.50",
+  "name": "Dirmak DHY Seri Paslanmaz Konik Yuvarlama Makineleri, 300 gr Kapasiteli",
+  "fiyat_tl": 327862.06,
+  "price": "₺327.862,06 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/d36828039ae3e07a.jpg"
+ },
+ {
+  "id": "dirmak__dhy-100",
+  "dept": "hazirlik",
+  "sku": "DHY.100",
+  "name": "Dirmak DHY Seri Paslanmaz Konik Yuvarlama Makineleri, 600 gr Kapasiteli",
+  "fiyat_tl": 327862.06,
+  "price": "₺327.862,06 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/d4ef2d346885423b.jpg"
+ },
+ {
+  "id": "dirmak__dhy-300",
+  "dept": "hazirlik",
+  "sku": "DHY.300",
+  "name": "Dirmak DHY Seri Paslanmaz Konik Yuvarlama Makineleri, 1000 gr Kapasiteli",
+  "fiyat_tl": 327862.06,
+  "price": "₺327.862,06 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/2d899650565d42db.jpg"
+ },
+ {
+  "id": "dirmak__dkt-50-dp",
+  "dept": "hazirlik",
+  "sku": "DKT.50.DP",
+  "name": "Dirmak DKT Seri Çift Pistonlu Volumetrik Kestart Makinesi, 250 gr Kapasiteli",
+  "fiyat_tl": 608886.68,
+  "price": "₺608.886,68 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/73397f8988f5005b.jpg"
+ },
+ {
+  "id": "dirmak__dkt-70",
+  "dept": "hazirlik",
+  "sku": "DKT.70",
+  "name": "Dirmak DKT Seri Volumetrik Kestart Makinesi, 300 gr Kapasiteli",
+  "fiyat_tl": 543314.26,
+  "price": "₺543.314,26 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/ce1a92d0fcc2f251.jpg"
+ },
+ {
+  "id": "dirmak__ibt-80-ve",
+  "dept": "hazirlik",
+  "sku": "IBT.80.VE",
+  "name": "Dirmak IBT Serisi Hız Kontrollü Planet Mikser, 80 L",
+  "fiyat_tl": 382505.73,
+  "price": "₺382.505,73 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/1511fcc085ca7163.jpg"
+ },
+ {
+  "id": "dirmak__pet-50",
+  "dept": "hazirlik",
+  "sku": "PET.50",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 50 L",
+  "fiyat_tl": 94611.62,
+  "price": "₺94.611,62 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/8f9dd90cad3c3b14.jpg"
+ },
+ {
+  "id": "dirmak__ism-60-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.60.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 60 L",
+  "fiyat_tl": 236652.31,
+  "price": "₺236.652,31 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/01c3b21490b21cb3.jpg"
+ },
+ {
+  "id": "dirmak__pet-20",
+  "dept": "hazirlik",
+  "sku": "PET.20",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 20 L",
+  "fiyat_tl": 46837.43,
+  "price": "₺46.837,43 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/e2a4d1ba53aa859a.jpg"
+ },
+ {
+  "id": "dirmak__ism-60-32",
+  "dept": "hazirlik",
+  "sku": "ISM.60.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 60 L",
+  "fiyat_tl": 229503.44,
+  "price": "₺229.503,44 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/24ec06b2f4234c1a.jpg"
+ },
+ {
+  "id": "dirmak__ism-75-32s-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.75.32S.CR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 75 L",
+  "fiyat_tl": 337229.54,
+  "price": "₺337.229,54 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/56b093407f2a8bc6.jpg"
+ },
+ {
+  "id": "dirmak__ism-30-ve-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.30.VE.CR",
+  "name": "Dirmak ISM Hız Kontrollü Paslanmaz Spiral Mikser, 30 L",
+  "fiyat_tl": 134760.35,
+  "price": "₺134.760,35 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/6004833a8ddf606a.jpg"
+ },
+ {
+  "id": "dirmak__ism-60-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.60.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 60 L",
+  "fiyat_tl": 203783.93,
+  "price": "₺203.783,93 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/33c060de1083e7df.jpg"
+ },
+ {
+  "id": "dirmak__ism-350-32s-xcr",
+  "dept": "hazirlik",
+  "sku": "ISM.350.32S.XCR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 2 Hız, 350 L",
+  "fiyat_tl": 868053.84,
+  "price": "₺868.053,84 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/853da9b01383b799.jpg"
+ },
+ {
+  "id": "dirmak__ism-350-mmx",
+  "dept": "hazirlik",
+  "sku": "ISM.350.MMX",
+  "name": "Dirmak 2 Yönlü Mobil Mikser, 2 Devir, 350 L",
+  "fiyat_tl": 1686147.73,
+  "price": "₺1.686.147,73 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/5945e72af8d393fb.jpg"
+ },
+ {
+  "id": "dirmak__ism-250-32s-xcr",
+  "dept": "hazirlik",
+  "sku": "ISM.250.32S.XCR",
+  "name": "Dirmak ISM 2 Yönlü Paslanmaz Spiral Mikser, 2 Devirli, 2 Hız, 250 L",
+  "fiyat_tl": 830583.88,
+  "price": "₺830.583,88 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/dabcfcbfba0a2e44.jpg"
+ },
+ {
+  "id": "dirmak__ism-30-32",
+  "dept": "hazirlik",
+  "sku": "ISM.30.32",
+  "name": "Dirmak ISM Spiral Mikser, 2 Devirli, 30 L",
+  "fiyat_tl": 124275.33,
+  "price": "₺124.275,33 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/09a38d6d620691a7.jpg"
+ },
+ {
+  "id": "dirmak__ism-30-ve",
+  "dept": "hazirlik",
+  "sku": "ISM.30.VE",
+  "name": "Dirmak ISM Hız Kontrollü Spiral Mikser, 30 L",
+  "fiyat_tl": 144571.56,
+  "price": "₺144.571,56 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/8616c90390aa41d4.jpg"
+ },
+ {
+  "id": "dirmak__pet-40",
+  "dept": "hazirlik",
+  "sku": "PET.40",
+  "name": "Dirmak Çatal Tip Hamur Yoğurma Makinesi, 40 L",
+  "fiyat_tl": 71817.4,
+  "price": "₺71.817,40 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/fc7849f3ba24c9cb.jpg"
+ },
+ {
+  "id": "dirmak__ism-30-mmx",
+  "dept": "hazirlik",
+  "sku": "ISM.30.MMX",
+  "name": "Dirmak ISM Çıkarılabilen Kazanlı Spiral Mikser, 2 Devirli, 30 L",
+  "fiyat_tl": 168614.77,
+  "price": "₺168.614,77 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/8f6ecd3be0be7edb.jpg"
+ },
+ {
+  "id": "dirmak__ism-30-32-cr",
+  "dept": "hazirlik",
+  "sku": "ISM.30.32.CR",
+  "name": "Dirmak ISM Paslanmaz Spiral Mikser, 2 Devirli, 30 L",
+  "fiyat_tl": 111752.48,
+  "price": "₺111.752,48 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/32832f4945024bb3.jpg"
+ },
+ {
+  "id": "dirmak__iek-430-a",
+  "dept": "servis",
+  "sku": "IEK.430.A",
+  "name": "Dirmak IEK 430 A Ekmek Dilimleme Makinesi, Self Servis, 43 cm",
+  "fiyat_tl": 182419.49,
+  "price": "₺182.419,49 KDV dahil",
+  "kaynak": "cafemarkt",
+  "image": "images/catalog/cafemarkt/cb0192200029252a.jpg"
+ }
+]
