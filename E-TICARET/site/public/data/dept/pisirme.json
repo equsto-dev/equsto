@@ -324662,5 +324662,307 @@
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Zırh Makinası(380 V), 410x610x350 mm\n\nÜrün kodu: KRCS.UZK.03T\n\nSökülmesi ve temizlenmesi kolay.\nYıkanabilir hijyenik krom kazan.\nManyetik emniyet sistemi.\n\nÖlçü: 410x610x350 mm",
     "url_slug": "karacasan-zirh-makinasi-380-v-410x610x350-mm"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 02M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.02M",
+    "model": "DFM.02M",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-02m",
+    "equsto_kod": "EQ-DIRMAK.DFM.02M",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.02M",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.02M",
+      "Ölçüler (G×D×Y): 510×700×560 mm",
+      "Ağırlık: 48 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 510,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 560
+    },
+    "olcu_etiket": "510×700×560 mm",
+    "liste_fiyati_eur": 1600.0,
+    "satis_fiyati_eur": 704.0,
+    "satis_eur_indirimli": 704.0,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 38767,
+    "fiyat_tl": 46520,
+    "price": "₺46.520,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "images": [
+      "images/catalog/dirmak/dirmak-dfm-02m.jpg"
+    ],
+    "image": "images/catalog/dirmak/dirmak-dfm-02m.jpg",
+    "keywords": [
+      "Dirmak",
+      "DFM.02M",
+      "DFM 02M",
+      "Dirmak DFM 02M Manuel Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 02M Manuel Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.02M\nÖlçüler (G×D×Y): 510×700×560 mm\nAğırlık: 48 kg"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 04M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.04M",
+    "model": "DFM.04M",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-04m",
+    "equsto_kod": "EQ-DIRMAK.DFM.04M",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.04M",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.04M",
+      "Ölçüler (G×D×Y): 750×795×560 mm",
+      "Ağırlık: 62 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 750,
+      "derinlik_mm": 795,
+      "yukseklik_mm": 560
+    },
+    "olcu_etiket": "750×795×560 mm",
+    "liste_fiyati_eur": 2200.0,
+    "satis_fiyati_eur": 968.0,
+    "satis_eur_indirimli": 968.0,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 53304,
+    "fiyat_tl": 63965,
+    "price": "₺63.965,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "images": [
+      "images/catalog/dirmak/dirmak-dfm-04m.jpg"
+    ],
+    "image": "images/catalog/dirmak/dirmak-dfm-04m.jpg",
+    "keywords": [
+      "Dirmak",
+      "DFM.04M",
+      "DFM 04M",
+      "Dirmak DFM 04M Manuel Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 04M Manuel Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.04M\nÖlçüler (G×D×Y): 750×795×560 mm\nAğırlık: 62 kg"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 06M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.06M",
+    "model": "DFM.06M",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-06m",
+    "equsto_kod": "EQ-DIRMAK.DFM.06M",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.06M",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.06M",
+      "Ölçüler (G×D×Y): 945×860×815 mm",
+      "Ağırlık: 115 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 945,
+      "derinlik_mm": 860,
+      "yukseklik_mm": 815
+    },
+    "olcu_etiket": "945×860×815 mm",
+    "liste_fiyati_eur": 3960.0,
+    "satis_fiyati_eur": 1742.4,
+    "satis_eur_indirimli": 1742.4,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 95948,
+    "fiyat_tl": 115138,
+    "price": "₺115.138,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "keywords": [
+      "Dirmak",
+      "DFM.06M",
+      "DFM 06M",
+      "Dirmak DFM 06M Manuel Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 06M Manuel Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.06M\nÖlçüler (G×D×Y): 945×860×815 mm\nAğırlık: 115 kg"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 02 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.02",
+    "model": "DFM.02",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-02",
+    "equsto_kod": "EQ-DIRMAK.DFM.02",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.02",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.02",
+      "Ölçüler (G×D×Y): 510×700×560 mm",
+      "Ağırlık: 48 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 510,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 560
+    },
+    "olcu_etiket": "510×700×560 mm",
+    "liste_fiyati_eur": 1950.0,
+    "satis_fiyati_eur": 858.0,
+    "satis_eur_indirimli": 858.0,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 47247,
+    "fiyat_tl": 56696,
+    "price": "₺56.696,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "images": [
+      "images/catalog/dirmak/dirmak-dfm-02e.jpg"
+    ],
+    "image": "images/catalog/dirmak/dirmak-dfm-02e.jpg",
+    "keywords": [
+      "Dirmak",
+      "DFM.02",
+      "DFM 02",
+      "Dirmak DFM 02 Dijital Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 02 Dijital Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.02\nÖlçüler (G×D×Y): 510×700×560 mm\nAğırlık: 48 kg"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 04 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.04",
+    "model": "DFM.04",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-04",
+    "equsto_kod": "EQ-DIRMAK.DFM.04",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.04",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.04",
+      "Ölçüler (G×D×Y): 750×795×560 mm",
+      "Ağırlık: 62 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 750,
+      "derinlik_mm": 795,
+      "yukseklik_mm": 560
+    },
+    "olcu_etiket": "750×795×560 mm",
+    "liste_fiyati_eur": 2460.0,
+    "satis_fiyati_eur": 1082.4,
+    "satis_eur_indirimli": 1082.4,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 59604,
+    "fiyat_tl": 71525,
+    "price": "₺71.525,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "images": [
+      "images/catalog/dirmak/dirmak-dfm-04e.jpg"
+    ],
+    "image": "images/catalog/dirmak/dirmak-dfm-04e.jpg",
+    "keywords": [
+      "Dirmak",
+      "DFM.04",
+      "DFM 04",
+      "Dirmak DFM 04 Dijital Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 04 Dijital Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.04\nÖlçüler (G×D×Y): 750×795×560 mm\nAğırlık: 62 kg"
+  },
+  {
+    "category": "konveksiyonlu-firin",
+    "brand": "Dirmak",
+    "name": "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+    "sku": "DFM.06",
+    "model": "DFM.06",
+    "oem_brand": "Dirmak",
+    "dept": "pisirme",
+    "id": "dirmak__dfm-06",
+    "equsto_kod": "EQ-DIRMAK.DFM.06",
+    "marka_kodu": "DIRMAK",
+    "marka_urun_kodu": "DFM.06",
+    "teknik_ozellikler": [
+      "Ürün kodu: DFM.06",
+      "Ölçüler (G×D×Y): 945×860×815 mm",
+      "Ağırlık: 115 kg"
+    ],
+    "description": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "aciklama": "Dirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.",
+    "olculer": {
+      "genislik_mm": 945,
+      "derinlik_mm": 860,
+      "yukseklik_mm": 815
+    },
+    "olcu_etiket": "945×860×815 mm",
+    "liste_fiyati_eur": 4290.0,
+    "satis_fiyati_eur": 1887.6,
+    "satis_eur_indirimli": 1887.6,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 103943,
+    "fiyat_tl": 124732,
+    "price": "₺124.732,00 KDV dahil",
+    "para_birimi": "EUR",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_bekleniyor": false,
+    "images": [
+      "images/catalog/dirmak/dirmak-dfm-06e.jpg"
+    ],
+    "image": "images/catalog/dirmak/dirmak-dfm-06e.jpg",
+    "keywords": [
+      "Dirmak",
+      "DFM.06",
+      "DFM 06",
+      "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını"
+    ],
+    "specs": "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.06\nÖlçüler (G×D×Y): 945×860×815 mm\nAğırlık: 115 kg"
   }
 ]

@@ -1,0 +1,1402 @@
+{
+ "kur": 55.0663,
+ "tarih": "04.12.2026",
+ "guncellenen": [
+  "IBT.12.VE",
+  "IBT.22.33",
+  "IBT.22.VE",
+  "IBT.22.33.CR",
+  "IBT.22.VE.CR",
+  "IBT.32.33",
+  "IBT.32.VE",
+  "IBT.32.33.CR",
+  "IBT.32.VE.CR",
+  "IBT.42.33",
+  "IBT.42.VE",
+  "IBT.42.33.CR",
+  "IBT.42.VE.CR",
+  "IBT.64.33",
+  "IBT.64.VE",
+  "IBT.64.33.CR",
+  "IBT.64.VE.CR",
+  "IBT.80.VE",
+  "IBT.80.VEL",
+  "IBT.80.VE.CR",
+  "IBT.80.VEL.CR",
+  "IBT.100.VEL",
+  "IBT.100.VEL.CR",
+  "IBT.140.VEL",
+  "IBT.140.VEL.CR",
+  "IBT.200.VEL",
+  "IBT.300.VEL",
+  "IBT.300.DC",
+  "IBT.300.DC.CR",
+  "ISM.10.32.CR",
+  "ISM.10.VE.CR",
+  "ISM.25.32",
+  "ISM.25.VE",
+  "ISM.25.32.CR",
+  "ISM.25.VE.CR",
+  "ISM.35.32",
+  "ISM.35.VE",
+  "ISM.35.32.CR",
+  "ISM.35.VE.CR",
+  "ISM.50.32",
+  "ISM.50.VE",
+  "ISM.50.32.CR",
+  "ISM.50.VE.CR",
+  "ISM.75.32",
+  "ISM.75.32S",
+  "ISM.75.32.CR",
+  "ISM.75.32S.CR",
+  "ISM.100.32",
+  "ISM.100.32S",
+  "ISM.100.32.CR",
+  "ISM.100.32S.CR",
+  "ISM.200.32S",
+  "ISM.200.32S.CR",
+  "ISM.60.32S",
+  "ISM.60.32S.CR",
+  "ISM.250.32S",
+  "ISM.250.32S.CR",
+  "ISM.350.32S",
+  "ISM.350.32S.CR",
+  "ISM.350.MMX",
+  "PET.50",
+  "PET.50.32",
+  "PET.70",
+  "PET.70.32",
+  "PET.125",
+  "PET.125.32",
+  "PET.200.32",
+  "PET.300.32",
+  "PET.300.32.CR",
+  "IEK.430.T",
+  "IEK.450.T",
+  "IEK.430.S",
+  "IEK.430.A",
+  "IEK.500.S",
+  "IEK.500.BB",
+  "DKT.50",
+  "DKT.50.DP",
+  "DKT.70",
+  "DKT.100",
+  "DKT.200",
+  "DHY.50",
+  "DHY.100",
+  "DHY.300"
+ ],
+ "yeni": [
+  "IBT.12.VE.CR",
+  "IBT.22.VES",
+  "IBT.22.VES.CR",
+  "IBT.32.VES",
+  "IBT.32.VES.CR",
+  "IBT.42.VES",
+  "IBT.42.VES.CR",
+  "IBT.44.VES",
+  "IBT.44.VES.CR",
+  "IBT.64.VES",
+  "IBT.64.VES.CR",
+  "IBT.66.VES",
+  "IBT.66.VES.CR",
+  "IBT.88.VEL.PLUS",
+  "IBT.88.VEL.PLUS.CR",
+  "IBT.100.E",
+  "IBT.120.E",
+  "IBT.120.VEL",
+  "IBT.120.VEL.CR",
+  "IBT.150.DC.CR",
+  "ISM.35.32.P",
+  "ISM.35.VE.P",
+  "ISM.50.32.P",
+  "ISM.50.VE.P",
+  "ISM.55.32",
+  "ISM.20",
+  "ISM.30",
+  "ISM.40",
+  "ISM.50",
+  "ISM.1600",
+  "ISM.200.32S.SL",
+  "IEKS",
+  "DHM50050",
+  "DHM50075",
+  "DHM50100",
+  "DHM50050.CR",
+  "DHM50075.CR",
+  "DHM50100.CR",
+  "DHM61100",
+  "DHM52075",
+  "DHM52100",
+  "DHM52120",
+  "DHM52075.CR",
+  "DHM52100.CR",
+  "DHM52120.CR",
+  "DHM62100",
+  "DHM62120",
+  "DHM62140",
+  "DHM62100.CR",
+  "DHM62120.CR",
+  "DHM62140.CR",
+  "DHM60100.CR",
+  "DHM60120.CR",
+  "DHM60140.CR",
+  "DLM",
+  "DTM",
+  "DFM.1",
+  "DFM.2",
+  "DFM.3",
+  "DFM.H",
+  "ISM.350.MMX.KAZAN",
+  "DFM.02M",
+  "DFM.04M",
+  "DFM.06M",
+  "DFM.10M",
+  "DFM.02",
+  "DFM.04",
+  "DFM.06",
+  "DFM.10"
+ ],
+ "teklif": [
+  "DHM.60.PROCUT",
+  "DHM.50",
+  "DHM.60",
+  "DHM.60.CR",
+  "IRK.300",
+  "PET.20",
+  "ISM.60.32",
+  "ISM.30.VE.CR",
+  "ISM.60.32.CR",
+  "ISM.350.32S.XCR",
+  "ISM.250.32S.XCR",
+  "ISM.30.32",
+  "ISM.30.VE",
+  "PET.40",
+  "ISM.30.MMX",
+  "ISM.30.32.CR"
+ ],
+ "gorselsiz": [
+  "IEKS",
+  "DFM.H",
+  "ISM.350.MMX.KAZAN",
+  "DFM.06M"
+ ],
+ "satirlar": [
+  {
+   "kod": "IBT 12-VE",
+   "sku": "IBT.12.VE",
+   "liste_eur": 2490.0,
+   "tl": 72397,
+   "yeni": false,
+   "gorsel": "IBT 12-VE"
+  },
+  {
+   "kod": "IBT 12-VE CR",
+   "sku": "IBT.12.VE.CR",
+   "liste_eur": 3480.0,
+   "tl": 101182,
+   "yeni": true,
+   "gorsel": "IBT 12-VE CR"
+  },
+  {
+   "kod": "IBT 22-33",
+   "sku": "IBT.22.33",
+   "liste_eur": 4170.0,
+   "tl": 121243,
+   "yeni": false,
+   "gorsel": "IBT 22-33"
+  },
+  {
+   "kod": "IBT 22-VE",
+   "sku": "IBT.22.VE",
+   "liste_eur": 4540.0,
+   "tl": 132000,
+   "yeni": false,
+   "gorsel": "IBT 22-VE"
+  },
+  {
+   "kod": "IBT 22-VES",
+   "sku": "IBT.22.VES",
+   "liste_eur": 5200.0,
+   "tl": 151190,
+   "yeni": true,
+   "gorsel": "IBT 22-VES"
+  },
+  {
+   "kod": "IBT 22-33 CR",
+   "sku": "IBT.22.33.CR",
+   "liste_eur": 5650.0,
+   "tl": 164274,
+   "yeni": false,
+   "gorsel": "IBT 22-33 CR"
+  },
+  {
+   "kod": "IBT 22-VE CR",
+   "sku": "IBT.22.VE.CR",
+   "liste_eur": 6080.0,
+   "tl": 176776,
+   "yeni": false,
+   "gorsel": "IBT 22-VE CR"
+  },
+  {
+   "kod": "IBT 22-VES CR",
+   "sku": "IBT.22.VES.CR",
+   "liste_eur": 6490.0,
+   "tl": 188696,
+   "yeni": true,
+   "gorsel": "IBT 22-VES CR"
+  },
+  {
+   "kod": "IBT 32-33",
+   "sku": "IBT.32.33",
+   "liste_eur": 4540.0,
+   "tl": 132000,
+   "yeni": false,
+   "gorsel": "IBT 32-33"
+  },
+  {
+   "kod": "IBT 32-VE",
+   "sku": "IBT.32.VE",
+   "liste_eur": 4910.0,
+   "tl": 142758,
+   "yeni": false,
+   "gorsel": "IBT 32-VE"
+  },
+  {
+   "kod": "IBT 32-VES",
+   "sku": "IBT.32.VES",
+   "liste_eur": 5590.0,
+   "tl": 162529,
+   "yeni": true,
+   "gorsel": "IBT 32-VES"
+  },
+  {
+   "kod": "IBT 32-33 CR",
+   "sku": "IBT.32.33.CR",
+   "liste_eur": 6080.0,
+   "tl": 176776,
+   "yeni": false,
+   "gorsel": "IBT 32-33 CR"
+  },
+  {
+   "kod": "IBT 32-VE CR",
+   "sku": "IBT.32.VE.CR",
+   "liste_eur": 6490.0,
+   "tl": 188696,
+   "yeni": false,
+   "gorsel": "IBT 32-VE CR"
+  },
+  {
+   "kod": "IBT 32-VES CR",
+   "sku": "IBT.32.VES.CR",
+   "liste_eur": 6920.0,
+   "tl": 201199,
+   "yeni": true,
+   "gorsel": "IBT 32-VES CR"
+  },
+  {
+   "kod": "IBT 42-33",
+   "sku": "IBT.42.33",
+   "liste_eur": 6395.0,
+   "tl": 185935,
+   "yeni": false,
+   "gorsel": "IBT 42-33"
+  },
+  {
+   "kod": "IBT 42-VE",
+   "sku": "IBT.42.VE",
+   "liste_eur": 6935.0,
+   "tl": 201635,
+   "yeni": false,
+   "gorsel": "IBT 42-VE"
+  },
+  {
+   "kod": "IBT 42-VES",
+   "sku": "IBT.42.VES",
+   "liste_eur": 7680.0,
+   "tl": 223296,
+   "yeni": true,
+   "gorsel": "IBT 42-VES"
+  },
+  {
+   "kod": "IBT 42-33 CR",
+   "sku": "IBT.42.33.CR",
+   "liste_eur": 8260.0,
+   "tl": 240160,
+   "yeni": false,
+   "gorsel": "IBT 42-33 CR"
+  },
+  {
+   "kod": "IBT 42-VE CR",
+   "sku": "IBT.42.VE.CR",
+   "liste_eur": 8680.0,
+   "tl": 252371,
+   "yeni": false,
+   "gorsel": "IBT 42-VE CR"
+  },
+  {
+   "kod": "IBT 42-VES CR",
+   "sku": "IBT.42.VES.CR",
+   "liste_eur": 9400.0,
+   "tl": 273305,
+   "yeni": true,
+   "gorsel": "IBT 42-VES CR"
+  },
+  {
+   "kod": "IBT 44-VES",
+   "sku": "IBT.44.VES",
+   "liste_eur": 8950.0,
+   "tl": 260221,
+   "yeni": true,
+   "gorsel": "IBT 44-VES"
+  },
+  {
+   "kod": "IBT 44-VES CR",
+   "sku": "IBT.44.VES.CR",
+   "liste_eur": 11000.0,
+   "tl": 319825,
+   "yeni": true,
+   "gorsel": "IBT 44-VES CR"
+  },
+  {
+   "kod": "IBT 64-33",
+   "sku": "IBT.64.33",
+   "liste_eur": 6860.0,
+   "tl": 199454,
+   "yeni": false,
+   "gorsel": "IBT 64-33"
+  },
+  {
+   "kod": "IBT 64-VE",
+   "sku": "IBT.64.VE",
+   "liste_eur": 7350.0,
+   "tl": 213701,
+   "yeni": false,
+   "gorsel": "IBT 64-VE"
+  },
+  {
+   "kod": "IBT 64-VES",
+   "sku": "IBT.64.VES",
+   "liste_eur": 8290.0,
+   "tl": 241032,
+   "yeni": true,
+   "gorsel": "IBT 64-VES"
+  },
+  {
+   "kod": "IBT 64-33 CR",
+   "sku": "IBT.64.33.CR",
+   "liste_eur": 8330.0,
+   "tl": 242195,
+   "yeni": false,
+   "gorsel": "IBT 64-33 CR"
+  },
+  {
+   "kod": "IBT 64-VE CR",
+   "sku": "IBT.64.VE.CR",
+   "liste_eur": 8850.0,
+   "tl": 257314,
+   "yeni": false,
+   "gorsel": "IBT 64-VE CR"
+  },
+  {
+   "kod": "IBT 64-VES CR",
+   "sku": "IBT.64.VES.CR",
+   "liste_eur": 9570.0,
+   "tl": 278248,
+   "yeni": true,
+   "gorsel": "IBT 64-VES CR"
+  },
+  {
+   "kod": "IBT 66-VES",
+   "sku": "IBT.66.VES",
+   "liste_eur": 9620.0,
+   "tl": 279702,
+   "yeni": true,
+   "gorsel": "IBT 66-VES"
+  },
+  {
+   "kod": "IBT 66-VES CR",
+   "sku": "IBT.66.VES.CR",
+   "liste_eur": 12000.0,
+   "tl": 348900,
+   "yeni": true,
+   "gorsel": "IBT 66-VES CR"
+  },
+  {
+   "kod": "IBT 80-VE",
+   "sku": "IBT.80.VE",
+   "liste_eur": 13230.0,
+   "tl": 384662,
+   "yeni": false,
+   "gorsel": "IBT 80-VE"
+  },
+  {
+   "kod": "IBT 80-VEL",
+   "sku": "IBT.80.VEL",
+   "liste_eur": 14240.0,
+   "tl": 414028,
+   "yeni": false,
+   "gorsel": "IBT 80-VEL"
+  },
+  {
+   "kod": "IBT 80-VE CR",
+   "sku": "IBT.80.VE.CR",
+   "liste_eur": 16200.0,
+   "tl": 471016,
+   "yeni": false,
+   "gorsel": "IBT 80-VE CR"
+  },
+  {
+   "kod": "IBT 80-VEL CR",
+   "sku": "IBT.80.VEL.CR",
+   "liste_eur": 17660.0,
+   "tl": 513464,
+   "yeni": false,
+   "gorsel": "IBT 80-VEL CR"
+  },
+  {
+   "kod": "IBT 88-VEL+",
+   "sku": "IBT.88.VEL.PLUS",
+   "liste_eur": 19990.0,
+   "tl": 581209,
+   "yeni": true,
+   "gorsel": "IBT 88-VEL+"
+  },
+  {
+   "kod": "IBT 88-VEL+ CR",
+   "sku": "IBT.88.VEL.PLUS.CR",
+   "liste_eur": 26700.0,
+   "tl": 776303,
+   "yeni": true,
+   "gorsel": "IBT 88-VEL+ CR"
+  },
+  {
+   "kod": "IBT 100 E",
+   "sku": "IBT.100.E",
+   "liste_eur": 22680.0,
+   "tl": 659422,
+   "yeni": true,
+   "gorsel": "IBT 100 E"
+  },
+  {
+   "kod": "IBT 100-VEL",
+   "sku": "IBT.100.VEL",
+   "liste_eur": 30900.0,
+   "tl": 898417,
+   "yeni": false,
+   "gorsel": "IBT 100-VEL"
+  },
+  {
+   "kod": "IBT 100-VEL CR",
+   "sku": "IBT.100.VEL.CR",
+   "liste_eur": 40800.0,
+   "tl": 1186260,
+   "yeni": false,
+   "gorsel": "IBT 100-VEL CR"
+  },
+  {
+   "kod": "IBT 120 E",
+   "sku": "IBT.120.E",
+   "liste_eur": 24500.0,
+   "tl": 712338,
+   "yeni": true,
+   "gorsel": "IBT 120 E"
+  },
+  {
+   "kod": "IBT 120-VEL",
+   "sku": "IBT.120.VEL",
+   "liste_eur": 32660.0,
+   "tl": 949590,
+   "yeni": true,
+   "gorsel": "IBT 120-VEL"
+  },
+  {
+   "kod": "IBT 120-VEL CR",
+   "sku": "IBT.120.VEL.CR",
+   "liste_eur": 43740.0,
+   "tl": 1271741,
+   "yeni": true,
+   "gorsel": "IBT 120-VEL CR"
+  },
+  {
+   "kod": "IBT 140-VEL",
+   "sku": "IBT.140.VEL",
+   "liste_eur": 43750.0,
+   "tl": 1272031,
+   "yeni": false,
+   "gorsel": "IBT 140-VEL"
+  },
+  {
+   "kod": "IBT 140-VEL CR",
+   "sku": "IBT.140.VEL.CR",
+   "liste_eur": 56600.0,
+   "tl": 1645645,
+   "yeni": false,
+   "gorsel": "IBT 140-VEL CR"
+  },
+  {
+   "kod": "IBT 200-VEL",
+   "sku": "IBT.200.VEL",
+   "liste_eur": 95000.0,
+   "tl": 2762125,
+   "yeni": false,
+   "gorsel": "IBT 200-VEL"
+  },
+  {
+   "kod": "IBT 300-VEL",
+   "sku": "IBT.300.VEL",
+   "liste_eur": 110000.0,
+   "tl": 3198251,
+   "yeni": false,
+   "gorsel": "IBT 300-VEL"
+  },
+  {
+   "kod": "IBT 300-DC",
+   "sku": "IBT.300.DC",
+   "liste_eur": 150000.0,
+   "tl": 4361251,
+   "yeni": false,
+   "gorsel": "IBT 300-DC"
+  },
+  {
+   "kod": "IBT 300-DC CR",
+   "sku": "IBT.300.DC.CR",
+   "liste_eur": 198000.0,
+   "tl": 5756851,
+   "yeni": false,
+   "gorsel": "IBT 300-DC CR"
+  },
+  {
+   "kod": "IBT 150 DC CR",
+   "sku": "IBT.150.DC.CR",
+   "liste_eur": 94000.0,
+   "tl": 2733050,
+   "yeni": true,
+   "gorsel": "IBT 150 DC CR"
+  },
+  {
+   "kod": "ISM 10-32 CR",
+   "sku": "ISM.10.32.CR",
+   "liste_eur": 2680.0,
+   "tl": 77921,
+   "yeni": false,
+   "gorsel": "ISM 10-VE CR"
+  },
+  {
+   "kod": "ISM 10-VE CR",
+   "sku": "ISM.10.VE.CR",
+   "liste_eur": 2940.0,
+   "tl": 85481,
+   "yeni": false,
+   "gorsel": "ISM 10-VE CR"
+  },
+  {
+   "kod": "ISM 25-32",
+   "sku": "ISM.25.32",
+   "liste_eur": 3495.0,
+   "tl": 101617,
+   "yeni": false,
+   "gorsel": "ISM 25-32"
+  },
+  {
+   "kod": "ISM 25-VE",
+   "sku": "ISM.25.VE",
+   "liste_eur": 4145.0,
+   "tl": 120516,
+   "yeni": false,
+   "gorsel": "ISM 25-VE"
+  },
+  {
+   "kod": "ISM 25-32 CR",
+   "sku": "ISM.25.32.CR",
+   "liste_eur": 4145.0,
+   "tl": 120516,
+   "yeni": false,
+   "gorsel": "ISM 25-32 CR"
+  },
+  {
+   "kod": "ISM 25-VE CR",
+   "sku": "ISM.25.VE.CR",
+   "liste_eur": 4775.0,
+   "tl": 138833,
+   "yeni": false,
+   "gorsel": "ISM 25-VE CR"
+  },
+  {
+   "kod": "ISM 35-32",
+   "sku": "ISM.35.32",
+   "liste_eur": 4100.0,
+   "tl": 119208,
+   "yeni": false,
+   "gorsel": "ISM 35-32"
+  },
+  {
+   "kod": "ISM 35-VE",
+   "sku": "ISM.35.VE",
+   "liste_eur": 4775.0,
+   "tl": 138833,
+   "yeni": false,
+   "gorsel": "ISM 35-VE"
+  },
+  {
+   "kod": "ISM 35-32 CR",
+   "sku": "ISM.35.32.CR",
+   "liste_eur": 5720.0,
+   "tl": 166309,
+   "yeni": false,
+   "gorsel": "ISM 35-32 CR"
+  },
+  {
+   "kod": "ISM 35-VE CR",
+   "sku": "ISM.35.VE.CR",
+   "liste_eur": 6370.0,
+   "tl": 185208,
+   "yeni": false,
+   "gorsel": "ISM 35-VE CR"
+  },
+  {
+   "kod": "ISM 35-32 P",
+   "sku": "ISM.35.32.P",
+   "liste_eur": 4780.0,
+   "tl": 138978,
+   "yeni": true,
+   "gorsel": "ISM 35-32 P"
+  },
+  {
+   "kod": "ISM 35-VE P",
+   "sku": "ISM.35.VE.P",
+   "liste_eur": 5460.0,
+   "tl": 158749,
+   "yeni": true,
+   "gorsel": "ISM 35-VE P"
+  },
+  {
+   "kod": "ISM 50-32 P",
+   "sku": "ISM.50.32.P",
+   "liste_eur": 5650.0,
+   "tl": 164274,
+   "yeni": true,
+   "gorsel": "ISM 50-32 P"
+  },
+  {
+   "kod": "ISM 50-VE P",
+   "sku": "ISM.50.VE.P",
+   "liste_eur": 6400.0,
+   "tl": 186080,
+   "yeni": true,
+   "gorsel": "ISM 50-VE P"
+  },
+  {
+   "kod": "ISM 50-32",
+   "sku": "ISM.50.32",
+   "liste_eur": 4910.0,
+   "tl": 142758,
+   "yeni": false,
+   "gorsel": "ISM 50-32"
+  },
+  {
+   "kod": "ISM 50-VE",
+   "sku": "ISM.50.VE",
+   "liste_eur": 5650.0,
+   "tl": 164274,
+   "yeni": false,
+   "gorsel": "ISM 50-VE"
+  },
+  {
+   "kod": "ISM 50-32 CR",
+   "sku": "ISM.50.32.CR",
+   "liste_eur": 6515.0,
+   "tl": 189424,
+   "yeni": false,
+   "gorsel": "ISM 50-32 CR"
+  },
+  {
+   "kod": "ISM 50-VE CR",
+   "sku": "ISM.50.VE.CR",
+   "liste_eur": 7240.0,
+   "tl": 210503,
+   "yeni": false,
+   "gorsel": "ISM 50-VE CR"
+  },
+  {
+   "kod": "ISM 55-32",
+   "sku": "ISM.55.32",
+   "liste_eur": 6350.0,
+   "tl": 184626,
+   "yeni": true,
+   "gorsel": "ISM 55-32"
+  },
+  {
+   "kod": "ISM 20",
+   "sku": "ISM.20",
+   "liste_eur": 2400.0,
+   "tl": 69780,
+   "yeni": true,
+   "gorsel": "ISM 20 ECO"
+  },
+  {
+   "kod": "ISM 30",
+   "sku": "ISM.30",
+   "liste_eur": 2750.0,
+   "tl": 79956,
+   "yeni": true,
+   "gorsel": "ISM 20 ECO"
+  },
+  {
+   "kod": "ISM 40",
+   "sku": "ISM.40",
+   "liste_eur": 3000.0,
+   "tl": 87226,
+   "yeni": true,
+   "gorsel": "ISM 20 ECO"
+  },
+  {
+   "kod": "ISM 50",
+   "sku": "ISM.50",
+   "liste_eur": 3150.0,
+   "tl": 91586,
+   "yeni": true,
+   "gorsel": "ISM 20 ECO"
+  },
+  {
+   "kod": "ISM 75-32",
+   "sku": "ISM.75.32",
+   "liste_eur": 7940.0,
+   "tl": 230856,
+   "yeni": false,
+   "gorsel": "ISM 75-32"
+  },
+  {
+   "kod": "ISM 75-32S",
+   "sku": "ISM.75.32S",
+   "liste_eur": 9690.0,
+   "tl": 281737,
+   "yeni": false,
+   "gorsel": "ISM 75-32S"
+  },
+  {
+   "kod": "ISM 75-32 CR",
+   "sku": "ISM.75.32.CR",
+   "liste_eur": 9330.0,
+   "tl": 271270,
+   "yeni": false,
+   "gorsel": "ISM 75-32 CR"
+  },
+  {
+   "kod": "ISM 75-32S CR",
+   "sku": "ISM.75.32S.CR",
+   "liste_eur": 11090.0,
+   "tl": 322442,
+   "yeni": false,
+   "gorsel": "ISM 75-32S CR"
+  },
+  {
+   "kod": "ISM 100-32",
+   "sku": "ISM.100.32",
+   "liste_eur": 11000.0,
+   "tl": 319825,
+   "yeni": false,
+   "gorsel": "ISM 100-32"
+  },
+  {
+   "kod": "ISM 100-32S",
+   "sku": "ISM.100.32S",
+   "liste_eur": 12420.0,
+   "tl": 361111,
+   "yeni": false,
+   "gorsel": "ISM 100-32S"
+  },
+  {
+   "kod": "ISM 100-32 CR",
+   "sku": "ISM.100.32.CR",
+   "liste_eur": 12100.0,
+   "tl": 351808,
+   "yeni": false,
+   "gorsel": "ISM 100-32 CR"
+  },
+  {
+   "kod": "ISM 100-32S CR",
+   "sku": "ISM.100.32S.CR",
+   "liste_eur": 15000.0,
+   "tl": 436126,
+   "yeni": false,
+   "gorsel": "ISM 100-32S CR"
+  },
+  {
+   "kod": "ISM 200-32S",
+   "sku": "ISM.200.32S",
+   "liste_eur": 14260.0,
+   "tl": 414610,
+   "yeni": false,
+   "gorsel": "ISM 200-32S"
+  },
+  {
+   "kod": "ISM 200-32S CR",
+   "sku": "ISM.200.32S.CR",
+   "liste_eur": 16960.0,
+   "tl": 493112,
+   "yeni": false,
+   "gorsel": "ISM 200-32S CR"
+  },
+  {
+   "kod": "ISM 60-32S",
+   "sku": "ISM.60.32S",
+   "liste_eur": 9420.0,
+   "tl": 273887,
+   "yeni": false,
+   "gorsel": "ISM 60-32S"
+  },
+  {
+   "kod": "ISM 60-32S CR",
+   "sku": "ISM.60.32S.CR",
+   "liste_eur": 10775.0,
+   "tl": 313283,
+   "yeni": false,
+   "gorsel": "ISM 75-32S CR"
+  },
+  {
+   "kod": "ISM 250-32S",
+   "sku": "ISM.250.32S",
+   "liste_eur": 19160.0,
+   "tl": 557077,
+   "yeni": false,
+   "gorsel": "ISM 250-32S"
+  },
+  {
+   "kod": "ISM 250-32S CR",
+   "sku": "ISM.250.32S.CR",
+   "liste_eur": 24680.0,
+   "tl": 717571,
+   "yeni": false,
+   "gorsel": "ISM 250-32S CR"
+  },
+  {
+   "kod": "ISM 350-32S",
+   "sku": "ISM.350.32S",
+   "liste_eur": 20650.0,
+   "tl": 600398,
+   "yeni": false,
+   "gorsel": "ISM 350-32S"
+  },
+  {
+   "kod": "ISM 350-32S CR",
+   "sku": "ISM.350.32S.CR",
+   "liste_eur": 25980.0,
+   "tl": 755369,
+   "yeni": false,
+   "gorsel": "ISM 350-32S CR"
+  },
+  {
+   "kod": "ISM 350 MMX",
+   "sku": "ISM.350.MMX",
+   "liste_eur": 65700.0,
+   "tl": 1910228,
+   "yeni": false,
+   "gorsel": "KATALOG x1450"
+  },
+  {
+   "kod": "ISM 1600",
+   "sku": "ISM.1600",
+   "liste_eur": 38100.0,
+   "tl": 1107757,
+   "yeni": true,
+   "gorsel": "KATALOG x1431"
+  },
+  {
+   "kod": "ISM 200-32S SL",
+   "sku": "ISM.200.32S.SL",
+   "liste_eur": 46670.0,
+   "tl": 1356930,
+   "yeni": true,
+   "gorsel": "KATALOG x1431"
+  },
+  {
+   "kod": "PET 50",
+   "sku": "PET.50",
+   "liste_eur": 3275.0,
+   "tl": 95221,
+   "yeni": false,
+   "gorsel": "PET 50"
+  },
+  {
+   "kod": "PET 50-32",
+   "sku": "PET.50.32",
+   "liste_eur": 3975.0,
+   "tl": 115573,
+   "yeni": false,
+   "gorsel": "PET 50-32"
+  },
+  {
+   "kod": "PET 70",
+   "sku": "PET.70",
+   "liste_eur": 3620.0,
+   "tl": 105252,
+   "yeni": false,
+   "gorsel": "PET 70"
+  },
+  {
+   "kod": "PET 70-32",
+   "sku": "PET.70.32",
+   "liste_eur": 4320.0,
+   "tl": 125604,
+   "yeni": false,
+   "gorsel": "PET 70-32"
+  },
+  {
+   "kod": "PET 125",
+   "sku": "PET.125",
+   "liste_eur": 4900.0,
+   "tl": 142468,
+   "yeni": false,
+   "gorsel": "PET 125"
+  },
+  {
+   "kod": "PET 125-32",
+   "sku": "PET.125.32",
+   "liste_eur": 5720.0,
+   "tl": 166309,
+   "yeni": false,
+   "gorsel": "PET 125-32"
+  },
+  {
+   "kod": "PET 200-32",
+   "sku": "PET.200.32",
+   "liste_eur": 10500.0,
+   "tl": 305287,
+   "yeni": false,
+   "gorsel": "PET 200-32"
+  },
+  {
+   "kod": "PET 300-32",
+   "sku": "PET.300.32",
+   "liste_eur": 11340.0,
+   "tl": 329711,
+   "yeni": false,
+   "gorsel": "PET 300-32"
+  },
+  {
+   "kod": "PET 300-32 CR",
+   "sku": "PET.300.32.CR",
+   "liste_eur": 15400.0,
+   "tl": 447755,
+   "yeni": false,
+   "gorsel": "PET 300-32 CR"
+  },
+  {
+   "kod": "IEK 430 T",
+   "sku": "IEK.430.T",
+   "liste_eur": 2810.0,
+   "tl": 81701,
+   "yeni": false,
+   "gorsel": "IEK 430 T"
+  },
+  {
+   "kod": "IEK 450 T",
+   "sku": "IEK.450.T",
+   "liste_eur": 3150.0,
+   "tl": 91586,
+   "yeni": false,
+   "gorsel": "IEK 450 T"
+  },
+  {
+   "kod": "IEK 430 S",
+   "sku": "IEK.430.S",
+   "liste_eur": 2975.0,
+   "tl": 86498,
+   "yeni": false,
+   "gorsel": "IEK 430 S"
+  },
+  {
+   "kod": "IEK 430 A",
+   "sku": "IEK.430.A",
+   "liste_eur": 5995.0,
+   "tl": 174305,
+   "yeni": false,
+   "gorsel": "IEK 430 A SELFSERVIS"
+  },
+  {
+   "kod": "IEK 500 S",
+   "sku": "IEK.500.S",
+   "liste_eur": 3295.0,
+   "tl": 95802,
+   "yeni": false,
+   "gorsel": "IEK 500 S"
+  },
+  {
+   "kod": "IEK 500 BB",
+   "sku": "IEK.500.BB",
+   "liste_eur": 15660.0,
+   "tl": 455315,
+   "yeni": false,
+   "gorsel": "KATALOG x1975"
+  },
+  {
+   "kod": "IEKS",
+   "sku": "IEKS",
+   "liste_eur": 800.0,
+   "tl": 23260,
+   "yeni": true,
+   "gorsel": null
+  },
+  {
+   "kod": "DHM50050",
+   "sku": "DHM50050",
+   "liste_eur": 6000.0,
+   "tl": 174450,
+   "yeni": true,
+   "gorsel": "DHM 50"
+  },
+  {
+   "kod": "DHM50075",
+   "sku": "DHM50075",
+   "liste_eur": 5800.0,
+   "tl": 168635,
+   "yeni": true,
+   "gorsel": "DHM 50"
+  },
+  {
+   "kod": "DHM50100",
+   "sku": "DHM50100",
+   "liste_eur": 6000.0,
+   "tl": 174450,
+   "yeni": true,
+   "gorsel": "DHM 50"
+  },
+  {
+   "kod": "DHM50050 CR",
+   "sku": "DHM50050.CR",
+   "liste_eur": 7250.0,
+   "tl": 210793,
+   "yeni": true,
+   "gorsel": "DHM 50 CR"
+  },
+  {
+   "kod": "DHM50075 CR",
+   "sku": "DHM50075.CR",
+   "liste_eur": 7000.0,
+   "tl": 203525,
+   "yeni": true,
+   "gorsel": "DHM 50 CR"
+  },
+  {
+   "kod": "DHM50100 CR",
+   "sku": "DHM50100.CR",
+   "liste_eur": 7250.0,
+   "tl": 210793,
+   "yeni": true,
+   "gorsel": "DHM 50 CR"
+  },
+  {
+   "kod": "DHM61100",
+   "sku": "DHM61100",
+   "liste_eur": 6400.0,
+   "tl": 186080,
+   "yeni": true,
+   "gorsel": "DHM 50"
+  },
+  {
+   "kod": "DHM52075",
+   "sku": "DHM52075",
+   "liste_eur": 6200.0,
+   "tl": 180265,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM52100",
+   "sku": "DHM52100",
+   "liste_eur": 6000.0,
+   "tl": 174450,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM52120",
+   "sku": "DHM52120",
+   "liste_eur": 6200.0,
+   "tl": 180265,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM52075 CR",
+   "sku": "DHM52075.CR",
+   "liste_eur": 7850.0,
+   "tl": 228239,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM52100 CR",
+   "sku": "DHM52100.CR",
+   "liste_eur": 7500.0,
+   "tl": 218063,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM52120 CR",
+   "sku": "DHM52120.CR",
+   "liste_eur": 7850.0,
+   "tl": 228239,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM62100",
+   "sku": "DHM62100",
+   "liste_eur": 7300.0,
+   "tl": 212248,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM62120",
+   "sku": "DHM62120",
+   "liste_eur": 7000.0,
+   "tl": 203525,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM62140",
+   "sku": "DHM62140",
+   "liste_eur": 7300.0,
+   "tl": 212248,
+   "yeni": true,
+   "gorsel": "DHM 60"
+  },
+  {
+   "kod": "DHM62100 CR",
+   "sku": "DHM62100.CR",
+   "liste_eur": 8500.0,
+   "tl": 247138,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM62120 CR",
+   "sku": "DHM62120.CR",
+   "liste_eur": 8200.0,
+   "tl": 238415,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM62140 CR",
+   "sku": "DHM62140.CR",
+   "liste_eur": 8500.0,
+   "tl": 247138,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM60100 CR",
+   "sku": "DHM60100.CR",
+   "liste_eur": 9800.0,
+   "tl": 284935,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM60120 CR",
+   "sku": "DHM60120.CR",
+   "liste_eur": 9800.0,
+   "tl": 284935,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DHM60140 CR",
+   "sku": "DHM60140.CR",
+   "liste_eur": 9650.0,
+   "tl": 280574,
+   "yeni": true,
+   "gorsel": "DHM 60 CR"
+  },
+  {
+   "kod": "DLM",
+   "sku": "DLM",
+   "liste_eur": 2670.0,
+   "tl": 77630,
+   "yeni": true,
+   "gorsel": "KATALOG x2598"
+  },
+  {
+   "kod": "DTM",
+   "sku": "DTM",
+   "liste_eur": 5460.0,
+   "tl": 158749,
+   "yeni": true,
+   "gorsel": "KATALOG x2646"
+  },
+  {
+   "kod": "DFM 1",
+   "sku": "DFM.1",
+   "liste_eur": 3210.0,
+   "tl": 93331,
+   "yeni": true,
+   "gorsel": "KATALOG x2790"
+  },
+  {
+   "kod": "DFM 2",
+   "sku": "DFM.2",
+   "liste_eur": 5130.0,
+   "tl": 149155,
+   "yeni": true,
+   "gorsel": "KATALOG x2780"
+  },
+  {
+   "kod": "DFM 3",
+   "sku": "DFM.3",
+   "liste_eur": 4930.0,
+   "tl": 143340,
+   "yeni": true,
+   "gorsel": "KATALOG x2785"
+  },
+  {
+   "kod": "DFM H",
+   "sku": "DFM.H",
+   "liste_eur": 975.0,
+   "tl": 28348,
+   "yeni": true,
+   "gorsel": null
+  },
+  {
+   "kod": "DKT 50",
+   "sku": "DKT.50",
+   "liste_eur": 14900.0,
+   "tl": 433218,
+   "yeni": false,
+   "gorsel": "DKT 50"
+  },
+  {
+   "kod": "DKT 50 - DP",
+   "sku": "DKT.50.DP",
+   "liste_eur": 16000.0,
+   "tl": 465200,
+   "yeni": false,
+   "gorsel": "DKT 50"
+  },
+  {
+   "kod": "DKT 70",
+   "sku": "DKT.70",
+   "liste_eur": 14900.0,
+   "tl": 433218,
+   "yeni": false,
+   "gorsel": "DKT 70"
+  },
+  {
+   "kod": "DKT 100",
+   "sku": "DKT.100",
+   "liste_eur": 14900.0,
+   "tl": 433218,
+   "yeni": false,
+   "gorsel": "DKT 100"
+  },
+  {
+   "kod": "DKT 200",
+   "sku": "DKT.200",
+   "liste_eur": 14900.0,
+   "tl": 433218,
+   "yeni": false,
+   "gorsel": "DKT 200"
+  },
+  {
+   "kod": "DHY 50",
+   "sku": "DHY.50",
+   "liste_eur": 8850.0,
+   "tl": 257314,
+   "yeni": false,
+   "gorsel": "DHY 50"
+  },
+  {
+   "kod": "DHY 100",
+   "sku": "DHY.100",
+   "liste_eur": 8850.0,
+   "tl": 257314,
+   "yeni": false,
+   "gorsel": "DHY 100"
+  },
+  {
+   "kod": "DHY 300",
+   "sku": "DHY.300",
+   "liste_eur": 8850.0,
+   "tl": 257314,
+   "yeni": false,
+   "gorsel": "DHY 200"
+  },
+  {
+   "kod": "ISM 350 MMX YEDEK KAZAN",
+   "sku": "ISM.350.MMX.KAZAN",
+   "liste_eur": 13670.0,
+   "tl": 397456,
+   "yeni": true,
+   "gorsel": null
+  },
+  {
+   "kod": "DFM 02M",
+   "sku": "DFM.02M",
+   "liste_eur": 1600.0,
+   "tl": 46520,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 02M"
+  },
+  {
+   "kod": "DFM 04M",
+   "sku": "DFM.04M",
+   "liste_eur": 2200.0,
+   "tl": 63965,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 04M"
+  },
+  {
+   "kod": "DFM 06M",
+   "sku": "DFM.06M",
+   "liste_eur": 3960.0,
+   "tl": 115138,
+   "yeni": true,
+   "gorsel": null
+  },
+  {
+   "kod": "DFM 10M",
+   "sku": "DFM.10M",
+   "liste_eur": 4950.0,
+   "tl": 143921,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 10M"
+  },
+  {
+   "kod": "DFM 02",
+   "sku": "DFM.02",
+   "liste_eur": 1950.0,
+   "tl": 56696,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 02E"
+  },
+  {
+   "kod": "DFM 04",
+   "sku": "DFM.04",
+   "liste_eur": 2460.0,
+   "tl": 71525,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 04E"
+  },
+  {
+   "kod": "DFM 06",
+   "sku": "DFM.06",
+   "liste_eur": 4290.0,
+   "tl": 124732,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 06E"
+  },
+  {
+   "kod": "DFM 10",
+   "sku": "DFM.10",
+   "liste_eur": 5500.0,
+   "tl": 159912,
+   "yeni": true,
+   "gorsel": "DIRMAK DFM 10E"
+  }
+ ]
+}

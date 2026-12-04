@@ -179,3 +179,5 @@ scripts/seo/input/**/*.csv
 !public/images/catalog/csa/web2/
 !public/images/catalog/csa/web2/**
 !public/images/catalog/pimak/**
+!public/images/catalog/dirmak/
+!public/images/catalog/dirmak/**

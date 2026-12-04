@@ -1,0 +1,1785 @@
+{
+ "kaynak": "Dirmak Fiyat Listesi 2026 V2.pdf",
+ "para_birimi": "EUR",
+ "urunler": [
+  {
+   "kod": "IBT 12-VE",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Setüstü, 220V/1P/50-60 Hz",
+   "eur": 2490.0,
+   "kapasite": "10 LİTRE",
+   "olcu": [
+    390,
+    530,
+    620
+   ],
+   "agirlik": 60
+  },
+  {
+   "kod": "IBT 12-VE CR",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, Setüstü, 220V/1P/50-60 Hz",
+   "eur": 3480.0,
+   "kapasite": "10 LİTRE",
+   "olcu": [
+    390,
+    530,
+    620
+   ],
+   "agirlik": 60
+  },
+  {
+   "kod": "IBT 22-33",
+   "sayfa": 3,
+   "aciklama": "Üç Devirli, 380V/3P/50 Hz",
+   "eur": 4170.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 22-VE",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 4540.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 22-VES",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 5200.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 22-33 CR",
+   "sayfa": 3,
+   "aciklama": "Üç Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 5650.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 22-VE CR",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 6080.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 22-VES CR",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 6490.0,
+   "kapasite": "20 LİTRE",
+   "olcu": [
+    560,
+    700,
+    1120
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "IBT 32-33",
+   "sayfa": 3,
+   "aciklama": "Üç Devirli, 380V/3P/50 Hz",
+   "eur": 4540.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 32-VE",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 4910.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 32-VES",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 5590.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 32-33 CR",
+   "sayfa": 3,
+   "aciklama": "Üç Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 6080.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 32-VE CR",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 6490.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 32-VES CR",
+   "sayfa": 3,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 6920.0,
+   "kapasite": "30 LİTRE",
+   "olcu": [
+    590,
+    750,
+    1210
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "IBT 42-33",
+   "sayfa": 4,
+   "aciklama": "Üç Devirli, 380V/3P/50 Hz",
+   "eur": 6395.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 42-VE",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 6935.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 42-VES",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 7680.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 42-33 CR",
+   "sayfa": 4,
+   "aciklama": "Üç Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 8260.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 42-VE CR",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 8680.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 42-VES CR",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60Hz",
+   "eur": 9400.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 215
+  },
+  {
+   "kod": "IBT 44-VES",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60Hz",
+   "eur": 8950.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    770,
+    920,
+    1350
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 44-VES CR",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 11000.0,
+   "kapasite": "40 LİTRE",
+   "olcu": [
+    770,
+    920,
+    1350
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 64-33",
+   "sayfa": 4,
+   "aciklama": "Üç Devirli, 380V/3P/50 Hz",
+   "eur": 6860.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 64-VE",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7350.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 64-VES",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 8290.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 64-33 CR",
+   "sayfa": 4,
+   "aciklama": "Üç Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 8330.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 64-VE CR",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 8850.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 64-VES CR",
+   "sayfa": 4,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60Hz",
+   "eur": 9570.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    620,
+    790,
+    1280
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "IBT 66-VES",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60Hz",
+   "eur": 9620.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    770,
+    920,
+    1350
+   ],
+   "agirlik": 360
+  },
+  {
+   "kod": "IBT 66-VES CR",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 12000.0,
+   "kapasite": "60 LİTRE",
+   "olcu": [
+    770,
+    920,
+    1350
+   ],
+   "agirlik": 360
+  },
+  {
+   "kod": "IBT 80-VE",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 13230.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    735,
+    910,
+    1380
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 80-VEL",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 14240.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    735,
+    910,
+    1380
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 80-VE CR",
+   "sayfa": 5,
+   "aciklama": "Paslanmaz Çelik Gövde, Hız Kontrollü, 380V/3P/50-60 Hz",
+   "eur": 16200.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    735,
+    910,
+    1380
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 80-VEL CR",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, Asansör Sistemli, 380V/3P/50 Hz",
+   "eur": 17660.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    735,
+    910,
+    1380
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "IBT 88-VEL+",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Asansör Sistemli, 380V/3P/50-60Hz",
+   "eur": 19990.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    900,
+    1100,
+    1800
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "IBT 88-VEL+ CR",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, Asansör Sistemli, 380V/3P/50-60 Hz",
+   "eur": 26700.0,
+   "kapasite": "80 LİTRE",
+   "olcu": [
+    900,
+    1100,
+    1800
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "IBT 100 E",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Asansör Sistemli, 380V/3P/50-60Hz",
+   "eur": 22680.0,
+   "kapasite": "100 LİTRE",
+   "olcu": [
+    960,
+    1200,
+    1850
+   ],
+   "agirlik": 700
+  },
+  {
+   "kod": "IBT 100-VEL",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü,  Dokunmatik Kontrol Panelli, Asansör Sistemli 380V/3P/50-60 Hz",
+   "eur": 30900.0,
+   "kapasite": "100 LİTRE",
+   "olcu": [
+    960,
+    1200,
+    1850
+   ],
+   "agirlik": 700
+  },
+  {
+   "kod": "IBT 100-VEL CR",
+   "sayfa": 5,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Paslanmaz Çelik Gövde, Asansör Sistemli, 380V/3P/50-60 Hz",
+   "eur": 40800.0,
+   "kapasite": "100 LİTRE",
+   "olcu": [
+    960,
+    1200,
+    1850
+   ],
+   "agirlik": 700
+  },
+  {
+   "kod": "IBT 120 E",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Asansör Sistemli, 380V/3P/50 Hz",
+   "eur": 24500.0,
+   "kapasite": "120 LİTRE",
+   "olcu": [
+    980,
+    1250,
+    1900
+   ],
+   "agirlik": 900
+  },
+  {
+   "kod": "IBT 120-VEL",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380V/3P/50-60 Hz",
+   "eur": 32660.0,
+   "kapasite": "120 LİTRE",
+   "olcu": [
+    980,
+    1250,
+    1900
+   ],
+   "agirlik": 900
+  },
+  {
+   "kod": "IBT 120-VEL CR",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 43740.0,
+   "kapasite": "120 LİTRE",
+   "olcu": [
+    980,
+    1250,
+    1900
+   ],
+   "agirlik": 900
+  },
+  {
+   "kod": "IBT 140-VEL",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380V/3P/50-60Hz",
+   "eur": 43750.0,
+   "kapasite": "140 LİTRE",
+   "olcu": [
+    1060,
+    1300,
+    2000
+   ],
+   "agirlik": 1000
+  },
+  {
+   "kod": "IBT 140-VEL CR",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, Paslanmaz Çelik Gövde, 380V/3P/50-60 Hz",
+   "eur": 56600.0,
+   "kapasite": "140 LİTRE",
+   "olcu": [
+    1060,
+    1300,
+    2000
+   ],
+   "agirlik": 1000
+  },
+  {
+   "kod": "IBT 200-VEL",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380V/3P/50-60Hz",
+   "eur": 95000.0,
+   "kapasite": "200 LİTRE",
+   "olcu": [
+    1350,
+    1400,
+    2250
+   ],
+   "agirlik": 2300
+  },
+  {
+   "kod": "IBT 300-VEL",
+   "sayfa": 6,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380V/3P/50-60Hz",
+   "eur": 110000.0,
+   "kapasite": "300 LİTRE",
+   "olcu": [
+    1400,
+    1500,
+    2300
+   ],
+   "agirlik": 2500
+  },
+  {
+   "kod": "IBT 300-DC",
+   "sayfa": 7,
+   "aciklama": "Hız Kontrollü, Dokunmatik Ekran Kontrol Panelli, Asansör Sistemli, 380V/3P/50 Hz",
+   "eur": 150000.0,
+   "kapasite": "300 LİTRE",
+   "olcu": [
+    1800,
+    1600,
+    3350
+   ],
+   "agirlik": 3500
+  },
+  {
+   "kod": "IBT 300-DC CR",
+   "sayfa": 7,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 198000.0,
+   "kapasite": "300 LİTRE",
+   "olcu": [
+    1800,
+    1600,
+    3350
+   ],
+   "agirlik": 3500
+  },
+  {
+   "kod": "IBT 150 DC CR",
+   "sayfa": 7,
+   "aciklama": "Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, Paslanmaz Çelik Gövde 380V/3P/50-60Hz",
+   "eur": 94000.0,
+   "kapasite": "150 LİTRE",
+   "olcu": [
+    1500,
+    1210,
+    2750
+   ],
+   "agirlik": 2600
+  },
+  {
+   "kod": "ISM 10-32 CR",
+   "sayfa": 8,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde 380V/3P/50 Hz",
+   "eur": 2680.0,
+   "kapasite": "10 LİTRE - 4 KG UN",
+   "olcu": [
+    290,
+    600,
+    400
+   ],
+   "agirlik": 70
+  },
+  {
+   "kod": "ISM 10-VE CR",
+   "sayfa": 8,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 2940.0,
+   "kapasite": "10 LİTRE - 4 KG UN",
+   "olcu": [
+    290,
+    600,
+    400
+   ],
+   "agirlik": 70
+  },
+  {
+   "kod": "ISM 25-32",
+   "sayfa": 8,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 3495.0,
+   "kapasite": "25 LİTRE - 10 KG UN",
+   "olcu": [
+    390,
+    730,
+    920
+   ],
+   "agirlik": 100
+  },
+  {
+   "kod": "ISM 25-VE",
+   "sayfa": 8,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 4145.0,
+   "kapasite": "25 LİTRE - 10 KG UN",
+   "olcu": [
+    390,
+    730,
+    920
+   ],
+   "agirlik": 100
+  },
+  {
+   "kod": "ISM 25-32 CR",
+   "sayfa": 8,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 4145.0,
+   "kapasite": "25 LİTRE - 10 KG UN",
+   "olcu": [
+    390,
+    730,
+    920
+   ],
+   "agirlik": 100
+  },
+  {
+   "kod": "ISM 25-VE CR",
+   "sayfa": 8,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 4775.0,
+   "kapasite": "25 LİTRE - 10 KG UN",
+   "olcu": [
+    390,
+    730,
+    920
+   ],
+   "agirlik": 100
+  },
+  {
+   "kod": "ISM 35-32",
+   "sayfa": 8,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 4100.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    460,
+    820,
+    990
+   ],
+   "agirlik": 140
+  },
+  {
+   "kod": "ISM 35-VE",
+   "sayfa": 8,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 4775.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    460,
+    820,
+    990
+   ],
+   "agirlik": 140
+  },
+  {
+   "kod": "ISM 35-32 CR",
+   "sayfa": 8,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 5720.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    460,
+    820,
+    990
+   ],
+   "agirlik": 140
+  },
+  {
+   "kod": "ISM 35-VE CR",
+   "sayfa": 8,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 6370.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    460,
+    820,
+    990
+   ],
+   "agirlik": 140
+  },
+  {
+   "kod": "ISM 35-32 P",
+   "sayfa": 9,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 4780.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    430,
+    800,
+    800
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "ISM 35-VE P",
+   "sayfa": 9,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 5460.0,
+   "kapasite": "35 LİTRE - 15 KG UN",
+   "olcu": [
+    430,
+    800,
+    800
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "ISM 50-32 P",
+   "sayfa": 9,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 5650.0,
+   "kapasite": "50 LİTRE 20 KG UN",
+   "olcu": [
+    430,
+    800,
+    850
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "ISM 50-VE P",
+   "sayfa": 9,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 6400.0,
+   "kapasite": "50 LİTRE 20 KG UN",
+   "olcu": [
+    430,
+    800,
+    850
+   ],
+   "agirlik": 120
+  },
+  {
+   "kod": "ISM 50-32",
+   "sayfa": 9,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 4910.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    530,
+    900,
+    1050
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "ISM 50-VE",
+   "sayfa": 9,
+   "aciklama": "Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 5650.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    530,
+    900,
+    1050
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "ISM 50-32 CR",
+   "sayfa": 9,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 6515.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    530,
+    900,
+    1050
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "ISM 50-VE CR",
+   "sayfa": 9,
+   "aciklama": "Hız Kontrollü, Paslanmaz Çelik Gövde, 220V/1P/50-60 Hz",
+   "eur": 7240.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    530,
+    900,
+    1050
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "ISM 55-32",
+   "sayfa": 9,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 6350.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    530,
+    900,
+    1050
+   ],
+   "agirlik": 160
+  },
+  {
+   "kod": "ISM 20",
+   "sayfa": 9,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 2400.0,
+   "kapasite": "50 LİTRE - 20 KG UN"
+  },
+  {
+   "kod": "ISM 30",
+   "sayfa": 9,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 2750.0,
+   "kapasite": "50 LİTRE - 20 KG UN"
+  },
+  {
+   "kod": "ISM 40",
+   "sayfa": 9,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 3000.0,
+   "kapasite": "50 LİTRE - 20 KG UN"
+  },
+  {
+   "kod": "ISM 50",
+   "sayfa": 9,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 3150.0,
+   "kapasite": "50 LİTRE - 20 KG UN"
+  },
+  {
+   "kod": "ISM 75-32",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 7940.0,
+   "kapasite": "75 LİTRE - 35 KG UN",
+   "olcu": [
+    630,
+    1060,
+    1150
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "ISM 75-32S",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 9690.0,
+   "kapasite": "75 LİTRE - 35 KG UN",
+   "olcu": [
+    630,
+    1060,
+    1150
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "ISM 75-32 CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 9330.0,
+   "kapasite": "75 LİTRE - 35 KG UN",
+   "olcu": [
+    630,
+    1060,
+    1150
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "ISM 75-32S CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 11090.0,
+   "kapasite": "75 LİTRE - 35 KG UN",
+   "olcu": [
+    630,
+    1060,
+    1150
+   ],
+   "agirlik": 350
+  },
+  {
+   "kod": "ISM 100-32",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 11000.0,
+   "kapasite": "100 LİTRE - 50 KG UN",
+   "olcu": [
+    710,
+    1220,
+    1280
+   ],
+   "agirlik": 550
+  },
+  {
+   "kod": "ISM 100-32S",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 12420.0,
+   "kapasite": "100 LİTRE - 50 KG UN",
+   "olcu": [
+    710,
+    1220,
+    1280
+   ],
+   "agirlik": 550
+  },
+  {
+   "kod": "ISM 100-32 CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 12100.0,
+   "kapasite": "100 LİTRE - 50 KG UN",
+   "olcu": [
+    710,
+    1220,
+    1280
+   ],
+   "agirlik": 550
+  },
+  {
+   "kod": "ISM 100-32S CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 15000.0,
+   "kapasite": "100 LİTRE - 50 KG UN",
+   "olcu": [
+    710,
+    1220,
+    1280
+   ],
+   "agirlik": 550
+  },
+  {
+   "kod": "ISM 200-32S",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 14260.0,
+   "kapasite": "200 LİTRE - 80 KG UN",
+   "olcu": [
+    820,
+    1320,
+    1350
+   ],
+   "agirlik": 600
+  },
+  {
+   "kod": "ISM 200-32S CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 16960.0,
+   "kapasite": "200 LİTRE - 80 KG UN",
+   "olcu": [
+    820,
+    1320,
+    1350
+   ],
+   "agirlik": 600
+  },
+  {
+   "kod": "ISM 60-32S",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 9420.0,
+   "kapasite": "60 LİTRE - 30 KG UN",
+   "olcu": [
+    590,
+    1000,
+    1150
+   ],
+   "agirlik": 320
+  },
+  {
+   "kod": "ISM 60-32S CR",
+   "sayfa": 10,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 10775.0,
+   "kapasite": "60 LİTRE - 30 KG UN",
+   "olcu": [
+    590,
+    1000,
+    1150
+   ],
+   "agirlik": 320
+  },
+  {
+   "kod": "ISM 250-32S",
+   "sayfa": 11,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 19160.0,
+   "kapasite": "250 LİTRE - 100 KG UN",
+   "olcu": [
+    920,
+    1450,
+    1400
+   ],
+   "agirlik": 650
+  },
+  {
+   "kod": "ISM 250-32S CR",
+   "sayfa": 11,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 24680.0,
+   "kapasite": "250 LİTRE - 100 KG UN",
+   "olcu": [
+    920,
+    1450,
+    1400
+   ],
+   "agirlik": 650
+  },
+  {
+   "kod": "ISM 350-32S",
+   "sayfa": 11,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 20650.0,
+   "kapasite": "350 LİTRE - 150 KG UN",
+   "olcu": [
+    1030,
+    1500,
+    1550
+   ],
+   "agirlik": 700
+  },
+  {
+   "kod": "ISM 350-32S CR",
+   "sayfa": 11,
+   "aciklama": "İki Devirli, İki Yöne Dönebilen Kazan, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 25980.0,
+   "kapasite": "350 LİTRE - 150 KG UN",
+   "olcu": [
+    1030,
+    1500,
+    1550
+   ],
+   "agirlik": 700
+  },
+  {
+   "kod": "ISM 350 MMX",
+   "sayfa": 11,
+   "aciklama": "Mobil Mikser, İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 65700.0,
+   "kapasite": "350 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    2100,
+    1400
+   ],
+   "agirlik": 1900
+  },
+  {
+   "kod": "ISM 1600",
+   "sayfa": 11,
+   "aciklama": "Kaldır Devirli, 160-220 cm Devirme Yüksekliği, 380V/3P/50 Hz",
+   "eur": 38100.0,
+   "kapasite": "350 LİTRE - 150 KG UN",
+   "olcu": [
+    1200,
+    2100,
+    2000
+   ],
+   "agirlik": 1400
+  },
+  {
+   "kod": "ISM 200-32S SL",
+   "sayfa": 11,
+   "aciklama": "Kaldır Devirli, İki Devirli, İki Yöne Dönebilen Kazan, 380V/3P/50 Hz",
+   "eur": 46670.0,
+   "kapasite": "350 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    2100,
+    1400
+   ],
+   "agirlik": 1900
+  },
+  {
+   "kod": "PET 50",
+   "sayfa": 12,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 3275.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    550,
+    700,
+    600
+   ],
+   "agirlik": 130
+  },
+  {
+   "kod": "PET 50-32",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 3975.0,
+   "kapasite": "50 LİTRE - 20 KG UN",
+   "olcu": [
+    550,
+    700,
+    600
+   ],
+   "agirlik": 130
+  },
+  {
+   "kod": "PET 70",
+   "sayfa": 12,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 3620.0,
+   "kapasite": "70 LİTRE - 35 KG UN",
+   "olcu": [
+    750,
+    800,
+    700
+   ],
+   "agirlik": 180
+  },
+  {
+   "kod": "PET 70-32",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 4320.0,
+   "kapasite": "70 LİTRE - 35 KG UN",
+   "olcu": [
+    750,
+    800,
+    700
+   ],
+   "agirlik": 180
+  },
+  {
+   "kod": "PET 125",
+   "sayfa": 12,
+   "aciklama": "Tek Devirli, 380V/3P/50 Hz",
+   "eur": 4900.0,
+   "kapasite": "125 LİTRE - 50 KG UN",
+   "olcu": [
+    850,
+    950,
+    800
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "PET 125-32",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 5720.0,
+   "kapasite": "125 LİTRE - 50 KG UN",
+   "olcu": [
+    850,
+    950,
+    800
+   ],
+   "agirlik": 220
+  },
+  {
+   "kod": "PET 200-32",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 10500.0,
+   "kapasite": "200 LİTRE - 100 KG UN",
+   "olcu": [
+    950,
+    1200,
+    900
+   ],
+   "agirlik": 380
+  },
+  {
+   "kod": "PET 300-32",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, 380V/3P/50 Hz",
+   "eur": 11340.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    1250,
+    1000
+   ],
+   "agirlik": 420
+  },
+  {
+   "kod": "PET 300-32 CR",
+   "sayfa": 12,
+   "aciklama": "İki Devirli, Paslanmaz Çelik Gövde, 380V/3P/50 Hz",
+   "eur": 15400.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    1140,
+    1500,
+    1500
+   ],
+   "agirlik": 600
+  },
+  {
+   "kod": "IEK 430 T",
+   "sayfa": 13,
+   "aciklama": "Setüstü, Maxs. Ekmek Genişliği, 430 mm 220V/1P/50 Hz",
+   "eur": 2810.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    630,
+    690,
+    625
+   ],
+   "agirlik": 100
+  },
+  {
+   "kod": "IEK 450 T",
+   "sayfa": 13,
+   "aciklama": "Setüstü, Maxs. Ekmek Genişliği, 450 mm 220V/1P/50 Hz",
+   "eur": 3150.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    650,
+    690,
+    625
+   ],
+   "agirlik": 110
+  },
+  {
+   "kod": "IEK 430 S",
+   "sayfa": 13,
+   "aciklama": "Maxs. Ekmek Genişliği, 30 mm 220V/1P/50 Hz",
+   "eur": 2975.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    640,
+    780,
+    1150
+   ],
+   "agirlik": 130
+  },
+  {
+   "kod": "IEK 430 A",
+   "sayfa": 13,
+   "aciklama": "Self Servis, Maxs. Ekmek Genişliği, 430 mm 220V/1P/50 Hz",
+   "eur": 5995.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    620,
+    680,
+    1290
+   ],
+   "agirlik": 150
+  },
+  {
+   "kod": "IEK 500 S",
+   "sayfa": 13,
+   "aciklama": "Maxs. Ekmek Genişliği, 500 mm 220V/1P/50 Hz",
+   "eur": 3295.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    710,
+    780,
+    1150
+   ],
+   "agirlik": 150
+  },
+  {
+   "kod": "IEK 500 BB",
+   "sayfa": 13,
+   "aciklama": "Bantlı Ekmek Dilimleme Makinesi Maxs. Ekmek Genişliği 500 mm 380V/3P/50 Hz",
+   "eur": 15660.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    750,
+    1640,
+    1350
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "IEKS",
+   "sayfa": 13,
+   "aciklama": "IEK Serisi Setüstü Ekmek Dilimleme Makinaları İçin Stand",
+   "eur": 800.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50050",
+   "sayfa": 14,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 500  mm, 380V/3P/50 Hz",
+   "eur": 6000.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50075",
+   "sayfa": 14,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 750  mm, 380V/3P/50 Hz",
+   "eur": 5800.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50100",
+   "sayfa": 14,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1000  mm, 380V/3P/50 Hz",
+   "eur": 6000.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50050 CR",
+   "sayfa": 14,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 500  mm, 380V/3P/50 Hz",
+   "eur": 7250.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50075 CR",
+   "sayfa": 14,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 750  mm, 380V/3P/50 Hz",
+   "eur": 7000.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM50100 CR",
+   "sayfa": 14,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1000  mm, 380V/3P/50 Hz",
+   "eur": 7250.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM61100",
+   "sayfa": 14,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1100  mm, 380V/3P/50 Hz",
+   "eur": 6400.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52075",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 750 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 6200.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52100",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1000 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 6000.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52120",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1200 mm, Hız Kontrollü 220V/1P/50-60 Hz",
+   "eur": 6200.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52075 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 750 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7850.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52100 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1000 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7500.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM52120 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 500 mm, Tek Bant Uzunluğu 1200 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7850.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62100",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1000 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7300.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62120",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1200 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7000.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62140",
+   "sayfa": 15,
+   "aciklama": "Boyalı Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1400 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 7300.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62100 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1000 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 8500.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62120 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1200 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 8200.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM62140 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1400 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 8500.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM60100 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1000 mm, Hız Kontrollü, 220V/1P/50-60 Hz",
+   "eur": 9800.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM60120 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1200 mm, Hız Kontrollü,, 220V/1P/50-60 Hz",
+   "eur": 9800.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DHM60140 CR",
+   "sayfa": 15,
+   "aciklama": "Paslanmaz Çelik Gövde, Bant Genişliği 600 mm, Tek Bant Uzunluğu 1400 mm, Hız Kontrollü,, 220V/1P/50-60 Hz",
+   "eur": 9650.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DLM",
+   "sayfa": 18,
+   "aciklama": "Lokma Tatlısı Makinesi, 220V/1P/ 50 Hz",
+   "eur": 2670.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DTM",
+   "sayfa": 18,
+   "aciklama": "Tulumba Makinesi 220V/1P/50 Hz",
+   "eur": 5460.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DFM 1",
+   "sayfa": 18,
+   "aciklama": "Tek Hazneli, Pişirme Ünitesi, Elektrikli Çap 600 mm 380V/3P/50 Hz",
+   "eur": 3210.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DFM 2",
+   "sayfa": 18,
+   "aciklama": "Çift Hazneli, Pişirme Ünitesi, Elektrikli Çap 600 mm 380V/3P/50 Hz",
+   "eur": 5130.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DFM 3",
+   "sayfa": 18,
+   "aciklama": "Tek Pişirme Haznesi, Çift Şerbetlik, Elektrikli Çap 600 mm 380V/3P/50 Hz",
+   "eur": 4930.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DFM H",
+   "sayfa": 18,
+   "aciklama": "Lokma ve Tulumba Makineleri İçin Taşıma Aparatı",
+   "eur": 975.0,
+   "kapasite": "300 LİTRE - 150 KG UN"
+  },
+  {
+   "kod": "DKT 50",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 50 - 200, 380V/3P/50 Hz",
+   "eur": 14900.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    800,
+    1500,
+    1600
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "DKT 50 - DP",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde, Çift Pistonlu 50 - 200, 380V/3P/50 Hz",
+   "eur": 16000.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    800,
+    1500,
+    1600
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "DKT 70",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 80 - 450, 380V/3P/50 Hz",
+   "eur": 14900.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    800,
+    1500,
+    1600
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "DKT 100",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 150 - 700, 380V/3P/50 Hz",
+   "eur": 14900.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    800,
+    1500,
+    1600
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "DKT 200",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 200 - 1000 380V/3P/50 Hz",
+   "eur": 14900.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    800,
+    1500,
+    1600
+   ],
+   "agirlik": 450
+  },
+  {
+   "kod": "DHY 50",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 50 - 200, 380V/3P/50 Hz",
+   "eur": 8850.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    1100,
+    1500
+   ],
+   "agirlik": 200
+  },
+  {
+   "kod": "DHY 100",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 80 - 450, 380V/3P/50 Hz",
+   "eur": 8850.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    1100,
+    1500
+   ],
+   "agirlik": 200
+  },
+  {
+   "kod": "DHY 300",
+   "sayfa": 19,
+   "aciklama": "Paslanmaz Çelik Gövde 200 - 1000, 380V/3P/50 Hz",
+   "eur": 8850.0,
+   "kapasite": "300 LİTRE - 150 KG UN",
+   "olcu": [
+    1100,
+    1100,
+    1500
+   ],
+   "agirlik": 200
+  },
+  {
+   "kod": "ISM 350 MMX YEDEK KAZAN",
+   "sayfa": 11,
+   "aciklama": "ISM 350 MMX Mobil Mikser Yedek Kazanı",
+   "eur": 13670.0,
+   "olcu": [
+    1200,
+    1200,
+    1100
+   ],
+   "agirlik": 350,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 02M",
+   "sayfa": 16,
+   "aciklama": "Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 1600.0,
+   "olcu": [
+    510,
+    700,
+    560
+   ],
+   "agirlik": 48,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 04M",
+   "sayfa": 16,
+   "aciklama": "Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 2200.0,
+   "olcu": [
+    750,
+    795,
+    560
+   ],
+   "agirlik": 62,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 06M",
+   "sayfa": 16,
+   "aciklama": "Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 3960.0,
+   "olcu": [
+    945,
+    860,
+    815
+   ],
+   "agirlik": 115,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 10M",
+   "sayfa": 16,
+   "aciklama": "Manuel Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 4950.0,
+   "olcu": [
+    945,
+    860,
+    1135
+   ],
+   "agirlik": 140,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 02",
+   "sayfa": 17,
+   "aciklama": "Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 1950.0,
+   "olcu": [
+    510,
+    700,
+    560
+   ],
+   "agirlik": 48,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 04",
+   "sayfa": 17,
+   "aciklama": "Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 2460.0,
+   "olcu": [
+    750,
+    795,
+    560
+   ],
+   "agirlik": 62,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 06",
+   "sayfa": 17,
+   "aciklama": "Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 4290.0,
+   "olcu": [
+    945,
+    860,
+    815
+   ],
+   "agirlik": 115,
+   "kapasite": ""
+  },
+  {
+   "kod": "DFM 10",
+   "sayfa": 17,
+   "aciklama": "Dijital Elektrikli Konveksiyonlu Patisserie Fırını",
+   "eur": 5500.0,
+   "olcu": [
+    945,
+    860,
+    1135
+   ],
+   "agirlik": 140,
+   "kapasite": ""
+  }
+ ],
+ "tekrar": {}
+}

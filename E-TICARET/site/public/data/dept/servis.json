@@ -7742,17 +7742,17 @@
   {
     "category": "servis",
     "brand": "Dirmak",
-    "name": "Dirmak IEK 430 A Ekmek Dilimleme Makinesi, Self Servis, 43 cm",
-    "price": "₺182.419,49 KDV dahil",
-    "specs": "Dirmak IEK 430 A Ekmek Dilimleme Makinesi, Self Servis, 43 cm\nFiyat (KDV dahil): ₺182.419,49",
+    "name": "Dirmak IEK 430 A Self Servis Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V",
+    "price": "₺174.305,00 KDV dahil",
+    "specs": "Dirmak IEK 430 A Self Servis Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V\n\nDirmak IEK serisi ekmek dilimleme makinesi: pastane, restoran, fırın ve süpermarketler için düzgün ve hızlı dilimleme.\n\nÜrün kodu: IEK.430.A\nEkmek Genişliği 430 mm\nElektrik: 220 V / Tek Faz / 50 Hz\nÖlçüler (G×D×Y): 620×680×1290 mm\nAğırlık: 150 kg",
     "images": [
-      "images/catalog/cafemarkt/cb0192200029252a.jpg"
+      "images/catalog/dirmak/iek-430-a-selfservis.jpg"
     ],
     "sku": "IEK.430.A",
     "model": "IEK.430.A",
-    "fiyat_tl": 182419.49,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 174305,
+    "kaynak_fiyat_listesi": "dirmak-fiyat-2026-v2",
+    "fiyat_kaynak": "dirmak-fiyat-2026-v2",
     "oem_brand": "Dirmak",
     "dept": "servis",
     "id": "dirmak__iek-430-a",
@@ -7768,31 +7768,37 @@
       "servis"
     ],
     "teknik_ozellikler": [
-      "Stok: IEK.430.A",
-      "Maks Ekmek Genişliği: 43 cm",
-      "Ebatlar: 800x800x1300 mm",
-      "Ağırlık: 160 kg",
-      "Dilim Kalınlığı: 10–11-13-15-17-20 mm",
-      "Dilimleme Kalınlığı: 10-20 mm",
-      "Volt: 220 V Monofaze"
+      "Ürün kodu: IEK.430.A",
+      "Ekmek Genişliği 430 mm",
+      "Elektrik: 220 V / Tek Faz / 50 Hz",
+      "Ölçüler (G×D×Y): 620×680×1290 mm",
+      "Ağırlık: 150 kg"
     ],
     "keywords": [
       "Dirmak",
-      "Dirmak",
       "IEK.430.A",
-      "473.IEK.430.A",
-      "Dirmak IEK 430 A Ekmek Dilimleme Makinesi, Self Servis, 43 cm"
+      "IEK 430 A",
+      "Dirmak IEK 430 A Self Servis Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V"
     ],
-    "description": "IEK Serisi Ekmek Dilimleme Makinelerini pastaneler, restoranlar ve supermarketler için tasarlanmıştır.\nBıçak aralıkları 10 mm den 20 mm ye kadar değişen ölçülerde isteğe bağlı olarak üretilebilmektedir.\nIEK Serisi Ekmek Dilimleme Makineleri pek çok ekmek çeşidinde yüksek performanla çalışır.\nYüksek verimlilikle çalışır.\nGıdaya temas eden bölümleri, insan sağlığını korumak için Paslanmaz çelikten üretilmiştir.\nÇalıştırması kolaydır.\nSessiz çalışır.\nMakine gövdesi dayanıklı olması için epoksi boya ile kaplanmıştır.\nIEK Serisi Ekmek Dilimleme Makineleri AB Güvenlik Direktiflerine uygun olarak dizayn edilmiş ve tamamen CE onaylıdır.",
-    "image": "images/catalog/cafemarkt/cb0192200029252a.jpg",
+    "description": "Dirmak IEK serisi ekmek dilimleme makinesi: pastane, restoran, fırın ve süpermarketler için düzgün ve hızlı dilimleme.",
+    "image": "images/catalog/dirmak/iek-430-a-selfservis.jpg",
     "fiyat_bekleniyor": false,
-    "aciklama": "IEK Serisi Ekmek Dilimleme Makinelerini pastaneler, restoranlar ve supermarketler için tasarlanmıştır.\nBıçak aralıkları 10 mm den 20 mm ye kadar değişen ölçülerde isteğe bağlı olarak üretilebilmektedir.\nIEK Serisi Ekmek Dilimleme Makineleri pek çok ekmek çeşidinde yüksek performanla çalışır.\nYüksek verimlilikle çalışır.\nGıdaya temas eden bölümleri, insan sağlığını korumak için Paslanmaz çelikten üretilmiştir.\nÇalıştırması kolaydır.\nSessiz çalışır.\nMakine gövdesi dayanıklı olması için epoksi boya ile kaplanmıştır.\nIEK Serisi Ekmek Dilimleme Makineleri AB Güvenlik Direktiflerine uygun olarak dizayn edilmiş ve tamamen CE onaylıdır.",
+    "aciklama": "Dirmak IEK serisi ekmek dilimleme makinesi: pastane, restoran, fırın ve süpermarketler için düzgün ve hızlı dilimleme.",
     "olculer": {
-      "genislik_mm": 800,
-      "derinlik_mm": 800,
-      "yukseklik_mm": 1300
+      "genislik_mm": 620,
+      "derinlik_mm": 680,
+      "yukseklik_mm": 1290
     },
-    "olcu_etiket": "800×800×1300 mm"
+    "olcu_etiket": "620×680×1290 mm",
+    "liste_fiyati_eur": 5995.0,
+    "satis_fiyati_eur": 2637.8,
+    "satis_eur_indirimli": 2637.8,
+    "iskonto_oran": 60,
+    "equsto_kar_oran": 10,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 145254,
+    "para_birimi": "EUR"
   },
   {
     "category": "servis",
