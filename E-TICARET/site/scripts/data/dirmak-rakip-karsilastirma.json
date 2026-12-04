@@ -1,0 +1,2478 @@
+[
+ {
+  "sku": "ISM.100.32S.CR",
+  "name": "Dirmak ISM 100-32S CR Paslanmaz Spiral Mikser, 100 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 15000.0,
+  "bizim": 436126,
+  "rakip": {
+   "cafemarkt": 494854.2,
+   "mutbaka": 526740.0,
+   "mutfak10": 496695.6,
+   "mutfak35": 486475.0,
+   "gastropro": 531464.29
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.329,
+   "mutfak10": 1.253,
+   "mutfak35": 1.227,
+   "gastropro": 1.34
+  }
+ },
+ {
+  "sku": "ISM.75.32.CR",
+  "name": "Dirmak ISM 75-32 CR Paslanmaz Spiral Mikser, 75 L, İki Devirli, 380 V",
+  "liste": 9330.0,
+  "bizim": 271270,
+  "rakip": {
+   "cafemarkt": 285036.02,
+   "dinamikmarket": 269477.73,
+   "mutbaka": 327630.0,
+   "mutfak10": 302994.43,
+   "mutfak35": 283131.0,
+   "gastropro": 324204.04
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.093,
+   "mutbaka": 1.329,
+   "mutfak10": 1.229,
+   "mutfak35": 1.148,
+   "gastropro": 1.315
+  }
+ },
+ {
+  "sku": "ISM.50.32",
+  "name": "Dirmak ISM 50-32 Spiral Mikser, 50 L, İki Devirli, 380 V",
+  "liste": 4910.0,
+  "bizim": 142758,
+  "rakip": {
+   "cafemarkt": 149775.87,
+   "dinamikmarket": 153140.7,
+   "mutbaka": 172420.0,
+   "mutfak10": 174153.68,
+   "mutfak35": 148775.0,
+   "gastropro": 186344.44
+  },
+  "carpan": {
+   "cafemarkt": 1.154,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.342,
+   "mutfak35": 1.146,
+   "gastropro": 1.436
+  }
+ },
+ {
+  "sku": "ISM.250.32S.CR",
+  "name": "Dirmak ISM 250-32S CR Paslanmaz Spiral Mikser, 250 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 24680.0,
+  "bizim": 717571,
+  "rakip": {
+   "cafemarkt": 775271.58,
+   "mutbaka": 866670.0,
+   "mutfak10": 779741.28,
+   "mutfak35": 770090.0,
+   "gastropro": 818728.34
+  },
+  "carpan": {
+   "cafemarkt": 1.188,
+   "mutbaka": 1.329,
+   "mutfak10": 1.195,
+   "mutfak35": 1.181,
+   "gastropro": 1.255
+  }
+ },
+ {
+  "sku": "PET.70.32",
+  "name": "Dirmak PET 70-32 Çatal Tip Hamur Yoğurma Makinesi, 70 L, İki Devirli, 380 V",
+  "liste": 4320.0,
+  "bizim": 125604,
+  "rakip": {
+   "cafemarkt": 131961.12,
+   "dinamikmarket": 134738.87,
+   "mutbaka": 151700.0,
+   "mutfak10": 127596.48,
+   "mutfak35": 127214.0,
+   "gastropro": 140356.13
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.117,
+   "mutfak35": 1.114,
+   "gastropro": 1.229
+  }
+ },
+ {
+  "sku": "PET.300.32.CR",
+  "name": "Dirmak PET 300-32 CR Çatal Tip Paslanmaz Hamur Yoğurma Makinesi, 300 L, İki Devirli, 380 V",
+  "liste": 15400.0,
+  "bizim": 447755,
+  "rakip": {
+   "cafemarkt": 470441.39,
+   "mutbaka": 540790.0,
+   "mutfak10": 456804.84,
+   "mutfak35": 455434.0,
+   "gastropro": 488781.18
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.201
+  }
+ },
+ {
+  "sku": "PET.200.32",
+  "name": "Dirmak PET 200-32 Çatal Tip Hamur Yoğurma Makinesi, 200 L, İki Devirli, 380 V",
+  "liste": 10500.0,
+  "bizim": 305287,
+  "rakip": {
+   "cafemarkt": 320665.52,
+   "mutbaka": 368720.0,
+   "mutfak10": 311370.48,
+   "mutfak35": 310436.0,
+   "gastropro": 333166.41
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.2
+  }
+ },
+ {
+  "sku": "ISM.200.32S",
+  "name": "Dirmak ISM 200-32S Spiral Mikser, 200 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 14260.0,
+  "bizim": 414610,
+  "rakip": {
+   "cafemarkt": 470441.39,
+   "mutbaka": 500760.0,
+   "mutfak10": 472191.84,
+   "mutfak35": 441737.0,
+   "gastropro": 505245.27
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.329,
+   "mutfak10": 1.253,
+   "mutfak35": 1.172,
+   "gastropro": 1.34
+  }
+ },
+ {
+  "sku": "PET.300.32",
+  "name": "Dirmak PET 300-32 Çatal Tip Hamur Yoğurma Makinesi, 300 L, İki Devirli, 380 V",
+  "liste": 11340.0,
+  "bizim": 329711,
+  "rakip": {
+   "cafemarkt": 346397.94,
+   "mutbaka": 398220.0,
+   "mutfak10": 336357.0,
+   "mutfak35": 335388.0,
+   "gastropro": 359901.99
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.201
+  }
+ },
+ {
+  "sku": "PET.125.32",
+  "name": "Dirmak PET 125-32 Çatal Tip Hamur Yoğurma Makinesi, 125 L, İki Devirli, 380 V",
+  "liste": 5720.0,
+  "bizim": 166309,
+  "rakip": {
+   "cafemarkt": 174848.48,
+   "dinamikmarket": 178404.24,
+   "mutbaka": 200860.0,
+   "mutfak10": 169780.2,
+   "mutfak35": 169271.0,
+   "gastropro": 181664.81
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.123,
+   "mutfak35": 1.12,
+   "gastropro": 1.202
+  }
+ },
+ {
+  "sku": "PET.50.32",
+  "name": "Dirmak PET 50-32 Çatal Tip Hamur Yoğurma Makinesi, 50 L, İki Devirli, 380 V",
+  "liste": 3975.0,
+  "bizim": 115573,
+  "rakip": {
+   "cafemarkt": 121404.23,
+   "dinamikmarket": 123978.47,
+   "mutbaka": 139580.0,
+   "mutfak10": 121607.81,
+   "mutfak35": 120593.0,
+   "gastropro": 133768.59
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.157,
+   "mutfak35": 1.148,
+   "gastropro": 1.273
+  }
+ },
+ {
+  "sku": "ISM.100.32",
+  "name": "Dirmak ISM 100-32 Spiral Mikser, 100 L, İki Devirli, 380 V",
+  "liste": 11000.0,
+  "bizim": 319825,
+  "rakip": {
+   "cafemarkt": 352996.0,
+   "mutbaka": 386280.0,
+   "mutfak10": 342763.8,
+   "mutfak35": 335866.0,
+   "gastropro": 366757.27
+  },
+  "carpan": {
+   "cafemarkt": 1.214,
+   "mutbaka": 1.329,
+   "mutfak10": 1.179,
+   "mutfak35": 1.155,
+   "gastropro": 1.261
+  }
+ },
+ {
+  "sku": "ISM.350.32S.CR",
+  "name": "Dirmak ISM 350-32S CR Paslanmaz Spiral Mikser, 350 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 25980.0,
+  "bizim": 755369,
+  "rakip": {
+   "cafemarkt": 816179.53,
+   "mutbaka": 912320.0,
+   "mutfak10": 820885.3,
+   "mutfak35": 810724.0,
+   "gastropro": 861929.57
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "mutbaka": 1.329,
+   "mutfak10": 1.195,
+   "mutfak35": 1.181,
+   "gastropro": 1.255
+  }
+ },
+ {
+  "sku": "ISM.25.VE.CR",
+  "name": "Dirmak ISM 25-VE CR Paslanmaz Spiral Mikser, 25 L, Hız Kontrollü, 220 V",
+  "liste": 4775.0,
+  "bizim": 138833,
+  "rakip": {
+   "cafemarkt": 152745.0,
+   "dinamikmarket": 148930.11,
+   "mutbaka": 167680.0,
+   "mutfak10": 148317.42,
+   "mutfak35": 147872.0,
+   "gastropro": 163149.16
+  },
+  "carpan": {
+   "cafemarkt": 1.21,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.175,
+   "mutfak35": 1.172,
+   "gastropro": 1.293
+  }
+ },
+ {
+  "sku": "ISM.100.32.CR",
+  "name": "Dirmak ISM 100-32 CR Paslanmaz Spiral Mikser, 100 L, İki Devirli, 380 V",
+  "liste": 12100.0,
+  "bizim": 351808,
+  "rakip": {
+   "cafemarkt": 399182.39,
+   "mutbaka": 424910.0,
+   "mutfak10": 399851.76,
+   "mutfak35": 395496.0,
+   "gastropro": 427841.38
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.329,
+   "mutfak10": 1.25,
+   "mutfak35": 1.237,
+   "gastropro": 1.338
+  }
+ },
+ {
+  "sku": "ISM.25.32",
+  "name": "Dirmak ISM 25-32 Spiral Mikser, 25 L, İki Devirli, 380 V",
+  "liste": 3495.0,
+  "bizim": 101617,
+  "rakip": {
+   "cafemarkt": 111837.05,
+   "dinamikmarket": 109007.49,
+   "mutbaka": 122730.0,
+   "mutfak10": 108366.53,
+   "mutfak35": 108128.0,
+   "gastropro": 119203.18
+  },
+  "carpan": {
+   "cafemarkt": 1.211,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.173,
+   "mutfak35": 1.17,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "ISM.100.32S",
+  "name": "Dirmak ISM 100-32S Spiral Mikser, 100 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 12420.0,
+  "bizim": 361111,
+  "rakip": {
+   "cafemarkt": 403801.03,
+   "mutbaka": 436140.0,
+   "mutfak10": 397862.28,
+   "mutfak35": 380405.0,
+   "gastropro": 425712.64
+  },
+  "carpan": {
+   "cafemarkt": 1.23,
+   "mutbaka": 1.329,
+   "mutfak10": 1.212,
+   "mutfak35": 1.159,
+   "gastropro": 1.297
+  }
+ },
+ {
+  "sku": "ISM.250.32S",
+  "name": "Dirmak ISM 250-32S Spiral Mikser, 250 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 19160.0,
+  "bizim": 557077,
+  "rakip": {
+   "cafemarkt": 602072.61,
+   "mutbaka": 672830.0,
+   "mutfak10": 605543.76,
+   "mutfak35": 598048.0,
+   "gastropro": 635820.95
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "mutbaka": 1.329,
+   "mutfak10": 1.196,
+   "mutfak35": 1.181,
+   "gastropro": 1.255
+  }
+ },
+ {
+  "sku": "ISM.10.32.CR",
+  "name": "Dirmak ISM 10-32 CR Paslanmaz Spiral Mikser, 10 L, İki Devirli, 380 V",
+  "liste": 2680.0,
+  "bizim": 77921,
+  "rakip": {
+   "cafemarkt": 85774.73,
+   "dinamikmarket": 83588.0,
+   "mutbaka": 94110.0,
+   "mutfak10": 83113.06,
+   "mutfak35": 82864.0,
+   "gastropro": 91424.37
+  },
+  "carpan": {
+   "cafemarkt": 1.211,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.173,
+   "mutfak35": 1.17,
+   "gastropro": 1.291
+  }
+ },
+ {
+  "sku": "ISM.35.VE",
+  "name": "Dirmak ISM 35-VE Spiral Mikser, 35 L, Hız Kontrollü, 220 V",
+  "liste": 4775.0,
+  "bizim": 138833,
+  "rakip": {
+   "cafemarkt": 152745.0,
+   "dinamikmarket": 148930.11,
+   "mutbaka": 167680.0,
+   "mutfak10": 148004.95,
+   "mutfak35": 147561.0,
+   "gastropro": 162805.45
+  },
+  "carpan": {
+   "cafemarkt": 1.21,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.173,
+   "mutfak35": 1.169,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "IEK.500.BB",
+  "name": "Dirmak IEK 500 BB Bantlı Ekmek Dilimleme Makinesi, Ekmek Genişliği 500 mm, 380 V",
+  "liste": 15660.0,
+  "bizim": 455315,
+  "rakip": {
+   "cafemarkt": 478359.06,
+   "mutbaka": 549920.0,
+   "mutfak10": 465470.88,
+   "gastropro": 498053.84
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "mutbaka": 1.329,
+   "mutfak10": 1.125,
+   "gastropro": 1.203
+  }
+ },
+ {
+  "sku": "ISM.35.32.CR",
+  "name": "Dirmak ISM 35-32 CR Paslanmaz Spiral Mikser, 35 L, İki Devirli, 380 V",
+  "liste": 5720.0,
+  "bizim": 166309,
+  "rakip": {
+   "cafemarkt": 183096.05,
+   "dinamikmarket": 178404.24,
+   "mutbaka": 200860.0,
+   "mutfak10": 177414.41,
+   "mutfak35": 181872.0,
+   "gastropro": 189833.42
+  },
+  "carpan": {
+   "cafemarkt": 1.211,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.173,
+   "mutfak35": 1.203,
+   "gastropro": 1.256
+  }
+ },
+ {
+  "sku": "ISM.75.32S",
+  "name": "Dirmak ISM 75-32S Spiral Mikser, 75 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 9690.0,
+  "bizim": 281737,
+  "rakip": {
+   "cafemarkt": 295922.81,
+   "dinamikmarket": 302226.76,
+   "mutbaka": 340270.0,
+   "mutfak10": 287344.98,
+   "mutfak35": 286483.0,
+   "gastropro": 307459.13
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.2
+  }
+ },
+ {
+  "sku": "ISM.35.VE.CR",
+  "name": "Dirmak ISM 35-VE CR Paslanmaz Spiral Mikser, 35 L, Hız Kontrollü, 220 V",
+  "liste": 6370.0,
+  "bizim": 185208,
+  "rakip": {
+   "cafemarkt": 203879.93,
+   "dinamikmarket": 198677.45,
+   "mutbaka": 223690.0,
+   "mutfak10": 197553.12,
+   "mutfak35": 196960.0,
+   "gastropro": 211381.84
+  },
+  "carpan": {
+   "cafemarkt": 1.211,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.173,
+   "mutfak35": 1.17,
+   "gastropro": 1.255
+  }
+ },
+ {
+  "sku": "ISM.35.32",
+  "name": "Dirmak ISM 35-32 Spiral Mikser, 35 L, İki Devirli, 380 V",
+  "liste": 4100.0,
+  "bizim": 119208,
+  "rakip": {
+   "cafemarkt": 131301.31,
+   "dinamikmarket": 127877.16,
+   "mutbaka": 143970.0,
+   "mutfak10": 127495.32,
+   "mutfak35": 123255.0,
+   "gastropro": 140244.85
+  },
+  "carpan": {
+   "cafemarkt": 1.212,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.176,
+   "mutfak35": 1.137,
+   "gastropro": 1.294
+  }
+ },
+ {
+  "sku": "IBT.32.VE",
+  "name": "Dirmak IBT 32-VE Planet Mikser, 30 L, Hız Kontrollü, 220 V",
+  "liste": 4910.0,
+  "bizim": 142758,
+  "rakip": {
+   "cafemarkt": 161982.27,
+   "mutbaka": 172420.0,
+   "mutfak10": 157617.96,
+   "mutfak35": 141710.0,
+   "gastropro": 168651.22
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.329,
+   "mutfak10": 1.214,
+   "mutfak35": 1.092,
+   "gastropro": 1.3
+  }
+ },
+ {
+  "sku": "IBT.300.DC.CR",
+  "name": "Dirmak IBT 300-DC CR Paslanmaz Planet Mikser, 300 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 198000.0,
+  "bizim": 5756851,
+  "rakip": {
+   "cafemarkt": 6037221.24,
+   "mutbaka": 6953080.0,
+   "mutfak10": 5874563.52
+  },
+  "carpan": {
+   "cafemarkt": 1.154,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122
+  }
+ },
+ {
+  "sku": "IBT.300.DC",
+  "name": "Dirmak IBT 300-DC Planet Mikser, 300 L, Hız Kontrollü, Dokunmatik Ekran Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 150000.0,
+  "bizim": 4361251,
+  "rakip": {
+   "cafemarkt": 4618639.2,
+   "mutbaka": 5267480.0,
+   "mutfak10": 4494201.6
+  },
+  "carpan": {
+   "cafemarkt": 1.165,
+   "mutbaka": 1.329,
+   "mutfak10": 1.134
+  }
+ },
+ {
+  "sku": "IEK.430.T",
+  "name": "Dirmak IEK 430 T Setüstü Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V",
+  "liste": 2810.0,
+  "bizim": 81701,
+  "rakip": {
+   "cafemarkt": 85774.73,
+   "dinamikmarket": 87642.64,
+   "mutbaka": 98670.0,
+   "mutfak10": 83113.06,
+   "mutfak35": 80316.0,
+   "gastropro": 91424.37
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.119,
+   "mutfak35": 1.081,
+   "gastropro": 1.231
+  }
+ },
+ {
+  "sku": "ISM.350.32S",
+  "name": "Dirmak ISM 350-32S Spiral Mikser, 350 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 20650.0,
+  "bizim": 600398,
+  "rakip": {
+   "cafemarkt": 648588.9,
+   "mutbaka": 725150.0,
+   "mutfak10": 652328.01,
+   "mutfak35": 644254.0,
+   "gastropro": 684944.41
+  },
+  "carpan": {
+   "cafemarkt": 1.188,
+   "mutbaka": 1.329,
+   "mutfak10": 1.195,
+   "mutfak35": 1.18,
+   "gastropro": 1.255
+  }
+ },
+ {
+  "sku": "IEK.450.T",
+  "name": "Dirmak IEK 450 T Setüstü Ekmek Dilimleme Makinesi, Ekmek Genişliği 450 mm, 220 V",
+  "liste": 3150.0,
+  "bizim": 91586,
+  "rakip": {
+   "cafemarkt": 96331.62,
+   "dinamikmarket": 98247.09,
+   "mutbaka": 110610.0,
+   "mutfak10": 93145.32,
+   "gastropro": 102459.85
+  },
+  "carpan": {
+   "cafemarkt": 1.157,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.119,
+   "gastropro": 1.231
+  }
+ },
+ {
+  "sku": "IBT.64.33",
+  "name": "Dirmak IBT 64-33 Planet Mikser, 60 L, Üç Devirli, 380 V",
+  "liste": 6860.0,
+  "bizim": 199454,
+  "rakip": {
+   "cafemarkt": 209488.28,
+   "dinamikmarket": 213960.33,
+   "mutbaka": 240890.0,
+   "mutfak10": 202987.66,
+   "mutfak35": 200305.0,
+   "gastropro": 217196.8
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.105,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "IBT.64.VE.CR",
+  "name": "Dirmak IBT 64-VE CR Paslanmaz Planet Mikser, 60 L, Hız Kontrollü, 220 V",
+  "liste": 8850.0,
+  "bizim": 257314,
+  "rakip": {
+   "cafemarkt": 270190.39,
+   "dinamikmarket": 276027.54,
+   "mutbaka": 310780.0,
+   "mutfak10": 242306.3,
+   "mutfak35": 269908.0,
+   "gastropro": 259267.74
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.036,
+   "mutfak35": 1.154,
+   "gastropro": 1.108
+  }
+ },
+ {
+  "sku": "ISM.50.32.CR",
+  "name": "Dirmak ISM 50-32 CR Paslanmaz Spiral Mikser, 50 L, İki Devirli, 380 V",
+  "liste": 6515.0,
+  "bizim": 189424,
+  "rakip": {
+   "cafemarkt": 198931.39,
+   "dinamikmarket": 203199.93,
+   "mutbaka": 228780.0,
+   "mutfak10": 192758.13,
+   "mutfak35": 192180.0,
+   "gastropro": 206251.2
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.116,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "ISM.25.VE",
+  "name": "Dirmak ISM 25-VE Spiral Mikser, 25 L, Hız Kontrollü, 220 V",
+  "liste": 4145.0,
+  "bizim": 120516,
+  "rakip": {
+   "cafemarkt": 132620.93,
+   "dinamikmarket": 129280.69,
+   "mutbaka": 145550.0,
+   "mutfak10": 128505.8,
+   "mutfak35": 128120.0,
+   "gastropro": 141356.38
+  },
+  "carpan": {
+   "cafemarkt": 1.21,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.173,
+   "mutfak35": 1.169,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "ISM.50.VE",
+  "name": "Dirmak ISM 50-VE Spiral Mikser, 50 L, Hız Kontrollü, 220 V",
+  "liste": 5650.0,
+  "bizim": 164274,
+  "rakip": {
+   "cafemarkt": 172539.16,
+   "dinamikmarket": 176220.97,
+   "mutbaka": 198400.0,
+   "mutfak10": 167184.88,
+   "mutfak35": 171386.0,
+   "gastropro": 178887.82
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.148,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "PET.125",
+  "name": "Dirmak PET 125 Çatal Tip Hamur Yoğurma Makinesi, 125 L, Tek Devirli, 380 V",
+  "liste": 4900.0,
+  "bizim": 142468,
+  "rakip": {
+   "cafemarkt": 149775.87,
+   "dinamikmarket": 152828.81,
+   "mutbaka": 172070.0,
+   "mutfak10": 145128.07,
+   "mutfak35": 144693.0,
+   "gastropro": 159640.88
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.121,
+   "mutfak35": 1.117,
+   "gastropro": 1.233
+  }
+ },
+ {
+  "sku": "ISM.60.32S",
+  "name": "Dirmak ISM 60-32S Spiral Mikser, 60 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 9420.0,
+  "bizim": 273887,
+  "rakip": {
+   "cafemarkt": 295922.81,
+   "dinamikmarket": 293805.58,
+   "mutbaka": 330790.0,
+   "mutfak10": 287344.98,
+   "mutfak35": 286713.0,
+   "gastropro": 307459.13
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.154,
+   "mutfak35": 1.152,
+   "gastropro": 1.235
+  }
+ },
+ {
+  "sku": "IBT.64.33.CR",
+  "name": "Dirmak IBT 64-33 CR Paslanmaz Planet Mikser, 60 L, Üç Devirli, 380 V",
+  "liste": 8330.0,
+  "bizim": 242195,
+  "rakip": {
+   "cafemarkt": 254355.06,
+   "dinamikmarket": 259808.97,
+   "mutbaka": 292520.0,
+   "mutfak10": 246462.29,
+   "mutfak35": 245723.0,
+   "gastropro": 263714.65
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.116,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "IBT.64.VE",
+  "name": "Dirmak IBT 64-VE Planet Mikser, 60 L, Hız Kontrollü, 220 V",
+  "liste": 7350.0,
+  "bizim": 213701,
+  "rakip": {
+   "cafemarkt": 224663.81,
+   "dinamikmarket": 229243.21,
+   "mutbaka": 258100.0,
+   "mutfak10": 217692.39,
+   "mutfak35": 216717.0,
+   "gastropro": 232930.86
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.121,
+   "mutfak35": 1.116,
+   "gastropro": 1.199
+  }
+ },
+ {
+  "sku": "IBT.100.VEL.CR",
+  "name": "Dirmak IBT 100-VEL CR Paslanmaz Planet Mikser, 100 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 40800.0,
+  "bizim": 1186260,
+  "rakip": {
+   "cafemarkt": 1247032.58,
+   "dinamikmarket": 1272533.73,
+   "mutbaka": 1432750.0,
+   "mutfak10": 1210885.2,
+   "mutfak35": 1207253.0
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.123,
+   "mutfak35": 1.119
+  }
+ },
+ {
+  "sku": "IBT.22.33",
+  "name": "Dirmak IBT 22-33 Planet Mikser, 20 L, Üç Devirli, 380 V",
+  "liste": 4170.0,
+  "bizim": 121243,
+  "rakip": {
+   "cafemarkt": 137569.47,
+   "dinamikmarket": 130060.43,
+   "mutbaka": 146430.0,
+   "mutfak10": 144830.77,
+   "mutfak35": 124705.0,
+   "gastropro": 159313.85
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.314,
+   "mutfak35": 1.131,
+   "gastropro": 1.445
+  }
+ },
+ {
+  "sku": "ISM.200.32S.CR",
+  "name": "Dirmak ISM 200-32S CR Paslanmaz Spiral Mikser, 200 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 16960.0,
+  "bizim": 493112,
+  "rakip": {
+   "cafemarkt": 559515.15,
+   "mutbaka": 595570.0,
+   "mutfak35": 549409.0
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.329,
+   "mutfak35": 1.226
+  }
+ },
+ {
+  "sku": "IBT.42.VE",
+  "name": "Dirmak IBT 42-VE Planet Mikser, 40 L, Hız Kontrollü, 220 V",
+  "liste": 6935.0,
+  "bizim": 201635,
+  "rakip": {
+   "cafemarkt": 211797.6,
+   "dinamikmarket": 216299.55,
+   "mutbaka": 243530.0,
+   "mutfak10": 206091.02,
+   "mutfak35": 195314.0,
+   "gastropro": 220517.39
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.124,
+   "mutfak35": 1.066,
+   "gastropro": 1.203
+  }
+ },
+ {
+  "sku": "ISM.10.VE.CR",
+  "name": "Dirmak ISM 10-VE CR Paslanmaz Spiral Mikser, 10 L, Hız Kontrollü, 220 V",
+  "liste": 2940.0,
+  "bizim": 85481,
+  "rakip": {
+   "cafemarkt": 94022.3,
+   "dinamikmarket": 91697.28,
+   "mutbaka": 103240.0,
+   "mutfak10": 90912.49,
+   "mutfak35": 90612.0,
+   "gastropro": 100003.74
+  },
+  "carpan": {
+   "cafemarkt": 1.21,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.17,
+   "mutfak35": 1.166,
+   "gastropro": 1.287
+  }
+ },
+ {
+  "sku": "IEK.500.S",
+  "name": "Dirmak IEK 500 S Ayaklı Ekmek Dilimleme Makinesi, Ekmek Genişliği 500 mm, 220 V",
+  "liste": 3295.0,
+  "bizim": 95802,
+  "rakip": {
+   "mutbaka": 115700.0,
+   "mutfak10": 97498.01,
+   "gastropro": 107247.81
+  },
+  "carpan": {
+   "mutbaka": 1.328,
+   "mutfak10": 1.119,
+   "gastropro": 1.231
+  }
+ },
+ {
+  "sku": "ISM.25.32.CR",
+  "name": "Dirmak ISM 25-32 CR Paslanmaz Spiral Mikser, 25 L, İki Devirli, 380 V",
+  "liste": 4145.0,
+  "bizim": 120516,
+  "rakip": {
+   "cafemarkt": 132620.93,
+   "dinamikmarket": 129280.69,
+   "mutbaka": 145550.0,
+   "mutfak10": 128505.8,
+   "mutfak35": 128120.0,
+   "gastropro": 141356.38
+  },
+  "carpan": {
+   "cafemarkt": 1.21,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.173,
+   "mutfak35": 1.169,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "IBT.32.33",
+  "name": "Dirmak IBT 32-33 Planet Mikser, 30 L, Üç Devirli, 380 V",
+  "liste": 4540.0,
+  "bizim": 132000,
+  "rakip": {
+   "cafemarkt": 149775.87,
+   "mutbaka": 159420.0,
+   "mutfak10": 145434.36,
+   "mutfak35": 132944.0,
+   "gastropro": 159977.8
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "mutbaka": 1.328,
+   "mutfak10": 1.212,
+   "mutfak35": 1.108,
+   "gastropro": 1.333
+  }
+ },
+ {
+  "sku": "IBT.300.VEL",
+  "name": "Dirmak IBT 300-VEL Planet Mikser, 300 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 110000.0,
+  "bizim": 3198251,
+  "rakip": {
+   "cafemarkt": 3365008.56,
+   "mutbaka": 3862820.0,
+   "mutfak10": 3267468.0
+  },
+  "carpan": {
+   "cafemarkt": 1.157,
+   "mutbaka": 1.329,
+   "mutfak10": 1.124
+  }
+ },
+ {
+  "sku": "ISM.75.32",
+  "name": "Dirmak ISM 75-32 Spiral Mikser, 75 L, İki Devirli, 380 V",
+  "liste": 7940.0,
+  "bizim": 230856,
+  "rakip": {
+   "cafemarkt": 242478.56,
+   "dinamikmarket": 247645.05,
+   "mutbaka": 278820.0,
+   "mutfak10": 235449.9,
+   "mutfak35": 234744.0,
+   "gastropro": 251931.39
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.2
+  }
+ },
+ {
+  "sku": "IBT.32.33.CR",
+  "name": "Dirmak IBT 32-33 CR Paslanmaz Planet Mikser, 30 L, Üç Devirli, 380 V",
+  "liste": 6080.0,
+  "bizim": 176776,
+  "rakip": {
+   "cafemarkt": 191013.72,
+   "mutbaka": 213500.0,
+   "mutfak10": 185867.45,
+   "mutfak35": 174929.0,
+   "gastropro": 198878.17
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "mutbaka": 1.329,
+   "mutfak10": 1.157,
+   "mutfak35": 1.089,
+   "gastropro": 1.238
+  }
+ },
+ {
+  "sku": "IBT.42.33.CR",
+  "name": "Dirmak IBT 42-33 CR Paslanmaz Planet Mikser, 40 L, Üç Devirli, 380 V",
+  "liste": 8260.0,
+  "bizim": 240160,
+  "rakip": {
+   "cafemarkt": 249406.52,
+   "dinamikmarket": 257625.7,
+   "mutbaka": 290060.0,
+   "mutfak10": 242686.77,
+   "mutfak35": 241959.0,
+   "gastropro": 259674.84
+  },
+  "carpan": {
+   "cafemarkt": 1.142,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.112,
+   "mutfak35": 1.108,
+   "gastropro": 1.189
+  }
+ },
+ {
+  "sku": "PET.70",
+  "name": "Dirmak PET 70 Çatal Tip Hamur Yoğurma Makinesi, 70 L, Tek Devirli, 380 V",
+  "liste": 3620.0,
+  "bizim": 105252,
+  "rakip": {
+   "cafemarkt": 110517.44,
+   "dinamikmarket": 112906.18,
+   "mutbaka": 127120.0,
+   "mutfak10": 110702.76,
+   "mutfak35": 110371.0,
+   "gastropro": 121773.04
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.157,
+   "mutfak35": 1.154,
+   "gastropro": 1.273
+  }
+ },
+ {
+  "sku": "ISM.50.VE.CR",
+  "name": "Dirmak ISM 50-VE CR Paslanmaz Spiral Mikser, 50 L, Hız Kontrollü, 220 V",
+  "liste": 7240.0,
+  "bizim": 210503,
+  "rakip": {
+   "cafemarkt": 221034.88,
+   "dinamikmarket": 225812.36,
+   "mutbaka": 254240.0,
+   "mutfak10": 214175.95,
+   "mutfak35": 219557.0,
+   "gastropro": 229168.27
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.147,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "IBT.42.33",
+  "name": "Dirmak IBT 42-33 Planet Mikser, 40 L, Üç Devirli, 380 V",
+  "liste": 6395.0,
+  "bizim": 185935,
+  "rakip": {
+   "cafemarkt": 195302.46,
+   "dinamikmarket": 199457.19,
+   "mutbaka": 224570.0,
+   "mutfak10": 190040.3,
+   "mutfak35": 186187.0,
+   "gastropro": 203343.12
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.124,
+   "mutfak35": 1.101,
+   "gastropro": 1.203
+  }
+ },
+ {
+  "sku": "IBT.140.VEL.CR",
+  "name": "Dirmak IBT 140-VEL CR Paslanmaz Planet Mikser, 140 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 56600.0,
+  "bizim": 1645645,
+  "rakip": {
+   "cafemarkt": 1728690.67,
+   "dinamikmarket": 1765328.66,
+   "mutbaka": 1987590.0,
+   "mutfak10": 1678581.6,
+   "mutfak35": 1673546.0
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119
+  }
+ },
+ {
+  "sku": "IBT.22.VE",
+  "name": "Dirmak IBT 22-VE Planet Mikser, 20 L, Hız Kontrollü, 220 V",
+  "liste": 4540.0,
+  "bizim": 132000,
+  "rakip": {
+   "cafemarkt": 149775.87,
+   "dinamikmarket": 141600.57,
+   "mutbaka": 159420.0,
+   "mutfak10": 145434.36,
+   "mutfak35": 135514.0,
+   "gastropro": 159977.8
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.212,
+   "mutfak35": 1.129,
+   "gastropro": 1.333
+  }
+ },
+ {
+  "sku": "IBT.200.VEL",
+  "name": "Dirmak IBT 200-VEL Planet Mikser, 200 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 95000.0,
+  "bizim": 2762125,
+  "rakip": {
+   "cafemarkt": 2903144.64,
+   "mutbaka": 3336070.0,
+   "mutfak10": 2818992.0,
+   "mutfak35": 2810535.0
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "mutbaka": 1.329,
+   "mutfak10": 1.123,
+   "mutfak35": 1.119
+  }
+ },
+ {
+  "sku": "IBT.12.VE",
+  "name": "Dirmak IBT 12-VE Planet Mikser, 10 L, Hız Kontrollü, Setüstü, 220 V",
+  "liste": 2490.0,
+  "bizim": 72397,
+  "rakip": {
+   "cafemarkt": 82145.8,
+   "dinamikmarket": 77661.99,
+   "mutbaka": 87440.0,
+   "mutfak10": 79764.66,
+   "mutfak35": 71843.0,
+   "gastropro": 87741.13
+  },
+  "carpan": {
+   "cafemarkt": 1.248,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.212,
+   "mutfak35": 1.092,
+   "gastropro": 1.333
+  }
+ },
+ {
+  "sku": "IBT.80.VEL.CR",
+  "name": "Dirmak IBT 80-VEL CR Paslanmaz Planet Mikser, 80 L, Hız Kontrollü, Asansör Sistemli, 380 V",
+  "liste": 17660.0,
+  "bizim": 513464,
+  "rakip": {
+   "cafemarkt": 539391.08,
+   "dinamikmarket": 550807.49,
+   "mutbaka": 620150.0,
+   "mutfak10": 522653.26,
+   "mutfak35": 521085.0,
+   "gastropro": 548785.92
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.12,
+   "mutfak35": 1.116,
+   "gastropro": 1.176
+  }
+ },
+ {
+  "sku": "IEK.430.S",
+  "name": "Dirmak IEK 430 S Ayaklı Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V",
+  "liste": 2975.0,
+  "bizim": 86498,
+  "rakip": {
+   "cafemarkt": 90723.27,
+   "mutbaka": 104470.0,
+   "mutfak10": 87908.04,
+   "mutfak35": 86768.0,
+   "gastropro": 96698.84
+  },
+  "carpan": {
+   "cafemarkt": 1.154,
+   "mutbaka": 1.329,
+   "mutfak10": 1.118,
+   "mutfak35": 1.103,
+   "gastropro": 1.23
+  }
+ },
+ {
+  "sku": "IBT.140.VEL",
+  "name": "Dirmak IBT 140-VEL Planet Mikser, 140 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 43750.0,
+  "bizim": 1272031,
+  "rakip": {
+   "cafemarkt": 1336106.34,
+   "mutbaka": 1536350.0,
+   "mutfak10": 1297377.0,
+   "mutfak35": 1293485.0
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119
+  }
+ },
+ {
+  "sku": "IBT.42.VE.CR",
+  "name": "Dirmak IBT 42-VE CR Paslanmaz Planet Mikser, 40 L, Hız Kontrollü, 220 V",
+  "liste": 8680.0,
+  "bizim": 252371,
+  "rakip": {
+   "cafemarkt": 265241.85,
+   "dinamikmarket": 270725.31,
+   "mutbaka": 304810.0,
+   "mutfak10": 256468.7,
+   "mutfak35": 255883.0,
+   "gastropro": 274421.51
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.118,
+   "mutfak35": 1.115,
+   "gastropro": 1.196
+  }
+ },
+ {
+  "sku": "IBT.80.VE.CR",
+  "name": "Dirmak IBT 80-VE CR Paslanmaz Planet Mikser, 80 L, Hız Kontrollü, 380 V",
+  "liste": 16200.0,
+  "bizim": 471016,
+  "rakip": {
+   "cafemarkt": 494854.2,
+   "dinamikmarket": 505270.75,
+   "mutbaka": 568880.0,
+   "mutfak10": 479498.4,
+   "mutfak35": 464215.0,
+   "gastropro": 513063.29
+  },
+  "carpan": {
+   "cafemarkt": 1.156,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.12,
+   "mutfak35": 1.084,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "IBT.22.VE.CR",
+  "name": "Dirmak IBT 22-VE CR Paslanmaz Planet Mikser, 20 L, Hız Kontrollü, 220 V",
+  "liste": 6080.0,
+  "bizim": 176776,
+  "rakip": {
+   "cafemarkt": 191013.72,
+   "dinamikmarket": 189632.48,
+   "mutbaka": 213500.0,
+   "mutfak10": 214762.68,
+   "mutfak35": 180532.0,
+   "gastropro": 229796.07
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.336,
+   "mutfak35": 1.123,
+   "gastropro": 1.43
+  }
+ },
+ {
+  "sku": "IBT.32.VE.CR",
+  "name": "Dirmak IBT 32-VE CR Paslanmaz Planet Mikser, 30 L, Hız Kontrollü, 220 V",
+  "liste": 6490.0,
+  "bizim": 188696,
+  "rakip": {
+   "cafemarkt": 203879.93,
+   "mutbaka": 227900.0,
+   "mutfak10": 198387.12,
+   "mutfak35": 184816.0,
+   "gastropro": 212274.22
+  },
+  "carpan": {
+   "cafemarkt": 1.189,
+   "mutbaka": 1.329,
+   "mutfak10": 1.156,
+   "mutfak35": 1.077,
+   "gastropro": 1.237
+  }
+ },
+ {
+  "sku": "IBT.100.VEL",
+  "name": "Dirmak IBT 100-VEL Planet Mikser, 100 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 30900.0,
+  "bizim": 898417,
+  "rakip": {
+   "cafemarkt": 943522.01,
+   "mutbaka": 1085100.0,
+   "mutfak10": 916172.4,
+   "mutfak35": 913424.0,
+   "gastropro": 961981.02
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.118,
+   "gastropro": 1.178
+  }
+ },
+ {
+  "sku": "IBT.80.VEL",
+  "name": "Dirmak IBT 80-VEL Planet Mikser, 80 L, Hız Kontrollü, 220 V",
+  "liste": 14240.0,
+  "bizim": 414028,
+  "rakip": {
+   "cafemarkt": 434811.89,
+   "dinamikmarket": 444139.23,
+   "mutbaka": 500060.0,
+   "mutfak10": 421319.04,
+   "mutfak35": 386976.0,
+   "gastropro": 450811.37
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.119,
+   "mutfak35": 1.028,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "IBT.22.33.CR",
+  "name": "Dirmak IBT 22-33 CR Paslanmaz Planet Mikser, 20 L, Üç Devirli, 380 V",
+  "liste": 5650.0,
+  "bizim": 164274,
+  "rakip": {
+   "cafemarkt": 177487.71,
+   "dinamikmarket": 176220.97,
+   "mutbaka": 198400.0,
+   "mutfak10": 199554.96,
+   "mutfak35": 164054.0,
+   "gastropro": 213523.81
+  },
+  "carpan": {
+   "cafemarkt": 1.188,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.336,
+   "mutfak35": 1.099,
+   "gastropro": 1.43
+  }
+ },
+ {
+  "sku": "DKT.100",
+  "name": "Dirmak DKT 100 Volumetrik Hamur Kesme Makinesi (Kestart), Kesme Aralığı 150-700 g, 380 V",
+  "liste": 14900.0,
+  "bizim": 433218,
+  "rakip": {
+   "cafemarkt": 545329.33,
+   "mutbaka": 660190.0,
+   "mutfak10": 557391.6,
+   "gastropro": 585261.18
+  },
+  "carpan": {
+   "cafemarkt": 1.385,
+   "mutbaka": 1.676,
+   "mutfak10": 1.415,
+   "gastropro": 1.486
+  }
+ },
+ {
+  "sku": "DKT.50",
+  "name": "Dirmak DKT 50 Volumetrik Hamur Kesme Makinesi (Kestart), Kesme Aralığı 50-200 g, 380 V",
+  "liste": 14900.0,
+  "bizim": 433218,
+  "rakip": {
+   "cafemarkt": 545329.33,
+   "mutbaka": 660190.0,
+   "mutfak10": 557391.6,
+   "gastropro": 585261.18
+  },
+  "carpan": {
+   "cafemarkt": 1.385,
+   "mutbaka": 1.676,
+   "mutfak10": 1.415,
+   "gastropro": 1.486
+  }
+ },
+ {
+  "sku": "DKT.200",
+  "name": "Dirmak DKT 200 Volumetrik Hamur Kesme Makinesi (Kestart), Kesme Aralığı 200-1000 g, 380 V",
+  "liste": 14900.0,
+  "bizim": 433218,
+  "rakip": {
+   "cafemarkt": 545329.33,
+   "mutbaka": 660190.0,
+   "mutfak10": 557391.6,
+   "gastropro": 585261.18
+  },
+  "carpan": {
+   "cafemarkt": 1.385,
+   "mutbaka": 1.676,
+   "mutfak10": 1.415,
+   "gastropro": 1.486
+  }
+ },
+ {
+  "sku": "DHY.50",
+  "name": "Dirmak DHY 50 Konik Hamur Yuvarlama Makinesi, Yuvarlama Aralığı 50-200 g, 380 V",
+  "liste": 8850.0,
+  "bizim": 257314,
+  "rakip": {
+   "cafemarkt": 329078.04,
+   "mutbaka": 398570.0,
+   "mutfak10": 336357.0,
+   "gastropro": 359901.99
+  },
+  "carpan": {
+   "cafemarkt": 1.407,
+   "mutbaka": 1.704,
+   "mutfak10": 1.438,
+   "gastropro": 1.539
+  }
+ },
+ {
+  "sku": "DHY.100",
+  "name": "Dirmak DHY 100 Konik Hamur Yuvarlama Makinesi, Yuvarlama Aralığı 80-450 g, 380 V",
+  "liste": 8850.0,
+  "bizim": 257314,
+  "rakip": {
+   "cafemarkt": 329078.04,
+   "mutbaka": 398570.0,
+   "mutfak10": 336357.0,
+   "gastropro": 359901.99
+  },
+  "carpan": {
+   "cafemarkt": 1.407,
+   "mutbaka": 1.704,
+   "mutfak10": 1.438,
+   "gastropro": 1.539
+  }
+ },
+ {
+  "sku": "DHY.300",
+  "name": "Dirmak DHY 300 Konik Hamur Yuvarlama Makinesi, Yuvarlama Aralığı 200-1000 g, 380 V",
+  "liste": 8850.0,
+  "bizim": 257314,
+  "rakip": {
+   "cafemarkt": 329078.04,
+   "mutbaka": 398570.0,
+   "mutfak10": 336357.0,
+   "gastropro": 359901.99
+  },
+  "carpan": {
+   "cafemarkt": 1.407,
+   "mutbaka": 1.704,
+   "mutfak10": 1.438,
+   "gastropro": 1.539
+  }
+ },
+ {
+  "sku": "DKT.50.DP",
+  "name": "Dirmak DKT 50-DP Volumetrik Hamur Kesme Makinesi (Kestart), Çift Pistonlu, Kesme Aralığı 50-200 g, 380 V",
+  "liste": 16000.0,
+  "bizim": 465200,
+  "rakip": {
+   "cafemarkt": 611144.94,
+   "mutbaka": 737440.0,
+   "mutfak10": 625978.08,
+   "gastropro": 657276.98
+  },
+  "carpan": {
+   "cafemarkt": 1.445,
+   "mutbaka": 1.744,
+   "mutfak10": 1.48,
+   "gastropro": 1.554
+  }
+ },
+ {
+  "sku": "DKT.70",
+  "name": "Dirmak DKT 70 Volumetrik Hamur Kesme Makinesi (Kestart), Kesme Aralığı 80-450 g, 380 V",
+  "liste": 14900.0,
+  "bizim": 433218,
+  "rakip": {
+   "cafemarkt": 545329.33,
+   "mutbaka": 660190.0,
+   "mutfak10": 557391.6,
+   "gastropro": 585261.18
+  },
+  "carpan": {
+   "cafemarkt": 1.385,
+   "mutbaka": 1.676,
+   "mutfak10": 1.415,
+   "gastropro": 1.486
+  }
+ },
+ {
+  "sku": "IBT.80.VE",
+  "name": "Dirmak IBT 80-VE Planet Mikser, 80 L, Hız Kontrollü, 380 V",
+  "liste": 13230.0,
+  "bizim": 384662,
+  "rakip": {
+   "cafemarkt": 383924.38,
+   "dinamikmarket": 412637.78,
+   "mutbaka": 464590.0,
+   "mutfak10": 391590.36,
+   "mutfak35": 379123.0,
+   "gastropro": 419001.69
+  },
+  "carpan": {
+   "cafemarkt": 1.098,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.12,
+   "mutfak35": 1.084,
+   "gastropro": 1.198
+  }
+ },
+ {
+  "sku": "PET.50",
+  "name": "Dirmak PET 50 Çatal Tip Hamur Yoğurma Makinesi, 50 L, Tek Devirli, 380 V",
+  "liste": 3275.0,
+  "bizim": 95221,
+  "rakip": {
+   "cafemarkt": 94962.52,
+   "dinamikmarket": 102145.78,
+   "mutbaka": 115000.0,
+   "mutfak10": 100332.74,
+   "mutfak35": 112158.0,
+   "gastropro": 110366.01
+  },
+  "carpan": {
+   "cafemarkt": 1.097,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.328,
+   "mutfak10": 1.159,
+   "mutfak35": 1.296,
+   "gastropro": 1.275
+  }
+ },
+ {
+  "sku": "ISM.60.32S.CR",
+  "name": "Dirmak ISM 60-32S CR Paslanmaz Spiral Mikser, 60 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 10775.0,
+  "bizim": 313283,
+  "rakip": {
+   "mutbaka": 378380.0,
+   "mutfak35": 349505.0
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak35": 1.227
+  }
+ },
+ {
+  "sku": "ISM.75.32S.CR",
+  "name": "Dirmak ISM 75-32S CR Paslanmaz Spiral Mikser, 75 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 11090.0,
+  "bizim": 322442,
+  "rakip": {
+   "cafemarkt": 338480.27,
+   "dinamikmarket": 345892.14,
+   "mutbaka": 389440.0,
+   "mutfak10": 328668.84,
+   "mutfak35": 327683.0,
+   "gastropro": 351675.66
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "dinamikmarket": 1.18,
+   "mutbaka": 1.329,
+   "mutfak10": 1.121,
+   "mutfak35": 1.118,
+   "gastropro": 1.2
+  }
+ },
+ {
+  "sku": "ISM.350.MMX",
+  "name": "Dirmak ISM 350 MMX Mobil Spiral Mikser, 350 L, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 65700.0,
+  "bizim": 1910228,
+  "rakip": {
+   "cafemarkt": 1692401.36,
+   "mutbaka": 2307160.0,
+   "mutfak10": 1791745.92
+  },
+  "carpan": {
+   "cafemarkt": 0.975,
+   "mutbaka": 1.329,
+   "mutfak10": 1.032
+  }
+ },
+ {
+  "sku": "IBT.12.VE.CR",
+  "name": "Dirmak IBT 12-VE CR Paslanmaz Planet Mikser, 10 L, Hız Kontrollü, Setüstü, 220 V",
+  "liste": 3480.0,
+  "bizim": 101182,
+  "rakip": {
+   "mutbaka": 122200.0,
+   "mutfak10": 129080.16,
+   "mutfak35": 103832.0,
+   "gastropro": 141988.18
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.403,
+   "mutfak35": 1.129,
+   "gastropro": 1.544
+  }
+ },
+ {
+  "sku": "IBT.22.VES",
+  "name": "Dirmak IBT 22-VES Planet Mikser, 20 L, Hız Kontrollü, 380 V",
+  "liste": 5200.0,
+  "bizim": 151190,
+  "rakip": {
+   "mutbaka": 182600.0,
+   "mutfak10": 183605.4,
+   "mutfak35": 166573.0,
+   "gastropro": 196457.78
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.336,
+   "mutfak35": 1.212,
+   "gastropro": 1.429
+  }
+ },
+ {
+  "sku": "IBT.22.VES.CR",
+  "name": "Dirmak IBT 22-VES CR Paslanmaz Planet Mikser, 20 L, Hız Kontrollü, 380 V",
+  "liste": 6490.0,
+  "bizim": 188696,
+  "rakip": {
+   "mutbaka": 227900.0,
+   "mutfak10": 229228.56,
+   "mutfak35": 195560.0,
+   "gastropro": 245274.56
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.336,
+   "mutfak35": 1.14,
+   "gastropro": 1.43
+  }
+ },
+ {
+  "sku": "IBT.32.VES",
+  "name": "Dirmak IBT 32-VES Planet Mikser, 30 L, Hız Kontrollü, 380 V",
+  "liste": 5590.0,
+  "bizim": 162529,
+  "rakip": {
+   "mutbaka": 196300.0,
+   "mutfak10": 186566.02,
+   "mutfak35": 177931.0,
+   "gastropro": 199625.64
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.263,
+   "mutfak35": 1.204,
+   "gastropro": 1.351
+  }
+ },
+ {
+  "sku": "IBT.32.VES.CR",
+  "name": "Dirmak IBT 32-VES CR Paslanmaz Planet Mikser, 30 L, Hız Kontrollü, 380 V",
+  "liste": 6920.0,
+  "bizim": 201199,
+  "rakip": {
+   "mutbaka": 243000.0,
+   "mutfak10": 231103.39,
+   "mutfak35": 227445.0,
+   "gastropro": 247280.63
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.263,
+   "mutfak35": 1.243,
+   "gastropro": 1.352
+  }
+ },
+ {
+  "sku": "IBT.42.VES",
+  "name": "Dirmak IBT 42-VES Planet Mikser, 40 L, Hız Kontrollü, 380 V",
+  "liste": 7680.0,
+  "bizim": 223296,
+  "rakip": {
+   "mutbaka": 269690.0,
+   "mutfak10": 249339.17,
+   "mutfak35": 247232.0,
+   "gastropro": 266792.91
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.218,
+   "gastropro": 1.314
+  }
+ },
+ {
+  "sku": "IBT.42.VES.CR",
+  "name": "Dirmak IBT 42-VES CR Paslanmaz Planet Mikser, 40 L, Hız Kontrollü, 380 V",
+  "liste": 9400.0,
+  "bizim": 273305,
+  "rakip": {
+   "mutbaka": 330090.0,
+   "mutfak10": 305098.56,
+   "mutfak35": 301256.0,
+   "gastropro": 326455.46
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.212,
+   "gastropro": 1.314
+  }
+ },
+ {
+  "sku": "IBT.44.VES",
+  "name": "Dirmak IBT 44-VES Planet Mikser, 40 L, Hız Kontrollü, 380 V",
+  "liste": 8950.0,
+  "bizim": 260221,
+  "rakip": {
+   "mutbaka": 287950.0,
+   "mutfak10": 274238.02,
+   "mutfak35": 266142.0,
+   "gastropro": 293434.68
+  },
+  "carpan": {
+   "mutbaka": 1.217,
+   "mutfak10": 1.159,
+   "mutfak35": 1.125,
+   "gastropro": 1.24
+  }
+ },
+ {
+  "sku": "IBT.44.VES.CR",
+  "name": "Dirmak IBT 44-VES CR Paslanmaz Planet Mikser, 40 L, Hız Kontrollü, 380 V",
+  "liste": 11000.0,
+  "bizim": 319825,
+  "rakip": {
+   "mutbaka": 314290.0,
+   "mutfak10": 298435.49,
+   "gastropro": 319325.97
+  },
+  "carpan": {
+   "mutbaka": 1.081,
+   "mutfak10": 1.026,
+   "gastropro": 1.098
+  }
+ },
+ {
+  "sku": "IBT.64.VES",
+  "name": "Dirmak IBT 64-VES Planet Mikser, 60 L, Hız Kontrollü, 380 V",
+  "liste": 8290.0,
+  "bizim": 241032,
+  "rakip": {
+   "mutbaka": 291110.0,
+   "mutfak10": 268977.7,
+   "mutfak35": 266653.0,
+   "gastropro": 287806.14
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.217,
+   "gastropro": 1.313
+  }
+ },
+ {
+  "sku": "IBT.64.VES.CR",
+  "name": "Dirmak IBT 64-VES CR Paslanmaz Planet Mikser, 60 L, Hız Kontrollü, 380 V",
+  "liste": 9570.0,
+  "bizim": 278248,
+  "rakip": {
+   "mutbaka": 336060.0,
+   "mutfak10": 310709.57,
+   "mutfak35": 306878.0,
+   "gastropro": 332459.24
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.213,
+   "gastropro": 1.314
+  }
+ },
+ {
+  "sku": "IBT.66.VES",
+  "name": "Dirmak IBT 66-VES Planet Mikser, 60 L, Hız Kontrollü, 380 V",
+  "liste": 9620.0,
+  "bizim": 279702,
+  "rakip": {
+   "mutbaka": 337820.0,
+   "mutfak10": 321230.21,
+   "mutfak35": 311047.0,
+   "gastropro": 343716.32
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.263,
+   "mutfak35": 1.223,
+   "gastropro": 1.352
+  }
+ },
+ {
+  "sku": "IBT.66.VES.CR",
+  "name": "Dirmak IBT 66-VES CR Paslanmaz Planet Mikser, 60 L, Hız Kontrollü, 380 V",
+  "liste": 12000.0,
+  "bizim": 348900,
+  "rakip": {
+   "mutbaka": 438950.0,
+   "mutfak10": 417318.72,
+   "gastropro": 446531.03
+  },
+  "carpan": {
+   "mutbaka": 1.384,
+   "mutfak10": 1.316,
+   "gastropro": 1.408
+  }
+ },
+ {
+  "sku": "IBT.88.VEL.PLUS",
+  "name": "Dirmak IBT 88-VEL+ Planet Mikser, 80 L, Hız Kontrollü, Asansör Sistemli, 380 V",
+  "liste": 19990.0,
+  "bizim": 581209,
+  "rakip": {
+   "mutbaka": 701980.0,
+   "mutfak10": 648772.8,
+   "gastropro": 681211.44
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "gastropro": 1.289
+  }
+ },
+ {
+  "sku": "IBT.88.VEL.PLUS.CR",
+  "name": "Dirmak IBT 88-VEL+ CR Paslanmaz Planet Mikser, 80 L, Hız Kontrollü, Asansör Sistemli, 380 V",
+  "liste": 26700.0,
+  "bizim": 776303,
+  "rakip": {
+   "mutbaka": 937610.0,
+   "mutfak10": 866199.36,
+   "gastropro": 909509.33
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.227,
+   "gastropro": 1.289
+  }
+ },
+ {
+  "sku": "IBT.100.E",
+  "name": "Dirmak IBT 100 E Planet Mikser, 100 L, Hız Kontrollü, Asansör Sistemli, 380 V",
+  "liste": 22680.0,
+  "bizim": 659422,
+  "rakip": {
+   "mutbaka": 796440.0,
+   "mutfak10": 736444.8,
+   "mutfak35": 708438.0,
+   "gastropro": 773267.04
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.182,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "IBT.120.E",
+  "name": "Dirmak IBT 120 E Planet Mikser, 120 L, Hız Kontrollü, Asansör Sistemli, 380 V",
+  "liste": 24500.0,
+  "bizim": 712338,
+  "rakip": {
+   "mutbaka": 860350.0,
+   "mutfak10": 795360.38,
+   "mutfak35": 765453.0,
+   "gastropro": 835128.4
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.182,
+   "gastropro": 1.29
+  }
+ },
+ {
+  "sku": "IBT.120.VEL",
+  "name": "Dirmak IBT 120-VEL Planet Mikser, 120 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 32660.0,
+  "bizim": 949590,
+  "rakip": {
+   "mutbaka": 1146900.0,
+   "mutfak10": 1060480.51,
+   "mutfak35": 1014772.0
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.176
+  }
+ },
+ {
+  "sku": "IBT.120.VEL.CR",
+  "name": "Dirmak IBT 120-VEL CR Paslanmaz Planet Mikser, 120 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 43740.0,
+  "bizim": 1271741,
+  "rakip": {
+   "mutbaka": 1536000.0,
+   "mutfak10": 1420286.4,
+   "mutfak35": 1352959.0
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.17
+  }
+ },
+ {
+  "sku": "IBT.150.DC.CR",
+  "name": "Dirmak IBT 150 DC CR Paslanmaz Planet Mikser, 150 L, Hız Kontrollü, Dokunmatik Kontrol Panelli, Asansör Sistemli, 380 V",
+  "liste": 94000.0,
+  "bizim": 2733050,
+  "rakip": {
+   "mutbaka": 3300960.0,
+   "mutfak10": 3050985.6,
+   "mutfak35": 2871311.0
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.228,
+   "mutfak35": 1.156
+  }
+ },
+ {
+  "sku": "ISM.35.32.P",
+  "name": "Dirmak ISM 35-32 P Tezgah Altı Spiral Mikser, 35 L, İki Devirli, 380 V",
+  "liste": 4780.0,
+  "bizim": 138978,
+  "rakip": {
+   "mutbaka": 167850.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "ISM.35.VE.P",
+  "name": "Dirmak ISM 35-VE P Tezgah Altı Spiral Mikser, 35 L, Hız Kontrollü, 220 V",
+  "liste": 5460.0,
+  "bizim": 158749,
+  "rakip": {
+   "mutbaka": 191730.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "ISM.50.32.P",
+  "name": "Dirmak ISM 50-32 P Tezgah Altı Spiral Mikser, 50 L, İki Devirli, 380 V",
+  "liste": 5650.0,
+  "bizim": 164274,
+  "rakip": {
+   "mutbaka": 198400.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "ISM.50.VE.P",
+  "name": "Dirmak ISM 50-VE P Tezgah Altı Spiral Mikser, 50 L, Hız Kontrollü, 220 V",
+  "liste": 6400.0,
+  "bizim": 186080,
+  "rakip": {
+   "mutbaka": 224740.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "ISM.55.32",
+  "name": "Dirmak ISM 55-32 Spiral Mikser, 50 L, İki Devirli, 380 V",
+  "liste": 6350.0,
+  "bizim": 184626,
+  "rakip": {
+   "mutbaka": 222990.0,
+   "mutfak10": 205152.48,
+   "gastropro": 219513.15
+  },
+  "carpan": {
+   "mutbaka": 1.329,
+   "mutfak10": 1.222,
+   "gastropro": 1.308
+  }
+ },
+ {
+  "sku": "ISM.20",
+  "name": "Dirmak ISM 20 Spiral Mikser (Eco), 20 L, Tek Devirli, 380 V",
+  "liste": 2400.0,
+  "bizim": 69780,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "ISM.30",
+  "name": "Dirmak ISM 30 Spiral Mikser (Eco), 30 L, Tek Devirli, 380 V",
+  "liste": 2750.0,
+  "bizim": 79956,
+  "rakip": {
+   "cafemarkt": 135260.15
+  },
+  "carpan": {
+   "cafemarkt": 1.861
+  }
+ },
+ {
+  "sku": "ISM.40",
+  "name": "Dirmak ISM 40 Spiral Mikser (Eco), 40 L, Tek Devirli, 380 V",
+  "liste": 3000.0,
+  "bizim": 87226,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "ISM.50",
+  "name": "Dirmak ISM 50 Spiral Mikser (Eco), 50 L, Tek Devirli, 380 V",
+  "liste": 3150.0,
+  "bizim": 91586,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "ISM.1600",
+  "name": "Dirmak ISM 1600 Kaldır Devirli Spiral Mikser, 160-220 cm Devirme Yüksekliği, 380 V",
+  "liste": 38100.0,
+  "bizim": 1107757,
+  "rakip": {
+   "mutbaka": 1479110.0
+  },
+  "carpan": {
+   "mutbaka": 1.469
+  }
+ },
+ {
+  "sku": "ISM.200.32S.SL",
+  "name": "Dirmak ISM 200-32S SL Kaldır Devirli Spiral Mikser, İki Devirli, İki Yöne Dönebilen Kazan, 380 V",
+  "liste": 46670.0,
+  "bizim": 1356930,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "IEKS",
+  "name": "Dirmak IEKS Ekmek Dilimleme Makinesi Standı",
+  "liste": 800.0,
+  "bizim": 23260,
+  "rakip": {
+   "mutbaka": 28090.0
+  },
+  "carpan": {
+   "mutbaka": 1.328
+  }
+ },
+ {
+  "sku": "DHM50050",
+  "name": "Dirmak DHM50050 Setüstü Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 50 cm Bant Uzunluğu, 380 V",
+  "liste": 6000.0,
+  "bizim": 174450,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM50075",
+  "name": "Dirmak DHM50075 Setüstü Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 75 cm Bant Uzunluğu, 380 V",
+  "liste": 5800.0,
+  "bizim": 168635,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM50100",
+  "name": "Dirmak DHM50100 Setüstü Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 100 cm Bant Uzunluğu, 380 V",
+  "liste": 6000.0,
+  "bizim": 174450,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM50050.CR",
+  "name": "Dirmak DHM50050 CR Setüstü Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 50 cm Bant Uzunluğu, 380 V",
+  "liste": 7250.0,
+  "bizim": 210793,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM50075.CR",
+  "name": "Dirmak DHM50075 CR Setüstü Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 75 cm Bant Uzunluğu, 380 V",
+  "liste": 7000.0,
+  "bizim": 203525,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM50100.CR",
+  "name": "Dirmak DHM50100 CR Setüstü Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 100 cm Bant Uzunluğu, 380 V",
+  "liste": 7250.0,
+  "bizim": 210793,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM61100",
+  "name": "Dirmak DHM61100 Setüstü Hamur Açma Makinesi, Boyalı Gövde, 60 cm Bant Genişliği, 110 cm Bant Uzunluğu, 380 V",
+  "liste": 6400.0,
+  "bizim": 186080,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52075",
+  "name": "Dirmak DHM52075 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 75 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 6200.0,
+  "bizim": 180265,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52100",
+  "name": "Dirmak DHM52100 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 100 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 6000.0,
+  "bizim": 174450,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52120",
+  "name": "Dirmak DHM52120 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 50 cm Bant Genişliği, 120 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 6200.0,
+  "bizim": 180265,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52075.CR",
+  "name": "Dirmak DHM52075 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 75 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7850.0,
+  "bizim": 228239,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52100.CR",
+  "name": "Dirmak DHM52100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 100 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7500.0,
+  "bizim": 218063,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM52120.CR",
+  "name": "Dirmak DHM52120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 50 cm Bant Genişliği, 120 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7850.0,
+  "bizim": 228239,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62100",
+  "name": "Dirmak DHM62100 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 60 cm Bant Genişliği, 100 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7300.0,
+  "bizim": 212248,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62120",
+  "name": "Dirmak DHM62120 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 60 cm Bant Genişliği, 120 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7000.0,
+  "bizim": 203525,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62140",
+  "name": "Dirmak DHM62140 Ayaklı Hamur Açma Makinesi, Boyalı Gövde, 60 cm Bant Genişliği, 140 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 7300.0,
+  "bizim": 212248,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62100.CR",
+  "name": "Dirmak DHM62100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 100 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 8500.0,
+  "bizim": 247138,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62120.CR",
+  "name": "Dirmak DHM62120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 120 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 8200.0,
+  "bizim": 238415,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM62140.CR",
+  "name": "Dirmak DHM62140 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 140 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 8500.0,
+  "bizim": 247138,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM60100.CR",
+  "name": "Dirmak DHM60100 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 100 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 9800.0,
+  "bizim": 284935,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM60120.CR",
+  "name": "Dirmak DHM60120 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 120 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 9800.0,
+  "bizim": 284935,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DHM60140.CR",
+  "name": "Dirmak DHM60140 CR Ayaklı Hamur Açma Makinesi, Paslanmaz Gövde, 60 cm Bant Genişliği, 140 cm Bant Uzunluğu, Hız Kontrollü, 220 V",
+  "liste": 9650.0,
+  "bizim": 280574,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DLM",
+  "name": "Dirmak DLM Lokma Tatlısı Makinesi, 220 V",
+  "liste": 2670.0,
+  "bizim": 77630,
+  "rakip": {
+   "mutbaka": 93760.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "DTM",
+  "name": "Dirmak DTM Tulumba Makinesi, 220 V",
+  "liste": 5460.0,
+  "bizim": 158749,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.1",
+  "name": "Dirmak DFM 1 Lokma-Tulumba Pişirme Ünitesi, Tek Hazneli, Elektrikli, Ø 600 mm, 380 V",
+  "liste": 3210.0,
+  "bizim": 93331,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.2",
+  "name": "Dirmak DFM 2 Lokma-Tulumba Pişirme Ünitesi, Çift Hazneli, Elektrikli, Ø 600 mm, 380 V",
+  "liste": 5130.0,
+  "bizim": 149155,
+  "rakip": {
+   "mutbaka": 180140.0
+  },
+  "carpan": {
+   "mutbaka": 1.329
+  }
+ },
+ {
+  "sku": "DFM.3",
+  "name": "Dirmak DFM 3 Lokma-Tulumba Pişirme Ünitesi, Tek Pişirme Haznesi, Çift Şerbetlik, Elektrikli, Ø 600 mm, 380 V",
+  "liste": 4930.0,
+  "bizim": 143340,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.H",
+  "name": "Dirmak DFM H Lokma ve Tulumba Makineleri İçin Taşıma Aparatı",
+  "liste": 975.0,
+  "bizim": 28348,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "ISM.350.MMX.KAZAN",
+  "name": "Dirmak ISM 350 MMX Mobil Mikser Yedek Kazanı",
+  "liste": 13670.0,
+  "bizim": 397456,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.10M",
+  "name": "Dirmak DFM 10M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 4950.0,
+  "bizim": 143921,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.10",
+  "name": "Dirmak DFM 10 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 5500.0,
+  "bizim": 159912,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.02M",
+  "name": "Dirmak DFM 02M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 1600.0,
+  "bizim": 46520,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.04M",
+  "name": "Dirmak DFM 04M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 2200.0,
+  "bizim": 63965,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.06M",
+  "name": "Dirmak DFM 06M Manuel Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 3960.0,
+  "bizim": 115138,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.02",
+  "name": "Dirmak DFM 02 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 1950.0,
+  "bizim": 56696,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.04",
+  "name": "Dirmak DFM 04 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 2460.0,
+  "bizim": 71525,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "DFM.06",
+  "name": "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını",
+  "liste": 4290.0,
+  "bizim": 124732,
+  "rakip": {},
+  "carpan": {}
+ },
+ {
+  "sku": "IEK.430.A",
+  "name": "Dirmak IEK 430 A Self Servis Ekmek Dilimleme Makinesi, Ekmek Genişliği 430 mm, 220 V",
+  "liste": 5995.0,
+  "bizim": 174305,
+  "rakip": {
+   "cafemarkt": 183096.05,
+   "mutbaka": 210520.0,
+   "mutfak10": 177788.7,
+   "mutfak35": 177255.0,
+   "gastropro": 190233.91
+  },
+  "carpan": {
+   "cafemarkt": 1.155,
+   "mutbaka": 1.329,
+   "mutfak10": 1.122,
+   "mutfak35": 1.119,
+   "gastropro": 1.201
+  }
+ }
+]

@@ -247,15 +247,33 @@ def family_desc(kod: str) -> str:
     return FAMILY_DESC.get(fam, "")
 
 
+KAR_MIN, KAR_MAX, KAR_VARSAYILAN = 10, 20, 12
+_RAKIP = None
+
+
+def kar_oran(sku: str) -> int:
+    """Kar % = en ucuz rakip carpaninin %1 altinda, [10, 20] araliginda; rakip verisi yoksa 12.
+    Rakip verisi: compare-dirmak-rakip.py -> scripts/data/dirmak-rakip-karsilastirma.json"""
+    global _RAKIP
+    if _RAKIP is None:
+        p = ROOT / "scripts" / "data" / "dirmak-rakip-karsilastirma.json"
+        _RAKIP = {nk(x["sku"]): x["carpan"] for x in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else {}
+    c = _RAKIP.get(nk(sku)) or {}
+    if not c:
+        return KAR_VARSAYILAN
+    return max(KAR_MIN, min(KAR_MAX, int((min(c.values()) * 0.99 - 1) * 100)))
+
+
 def price_fields(row: dict, liste: float, kur: Decimal) -> int:
-    satis = money(Decimal(str(liste)) * DISC * KAR)
+    kar = kar_oran(row.get("sku", ""))
+    satis = money(Decimal(str(liste)) * DISC * (Decimal(100 + kar) / Decimal(100)))
     net = lira(satis * kur)
     fiyat = lira(Decimal(net) * KDV)
     row["liste_fiyati_eur"] = float(liste)
     row["satis_fiyati_eur"] = float(satis)
     row["satis_eur_indirimli"] = float(satis)
     row["iskonto_oran"] = ISKONTO
-    row["equsto_kar_oran"] = 10
+    row["equsto_kar_oran"] = kar
     row["kur_eur_try"] = float(kur)
     row["kdv_oran"] = 20
     row["fiyat_tl_net"] = net

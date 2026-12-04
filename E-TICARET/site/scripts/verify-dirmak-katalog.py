@@ -56,12 +56,14 @@ for k, eur in raw.items():
         r = rows.get(cand[0]) if cand else None
     if r is None:
         err.append(f"SITEDE YOK: {k}"); continue
-    sat = money(Decimal(str(eur)) * Decimal("0.40") * Decimal("1.10"))
+    kar = Decimal(str(r.get("equsto_kar_oran")))
+    if not (10 <= kar <= 20): err.append(f"KAR ARALIK DISI {r['sku']}: {kar}")
+    sat = money(Decimal(str(eur)) * Decimal("0.40") * (Decimal(100) + kar) / Decimal(100))
     net = lira(sat * KUR)
     tl = lira(Decimal(net) * Decimal("1.20"))
     if r.get("liste_fiyati_eur") != eur: err.append(f"LISTE {r['sku']}: {r.get('liste_fiyati_eur')} != {eur}")
     if r.get("fiyat_tl") != tl: err.append(f"TL {r['sku']}: {r.get('fiyat_tl')} != {tl}")
-    if r.get("iskonto_oran") != 60 or r.get("equsto_kar_oran") != 10: err.append(f"ORAN {r['sku']}")
+    if r.get("iskonto_oran") != 60: err.append(f"ISKONTO {r['sku']}")
     if not str(r.get("price", "")).startswith("₺") or f"{tl:,}".replace(",", ".") not in r["price"]: err.append(f"PRICE METNI {r['sku']}: {r.get('price')}")
     if r.get("fiyat_bekleniyor"): err.append(f"BEKLIYOR {r['sku']}")
     # gorsel
