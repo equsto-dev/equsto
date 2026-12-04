@@ -388,14 +388,13 @@ def main(mode: str) -> None:
     for key, row in existing.items():
         if key in seen:
             continue
-        teklif_fields(row)
-        sk = row["sku"]
-        if sk in SITE_ONLY_IMG:
-            set_images(row, man, SITE_ONLY_IMG[sk])
-        row["teknik_ozellikler"] = [re.sub(r"^Stok:", "Ürün kodu:", str(x)) for x in (row.get("teknik_ozellikler") or [])]
-        row["keywords"] = ["Dirmak", sk, row["name"]]
-        row["specs"] = specs_text(row)
-        teklif.append(sk)
+        # katalogda (fiyat listesi) olmayan eski satirlar siteden kaldirilir
+        for lst in by_dept.values():
+            for i, r in enumerate(lst):
+                if r is row:
+                    del lst[i]
+                    break
+        teklif.append(row["sku"])
 
     print("guncellenen", len(updated), "yeni", len(added), "teklif(listede yok)", len(teklif), "gorselsiz", noimg)
     print("YENI:", added)

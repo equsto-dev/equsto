@@ -1,14 +1,14 @@
 {
-  "version": "2026-12-04T14-56-21",
-  "rebuiltAt": "2026-12-04T14:56:21.390Z",
-  "ekipmanlar": 17358,
-  "withImage": 17187,
+  "version": "2026-12-04T15-07-41",
+  "rebuiltAt": "2026-12-04T15:07:41.401Z",
+  "ekipmanlar": 17342,
+  "withImage": 17171,
   "brands": 135,
   "deptCounts": {
     "araba": 92,
     "davlumbaz": 228,
     "dolap": 793,
-    "hazirlik": 2318,
+    "hazirlik": 2302,
     "unknown": 68,
     "icecek": 565,
     "istif": 284,
@@ -26,5 +26,5 @@
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1699
+  "productsEnStale": 1683
 }
