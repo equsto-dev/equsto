@@ -100,7 +100,7 @@ const depts = { hazirlik: readDept("hazirlik"), servis: readDept("servis"), pisi
 
 /* ---- eski Dirmak ürünleri (ilk çalıştırmada snapshot'a alınır) ---- */
 let oldRows = [];
-for (const d of Object.values(depts)) oldRows.push(...d.rows.filter(isDirmak));
+for (const d of Object.values(depts)) oldRows.push(...d.rows.filter((r) => isDirmak(r) && r.fiyat_kaynak !== KAYNAK));
 let snapshot;
 if (oldRows.length) {
   snapshot = oldRows.map((r) => ({
