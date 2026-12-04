@@ -125,7 +125,7 @@ export async function initTepeplatformCheckout(
   const since = new Date(Date.now() - 30 * 60 * 1000);
   const claimed = await db.$transaction(async (tx) => {
     if (istekId) {
-      await tx.$queryRaw`SELECT pg_advisory_xact_lock(hashtext(${`eqck:${istekId}`}))`;
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`eqck:${istekId}`}))`;
       const existing = await tx.siparis.findFirst({
         where: {
           odemeDurum: "bekliyor",
