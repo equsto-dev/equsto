@@ -6665,131 +6665,17 @@
   {
     "category": "servis",
     "brand": "Sayl",
-    "name": "Sayl Standart Sushi Cuba GN VS6N Sushi Dolabı",
-    "price": "₺99.765,20 KDV dahil",
-    "specs": "Sayl Standart Sushi Cuba GN VS6N Sushi Dolabı\nFiyat (KDV dahil): ₺99.765,20",
-    "images": [
-      "images/catalog/cafemarkt/0b1249777695fb06.jpg"
-    ],
-    "sku": "VS6N",
-    "model": "VS6N",
-    "fiyat_tl": 99765.2,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "Sayl",
-    "dept": "servis",
-    "id": "sayl__vs6n",
-    "equsto_kod": "EQ-SAYL.VS6N",
-    "marka_kodu": "SAYL",
-    "marka_urun_kodu": "VS6N",
-    "urun_kategori": "Servis",
-    "urun_alt_kategori": "Servis",
-    "alt_kategori_1": "servis",
-    "alt_kategori_2": "Servis",
-    "kategori_yolu": [
-      "Servis",
-      "servis"
-    ],
-    "teknik_ozellikler": [
-      "Stok: VS6N",
-      "Kapasite: GN 6 x 1/3-40",
-      "Erişim: Arka",
-      "Isı: +2/+6",
-      "Voltaj /Güç: 230V /180W",
-      "Net Ağırlık: 50 kg.",
-      "Paket Ağırlık: 60 kg.",
-      "Net Ölçüler: 1438x395x245 mm",
-      "Paket Ölçüleri: 1510x477x305 mm"
-    ],
-    "keywords": [
-      "Sayl",
-      "Sayl",
-      "VS6N",
-      "298.VS6N",
-      "Sayl Standart Sushi Cuba GN VS6N Sushi Dolabı"
-    ],
-    "description": "Led aydınlatmalı.\nSürgülü Kapıları kolayca çıkarılabilir ve kolay temizlenebilir.",
-    "image": "images/catalog/cafemarkt/0b1249777695fb06.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Led aydınlatmalı.\nSürgülü Kapıları kolayca çıkarılabilir ve kolay temizlenebilir.",
-    "olculer": {
-      "genislik_mm": 1438,
-      "derinlik_mm": 395,
-      "yukseklik_mm": 245
-    },
-    "olcu_etiket": "1438×395×245 mm"
-  },
-  {
-    "category": "servis",
-    "brand": "Sayl",
-    "name": "Sayl Standart Sushi Cuba GN VS4N Sushi Dolabı",
-    "price": "₺87.197,87 KDV dahil",
-    "specs": "Sayl Standart Sushi Cuba GN VS4N Sushi Dolabı\nFiyat (KDV dahil): ₺87.197,87",
-    "images": [
-      "images/catalog/cafemarkt/cf723106e196cab0.jpg"
-    ],
-    "sku": "VS4N",
-    "model": "VS4N",
-    "fiyat_tl": 87197.87,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "Sayl",
-    "dept": "servis",
-    "id": "sayl__vs4n",
-    "equsto_kod": "EQ-SAYL.VS4N",
-    "marka_kodu": "SAYL",
-    "marka_urun_kodu": "VS4N",
-    "urun_kategori": "Servis",
-    "urun_alt_kategori": "Servis",
-    "alt_kategori_1": "servis",
-    "alt_kategori_2": "Servis",
-    "kategori_yolu": [
-      "Servis",
-      "servis"
-    ],
-    "teknik_ozellikler": [
-      "Stok: VS4N",
-      "Kapasite: GN 4 x 1/3-40",
-      "Erişim: Arka",
-      "Isı: +2/+6",
-      "Voltaj /Güç: 230V /155W",
-      "Net Ağırlık: 45 kg.",
-      "Paket Ağırlık: 55 kg.",
-      "Net Ölçüler: 1085x395x245 mm",
-      "Paket Ölçüleri: 1235x477x305 mm"
-    ],
-    "keywords": [
-      "Sayl",
-      "Sayl",
-      "VS4N",
-      "298.VS4N",
-      "Sayl Standart Sushi Cuba GN VS4N Sushi Dolabı"
-    ],
-    "description": "Led aydınlatmalı.\nSürgülü Kapıları kolayca çıkarılabilir ve kolay temizlenebilir.",
-    "image": "images/catalog/cafemarkt/cf723106e196cab0.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Led aydınlatmalı.\nSürgülü Kapıları kolayca çıkarılabilir ve kolay temizlenebilir.",
-    "olculer": {
-      "genislik_mm": 1085,
-      "derinlik_mm": 395,
-      "yukseklik_mm": 245
-    },
-    "olcu_etiket": "1085×395×245 mm"
-  },
-  {
-    "category": "servis",
-    "brand": "Sayl",
     "name": "Sayl Standart Sushi Cuba GN VS8N Sushi Dolabı",
-    "price": "₺107.112,24 KDV dahil",
-    "specs": "Sayl Standart Sushi Cuba GN VS8N Sushi Dolabı\nFiyat (KDV dahil): ₺107.112,24",
+    "price": "₺68.095,00 KDV dahil",
+    "specs": "Sayl Standart Sushi Cuba GN VS8N Sushi Dolabı\nFiyat (KDV dahil): ₺68.095,00",
     "images": [
       "images/catalog/cafemarkt/b734c495beb7ab71.jpg"
     ],
     "sku": "VS8N",
     "model": "VS8N",
-    "fiyat_tl": 107112.24,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 68095,
+    "kaynak_fiyat_listesi": "atalay-ithal-2023",
+    "fiyat_kaynak": "atalay-ithal-2023",
     "oem_brand": "Sayl",
     "dept": "servis",
     "id": "sayl__vs8n",
@@ -6805,7 +6691,7 @@
       "servis"
     ],
     "teknik_ozellikler": [
-      "Stok: VS8N",
+      "Ürün kodu: VS8N",
       "Kapasite: GN 8 x 1/3-40",
       "Erişim: Arka",
       "Isı: +2/+6",
@@ -6831,22 +6717,32 @@
       "derinlik_mm": 395,
       "yukseklik_mm": 245
     },
-    "olcu_etiket": "1788×395×245 mm"
+    "olcu_etiket": "1788×395×245 mm",
+    "liste_fiyati_eur": 2290.0,
+    "satis_fiyati_eur": 1030.5,
+    "satis_eur_indirimli": 1030.5,
+    "satis_oran": 0.45,
+    "iskonto_oran": 55,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 56746,
+    "para_birimi": "EUR",
+    "pdf_kod": "V8N"
   },
   {
     "category": "servis",
     "brand": "Sayl",
     "name": "Sayl Standart Sushi Cuba GN VS10N Sushi Dolabı",
-    "price": "₺126.833,27 KDV dahil",
-    "specs": "Sayl Standart Sushi Cuba GN VS10N Sushi Dolabı\nFiyat (KDV dahil): ₺126.833,27",
+    "price": "₺82.368,00 KDV dahil",
+    "specs": "Sayl Standart Sushi Cuba GN VS10N Sushi Dolabı\nFiyat (KDV dahil): ₺82.368,00",
     "images": [
       "images/catalog/cafemarkt/e5edb2acefbfa835.jpg"
     ],
     "sku": "VS10N",
     "model": "VS10N",
-    "fiyat_tl": 126833.27,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
+    "fiyat_tl": 82368,
+    "kaynak_fiyat_listesi": "atalay-ithal-2023",
+    "fiyat_kaynak": "atalay-ithal-2023",
     "oem_brand": "Sayl",
     "dept": "servis",
     "id": "sayl__vs10n",
@@ -6862,7 +6758,7 @@
       "servis"
     ],
     "teknik_ozellikler": [
-      "Stok: VS10N",
+      "Ürün kodu: VS10N",
       "Kapasite: GN 10 x 1/3-40",
       "Erişim: Arka",
       "Isı: +2/+6",
@@ -6888,7 +6784,17 @@
       "derinlik_mm": 395,
       "yukseklik_mm": 245
     },
-    "olcu_etiket": "2140×395×245 mm"
+    "olcu_etiket": "2140×395×245 mm",
+    "liste_fiyati_eur": 2770.0,
+    "satis_fiyati_eur": 1246.5,
+    "satis_eur_indirimli": 1246.5,
+    "satis_oran": 0.45,
+    "iskonto_oran": 55,
+    "kur_eur_try": 55.0663,
+    "kdv_oran": 20,
+    "fiyat_tl_net": 68640,
+    "para_birimi": "EUR",
+    "pdf_kod": "V10N"
   },
   {
     "category": "servis",

@@ -1,0 +1,355 @@
+{
+  "kur": 55.0663,
+  "kur_tarih": "04.12.2026",
+  "formul": "liste × 0.45 (%55 iskonto) × kur × 1.20 KDV",
+  "kaynak": "atalay-ithal-2023",
+  "guncellenen": [
+    "ALL",
+    "BUF360",
+    "CK4L",
+    "CK6L",
+    "CPAK.RAA",
+    "CPAK.RAC",
+    "HONDA",
+    "PAK.CAA",
+    "PAK.CAC",
+    "PAK.CCA",
+    "PAK.RAA",
+    "PAK.RAC",
+    "PAK.RCA",
+    "SHK6L",
+    "SK28S",
+    "SK6S",
+    "SK6SP",
+    "SK8S",
+    "SK8SP",
+    "TW",
+    "VS10N",
+    "VS10NP",
+    "VS8N",
+    "VS8NP",
+    "VX2S",
+    "VX3S"
+  ],
+  "kaldirilan": [
+    {
+      "sku": "DOLCE.ED",
+      "name": "Sayl Dolce ED Nötr Teşhir Dolabı",
+      "id": "sayl__dolce-ed",
+      "dept": "hazirlik",
+      "eski_fiyat": 29001.51
+    },
+    {
+      "sku": "DOLCE.EDL",
+      "name": "Sayl Dolce EDL Nötr Teşhir Dolabı",
+      "id": "sayl__dolce-edl",
+      "dept": "hazirlik",
+      "eski_fiyat": 39442.05
+    },
+    {
+      "sku": "VTLG6S",
+      "name": "Sayl Logic Tapas VTLG6S Sushi Dolabı",
+      "id": "sayl__vtlg6s",
+      "dept": "hazirlik",
+      "eski_fiyat": 111945.82
+    },
+    {
+      "sku": "DOLCE.CEDL",
+      "name": "Sayl Dolce CEDL Sıcak Teşhir Dolabı",
+      "id": "sayl__dolce-cedl",
+      "dept": "hazirlik",
+      "eski_fiyat": 52976.09
+    },
+    {
+      "sku": "SK28SP",
+      "name": "Sayl Shark Sushi Dos Pisos SK28SP Sushi Dolabı",
+      "id": "sayl__sk28sp",
+      "dept": "hazirlik",
+      "eski_fiyat": 118712.84
+    },
+    {
+      "sku": "VS4NP",
+      "name": "Sayl Standart Sushi Cuba Plana VS4NP Sushi Dolabı",
+      "id": "sayl__vs4np",
+      "dept": "hazirlik",
+      "eski_fiyat": 89711.34
+    },
+    {
+      "sku": "SHK6",
+      "name": "Sayl Shark Sahara SHK6 Sıcak Teşhir Dolabı",
+      "id": "sayl__shk6",
+      "dept": "hazirlik",
+      "eski_fiyat": 45629.05
+    },
+    {
+      "sku": "DOLCE.CED",
+      "name": "Sayl Dolce CED Sıcak Teşhir Dolabı",
+      "id": "sayl__dolce-ced",
+      "dept": "hazirlik",
+      "eski_fiyat": 42535.55
+    },
+    {
+      "sku": "VV",
+      "name": "Sayl Vela VV Soğuk Teşhir Dolabı",
+      "id": "sayl__vv",
+      "dept": "hazirlik",
+      "eski_fiyat": 137660.49
+    },
+    {
+      "sku": "QBO",
+      "name": "Sayl Qbo-R Soğuk Teşhir Dolabı",
+      "id": "sayl__qbo",
+      "dept": "hazirlik",
+      "eski_fiyat": 169175.47
+    },
+    {
+      "sku": "DOLCE.VD",
+      "name": "Sayl Dolce VD Soğuk Teşhir Dolabı",
+      "id": "sayl__dolce-vd",
+      "dept": "hazirlik",
+      "eski_fiyat": 103632.06
+    },
+    {
+      "sku": "SK26SP",
+      "name": "Sayl Shark Sushi Dos Pisos SK26SP Sushi Dolabı",
+      "id": "sayl__sk26sp",
+      "dept": "hazirlik",
+      "eski_fiyat": 109432.36
+    },
+    {
+      "sku": "VS6NP",
+      "name": "Sayl Standart Sushi Cuba Plana VS6NP Sushi Dolabı",
+      "id": "sayl__vs6np",
+      "dept": "hazirlik",
+      "eski_fiyat": 97058.39
+    },
+    {
+      "sku": "SK26S",
+      "name": "Sayl Shark Sushi Dos Pisos SK26S Sushi Dolabı",
+      "id": "sayl__sk26s",
+      "dept": "hazirlik",
+      "eski_fiyat": 111365.8
+    },
+    {
+      "sku": "VS6N",
+      "name": "Sayl Standart Sushi Cuba GN VS6N Sushi Dolabı",
+      "id": "sayl__vs6n",
+      "dept": "servis",
+      "eski_fiyat": 99765.2
+    },
+    {
+      "sku": "VS4N",
+      "name": "Sayl Standart Sushi Cuba GN VS4N Sushi Dolabı",
+      "id": "sayl__vs4n",
+      "dept": "servis",
+      "eski_fiyat": 87197.87
+    }
+  ],
+  "pdf_sitede_yok": [
+    {
+      "kod": "BLK2",
+      "eur": 3330.0,
+      "sayfa": 74
+    },
+    {
+      "kod": "VMX2",
+      "eur": 3070.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VMX3",
+      "eur": 3470.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX2",
+      "eur": 2090.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX3",
+      "eur": 2300.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CMX2",
+      "eur": 1910.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CMX3",
+      "eur": 2180.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VS2",
+      "eur": 3150.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "VS3",
+      "eur": 3510.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS2S",
+      "eur": 1820.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3S",
+      "eur": 2130.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS2",
+      "eur": 1770.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3",
+      "eur": 2010.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "TBT",
+      "eur": 2380.0,
+      "sayfa": 78
+    },
+    {
+      "kod": "V68",
+      "eur": 2940.0,
+      "sayfa": 80
+    },
+    {
+      "kod": "CK6",
+      "eur": 1150.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK4",
+      "eur": 980.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "SK26",
+      "eur": 2300.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "SHK26L",
+      "eur": 1740.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "CK24L",
+      "eur": 1440.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "CK26L",
+      "eur": 1590.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "S4N",
+      "eur": 1950.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S10N",
+      "eur": 3280.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8N",
+      "eur": 2540.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S10NP",
+      "eur": 3220.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8NP",
+      "eur": 2500.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "CSS4L",
+      "eur": 1460.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "CSS6L",
+      "eur": 1620.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "SHM",
+      "eur": 630.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "C6",
+      "eur": 1040.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4",
+      "eur": 920.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4L",
+      "eur": 1130.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C6L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C24L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C26L",
+      "eur": 1410.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "V26N",
+      "eur": 2320.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V24N",
+      "eur": 2050.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28N",
+      "eur": 2590.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V26NP",
+      "eur": 2270.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28NP",
+      "eur": 2510.0,
+      "sayfa": 87
+    }
+  ],
+  "sayilar": {
+    "guncellenen": 26,
+    "kaldirilan": 16,
+    "pdf_sitede_yok": 40
+  }
+}

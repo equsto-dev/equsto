@@ -1,0 +1,338 @@
+{
+  "kaynak": "C:\\D Disk\\FİYAT LİSTELERİ\\ATALAY  İTHAL 2023-1.pdf",
+  "para_birimi": "EUR",
+  "sayfa_araligi": "71-88",
+  "marka": "Sayl",
+  "urunler": [
+    {
+      "kod": "PAK-CCA",
+      "eur": 7920.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "PAK-CAA",
+      "eur": 8350.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "PAK-CAC",
+      "eur": 7540.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "PAK-RCA",
+      "eur": 7350.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "PAK-RAA",
+      "eur": 7810.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "PAK-RAC",
+      "eur": 7330.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "CPAK-RAC",
+      "eur": 6750.0,
+      "sayfa": 72
+    },
+    {
+      "kod": "CPAK-RAA",
+      "eur": 7170.0,
+      "sayfa": 72
+    },
+    {
+      "kod": "TW",
+      "eur": 3510.0,
+      "sayfa": 73
+    },
+    {
+      "kod": "HONDA",
+      "eur": 2510.0,
+      "sayfa": 73
+    },
+    {
+      "kod": "VX2S",
+      "eur": 3780.0,
+      "sayfa": 74
+    },
+    {
+      "kod": "VX3S",
+      "eur": 4590.0,
+      "sayfa": 74
+    },
+    {
+      "kod": "BLK2",
+      "eur": 3330.0,
+      "sayfa": 74
+    },
+    {
+      "kod": "VMX2",
+      "eur": 3070.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VMX3",
+      "eur": 3470.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX2",
+      "eur": 2090.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX3",
+      "eur": 2300.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CMX2",
+      "eur": 1910.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CMX3",
+      "eur": 2180.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VS2",
+      "eur": 3150.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "VS3",
+      "eur": 3510.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS2S",
+      "eur": 1820.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3S",
+      "eur": 2130.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS2",
+      "eur": 1770.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3",
+      "eur": 2010.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "BUF360",
+      "eur": 4250.0,
+      "sayfa": 77
+    },
+    {
+      "kod": "ALL",
+      "eur": 1750.0,
+      "sayfa": 77
+    },
+    {
+      "kod": "TBT",
+      "eur": 2380.0,
+      "sayfa": 78
+    },
+    {
+      "kod": "SHK6L",
+      "eur": 1560.0,
+      "sayfa": 79
+    },
+    {
+      "kod": "SK6S",
+      "eur": 2770.0,
+      "sayfa": 79
+    },
+    {
+      "kod": "SK8S",
+      "eur": 2960.0,
+      "sayfa": 79
+    },
+    {
+      "kod": "SK6SP",
+      "eur": 2740.0,
+      "sayfa": 79
+    },
+    {
+      "kod": "SK8SP",
+      "eur": 2910.0,
+      "sayfa": 79
+    },
+    {
+      "kod": "V68",
+      "eur": 2940.0,
+      "sayfa": 80
+    },
+    {
+      "kod": "SK28S",
+      "eur": 3180.0,
+      "sayfa": 80
+    },
+    {
+      "kod": "CK6",
+      "eur": 1150.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK4",
+      "eur": 980.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK4L",
+      "eur": 1330.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK6L",
+      "eur": 1470.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "SK26",
+      "eur": 2300.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "SHK26L",
+      "eur": 1740.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "CK24L",
+      "eur": 1440.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "CK26L",
+      "eur": 1590.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "S4N",
+      "eur": 1950.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S10N",
+      "eur": 3280.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8N",
+      "eur": 2540.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S10NP",
+      "eur": 3220.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8NP",
+      "eur": 2500.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "CSS4L",
+      "eur": 1460.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "CSS6L",
+      "eur": 1620.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "SHM",
+      "eur": 630.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "V10N",
+      "eur": 2770.0,
+      "sayfa": 85
+    },
+    {
+      "kod": "V8N",
+      "eur": 2290.0,
+      "sayfa": 85
+    },
+    {
+      "kod": "V8NP",
+      "eur": 2210.0,
+      "sayfa": 85
+    },
+    {
+      "kod": "V10NP",
+      "eur": 2670.0,
+      "sayfa": 85
+    },
+    {
+      "kod": "C6",
+      "eur": 1040.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4",
+      "eur": 920.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4L",
+      "eur": 1130.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C6L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C24L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C26L",
+      "eur": 1410.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "V26N",
+      "eur": 2320.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V24N",
+      "eur": 2050.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28N",
+      "eur": 2590.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V26NP",
+      "eur": 2270.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28NP",
+      "eur": 2510.0,
+      "sayfa": 87
+    }
+  ]
+}
