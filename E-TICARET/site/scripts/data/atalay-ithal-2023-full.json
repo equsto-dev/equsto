@@ -1,0 +1,2652 @@
+{
+  "kaynak": "C:\\D Disk\\FİYAT LİSTELERİ\\ATALAY  İTHAL 2023-1.pdf",
+  "para_birimi": "EUR",
+  "urunler": [
+    {
+      "kod": "XF-003",
+      "eur": 1030.0,
+      "sayfa": 21,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XF-013",
+      "eur": 1110.0,
+      "sayfa": 21,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XF-023",
+      "eur": 1190.0,
+      "sayfa": 21,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XF-043",
+      "eur": 2090.0,
+      "sayfa": 21,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XFT-193",
+      "eur": 2850.0,
+      "sayfa": 22,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XLT-193",
+      "eur": 2080.0,
+      "sayfa": 22,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XB-613 G",
+      "eur": 7530.0,
+      "sayfa": 23,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XB-693",
+      "eur": 5700.0,
+      "sayfa": 23,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XB-813 G",
+      "eur": 10380.0,
+      "sayfa": 24,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XB-893",
+      "eur": 8240.0,
+      "sayfa": 24,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XB-1083",
+      "eur": 16800.0,
+      "sayfa": 25,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XCB-1001",
+      "eur": 2690.0,
+      "sayfa": 26,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XL-1003",
+      "eur": 6200.0,
+      "sayfa": 26,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XL-413",
+      "eur": 3140.0,
+      "sayfa": 26,
+      "kaynak": "ocr-unox"
+    },
+    {
+      "kod": "XEBDC-01EU-C",
+      "eur": 4440.0,
+      "sayfa": 28,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBDC-01EU-D",
+      "eur": 5310.0,
+      "sayfa": 28,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBDC-02EU-C",
+      "eur": 4910.0,
+      "sayfa": 28,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBDC-02EU-D",
+      "eur": 5860.0,
+      "sayfa": 28,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XUC-001",
+      "eur": 400.0,
+      "sayfa": 28,
+      "kaynak": "kit-inline"
+    },
+    {
+      "kod": "XEBC-04EU-E1RM",
+      "eur": 7450.0,
+      "sayfa": 29,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-04EU-EPRM",
+      "eur": 9030.0,
+      "sayfa": 30,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-06EU-E1RM",
+      "eur": 9270.0,
+      "sayfa": 31,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-06EU-EPRM",
+      "eur": 12680.0,
+      "sayfa": 32,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-06EU-GPRM",
+      "eur": 13790.0,
+      "sayfa": 32,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-10EU-E1RM",
+      "eur": 13470.0,
+      "sayfa": 33,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-10EU-EPRM",
+      "eur": 18070.0,
+      "sayfa": 34,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBC-10EU-GPRM",
+      "eur": 19020.0,
+      "sayfa": 34,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBHC-HCEU",
+      "eur": 2900.0,
+      "sayfa": 35,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBPC-08EU-B",
+      "eur": 3330.0,
+      "sayfa": 35,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBPC-12EU-B",
+      "eur": 3490.0,
+      "sayfa": 35,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBL-16EU-E1RS",
+      "eur": 22980.0,
+      "sayfa": 36,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBL-16EU-GPRS",
+      "eur": 35970.0,
+      "sayfa": 37,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBL-16EU-YPRS",
+      "eur": 31690.0,
+      "sayfa": 37,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEAHL-HCFL",
+      "eur": 2770.0,
+      "sayfa": 38,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBPL-16EU-D",
+      "eur": 6970.0,
+      "sayfa": 38,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEBTL-16EU",
+      "eur": 2470.0,
+      "sayfa": 38,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-393",
+      "eur": 4280.0,
+      "sayfa": 41,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-593",
+      "eur": 5700.0,
+      "sayfa": 42,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-893",
+      "eur": 8240.0,
+      "sayfa": 43,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-1093",
+      "eur": 16800.0,
+      "sayfa": 44,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-4093",
+      "eur": 23450.0,
+      "sayfa": 44,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XCV-1001",
+      "eur": 2820.0,
+      "sayfa": 45,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XCV-4001",
+      "eur": 3220.0,
+      "sayfa": 45,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0311-E1RM",
+      "eur": 6180.0,
+      "sayfa": 47,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0311-EPRM",
+      "eur": 7290.0,
+      "sayfa": 47,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0511-E1RM",
+      "eur": 7290.0,
+      "sayfa": 48,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0511-EPRM",
+      "eur": 8870.0,
+      "sayfa": 49,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0511-GPRM",
+      "eur": 10540.0,
+      "sayfa": 49,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0711-E1RM",
+      "eur": 9510.0,
+      "sayfa": 50,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0711-EPRM",
+      "eur": 12600.0,
+      "sayfa": 51,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0711-GPRM",
+      "eur": 13630.0,
+      "sayfa": 51,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1011-E1RM",
+      "eur": 12040.0,
+      "sayfa": 52,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1011-EPRM",
+      "eur": 16800.0,
+      "sayfa": 53,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1011-GPRM",
+      "eur": 18460.0,
+      "sayfa": 53,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVHC-HC11",
+      "eur": 2770.0,
+      "sayfa": 54,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVL-2011-E1RS",
+      "eur": 22500.0,
+      "sayfa": 55,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVL-2011-GPRS",
+      "eur": 35500.0,
+      "sayfa": 56,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVL-2011-YPRS",
+      "eur": 31380.0,
+      "sayfa": 56,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVTL-2011",
+      "eur": 2580.0,
+      "sayfa": 57,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0621-EPRM",
+      "eur": 18220.0,
+      "sayfa": 58,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0621-GPRM",
+      "eur": 20360.0,
+      "sayfa": 58,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1021-EPRM",
+      "eur": 24880.0,
+      "sayfa": 59,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1021-GPRM",
+      "eur": 27260.0,
+      "sayfa": 59,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVHC-HC21",
+      "eur": 3390.0,
+      "sayfa": 60,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVL-2021-GPRS",
+      "eur": 47460.0,
+      "sayfa": 61,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVL-2021-YPRS",
+      "eur": 42150.0,
+      "sayfa": 61,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVTL-2021",
+      "eur": 3040.0,
+      "sayfa": 62,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECC-0523-E1RM",
+      "eur": 7290.0,
+      "sayfa": 63,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECC-0523-EPRM",
+      "eur": 8480.0,
+      "sayfa": 63,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECC-0513-EPRM",
+      "eur": 9430.0,
+      "sayfa": 64,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECC-1013-EPRM",
+      "eur": 18070.0,
+      "sayfa": 64,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECHC-HC13",
+      "eur": 2630.0,
+      "sayfa": 65,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XECHC-HC23",
+      "eur": 2630.0,
+      "sayfa": 65,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0511-EZRM",
+      "eur": 5390.0,
+      "sayfa": 66,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-0711-EZRM",
+      "eur": 7050.0,
+      "sayfa": 66,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEVC-1011-EZRM",
+      "eur": 9510.0,
+      "sayfa": 66,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEEC-1011-EPR",
+      "eur": 11090.0,
+      "sayfa": 68,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEEC-1013-EPR",
+      "eur": 11090.0,
+      "sayfa": 68,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XEEC-10HS-EPR",
+      "eur": 5700.0,
+      "sayfa": 68,
+      "kaynak": "table"
+    },
+    {
+      "kod": "Arka",
+      "eur": 7540.0,
+      "sayfa": 71,
+      "kaynak": "table"
+    },
+    {
+      "kod": "PAK-CAA",
+      "eur": 8350.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "PAK-CAC",
+      "eur": 7540.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "PAK-CCA",
+      "eur": 7920.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "PAK-RAA",
+      "eur": 7810.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "PAK-RAC",
+      "eur": 7330.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "PAK-RCA",
+      "eur": 7350.0,
+      "sayfa": 71,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CPAK-RAA",
+      "eur": 7170.0,
+      "sayfa": 72,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CPAK-RAC",
+      "eur": 6750.0,
+      "sayfa": 72,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "HONDA",
+      "eur": 2510.0,
+      "sayfa": 73,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "TW",
+      "eur": 3510.0,
+      "sayfa": 73,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "BLK2",
+      "eur": 3330.0,
+      "sayfa": 74,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "VX2S",
+      "eur": 3780.0,
+      "sayfa": 74,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "VX3S",
+      "eur": 4590.0,
+      "sayfa": 74,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CMX2",
+      "eur": 1910.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CMX3",
+      "eur": 2180.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CSMX2",
+      "eur": 2090.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CSMX3",
+      "eur": 2300.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "Tepsisiz",
+      "eur": 2090.0,
+      "sayfa": 75,
+      "kaynak": "table"
+    },
+    {
+      "kod": "VMX2",
+      "eur": 3070.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "VMX3",
+      "eur": 3470.0,
+      "sayfa": 75,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CS2",
+      "eur": 1770.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CS2S",
+      "eur": 1820.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CS3",
+      "eur": 2010.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CS3S",
+      "eur": 2130.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "VS2",
+      "eur": 3150.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "VS3",
+      "eur": 3510.0,
+      "sayfa": 76,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "ALL",
+      "eur": 1750.0,
+      "sayfa": 77,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "BUF360",
+      "eur": 4250.0,
+      "sayfa": 77,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "Ledli",
+      "eur": 4250.0,
+      "sayfa": 77,
+      "kaynak": "table"
+    },
+    {
+      "kod": "TBT",
+      "eur": 2380.0,
+      "sayfa": 78,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SHK6L",
+      "eur": 1560.0,
+      "sayfa": 79,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK6S",
+      "eur": 2770.0,
+      "sayfa": 79,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK6SP",
+      "eur": 2740.0,
+      "sayfa": 79,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK8S",
+      "eur": 2960.0,
+      "sayfa": 79,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK8SP",
+      "eur": 2910.0,
+      "sayfa": 79,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK28S",
+      "eur": 3180.0,
+      "sayfa": 80,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V68",
+      "eur": 2940.0,
+      "sayfa": 80,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK4",
+      "eur": 980.0,
+      "sayfa": 81,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK4L",
+      "eur": 1330.0,
+      "sayfa": 81,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK6",
+      "eur": 1150.0,
+      "sayfa": 81,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK6L",
+      "eur": 1470.0,
+      "sayfa": 81,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SK26",
+      "eur": 2300.0,
+      "sayfa": 81,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK24L",
+      "eur": 1440.0,
+      "sayfa": 82,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CK26L",
+      "eur": 1590.0,
+      "sayfa": 82,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "SHK26L",
+      "eur": 1740.0,
+      "sayfa": 82,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "S10N",
+      "eur": 3280.0,
+      "sayfa": 83,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "S10NP",
+      "eur": 3220.0,
+      "sayfa": 83,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "S4N",
+      "eur": 1950.0,
+      "sayfa": 83,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "S8N",
+      "eur": 2540.0,
+      "sayfa": 83,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "S8NP",
+      "eur": 2500.0,
+      "sayfa": 83,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CSS4L",
+      "eur": 1460.0,
+      "sayfa": 84,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "CSS6L",
+      "eur": 1620.0,
+      "sayfa": 84,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "Ledsiz",
+      "eur": 630.0,
+      "sayfa": 84,
+      "kaynak": "table"
+    },
+    {
+      "kod": "SHM",
+      "eur": 630.0,
+      "sayfa": 84,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V10N",
+      "eur": 2770.0,
+      "sayfa": 85,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V10NP",
+      "eur": 2670.0,
+      "sayfa": 85,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V8N",
+      "eur": 2290.0,
+      "sayfa": 85,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V8NP",
+      "eur": 2210.0,
+      "sayfa": 85,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C24L",
+      "eur": 1290.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C26L",
+      "eur": 1410.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C4",
+      "eur": 920.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C4L",
+      "eur": 1130.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C6",
+      "eur": 1040.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "C6L",
+      "eur": 1290.0,
+      "sayfa": 86,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V24N",
+      "eur": 2050.0,
+      "sayfa": 87,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V26N",
+      "eur": 2320.0,
+      "sayfa": 87,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V26NP",
+      "eur": 2270.0,
+      "sayfa": 87,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V28N",
+      "eur": 2590.0,
+      "sayfa": 87,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "V28NP",
+      "eur": 2510.0,
+      "sayfa": 87,
+      "kaynak": "sayl"
+    },
+    {
+      "kod": "NO 55 BF",
+      "eur": 1850.0,
+      "sayfa": 89,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 75",
+      "eur": 2420.0,
+      "sayfa": 89,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 01 BAR",
+      "eur": 2490.0,
+      "sayfa": 90,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 06 A",
+      "eur": 1270.0,
+      "sayfa": 90,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 43 N",
+      "eur": 2215.0,
+      "sayfa": 90,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 63",
+      "eur": 6140.0,
+      "sayfa": 90,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 11",
+      "eur": 660.0,
+      "sayfa": 91,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 11 C",
+      "eur": 910.0,
+      "sayfa": 91,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 10",
+      "eur": 1140.0,
+      "sayfa": 92,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 70",
+      "eur": 1585.0,
+      "sayfa": 92,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 28",
+      "eur": 5090.0,
+      "sayfa": 93,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 50",
+      "eur": 2560.0,
+      "sayfa": 93,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 65",
+      "eur": 7630.0,
+      "sayfa": 94,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 68",
+      "eur": 4800.0,
+      "sayfa": 94,
+      "kaynak": "table"
+    },
+    {
+      "kod": "13000 rpm-50 Hz. /  16000 rpm-60Hz",
+      "eur": 700.0,
+      "sayfa": 95,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 37",
+      "eur": 1850.0,
+      "sayfa": 95,
+      "kaynak": "table"
+    },
+    {
+      "kod": "15000 rpm / 50-60 Hz",
+      "eur": 3040.0,
+      "sayfa": 96,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 66",
+      "eur": 2120.0,
+      "sayfa": 96,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 09",
+      "eur": 1560.0,
+      "sayfa": 97,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 53",
+      "eur": 2120.0,
+      "sayfa": 97,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 54 N",
+      "eur": 1045.0,
+      "sayfa": 97,
+      "kaynak": "table"
+    },
+    {
+      "kod": "NO 02",
+      "eur": 1560.0,
+      "sayfa": 98,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP S/2",
+      "eur": 4910.0,
+      "sayfa": 101,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP S/2 Tall Cup",
+      "eur": 5100.0,
+      "sayfa": 101,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP S/3",
+      "eur": 8300.0,
+      "sayfa": 101,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP A/2",
+      "eur": 5850.0,
+      "sayfa": 102,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP A/2 Tall Cup",
+      "eur": 6040.0,
+      "sayfa": 102,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E98 UP A/3",
+      "eur": 9450.0,
+      "sayfa": 102,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 S/1 Legend",
+      "eur": 11210.0,
+      "sayfa": 103,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 S/2 Legend",
+      "eur": 13760.0,
+      "sayfa": 103,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 S/3 Legend",
+      "eur": 16310.0,
+      "sayfa": 103,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 A/1 Jubilè",
+      "eur": 13480.0,
+      "sayfa": 104,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 A/2 Jubilè",
+      "eur": 16630.0,
+      "sayfa": 104,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 A/1 Jubilè White&Wood",
+      "eur": 13870.0,
+      "sayfa": 105,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E61 A/2 Jubilè White&Wood",
+      "eur": 17630.0,
+      "sayfa": 105,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 A/2 Touch Blue Pearl",
+      "eur": 28100.0,
+      "sayfa": 107,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 A/3 Touch Blue Pearl",
+      "eur": 32300.0,
+      "sayfa": 107,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 A/2 Touch Black",
+      "eur": 26900.0,
+      "sayfa": 108,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 A/3 Touch Black",
+      "eur": 31100.0,
+      "sayfa": 108,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 E A/2 5 Button Bakır",
+      "eur": 24730.0,
+      "sayfa": 109,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 E A/3 5 Button Bakır",
+      "eur": 28960.0,
+      "sayfa": 109,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 E A/2 5 Button Siyah",
+      "eur": 23300.0,
+      "sayfa": 110,
+      "kaynak": "table"
+    },
+    {
+      "kod": "E71 E A/3 5 Button Siyah",
+      "eur": 27300.0,
+      "sayfa": 110,
+      "kaynak": "table"
+    },
+    {
+      "kod": "BR9C",
+      "eur": 1320.0,
+      "sayfa": 115,
+      "kaynak": "table"
+    },
+    {
+      "kod": "FRI8L",
+      "eur": 4220.0,
+      "sayfa": 115,
+      "kaynak": "table"
+    },
+    {
+      "kod": "SCALDATAZZE",
+      "eur": 3190.0,
+      "sayfa": 115,
+      "kaynak": "table"
+    },
+    {
+      "kod": "LEO 55",
+      "eur": 850.0,
+      "sayfa": 119,
+      "kaynak": "table"
+    },
+    {
+      "kod": "M2E",
+      "eur": 720.0,
+      "sayfa": 119,
+      "kaynak": "table"
+    },
+    {
+      "kod": "C18",
+      "eur": 2200.0,
+      "sayfa": 121,
+      "kaynak": "table"
+    },
+    {
+      "kod": "MC6",
+      "eur": 730.0,
+      "sayfa": 122,
+      "kaynak": "table"
+    },
+    {
+      "kod": "MC7",
+      "eur": 980.0,
+      "sayfa": 122,
+      "kaynak": "table"
+    },
+    {
+      "kod": "Manuel",
+      "eur": 3310.0,
+      "sayfa": 122,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F4-C10",
+      "eur": 510.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F4D-C10",
+      "eur": 990.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F4P-C10",
+      "eur": 490.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F4T-C10",
+      "eur": 1450.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F6-C10",
+      "eur": 460.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F6D-C10",
+      "eur": 880.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F6P-C10",
+      "eur": 440.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "F6T-C10",
+      "eur": 1310.0,
+      "sayfa": 124,
+      "kaynak": "table"
+    },
+    {
+      "kod": "A5-C18",
+      "eur": 510.0,
+      "sayfa": 125,
+      "kaynak": "table"
+    },
+    {
+      "kod": "08208 - CAM POT",
+      "eur": 40.0,
+      "sayfa": 127,
+      "kaynak": "table"
+    },
+    {
+      "kod": "08420 - PASLANMAZ TERMOS",
+      "eur": 80.0,
+      "sayfa": 127,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10380 - EXCELSO",
+      "eur": 630.0,
+      "sayfa": 127,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10385 - EXCELSO T",
+      "eur": 680.0,
+      "sayfa": 127,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10419 - TERMOS",
+      "eur": 210.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10502 - M100",
+      "eur": 1050.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10522 - MT100",
+      "eur": 910.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10537 - MT100 V",
+      "eur": 1130.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10587 - MT200 V",
+      "eur": 1810.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10592 - M21",
+      "eur": 240.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "10597 - M22",
+      "eur": 410.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "50241 - KONTEYNER",
+      "eur": 490.0,
+      "sayfa": 128,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005390 - CB 2x5",
+      "eur": 5820.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005391 - CB 1x5 R",
+      "eur": 4560.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005392 - CB 1x5 L",
+      "eur": 4560.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005398 - CB 2x10",
+      "eur": 6960.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005399 - CB 1x10 R",
+      "eur": 5410.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005400 - CB 1x10 L",
+      "eur": 5410.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005406 - CB 2x20",
+      "eur": 8620.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005407 - CB 1x20 R",
+      "eur": 6670.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005408 - CB 1x20 L",
+      "eur": 6670.0,
+      "sayfa": 129,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005394 - CB 2x5 W",
+      "eur": 7400.0,
+      "sayfa": 130,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005402 - CB 2x10 W",
+      "eur": 8320.0,
+      "sayfa": 130,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005410 - CB 2x20 W",
+      "eur": 9990.0,
+      "sayfa": 130,
+      "kaynak": "table"
+    },
+    {
+      "kod": "18225 W",
+      "eur": 8890.0,
+      "sayfa": 130,
+      "kaynak": "table"
+    },
+    {
+      "kod": "18375 W",
+      "eur": 11750.0,
+      "sayfa": 130,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005364 - CN5E",
+      "eur": 1010.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005365 - CN10E",
+      "eur": 1250.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1005366 - CN20E",
+      "eur": 1600.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "1007177 - CN40E",
+      "eur": 2420.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "50084 - MPW-3",
+      "eur": 1200.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "50087 - MPW-6",
+      "eur": 2130.0,
+      "sayfa": 131,
+      "kaynak": "table"
+    },
+    {
+      "kod": "Medikal",
+      "eur": 6040.0,
+      "sayfa": 141,
+      "kaynak": "table"
+    },
+    {
+      "kod": "400257",
+      "eur": 2838.0,
+      "sayfa": 149,
+      "kaynak": "table"
+    },
+    {
+      "kod": "402278",
+      "eur": 1787.0,
+      "sayfa": 149,
+      "kaynak": "table"
+    },
+    {
+      "kod": "402279",
+      "eur": 1981.0,
+      "sayfa": 149,
+      "kaynak": "table"
+    },
+    {
+      "kod": "402294",
+      "eur": 1923.0,
+      "sayfa": 149,
+      "kaynak": "table"
+    },
+    {
+      "kod": "402295",
+      "eur": 2116.0,
+      "sayfa": 149,
+      "kaynak": "table"
+    },
+    {
+      "kod": "505089",
+      "eur": 5532.0,
+      "sayfa": 150,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600889",
+      "eur": 2344.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600891",
+      "eur": 3031.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600895",
+      "eur": 3084.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600898",
+      "eur": 3724.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600899",
+      "eur": 6764.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "Wok",
+      "eur": 3688.0,
+      "sayfa": 151,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240200",
+      "eur": 5986.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240201",
+      "eur": 7460.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240202",
+      "eur": 8621.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240203",
+      "eur": 15586.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240204",
+      "eur": 18109.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240205",
+      "eur": 5291.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240206",
+      "eur": 6740.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240207",
+      "eur": 7714.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240208",
+      "eur": 14781.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "240209",
+      "eur": 16854.0,
+      "sayfa": 152,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218820-ELEKTR‹K",
+      "eur": 9076.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218821-ELEKTR‹K",
+      "eur": 13100.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218822-ELEKTR‹K",
+      "eur": 10883.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218823-ELEKTR‹K",
+      "eur": 16290.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218824-ELEKTR‹K",
+      "eur": 22638.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218825-ELEKTR‹K",
+      "eur": 29757.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218860-LPG",
+      "eur": 12339.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218861-LPG",
+      "eur": 16969.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218862-LPG",
+      "eur": 14097.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218863-LPG",
+      "eur": 20537.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218864-LPG",
+      "eur": 27437.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218865-LPG",
+      "eur": 36926.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218880-NG",
+      "eur": 12098.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218881-NG",
+      "eur": 16636.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218882-NG",
+      "eur": 13817.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218883-NG",
+      "eur": 20128.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218884-NG",
+      "eur": 26901.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218885-NG",
+      "eur": 36200.0,
+      "sayfa": 153,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218720-ELEKTR‹K",
+      "eur": 12527.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218721-ELEKTR‹K",
+      "eur": 16573.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218722-ELEKTR‹K",
+      "eur": 14656.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218723-ELEKTR‹K",
+      "eur": 19847.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218724-ELEKTR‹K",
+      "eur": 27297.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218725-ELEKTR‹K",
+      "eur": 34945.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218760-LPG",
+      "eur": 15857.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218761-LPG",
+      "eur": 20455.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218762-LPG",
+      "eur": 18098.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218763-LPG",
+      "eur": 23430.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218764-LPG",
+      "eur": 32272.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218765-LPG",
+      "eur": 42390.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218780-NG",
+      "eur": 15546.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218781-NG",
+      "eur": 20054.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218782-NG",
+      "eur": 17744.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218783-NG",
+      "eur": 24041.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218784-NG",
+      "eur": 31636.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218785-NG",
+      "eur": 41557.0,
+      "sayfa": 154,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218920-ELEKTR‹K",
+      "eur": 8170.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218921-ELEKTR‹K",
+      "eur": 11238.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218922-ELEKTR‹K",
+      "eur": 9773.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218923-ELEKTR‹K",
+      "eur": 14743.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218924-ELEKTR‹K",
+      "eur": 20362.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218925-ELEKTR‹K",
+      "eur": 26683.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218960-LPG",
+      "eur": 10349.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218961-LPG",
+      "eur": 13687.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218962-LPG",
+      "eur": 11903.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218963-LPG",
+      "eur": 17477.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218964-LPG",
+      "eur": 23238.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218965-LPG",
+      "eur": 31198.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218980-NG",
+      "eur": 10144.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218981-NG",
+      "eur": 13419.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218982-NG",
+      "eur": 11669.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218983-NG",
+      "eur": 17140.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218984-NG",
+      "eur": 22786.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218985-NG",
+      "eur": 30587.0,
+      "sayfa": 155,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218620-ELEKTR‹K",
+      "eur": 9651.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218621-ELEKTR‹K",
+      "eur": 12232.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218622-ELEKTR‹K",
+      "eur": 11328.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218623-ELEKTR‹K",
+      "eur": 16964.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218624-ELEKTR‹K",
+      "eur": 23366.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218625-ELEKTR‹K",
+      "eur": 30193.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218660-LPG",
+      "eur": 11914.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218661-LPG",
+      "eur": 14787.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218662-LPG",
+      "eur": 13690.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218663-LPG",
+      "eur": 19384.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218664-LPG",
+      "eur": 26297.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218665-LPG",
+      "eur": 33995.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218680-NG",
+      "eur": 11816.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218681-NG",
+      "eur": 14642.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218682-NG",
+      "eur": 13564.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218683-NG",
+      "eur": 19005.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218684-NG",
+      "eur": 25805.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "218685-NG",
+      "eur": 34675.0,
+      "sayfa": 156,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110544",
+      "eur": 14647.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110545",
+      "eur": 14647.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110547",
+      "eur": 19500.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110549",
+      "eur": 24710.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110555",
+      "eur": 40814.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110557",
+      "eur": 39440.0,
+      "sayfa": 157,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110568",
+      "eur": 1586.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110573",
+      "eur": 1595.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110815",
+      "eur": 2534.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110832",
+      "eur": 7151.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110833",
+      "eur": 11434.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110834",
+      "eur": 17248.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110835",
+      "eur": 17958.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "110836",
+      "eur": 5887.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "111153",
+      "eur": 2107.0,
+      "sayfa": 158,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600970",
+      "eur": 1363.0,
+      "sayfa": 161,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600972",
+      "eur": 1929.0,
+      "sayfa": 161,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650196",
+      "eur": 273.0,
+      "sayfa": 161,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650197",
+      "eur": 680.0,
+      "sayfa": 161,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600419",
+      "eur": 2266.0,
+      "sayfa": 162,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600423",
+      "eur": 2870.0,
+      "sayfa": 162,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600424",
+      "eur": 2846.0,
+      "sayfa": 162,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650093",
+      "eur": 1187.0,
+      "sayfa": 162,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600411",
+      "eur": 3152.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600412",
+      "eur": 3509.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600413",
+      "eur": 5691.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600414",
+      "eur": 5507.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600415",
+      "eur": 3534.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650094",
+      "eur": 756.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650109",
+      "eur": 895.0,
+      "sayfa": 163,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600959",
+      "eur": 1513.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600960",
+      "eur": 1324.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600965",
+      "eur": 1608.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600967",
+      "eur": 2174.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603431",
+      "eur": 5628.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603432",
+      "eur": 5929.0,
+      "sayfa": 164,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600443",
+      "eur": 2165.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600444",
+      "eur": 2552.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600445",
+      "eur": 2564.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600446",
+      "eur": 2730.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600448",
+      "eur": 2825.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600450",
+      "eur": 2882.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600453",
+      "eur": 2922.0,
+      "sayfa": 165,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600091 (K120S)",
+      "eur": 8791.0,
+      "sayfa": 166,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600092(K180S)",
+      "eur": 9605.0,
+      "sayfa": 166,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600093 (KE120S)",
+      "eur": 8843.0,
+      "sayfa": 166,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600094(KE180S)",
+      "eur": 10305.0,
+      "sayfa": 166,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600974",
+      "eur": 1702.0,
+      "sayfa": 167,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600976",
+      "eur": 1513.0,
+      "sayfa": 167,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600981",
+      "eur": 1796.0,
+      "sayfa": 167,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600984",
+      "eur": 2364.0,
+      "sayfa": 167,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600431",
+      "eur": 3921.0,
+      "sayfa": 168,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600434",
+      "eur": 3948.0,
+      "sayfa": 168,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600437",
+      "eur": 3964.0,
+      "sayfa": 168,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600314",
+      "eur": 672.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600320",
+      "eur": 680.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600321",
+      "eur": 689.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600329",
+      "eur": 696.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600392",
+      "eur": 680.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603464",
+      "eur": 489.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603465",
+      "eur": 509.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603676",
+      "eur": 659.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603677",
+      "eur": 682.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650057",
+      "eur": 277.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "650108",
+      "eur": 334.0,
+      "sayfa": 169,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600322",
+      "eur": 752.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600324",
+      "eur": 781.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600330",
+      "eur": 765.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600331",
+      "eur": 765.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600332",
+      "eur": 801.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600336",
+      "eur": 774.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600337",
+      "eur": 818.0,
+      "sayfa": 170,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600136 - BEYAZ",
+      "eur": 1351.0,
+      "sayfa": 171,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600137",
+      "eur": 2320.0,
+      "sayfa": 171,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600139",
+      "eur": 2724.0,
+      "sayfa": 171,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603797 - S‹YAH",
+      "eur": 1313.0,
+      "sayfa": 171,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600141-XBM10",
+      "eur": 5326.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600142-XBE10",
+      "eur": 4484.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600145 - XBM20 - Setüstü",
+      "eur": 6577.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600150 - XBM20 - Standlı",
+      "eur": 6874.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600155 - XBE20 - Setüstü",
+      "eur": 6617.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600157 - XBE20 - Standlı",
+      "eur": 6892.0,
+      "sayfa": 172,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600163-XBM30",
+      "eur": 7369.0,
+      "sayfa": 173,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600167-XBE30",
+      "eur": 7769.0,
+      "sayfa": 173,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600175-MBE40",
+      "eur": 12390.0,
+      "sayfa": 173,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600176-MBE40",
+      "eur": 13428.0,
+      "sayfa": 173,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600177-BMX60",
+      "eur": 21112.0,
+      "sayfa": 174,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600181-BMXE60",
+      "eur": 23606.0,
+      "sayfa": 174,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600182-XBE60",
+      "eur": 24470.0,
+      "sayfa": 174,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600186-BMXE80",
+      "eur": 26495.0,
+      "sayfa": 174,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600187-XBE80",
+      "eur": 27404.0,
+      "sayfa": 174,
+      "kaynak": "table"
+    },
+    {
+      "kod": "602184",
+      "eur": 4195.0,
+      "sayfa": 175,
+      "kaynak": "table"
+    },
+    {
+      "kod": "602185",
+      "eur": 4581.0,
+      "sayfa": 175,
+      "kaynak": "table"
+    },
+    {
+      "kod": "602186",
+      "eur": 5691.0,
+      "sayfa": 175,
+      "kaynak": "table"
+    },
+    {
+      "kod": "602187",
+      "eur": 7187.0,
+      "sayfa": 175,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600521",
+      "eur": 2480.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600522",
+      "eur": 2911.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600523",
+      "eur": 4391.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "600524",
+      "eur": 1375.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "601524-LVA100",
+      "eur": 11452.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603354-EL40",
+      "eur": 3293.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "603651-ELX65",
+      "eur": 4835.0,
+      "sayfa": 176,
+      "kaynak": "table"
+    },
+    {
+      "kod": "XV-513 G",
+      "eur": 7530.0,
+      "sayfa": 42,
+      "kaynak": "manual"
+    },
+    {
+      "kod": "XV-813 G",
+      "eur": 10380.0,
+      "sayfa": 43,
+      "kaynak": "manual"
+    }
+  ]
+}

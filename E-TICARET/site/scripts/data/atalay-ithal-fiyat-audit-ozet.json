@@ -1,0 +1,91 @@
+{
+  "hedef_formul": "liste × 0.50 (= %55 iskonto × %10 kâr) × TCMB EUR × %20 KDV",
+  "kur": 55.0663,
+  "kur_tarih": "04.12.2026",
+  "sonuc": {
+    "sayl_045_duzeltilmeli": {
+      "adet": 26,
+      "aciklama": "Simdi liste×0.45; hedef liste×0.50. Uygulanmadi, sadece rapor.",
+      "ornekler": [
+        {
+          "sku": "TW",
+          "liste_eur": 3510.0,
+          "simdi_tl": 104372,
+          "hedef_050_tl": 115969,
+          "artis_tl": 11597
+        },
+        {
+          "sku": "SK6S",
+          "liste_eur": 2770.0,
+          "simdi_tl": 82368,
+          "hedef_050_tl": 91520,
+          "artis_tl": 9152
+        },
+        {
+          "sku": "SK6SP",
+          "liste_eur": 2740.0,
+          "simdi_tl": 81476,
+          "hedef_050_tl": 90529,
+          "artis_tl": 9053
+        },
+        {
+          "sku": "PAK.CAA",
+          "liste_eur": 8350.0,
+          "simdi_tl": 248294,
+          "hedef_050_tl": 275882,
+          "artis_tl": 27588
+        },
+        {
+          "sku": "CPAK.RAC",
+          "liste_eur": 6750.0,
+          "simdi_tl": 200717,
+          "hedef_050_tl": 223019,
+          "artis_tl": 22302
+        },
+        {
+          "sku": "CPAK.RAA",
+          "liste_eur": 7170.0,
+          "simdi_tl": 213205,
+          "hedef_050_tl": 236896,
+          "artis_tl": 23691
+        },
+        {
+          "sku": "SK8S",
+          "liste_eur": 2960.0,
+          "simdi_tl": 88018,
+          "hedef_050_tl": 97798,
+          "artis_tl": 9780
+        },
+        {
+          "sku": "CK6L",
+          "liste_eur": 1470.0,
+          "simdi_tl": 43711,
+          "hedef_050_tl": 48569,
+          "artis_tl": 4858
+        }
+      ],
+      "toplam_artis_tl_ornek_medyan": 10506
+    },
+    "atalay_ithal_2023_oran_050": {
+      "adet": 77,
+      "aciklama": "Satis zaten liste×0.50. TL farki yalnizca eski kur (55.6488) vs guncel (55.0663).",
+      "kur_farki_tl_medyan": 3324,
+      "markalar": [
+        "Unox",
+        "Öztiryakiler Endüstriyel Mutfak"
+      ]
+    },
+    "atalay_2025_ithal_cafemarkt": {
+      "adet": 205,
+      "aciklama": "Fiyat Cafemarkt KDV dahil × 0.97; PDF liste×0.50 formulu kullanilmiyor. liste_fiyati_eur Cafemarkt tersine hesabi.",
+      "markalar": [
+        "Animo",
+        "Dito Sama",
+        "Faema",
+        "Santos"
+      ]
+    }
+  },
+  "toplam_site_atalay_ithal": 308,
+  "pdf_2023_parse_urun": 292
+}

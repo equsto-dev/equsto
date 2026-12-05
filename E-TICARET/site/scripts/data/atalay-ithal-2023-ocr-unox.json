@@ -1,0 +1,19 @@
+{
+  "note": "Sayfa 21-26 metin cekilmedi; katalog goruntusunden elle okundu",
+  "urunler": [
+    {"kod": "XF-003", "eur": 1030.0, "sayfa": 21},
+    {"kod": "XF-013", "eur": 1110.0, "sayfa": 21},
+    {"kod": "XF-023", "eur": 1190.0, "sayfa": 21},
+    {"kod": "XF-043", "eur": 2090.0, "sayfa": 21},
+    {"kod": "XFT-193", "eur": 2850.0, "sayfa": 22},
+    {"kod": "XLT-193", "eur": 2080.0, "sayfa": 22},
+    {"kod": "XB-693", "eur": 5700.0, "sayfa": 23},
+    {"kod": "XB-613 G", "eur": 7530.0, "sayfa": 23},
+    {"kod": "XB-893", "eur": 8240.0, "sayfa": 24},
+    {"kod": "XB-813 G", "eur": 10380.0, "sayfa": 24},
+    {"kod": "XB-1083", "eur": 16800.0, "sayfa": 25},
+    {"kod": "XL-413", "eur": 3140.0, "sayfa": 26},
+    {"kod": "XL-1003", "eur": 6200.0, "sayfa": 26},
+    {"kod": "XCB-1001", "eur": 2690.0, "sayfa": 26}
+  ]
+}

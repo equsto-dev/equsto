@@ -1,0 +1,3280 @@
+{
+  "kur": 55.0663,
+  "kur_tarih": "04.12.2026",
+  "formul": "liste × 0.50 (%55 iskonto × %10 kâr) × kur × 1.20 KDV",
+  "kaynak_pdf": "C:\\D Disk\\EQUSTO-ONE\\repo\\E-TICARET\\site\\scripts\\data\\atalay-ithal-2023-full.json",
+  "guncellenen": [
+    {
+      "sku": "058.NO.11",
+      "brand": "Santos",
+      "pdf_kod": "NO 11",
+      "liste_eur": 660.0,
+      "fiyat_tl": 21806
+    },
+    {
+      "sku": "058.NO.11.C",
+      "brand": "Santos",
+      "pdf_kod": "NO 11 C",
+      "liste_eur": 910.0,
+      "fiyat_tl": 30066
+    },
+    {
+      "sku": "058.NO.10",
+      "brand": "Santos",
+      "pdf_kod": "NO 10",
+      "liste_eur": 1140.0,
+      "fiyat_tl": 37666
+    },
+    {
+      "sku": "058.NO.70",
+      "brand": "Santos",
+      "pdf_kod": "NO 70",
+      "liste_eur": 1585.0,
+      "fiyat_tl": 52368
+    },
+    {
+      "sku": "058.NO.50",
+      "brand": "Santos",
+      "pdf_kod": "NO 50",
+      "liste_eur": 2560.0,
+      "fiyat_tl": 84582
+    },
+    {
+      "sku": "058.NO.28",
+      "brand": "Santos",
+      "pdf_kod": "NO 28",
+      "liste_eur": 5090.0,
+      "fiyat_tl": 168173
+    },
+    {
+      "sku": "058.NO.68",
+      "brand": "Santos",
+      "pdf_kod": "NO 68",
+      "liste_eur": 4800.0,
+      "fiyat_tl": 158591
+    },
+    {
+      "sku": "058.NO.65",
+      "brand": "Santos",
+      "pdf_kod": "NO 65",
+      "liste_eur": 7630.0,
+      "fiyat_tl": 252094
+    },
+    {
+      "sku": "058.NO.37",
+      "brand": "Santos",
+      "pdf_kod": "NO 37",
+      "liste_eur": 1850.0,
+      "fiyat_tl": 61123
+    },
+    {
+      "sku": "058.NO.53",
+      "brand": "Santos",
+      "pdf_kod": "NO 53",
+      "liste_eur": 2120.0,
+      "fiyat_tl": 70044
+    },
+    {
+      "sku": "058.NO.54",
+      "brand": "Santos",
+      "pdf_kod": "NO 54 N",
+      "liste_eur": 1045.0,
+      "fiyat_tl": 34526
+    },
+    {
+      "sku": "058.NO.02",
+      "brand": "Santos",
+      "pdf_kod": "NO 02",
+      "liste_eur": 1560.0,
+      "fiyat_tl": 51542
+    },
+    {
+      "sku": "199.08208",
+      "brand": "Animo",
+      "pdf_kod": "08208 - CAM POT",
+      "liste_eur": 40.0,
+      "fiyat_tl": 1321
+    },
+    {
+      "sku": "208.600970",
+      "brand": "Dito Sama",
+      "pdf_kod": "600970",
+      "liste_eur": 1363.0,
+      "fiyat_tl": 45034
+    },
+    {
+      "sku": "208.600972",
+      "brand": "Dito Sama",
+      "pdf_kod": "600972",
+      "liste_eur": 1929.0,
+      "fiyat_tl": 63733
+    },
+    {
+      "sku": "208.650196",
+      "brand": "Dito Sama",
+      "pdf_kod": "650196",
+      "liste_eur": 273.0,
+      "fiyat_tl": 9020
+    },
+    {
+      "sku": "208.650197",
+      "brand": "Dito Sama",
+      "pdf_kod": "650197",
+      "liste_eur": 680.0,
+      "fiyat_tl": 22468
+    },
+    {
+      "sku": "208.600419",
+      "brand": "Dito Sama",
+      "pdf_kod": "600419",
+      "liste_eur": 2266.0,
+      "fiyat_tl": 74868
+    },
+    {
+      "sku": "208.600423",
+      "brand": "Dito Sama",
+      "pdf_kod": "600423",
+      "liste_eur": 2870.0,
+      "fiyat_tl": 94824
+    },
+    {
+      "sku": "208.600424",
+      "brand": "Dito Sama",
+      "pdf_kod": "600424",
+      "liste_eur": 2846.0,
+      "fiyat_tl": 94031
+    },
+    {
+      "sku": "208.600411",
+      "brand": "Dito Sama",
+      "pdf_kod": "600411",
+      "liste_eur": 3152.0,
+      "fiyat_tl": 104141
+    },
+    {
+      "sku": "208.600412",
+      "brand": "Dito Sama",
+      "pdf_kod": "600412",
+      "liste_eur": 3509.0,
+      "fiyat_tl": 115937
+    },
+    {
+      "sku": "208.600415",
+      "brand": "Dito Sama",
+      "pdf_kod": "600415",
+      "liste_eur": 3534.0,
+      "fiyat_tl": 116762
+    },
+    {
+      "sku": "208.600413",
+      "brand": "Dito Sama",
+      "pdf_kod": "600413",
+      "liste_eur": 5691.0,
+      "fiyat_tl": 188029
+    },
+    {
+      "sku": "208.600414",
+      "brand": "Dito Sama",
+      "pdf_kod": "600414",
+      "liste_eur": 5507.0,
+      "fiyat_tl": 181950
+    },
+    {
+      "sku": "208.650109",
+      "brand": "Dito Sama",
+      "pdf_kod": "650109",
+      "liste_eur": 895.0,
+      "fiyat_tl": 29570
+    },
+    {
+      "sku": "208.650094",
+      "brand": "Dito Sama",
+      "pdf_kod": "650094",
+      "liste_eur": 756.0,
+      "fiyat_tl": 24978
+    },
+    {
+      "sku": "208.600960",
+      "brand": "Dito Sama",
+      "pdf_kod": "600960",
+      "liste_eur": 1324.0,
+      "fiyat_tl": 43745
+    },
+    {
+      "sku": "208.600959",
+      "brand": "Dito Sama",
+      "pdf_kod": "600959",
+      "liste_eur": 1513.0,
+      "fiyat_tl": 49990
+    },
+    {
+      "sku": "208.600965",
+      "brand": "Dito Sama",
+      "pdf_kod": "600965",
+      "liste_eur": 1608.0,
+      "fiyat_tl": 53128
+    },
+    {
+      "sku": "208.600967",
+      "brand": "Dito Sama",
+      "pdf_kod": "600967",
+      "liste_eur": 2174.0,
+      "fiyat_tl": 71828
+    },
+    {
+      "sku": "208.600443",
+      "brand": "Dito Sama",
+      "pdf_kod": "600443",
+      "liste_eur": 2165.0,
+      "fiyat_tl": 71531
+    },
+    {
+      "sku": "208.600445",
+      "brand": "Dito Sama",
+      "pdf_kod": "600445",
+      "liste_eur": 2564.0,
+      "fiyat_tl": 84714
+    },
+    {
+      "sku": "208.600446",
+      "brand": "Dito Sama",
+      "pdf_kod": "600446",
+      "liste_eur": 2730.0,
+      "fiyat_tl": 90198
+    },
+    {
+      "sku": "208.600444",
+      "brand": "Dito Sama",
+      "pdf_kod": "600444",
+      "liste_eur": 2552.0,
+      "fiyat_tl": 84318
+    },
+    {
+      "sku": "208.600448",
+      "brand": "Dito Sama",
+      "pdf_kod": "600448",
+      "liste_eur": 2825.0,
+      "fiyat_tl": 93337
+    },
+    {
+      "sku": "208.600450",
+      "brand": "Dito Sama",
+      "pdf_kod": "600450",
+      "liste_eur": 2882.0,
+      "fiyat_tl": 95221
+    },
+    {
+      "sku": "208.600453",
+      "brand": "Dito Sama",
+      "pdf_kod": "600453",
+      "liste_eur": 2922.0,
+      "fiyat_tl": 96542
+    },
+    {
+      "sku": "208.600091",
+      "brand": "Dito Sama",
+      "pdf_kod": "600091 (K120S)",
+      "liste_eur": 8791.0,
+      "fiyat_tl": 290453
+    },
+    {
+      "sku": "208.600092",
+      "brand": "Dito Sama",
+      "pdf_kod": "600092(K180S)",
+      "liste_eur": 9605.0,
+      "fiyat_tl": 317347
+    },
+    {
+      "sku": "208.600093",
+      "brand": "Dito Sama",
+      "pdf_kod": "600093 (KE120S)",
+      "liste_eur": 8843.0,
+      "fiyat_tl": 292171
+    },
+    {
+      "sku": "208.600976",
+      "brand": "Dito Sama",
+      "pdf_kod": "600976",
+      "liste_eur": 1513.0,
+      "fiyat_tl": 49990
+    },
+    {
+      "sku": "208.600974",
+      "brand": "Dito Sama",
+      "pdf_kod": "600974",
+      "liste_eur": 1702.0,
+      "fiyat_tl": 56233
+    },
+    {
+      "sku": "208.600981",
+      "brand": "Dito Sama",
+      "pdf_kod": "600981",
+      "liste_eur": 1796.0,
+      "fiyat_tl": 59340
+    },
+    {
+      "sku": "208.600984",
+      "brand": "Dito Sama",
+      "pdf_kod": "600984",
+      "liste_eur": 2364.0,
+      "fiyat_tl": 78106
+    },
+    {
+      "sku": "208.600434",
+      "brand": "Dito Sama",
+      "pdf_kod": "600434",
+      "liste_eur": 3948.0,
+      "fiyat_tl": 130441
+    },
+    {
+      "sku": "208.600437",
+      "brand": "Dito Sama",
+      "pdf_kod": "600437",
+      "liste_eur": 3964.0,
+      "fiyat_tl": 130969
+    },
+    {
+      "sku": "208.600431",
+      "brand": "Dito Sama",
+      "pdf_kod": "600431",
+      "liste_eur": 3921.0,
+      "fiyat_tl": 129548
+    },
+    {
+      "sku": "208.603464",
+      "brand": "Dito Sama",
+      "pdf_kod": "603464",
+      "liste_eur": 489.0,
+      "fiyat_tl": 16157
+    },
+    {
+      "sku": "208.600314",
+      "brand": "Dito Sama",
+      "pdf_kod": "600314",
+      "liste_eur": 672.0,
+      "fiyat_tl": 22202
+    },
+    {
+      "sku": "208.650057",
+      "brand": "Dito Sama",
+      "pdf_kod": "650057",
+      "liste_eur": 277.0,
+      "fiyat_tl": 9152
+    },
+    {
+      "sku": "208.650108",
+      "brand": "Dito Sama",
+      "pdf_kod": "650108",
+      "liste_eur": 334.0,
+      "fiyat_tl": 11035
+    },
+    {
+      "sku": "208.603465",
+      "brand": "Dito Sama",
+      "pdf_kod": "603465",
+      "liste_eur": 509.0,
+      "fiyat_tl": 16817
+    },
+    {
+      "sku": "208.603676",
+      "brand": "Dito Sama",
+      "pdf_kod": "603676",
+      "liste_eur": 659.0,
+      "fiyat_tl": 21773
+    },
+    {
+      "sku": "208.650057",
+      "brand": "Dito Sama",
+      "pdf_kod": "650057",
+      "liste_eur": 277.0,
+      "fiyat_tl": 9152
+    },
+    {
+      "sku": "208.600320",
+      "brand": "Dito Sama",
+      "pdf_kod": "600320",
+      "liste_eur": 680.0,
+      "fiyat_tl": 22468
+    },
+    {
+      "sku": "208.600392",
+      "brand": "Dito Sama",
+      "pdf_kod": "600392",
+      "liste_eur": 680.0,
+      "fiyat_tl": 22468
+    },
+    {
+      "sku": "208.600321",
+      "brand": "Dito Sama",
+      "pdf_kod": "600321",
+      "liste_eur": 689.0,
+      "fiyat_tl": 22764
+    },
+    {
+      "sku": "208.600329",
+      "brand": "Dito Sama",
+      "pdf_kod": "600329",
+      "liste_eur": 696.0,
+      "fiyat_tl": 22996
+    },
+    {
+      "sku": "208.600322",
+      "brand": "Dito Sama",
+      "pdf_kod": "600322",
+      "liste_eur": 752.0,
+      "fiyat_tl": 24846
+    },
+    {
+      "sku": "208.600336",
+      "brand": "Dito Sama",
+      "pdf_kod": "600336",
+      "liste_eur": 774.0,
+      "fiyat_tl": 25573
+    },
+    {
+      "sku": "208.600330",
+      "brand": "Dito Sama",
+      "pdf_kod": "600330",
+      "liste_eur": 765.0,
+      "fiyat_tl": 25276
+    },
+    {
+      "sku": "208.600324",
+      "brand": "Dito Sama",
+      "pdf_kod": "600324",
+      "liste_eur": 781.0,
+      "fiyat_tl": 25804
+    },
+    {
+      "sku": "208.600331",
+      "brand": "Dito Sama",
+      "pdf_kod": "600331",
+      "liste_eur": 765.0,
+      "fiyat_tl": 25276
+    },
+    {
+      "sku": "208.600332",
+      "brand": "Dito Sama",
+      "pdf_kod": "600332",
+      "liste_eur": 801.0,
+      "fiyat_tl": 26465
+    },
+    {
+      "sku": "208.600337",
+      "brand": "Dito Sama",
+      "pdf_kod": "600337",
+      "liste_eur": 818.0,
+      "fiyat_tl": 27026
+    },
+    {
+      "sku": "208.600137",
+      "brand": "Dito Sama",
+      "pdf_kod": "600137",
+      "liste_eur": 2320.0,
+      "fiyat_tl": 76652
+    },
+    {
+      "sku": "208.603797",
+      "brand": "Dito Sama",
+      "pdf_kod": "603797 - S‹YAH",
+      "liste_eur": 1313.0,
+      "fiyat_tl": 43381
+    },
+    {
+      "sku": "208.600139",
+      "brand": "Dito Sama",
+      "pdf_kod": "600139",
+      "liste_eur": 2724.0,
+      "fiyat_tl": 90000
+    },
+    {
+      "sku": "208.600142",
+      "brand": "Dito Sama",
+      "pdf_kod": "600142-XBE10",
+      "liste_eur": 4484.0,
+      "fiyat_tl": 148151
+    },
+    {
+      "sku": "208.600155",
+      "brand": "Dito Sama",
+      "pdf_kod": "600155 - XBE20 - Setüstü",
+      "liste_eur": 6617.0,
+      "fiyat_tl": 218624
+    },
+    {
+      "sku": "208.600141",
+      "brand": "Dito Sama",
+      "pdf_kod": "600141-XBM10",
+      "liste_eur": 5326.0,
+      "fiyat_tl": 175970
+    },
+    {
+      "sku": "208.600157",
+      "brand": "Dito Sama",
+      "pdf_kod": "600157 - XBE20 - Standlı",
+      "liste_eur": 6892.0,
+      "fiyat_tl": 227710
+    },
+    {
+      "sku": "208.600145",
+      "brand": "Dito Sama",
+      "pdf_kod": "600145 - XBM20 - Setüstü",
+      "liste_eur": 6577.0,
+      "fiyat_tl": 217303
+    },
+    {
+      "sku": "208.600150",
+      "brand": "Dito Sama",
+      "pdf_kod": "600150 - XBM20 - Standlı",
+      "liste_eur": 6874.0,
+      "fiyat_tl": 227116
+    },
+    {
+      "sku": "208.600167",
+      "brand": "Dito Sama",
+      "pdf_kod": "600167-XBE30",
+      "liste_eur": 7769.0,
+      "fiyat_tl": 256686
+    },
+    {
+      "sku": "208.600175",
+      "brand": "Dito Sama",
+      "pdf_kod": "600175-MBE40",
+      "liste_eur": 12390.0,
+      "fiyat_tl": 409363
+    },
+    {
+      "sku": "208.600163",
+      "brand": "Dito Sama",
+      "pdf_kod": "600163-XBM30",
+      "liste_eur": 7369.0,
+      "fiyat_tl": 243470
+    },
+    {
+      "sku": "208.600176",
+      "brand": "Dito Sama",
+      "pdf_kod": "600176-MBE40",
+      "liste_eur": 13428.0,
+      "fiyat_tl": 443658
+    },
+    {
+      "sku": "208.600187",
+      "brand": "Dito Sama",
+      "pdf_kod": "600187-XBE80",
+      "liste_eur": 27404.0,
+      "fiyat_tl": 905422
+    },
+    {
+      "sku": "208.600177",
+      "brand": "Dito Sama",
+      "pdf_kod": "600177-BMX60",
+      "liste_eur": 21112.0,
+      "fiyat_tl": 697536
+    },
+    {
+      "sku": "208.600186",
+      "brand": "Dito Sama",
+      "pdf_kod": "600186-BMXE80",
+      "liste_eur": 26495.0,
+      "fiyat_tl": 875389
+    },
+    {
+      "sku": "208.600181",
+      "brand": "Dito Sama",
+      "pdf_kod": "600181-BMXE60",
+      "liste_eur": 23606.0,
+      "fiyat_tl": 779938
+    },
+    {
+      "sku": "208.600182",
+      "brand": "Dito Sama",
+      "pdf_kod": "600182-XBE60",
+      "liste_eur": 24470.0,
+      "fiyat_tl": 808483
+    },
+    {
+      "sku": "208.602184",
+      "brand": "Dito Sama",
+      "pdf_kod": "602184",
+      "liste_eur": 4195.0,
+      "fiyat_tl": 138602
+    },
+    {
+      "sku": "208.600524",
+      "brand": "Dito Sama",
+      "pdf_kod": "600524",
+      "liste_eur": 1375.0,
+      "fiyat_tl": 45430
+    },
+    {
+      "sku": "208.603354",
+      "brand": "Dito Sama",
+      "pdf_kod": "603354-EL40",
+      "liste_eur": 3293.0,
+      "fiyat_tl": 108800
+    },
+    {
+      "sku": "208.600521",
+      "brand": "Dito Sama",
+      "pdf_kod": "600521",
+      "liste_eur": 2480.0,
+      "fiyat_tl": 81938
+    },
+    {
+      "sku": "208.600522",
+      "brand": "Dito Sama",
+      "pdf_kod": "600522",
+      "liste_eur": 2911.0,
+      "fiyat_tl": 96179
+    },
+    {
+      "sku": "208.600523",
+      "brand": "Dito Sama",
+      "pdf_kod": "600523",
+      "liste_eur": 4391.0,
+      "fiyat_tl": 145078
+    },
+    {
+      "sku": "208.603651",
+      "brand": "Dito Sama",
+      "pdf_kod": "603651-ELX65",
+      "liste_eur": 4835.0,
+      "fiyat_tl": 159748
+    },
+    {
+      "sku": "208.601524",
+      "brand": "Dito Sama",
+      "pdf_kod": "601524-LVA100",
+      "liste_eur": 11452.0,
+      "fiyat_tl": 378372
+    },
+    {
+      "sku": "TW",
+      "brand": "Sayl",
+      "pdf_kod": "TW",
+      "liste_eur": 3510.0,
+      "fiyat_tl": 115969
+    },
+    {
+      "sku": "SK6S",
+      "brand": "Sayl",
+      "pdf_kod": "SK6S",
+      "liste_eur": 2770.0,
+      "fiyat_tl": 91520
+    },
+    {
+      "sku": "SK6SP",
+      "brand": "Sayl",
+      "pdf_kod": "SK6SP",
+      "liste_eur": 2740.0,
+      "fiyat_tl": 90529
+    },
+    {
+      "sku": "PAK.CAA",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-CAA",
+      "liste_eur": 8350.0,
+      "fiyat_tl": 275882
+    },
+    {
+      "sku": "CPAK.RAC",
+      "brand": "Sayl",
+      "pdf_kod": "CPAK-RAC",
+      "liste_eur": 6750.0,
+      "fiyat_tl": 223019
+    },
+    {
+      "sku": "CPAK.RAA",
+      "brand": "Sayl",
+      "pdf_kod": "CPAK-RAA",
+      "liste_eur": 7170.0,
+      "fiyat_tl": 236896
+    },
+    {
+      "sku": "SK8S",
+      "brand": "Sayl",
+      "pdf_kod": "SK8S",
+      "liste_eur": 2960.0,
+      "fiyat_tl": 97798
+    },
+    {
+      "sku": "CK6L",
+      "brand": "Sayl",
+      "pdf_kod": "CK6L",
+      "liste_eur": 1470.0,
+      "fiyat_tl": 48569
+    },
+    {
+      "sku": "CK4L",
+      "brand": "Sayl",
+      "pdf_kod": "CK4L",
+      "liste_eur": 1330.0,
+      "fiyat_tl": 43943
+    },
+    {
+      "sku": "VS8NP",
+      "brand": "Sayl",
+      "pdf_kod": "V8NP",
+      "liste_eur": 2210.0,
+      "fiyat_tl": 73018
+    },
+    {
+      "sku": "VS10NP",
+      "brand": "Sayl",
+      "pdf_kod": "V10NP",
+      "liste_eur": 2670.0,
+      "fiyat_tl": 88217
+    },
+    {
+      "sku": "PAK.RCA",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-RCA",
+      "liste_eur": 7350.0,
+      "fiyat_tl": 242843
+    },
+    {
+      "sku": "HONDA",
+      "brand": "Sayl",
+      "pdf_kod": "HONDA",
+      "liste_eur": 2510.0,
+      "fiyat_tl": 82930
+    },
+    {
+      "sku": "VX3S",
+      "brand": "Sayl",
+      "pdf_kod": "VX3S",
+      "liste_eur": 4590.0,
+      "fiyat_tl": 151652
+    },
+    {
+      "sku": "BUF360",
+      "brand": "Sayl",
+      "pdf_kod": "BUF360",
+      "liste_eur": 4250.0,
+      "fiyat_tl": 140419
+    },
+    {
+      "sku": "SK28S",
+      "brand": "Sayl",
+      "pdf_kod": "SK28S",
+      "liste_eur": 3180.0,
+      "fiyat_tl": 105066
+    },
+    {
+      "sku": "PAK.CAC",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-CAC",
+      "liste_eur": 7540.0,
+      "fiyat_tl": 249120
+    },
+    {
+      "sku": "VX2S",
+      "brand": "Sayl",
+      "pdf_kod": "VX2S",
+      "liste_eur": 3780.0,
+      "fiyat_tl": 124890
+    },
+    {
+      "sku": "SHK6L",
+      "brand": "Sayl",
+      "pdf_kod": "SHK6L",
+      "liste_eur": 1560.0,
+      "fiyat_tl": 51542
+    },
+    {
+      "sku": "PAK.RAC",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-RAC",
+      "liste_eur": 7330.0,
+      "fiyat_tl": 242182
+    },
+    {
+      "sku": "PAK.RAA",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-RAA",
+      "liste_eur": 7810.0,
+      "fiyat_tl": 258041
+    },
+    {
+      "sku": "PAK.CCA",
+      "brand": "Sayl",
+      "pdf_kod": "PAK-CCA",
+      "liste_eur": 7920.0,
+      "fiyat_tl": 261676
+    },
+    {
+      "sku": "SK8SP",
+      "brand": "Sayl",
+      "pdf_kod": "SK8SP",
+      "liste_eur": 2910.0,
+      "fiyat_tl": 96145
+    },
+    {
+      "sku": "VS8N",
+      "brand": "Sayl",
+      "pdf_kod": "V8N",
+      "liste_eur": 2290.0,
+      "fiyat_tl": 75661
+    },
+    {
+      "sku": "VS10N",
+      "brand": "Sayl",
+      "pdf_kod": "V10N",
+      "liste_eur": 2770.0,
+      "fiyat_tl": 91520
+    },
+    {
+      "sku": "ALL",
+      "brand": "Sayl",
+      "pdf_kod": "ALL",
+      "liste_eur": 1750.0,
+      "fiyat_tl": 57820
+    },
+    {
+      "sku": "9890.XF023.00",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XF-023",
+      "liste_eur": 1190.0,
+      "fiyat_tl": 39317
+    },
+    {
+      "sku": "9890.XBC10.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-10EU-E1RM",
+      "liste_eur": 13470.0,
+      "fiyat_tl": 445046
+    },
+    {
+      "sku": "9890.XBC10.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-10EU-EPRM",
+      "liste_eur": 18070.0,
+      "fiyat_tl": 597029
+    },
+    {
+      "sku": "9890.XBC10.GP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-10EU-GPRM",
+      "liste_eur": 19020.0,
+      "fiyat_tl": 628417
+    },
+    {
+      "sku": "9890.XBC16.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBL-16EU-E1RS",
+      "liste_eur": 22980.0,
+      "fiyat_tl": 759254
+    },
+    {
+      "sku": "9890.XBC16.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBL-16EU-YPRS",
+      "liste_eur": 31690.0,
+      "fiyat_tl": 1047031
+    },
+    {
+      "sku": "9890.XBC16.GP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBL-16EU-GPRS",
+      "liste_eur": 35970.0,
+      "fiyat_tl": 1188440
+    },
+    {
+      "sku": "9890.XBC04.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-04EU-E1RM",
+      "liste_eur": 7450.0,
+      "fiyat_tl": 246146
+    },
+    {
+      "sku": "9890.XBC04.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-04EU-EPRM",
+      "liste_eur": 9030.0,
+      "fiyat_tl": 298349
+    },
+    {
+      "sku": "9890.XBC06.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-06EU-E1RM",
+      "liste_eur": 9270.0,
+      "fiyat_tl": 306278
+    },
+    {
+      "sku": "9890.XBC06.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-06EU-EPRM",
+      "liste_eur": 12680.0,
+      "fiyat_tl": 418944
+    },
+    {
+      "sku": "9890.XBC06.GP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBC-06EU-GPRM",
+      "liste_eur": 13790.0,
+      "fiyat_tl": 455618
+    },
+    {
+      "sku": "9890.XBC16.EU",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBTL-16EU",
+      "liste_eur": 2470.0,
+      "fiyat_tl": 81608
+    },
+    {
+      "sku": "9890.X1011.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-1011-E1RM",
+      "liste_eur": 12040.0,
+      "fiyat_tl": 397799
+    },
+    {
+      "sku": "9890.X1011.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-1011-EPRM",
+      "liste_eur": 16800.0,
+      "fiyat_tl": 555068
+    },
+    {
+      "sku": "9890.X1011.EG",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-1011-GPRM",
+      "liste_eur": 18460.0,
+      "fiyat_tl": 609914
+    },
+    {
+      "sku": "9890.X1021.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-1021-EPRM",
+      "liste_eur": 24880.0,
+      "fiyat_tl": 822030
+    },
+    {
+      "sku": "9890.X1021.EG",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-1021-GPRM",
+      "liste_eur": 27260.0,
+      "fiyat_tl": 900665
+    },
+    {
+      "sku": "9890.X2011.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVL-2011-E1RS",
+      "liste_eur": 22500.0,
+      "fiyat_tl": 743395
+    },
+    {
+      "sku": "9890.X2011.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVL-2011-YPRS",
+      "liste_eur": 31380.0,
+      "fiyat_tl": 1036788
+    },
+    {
+      "sku": "9890.X2021.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVL-2021-YPRS",
+      "liste_eur": 42150.0,
+      "fiyat_tl": 1392626
+    },
+    {
+      "sku": "9890.X2021.EG",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVL-2021-GPRS",
+      "liste_eur": 47460.0,
+      "fiyat_tl": 1568068
+    },
+    {
+      "sku": "9890.X0511.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0511-E1RM",
+      "liste_eur": 7290.0,
+      "fiyat_tl": 240860
+    },
+    {
+      "sku": "9890.X0511.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0511-EPRM",
+      "liste_eur": 8870.0,
+      "fiyat_tl": 293063
+    },
+    {
+      "sku": "9890.X0511.EG",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0511-GPRM",
+      "liste_eur": 10540.0,
+      "fiyat_tl": 348239
+    },
+    {
+      "sku": "9890.X0711.E1",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0711-E1RM",
+      "liste_eur": 9510.0,
+      "fiyat_tl": 314208
+    },
+    {
+      "sku": "9890.X0711.EP",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0711-EPRM",
+      "liste_eur": 12600.0,
+      "fiyat_tl": 416302
+    },
+    {
+      "sku": "9890.X0711.EG",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEVC-0711-GPRM",
+      "liste_eur": 13630.0,
+      "fiyat_tl": 450332
+    },
+    {
+      "sku": "9890.XECC0.523EPR",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XECC-0523-EPRM",
+      "liste_eur": 8480.0,
+      "fiyat_tl": 280177
+    },
+    {
+      "sku": "9890.XBC12.EU",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBPC-12EU-B",
+      "liste_eur": 3490.0,
+      "fiyat_tl": 115309
+    },
+    {
+      "sku": "9890.XBC08.EU",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XEBPC-08EU-B",
+      "liste_eur": 3330.0,
+      "fiyat_tl": 110022
+    },
+    {
+      "sku": "9890.XF003.00",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "pdf_kod": "XF-003",
+      "liste_eur": 1030.0,
+      "fiyat_tl": 34031
+    },
+    {
+      "sku": "XF043",
+      "brand": "Unox",
+      "pdf_kod": "XF-043",
+      "liste_eur": 2090.0,
+      "fiyat_tl": 69053
+    },
+    {
+      "sku": "XB693",
+      "brand": "Unox",
+      "pdf_kod": "XB-693",
+      "liste_eur": 5700.0,
+      "fiyat_tl": 188327
+    },
+    {
+      "sku": "XB613G",
+      "brand": "Unox",
+      "pdf_kod": "XB-613 G",
+      "liste_eur": 7530.0,
+      "fiyat_tl": 248790
+    },
+    {
+      "sku": "XV393",
+      "brand": "Unox",
+      "pdf_kod": "XV-393",
+      "liste_eur": 4280.0,
+      "fiyat_tl": 141410
+    },
+    {
+      "sku": "XB813G",
+      "brand": "Unox",
+      "pdf_kod": "XB-813 G",
+      "liste_eur": 10380.0,
+      "fiyat_tl": 342953
+    },
+    {
+      "sku": "XECC.0513.EPRM",
+      "brand": "Unox",
+      "pdf_kod": "XECC-0513-EPRM",
+      "liste_eur": 9430.0,
+      "fiyat_tl": 311566
+    },
+    {
+      "sku": "XL413",
+      "brand": "Unox",
+      "pdf_kod": "XL-413",
+      "liste_eur": 3140.0,
+      "fiyat_tl": 103745
+    },
+    {
+      "sku": "XV893",
+      "brand": "Unox",
+      "pdf_kod": "XV-893",
+      "liste_eur": 8240.0,
+      "fiyat_tl": 272248
+    },
+    {
+      "sku": "XB893",
+      "brand": "Unox",
+      "pdf_kod": "XB-893",
+      "liste_eur": 8240.0,
+      "fiyat_tl": 272248
+    },
+    {
+      "sku": "XV593",
+      "brand": "Unox",
+      "pdf_kod": "XV-593",
+      "liste_eur": 5700.0,
+      "fiyat_tl": 188327
+    },
+    {
+      "sku": "XV4093",
+      "brand": "Unox",
+      "pdf_kod": "XV-4093",
+      "liste_eur": 23450.0,
+      "fiyat_tl": 774782
+    },
+    {
+      "sku": "XV513G",
+      "brand": "Unox",
+      "pdf_kod": "XV-513 G",
+      "liste_eur": 7530.0,
+      "fiyat_tl": 248790
+    },
+    {
+      "sku": "XV813G",
+      "brand": "Unox",
+      "pdf_kod": "XV-813 G",
+      "liste_eur": 10380.0,
+      "fiyat_tl": 342953
+    },
+    {
+      "sku": "XB1083",
+      "brand": "Unox",
+      "pdf_kod": "XB-1083",
+      "liste_eur": 16800.0,
+      "fiyat_tl": 555068
+    },
+    {
+      "sku": "XEVC.0511.EZRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0511-EZRM",
+      "liste_eur": 5390.0,
+      "fiyat_tl": 178085
+    },
+    {
+      "sku": "XEBPC.12EU.B",
+      "brand": "Unox",
+      "pdf_kod": "XEBPC-12EU-B",
+      "liste_eur": 3490.0,
+      "fiyat_tl": 115309
+    },
+    {
+      "sku": "XL1003",
+      "brand": "Unox",
+      "pdf_kod": "XL-1003",
+      "liste_eur": 6200.0,
+      "fiyat_tl": 204847
+    },
+    {
+      "sku": "XEVC.0711.EZRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0711-EZRM",
+      "liste_eur": 7050.0,
+      "fiyat_tl": 232931
+    },
+    {
+      "sku": "XEBDC.02EU.D",
+      "brand": "Unox",
+      "pdf_kod": "XEBDC-02EU-D",
+      "liste_eur": 5860.0,
+      "fiyat_tl": 193613
+    },
+    {
+      "sku": "XEVC.1011.EZRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-1011-EZRM",
+      "liste_eur": 9510.0,
+      "fiyat_tl": 314208
+    },
+    {
+      "sku": "XEEC.1013.EPR",
+      "brand": "Unox",
+      "pdf_kod": "XEEC-1013-EPR",
+      "liste_eur": 11090.0,
+      "fiyat_tl": 366412
+    },
+    {
+      "sku": "XV1093",
+      "brand": "Unox",
+      "pdf_kod": "XV-1093",
+      "liste_eur": 16800.0,
+      "fiyat_tl": 555068
+    },
+    {
+      "sku": "XEBDC.02EU.C",
+      "brand": "Unox",
+      "pdf_kod": "XEBDC-02EU-C",
+      "liste_eur": 4910.0,
+      "fiyat_tl": 162226
+    },
+    {
+      "sku": "XEVL.2021.YPRS",
+      "brand": "Unox",
+      "pdf_kod": "XEVL-2021-YPRS",
+      "liste_eur": 42150.0,
+      "fiyat_tl": 1392626
+    },
+    {
+      "sku": "XEBPL.16EU.D",
+      "brand": "Unox",
+      "pdf_kod": "XEBPL-16EU-D",
+      "liste_eur": 6970.0,
+      "fiyat_tl": 230287
+    },
+    {
+      "sku": "XEVC.0311.E1RM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0311-E1RM",
+      "liste_eur": 6180.0,
+      "fiyat_tl": 204186
+    },
+    {
+      "sku": "XEEC.10HS.EPR",
+      "brand": "Unox",
+      "pdf_kod": "XEEC-10HS-EPR",
+      "liste_eur": 5700.0,
+      "fiyat_tl": 188327
+    },
+    {
+      "sku": "XEEC.1011.EPR",
+      "brand": "Unox",
+      "pdf_kod": "XEEC-1011-EPR",
+      "liste_eur": 11090.0,
+      "fiyat_tl": 366412
+    },
+    {
+      "sku": "XEVL.2011.GPRS",
+      "brand": "Unox",
+      "pdf_kod": "XEVL-2011-GPRS",
+      "liste_eur": 35500.0,
+      "fiyat_tl": 1172912
+    },
+    {
+      "sku": "XEBL.16EU.E1RS",
+      "brand": "Unox",
+      "pdf_kod": "XEBL-16EU-E1RS",
+      "liste_eur": 22980.0,
+      "fiyat_tl": 759254
+    },
+    {
+      "sku": "XECC.0523.E1RM",
+      "brand": "Unox",
+      "pdf_kod": "XECC-0523-E1RM",
+      "liste_eur": 7290.0,
+      "fiyat_tl": 240860
+    },
+    {
+      "sku": "XECC.1013.EPRM",
+      "brand": "Unox",
+      "pdf_kod": "XECC-1013-EPRM",
+      "liste_eur": 18070.0,
+      "fiyat_tl": 597029
+    },
+    {
+      "sku": "XEBPC.08EU.B",
+      "brand": "Unox",
+      "pdf_kod": "XEBPC-08EU-B",
+      "liste_eur": 3330.0,
+      "fiyat_tl": 110022
+    },
+    {
+      "sku": "XEVL.2011.YPRS",
+      "brand": "Unox",
+      "pdf_kod": "XEVL-2011-YPRS",
+      "liste_eur": 31380.0,
+      "fiyat_tl": 1036788
+    },
+    {
+      "sku": "XEVC.0311.EPRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0311-EPRM",
+      "liste_eur": 7290.0,
+      "fiyat_tl": 240860
+    },
+    {
+      "sku": "XEVC.0621.GPRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0621-GPRM",
+      "liste_eur": 20360.0,
+      "fiyat_tl": 672690
+    },
+    {
+      "sku": "XEBL.16EU.YPRS",
+      "brand": "Unox",
+      "pdf_kod": "XEBL-16EU-YPRS",
+      "liste_eur": 31690.0,
+      "fiyat_tl": 1047031
+    },
+    {
+      "sku": "XEVC.0621.EPRM",
+      "brand": "Unox",
+      "pdf_kod": "XEVC-0621-EPRM",
+      "liste_eur": 18220.0,
+      "fiyat_tl": 601985
+    },
+    {
+      "sku": "XEBL.16EU.GPRS",
+      "brand": "Unox",
+      "pdf_kod": "XEBL-16EU-GPRS",
+      "liste_eur": 35970.0,
+      "fiyat_tl": 1188440
+    },
+    {
+      "sku": "XFT193",
+      "brand": "Unox",
+      "pdf_kod": "XFT-193",
+      "liste_eur": 2850.0,
+      "fiyat_tl": 94163
+    },
+    {
+      "sku": "XF013",
+      "brand": "Unox",
+      "pdf_kod": "XF-013",
+      "liste_eur": 1110.0,
+      "fiyat_tl": 36674
+    },
+    {
+      "sku": "058.NO.66",
+      "brand": "Santos",
+      "pdf_kod": "NO 66",
+      "liste_eur": 2120.0,
+      "fiyat_tl": 70044
+    },
+    {
+      "sku": "197.9580.E98A2.WH",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP S/3",
+      "liste_eur": 8300.0,
+      "fiyat_tl": 274230
+    },
+    {
+      "sku": "197.E98.UP.S2.TC",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP S/2",
+      "liste_eur": 4910.0,
+      "fiyat_tl": 162226
+    },
+    {
+      "sku": "197.E98.UP.S2.TC",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP S/2 Tall Cup",
+      "liste_eur": 5100.0,
+      "fiyat_tl": 168503
+    },
+    {
+      "sku": "197.E98.UP.A3",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP A/3",
+      "liste_eur": 9450.0,
+      "fiyat_tl": 312226
+    },
+    {
+      "sku": "197.9580.E98A2.WH",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP A/2",
+      "liste_eur": 5850.0,
+      "fiyat_tl": 193283
+    },
+    {
+      "sku": "197.9580.E98A2.WH",
+      "brand": "Faema",
+      "pdf_kod": "E98 UP A/2 Tall Cup",
+      "liste_eur": 6040.0,
+      "fiyat_tl": 199560
+    },
+    {
+      "sku": "197.E61.S1",
+      "brand": "Faema",
+      "pdf_kod": "E61 S/1 Legend",
+      "liste_eur": 11210.0,
+      "fiyat_tl": 370376
+    },
+    {
+      "sku": "197.E61.S2",
+      "brand": "Faema",
+      "pdf_kod": "E61 S/2 Legend",
+      "liste_eur": 13760.0,
+      "fiyat_tl": 454627
+    },
+    {
+      "sku": "197.E61.S3",
+      "brand": "Faema",
+      "pdf_kod": "E61 S/3 Legend",
+      "liste_eur": 16310.0,
+      "fiyat_tl": 538879
+    },
+    {
+      "sku": "197.E61.A2.WW",
+      "brand": "Faema",
+      "pdf_kod": "E61 A/2 Jubilè",
+      "liste_eur": 16630.0,
+      "fiyat_tl": 549451
+    },
+    {
+      "sku": "197.E61.A1.WW",
+      "brand": "Faema",
+      "pdf_kod": "E61 A/1 Jubilè",
+      "liste_eur": 13480.0,
+      "fiyat_tl": 445376
+    },
+    {
+      "sku": "197.E61.A2.WW",
+      "brand": "Faema",
+      "pdf_kod": "E61 A/2 Jubilè White&Wood",
+      "liste_eur": 17630.0,
+      "fiyat_tl": 582491
+    },
+    {
+      "sku": "197.E61.A1.WW",
+      "brand": "Faema",
+      "pdf_kod": "E61 A/1 Jubilè White&Wood",
+      "liste_eur": 13870.0,
+      "fiyat_tl": 458262
+    },
+    {
+      "sku": "197.E71.TOU.A3.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 A/3 Touch Blue Pearl",
+      "liste_eur": 32300.0,
+      "fiyat_tl": 1067185
+    },
+    {
+      "sku": "197.E71.TOU.A2.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 A/2 Touch Blue Pearl",
+      "liste_eur": 28100.0,
+      "fiyat_tl": 928418
+    },
+    {
+      "sku": "197.E71.TOU.A3.BL",
+      "brand": "Faema",
+      "pdf_kod": "E71 A/3 Touch Black",
+      "liste_eur": 31100.0,
+      "fiyat_tl": 1027537
+    },
+    {
+      "sku": "197.E71.TOU.A2.BL",
+      "brand": "Faema",
+      "pdf_kod": "E71 A/2 Touch Black",
+      "liste_eur": 26900.0,
+      "fiyat_tl": 888770
+    },
+    {
+      "sku": "197.E71.TOU.A3.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 E A/3 5 Button Bakır",
+      "liste_eur": 28960.0,
+      "fiyat_tl": 956832
+    },
+    {
+      "sku": "197.E71.TOU.A3.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 E A/2 5 Button Bakır",
+      "liste_eur": 24730.0,
+      "fiyat_tl": 817074
+    },
+    {
+      "sku": "197.E71.TOU.A3.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 E A/3 5 Button Siyah",
+      "liste_eur": 27300.0,
+      "fiyat_tl": 901986
+    },
+    {
+      "sku": "197.E71.TOU.A3.BP",
+      "brand": "Faema",
+      "pdf_kod": "E71 E A/2 5 Button Siyah",
+      "liste_eur": 23300.0,
+      "fiyat_tl": 769826
+    },
+    {
+      "sku": "197.BR9C",
+      "brand": "Faema",
+      "pdf_kod": "BR9C",
+      "liste_eur": 1320.0,
+      "fiyat_tl": 43613
+    },
+    {
+      "sku": "199.10380",
+      "brand": "Animo",
+      "pdf_kod": "10380 - EXCELSO",
+      "liste_eur": 630.0,
+      "fiyat_tl": 20815
+    },
+    {
+      "sku": "199.10385",
+      "brand": "Animo",
+      "pdf_kod": "10385 - EXCELSO T",
+      "liste_eur": 680.0,
+      "fiyat_tl": 22468
+    },
+    {
+      "sku": "199.10502",
+      "brand": "Animo",
+      "pdf_kod": "10502 - M100",
+      "liste_eur": 1050.0,
+      "fiyat_tl": 34692
+    },
+    {
+      "sku": "199.10592",
+      "brand": "Animo",
+      "pdf_kod": "10592 - M21",
+      "liste_eur": 240.0,
+      "fiyat_tl": 7930
+    },
+    {
+      "sku": "199.10522",
+      "brand": "Animo",
+      "pdf_kod": "10522 - MT100",
+      "liste_eur": 910.0,
+      "fiyat_tl": 30066
+    },
+    {
+      "sku": "199.10502",
+      "brand": "Animo",
+      "pdf_kod": "10502 - M100",
+      "liste_eur": 1050.0,
+      "fiyat_tl": 34692
+    },
+    {
+      "sku": "199.1005390",
+      "brand": "Animo",
+      "pdf_kod": "1005390 - CB 2x5",
+      "liste_eur": 5820.0,
+      "fiyat_tl": 192292
+    },
+    {
+      "sku": "199.1005391",
+      "brand": "Animo",
+      "pdf_kod": "1005391 - CB 1x5 R",
+      "liste_eur": 4560.0,
+      "fiyat_tl": 150661
+    },
+    {
+      "sku": "199.1005392",
+      "brand": "Animo",
+      "pdf_kod": "1005392 - CB 1x5 L",
+      "liste_eur": 4560.0,
+      "fiyat_tl": 150661
+    },
+    {
+      "sku": "199.1005390",
+      "brand": "Animo",
+      "pdf_kod": "1005390 - CB 2x5",
+      "liste_eur": 5820.0,
+      "fiyat_tl": 192292
+    },
+    {
+      "sku": "199.1005394",
+      "brand": "Animo",
+      "pdf_kod": "1005394 - CB 2x5 W",
+      "liste_eur": 7400.0,
+      "fiyat_tl": 244494
+    },
+    {
+      "sku": "199.50084",
+      "brand": "Animo",
+      "pdf_kod": "50084 - MPW-3",
+      "liste_eur": 1200.0,
+      "fiyat_tl": 39648
+    },
+    {
+      "sku": "199.1005364",
+      "brand": "Animo",
+      "pdf_kod": "1005364 - CN5E",
+      "liste_eur": 1010.0,
+      "fiyat_tl": 33370
+    },
+    {
+      "sku": "199.50087",
+      "brand": "Animo",
+      "pdf_kod": "50087 - MPW-6",
+      "liste_eur": 2130.0,
+      "fiyat_tl": 70375
+    },
+    {
+      "sku": "199.1005365",
+      "brand": "Animo",
+      "pdf_kod": "1005365 - CN10E",
+      "liste_eur": 1250.0,
+      "fiyat_tl": 41299
+    },
+    {
+      "sku": "199.1005366",
+      "brand": "Animo",
+      "pdf_kod": "1005366 - CN20E",
+      "liste_eur": 1600.0,
+      "fiyat_tl": 52864
+    },
+    {
+      "sku": "199.1007177",
+      "brand": "Animo",
+      "pdf_kod": "1007177 - CN40E",
+      "liste_eur": 2420.0,
+      "fiyat_tl": 79956
+    }
+  ],
+  "kaldirilan": [
+    {
+      "sku": "208.601525",
+      "brand": "Dito Sama",
+      "name": "Dito Sama ZSP Spiral Hamur Yoğurma Makinesi, 12 L",
+      "id": "dito-sama__601525",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 89530
+    },
+    {
+      "sku": "208.601526",
+      "brand": "Dito Sama",
+      "name": "Dito Sama ZSP Spiral Hamur Yoğurma Makinesi, 25 L",
+      "id": "dito-sama__601526",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 101399
+    },
+    {
+      "sku": "208.653037.AH260",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Otomatik Sebze Yükleme Silosu",
+      "id": "dito-sama__653037",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 149470
+    },
+    {
+      "sku": "208.653774.J3X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, 3 mm",
+      "id": "dito-sama__653774",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 3245
+    },
+    {
+      "sku": "208.650077.AS4XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Gastronomi Disk Seti, 5 Bıçaklı",
+      "id": "dito-sama__650077",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 11453
+    },
+    {
+      "sku": "208.653779.PX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, Permasan vb. Sert Peynirler ve Kuru Ekmek için",
+      "id": "dito-sama__653779",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 4664
+    },
+    {
+      "sku": "208.650078.AS6XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Jülyen Kesme Diski, 6x6 mm",
+      "id": "dito-sama__650078",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 11453
+    },
+    {
+      "sku": "208.653777.J9X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, 9 mm",
+      "id": "dito-sama__653777",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 3481
+    },
+    {
+      "sku": "208.653776.J7X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, 7 mm",
+      "id": "dito-sama__653776",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 2957
+    },
+    {
+      "sku": "208.650165.C13SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, 13 mm, TR260/TR300",
+      "id": "dito-sama__650165",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 13158
+    },
+    {
+      "sku": "208.653778.KX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, Kuru Ekmek için",
+      "id": "dito-sama__653778",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 3968
+    },
+    {
+      "sku": "208.653773.J2X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Rende Diski, Paslanmaz Çelik, 2 mm",
+      "id": "dito-sama__653773",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 3368
+    },
+    {
+      "sku": "208.653568.MT10T",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Küp Biçiminde Kesme Izgarası, 10x10 mm",
+      "id": "dito-sama__653568",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 20956
+    },
+    {
+      "sku": "208.653569.MT12T",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Küp Biçiminde Kesme Izgarası, 12x12 mm",
+      "id": "dito-sama__653569",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 11524
+    },
+    {
+      "sku": "208.650164.C10WX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dalgalı Dilimleme Diski, 10 mm",
+      "id": "dito-sama__650164",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 7763
+    },
+    {
+      "sku": "208.653573.FT10",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Cips Biçiminde Kesme Izgarası, 3x10 mm",
+      "id": "dito-sama__653573",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 13297
+    },
+    {
+      "sku": "208.650166.AS2XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 650166 AS2XX Paslanmaz Çelik Şerit Kesme Diski, 2x2 mm",
+      "id": "dito-sama__650166",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 12462
+    },
+    {
+      "sku": "208.653571.FT06",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Cips Biçiminde Kesme Izgarası, 6x6 mm",
+      "id": "dito-sama__653571",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 16361
+    },
+    {
+      "sku": "208.653572.FT08",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Cips Biçiminde Kesme Izgarası, 8x8 mm",
+      "id": "dito-sama__653572",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 13506
+    },
+    {
+      "sku": "208.650081.C06SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, Paslanmaz Çelik Baskılı, 0.6 mm",
+      "id": "dito-sama__650081",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650083.C2SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, Dalgalı Ağızı S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 2 mm",
+      "id": "dito-sama__650083",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650092.SCEQXX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama SCEQXX Bistro Diski Paketi, 2 mm Dilimleme Diski, 5 mm Dilimleme Diski, 2 mm Rendeleme Diski",
+      "id": "dito-sama__650092",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 21337
+    },
+    {
+      "sku": "208.650162.C8WX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dalgalı Dilimleme Diski, S-Tipi Bıçaklı, 8 mm",
+      "id": "dito-sama__650162",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 7763
+    },
+    {
+      "sku": "208.650167.AS3XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 650167 AS3XX Paslanmaz Çelik Rende Diski, 3x3 mm",
+      "id": "dito-sama__650167",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 11453
+    },
+    {
+      "sku": "208.650088.C8SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 8 mm",
+      "id": "dito-sama__650088",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 7379
+    },
+    {
+      "sku": "208.650087.C6SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 6 mm",
+      "id": "dito-sama__650087",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650079.AS8XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Jülyen Dilimleme Diski, 8x8 mm",
+      "id": "dito-sama__650079",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650085.C4SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 4 mm",
+      "id": "dito-sama__650085",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650160.C10SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Sert Biçimde Kesme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik, 10 mm",
+      "id": "dito-sama__650160",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 7379
+    },
+    {
+      "sku": "208.650089.C2WX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 2 mm",
+      "id": "dito-sama__650089",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9781
+    },
+    {
+      "sku": "208.650090.C3WX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama S-Tipi Bıçaklı Dalgalı Dilimleme Diski, Paslanmaz Çelik Baskılı, 3 mm",
+      "id": "dito-sama__650090",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9781
+    },
+    {
+      "sku": "208.650082.C1SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik Baskılı, 1 mm",
+      "id": "dito-sama__650082",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650159.AS2X10X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Şerit Dilimleme Diski, Paslanmaz Çelik, 2x10 mm",
+      "id": "dito-sama__650159",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 10652
+    },
+    {
+      "sku": "208.650158.AS2X8X",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Şerit Dilimleme Diski, Paslanmaz Çelik, 2x8 mm",
+      "id": "dito-sama__650158",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 10652
+    },
+    {
+      "sku": "208.650161.C12SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dilimleme Diski, S-Tipi Bıçaklı, Paslanmaz Çelik, 12 mm",
+      "id": "dito-sama__650161",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 7379
+    },
+    {
+      "sku": "208.650178",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 4'li Disk Seti",
+      "id": "dito-sama__650178",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 24644
+    },
+    {
+      "sku": "208.DS7DSET",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 7'li Disk Seti",
+      "id": "dito-sama__dito-sama-7-li-disk-seti",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 58896
+    },
+    {
+      "sku": "208.CC0G12",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 8'li Disk Seti",
+      "id": "dito-sama__dito-sama-8-li-disk-seti",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 52283
+    },
+    {
+      "sku": "208.CC0G13",
+      "brand": "Dito Sama",
+      "name": "Dito Sama 12'li Disk Seti",
+      "id": "dito-sama__dito-sama-12-li-disk-seti",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 88484
+    },
+    {
+      "sku": "208.650080.AS10XX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Jülyen Dilimleme Diski, Paslanmaz Çelik Baskılı, 10x10 mm",
+      "id": "dito-sama__650080",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650084.C3SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama C3SX S-Tipi Bıçaklı Dilimleme Diski, Paslanmaz Çelik Baskılı, 3 mm",
+      "id": "dito-sama__650084",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.650091.C6WX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Dalgalı Dilimleme Diski, S-Tipi Bıçaklı, 6 mm",
+      "id": "dito-sama__650091",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9781
+    },
+    {
+      "sku": "208.650086.C5SX",
+      "brand": "Dito Sama",
+      "name": "Dito Sama S-Tipi Bıçaklı Dilimleme Diski, Paslanmaz Çelik, 5 mm",
+      "id": "dito-sama__650086",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 9016
+    },
+    {
+      "sku": "208.603692",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Ti25 Patates Soyma Makinesi, 25 kg",
+      "id": "dito-sama__603692",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 459407
+    },
+    {
+      "sku": "208.601549",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LMP400 Manuel Hamur Açma Makinesi, 400 mm",
+      "id": "dito-sama__601549",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 95063
+    },
+    {
+      "sku": "208.601546",
+      "brand": "Dito Sama",
+      "name": "Dito Sama ZSP Spiral Hamur Yoğurma Makinesi, 32 L",
+      "id": "dito-sama__601546",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 112120
+    },
+    {
+      "sku": "208.601567",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LMP500 Set Üstü Hamur Açma Makinesi, 500 mm",
+      "id": "dito-sama__601567",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 167012
+    },
+    {
+      "sku": "208.660030",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LV301 Otomatik Sebze Yıkama Makinesi, 300 L",
+      "id": "dito-sama__660030",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 951325
+    },
+    {
+      "sku": "208.601547",
+      "brand": "Dito Sama",
+      "name": "Dito Sama ZSP Spiral Hamur Yoğurma Makinesi, 38 L",
+      "id": "dito-sama__601547",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 162871
+    },
+    {
+      "sku": "208.601548",
+      "brand": "Dito Sama",
+      "name": "Dito Sama ZSP Spiral Hamur Yoğurma Makinesi, 48 L",
+      "id": "dito-sama__601548",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 186680
+    },
+    {
+      "sku": "208.603499",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T5M Kabuklu Deniz Ürünleri Ayıklama Makinesi, 5 kg",
+      "id": "dito-sama__603499",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 154795
+    },
+    {
+      "sku": "208.603512",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T15E Standlı Patates Soyma Makinesi, 15 kg",
+      "id": "dito-sama__603512",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 145884
+    },
+    {
+      "sku": "208.603510",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T10E Standlı Patates Soyma Makinesi, 10 kg",
+      "id": "dito-sama__603510",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 142578
+    },
+    {
+      "sku": "208.603649",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T25E Standlı Patates Soyma Makinesi, 25 kg",
+      "id": "dito-sama__603649",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 264652
+    },
+    {
+      "sku": "208.660033",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LV300 Sabit Kazanlı Sebze Yıkama Makinesi, 300 L",
+      "id": "dito-sama__660033",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 505981
+    },
+    {
+      "sku": "208.601588",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LMP600BF Standlı Hamur Açma Makinesi, 600 mm",
+      "id": "dito-sama__601588",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 395916
+    },
+    {
+      "sku": "208.603498",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T5E Patates Soyma Makinesi, 5 kg",
+      "id": "dito-sama__603498",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 135616
+    },
+    {
+      "sku": "208.653585",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Kazan Arabası, 35x65x105 cm",
+      "id": "dito-sama__653585",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 29100
+    },
+    {
+      "sku": "208.603506",
+      "brand": "Dito Sama",
+      "name": "Dito Sama T8E Patates Soyma Makinesi, 8 kg",
+      "id": "dito-sama__603506",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 148008
+    },
+    {
+      "sku": "208.600125",
+      "brand": "Dito Sama",
+      "name": "Dito Sama TR260 Sebze Doğrama Makinesi, 2 Kafalı, 2500 kg/saat",
+      "id": "dito-sama__600125",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 626560
+    },
+    {
+      "sku": "208.660031",
+      "brand": "Dito Sama",
+      "name": "Dito Sama LV200 Sabit Kazanlı Sebze Yıkama Makinesi, 200 L",
+      "id": "dito-sama__660031",
+      "dept": "hazirlik",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 433684
+    },
+    {
+      "sku": "9890.XFT04.HS",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "name": "UNOX ARIANNA MODEL FIRIN 4 TEPSI 460X330",
+      "id": "oztiryakiler-endustriyel-mutfak__9890-xft04-hs",
+      "dept": "pisirme",
+      "eski_kaynak": "atalay-ithal-2023",
+      "eski_fiyat_tl": 80468
+    },
+    {
+      "sku": "9890.XCC10.13",
+      "brand": "Öztiryakiler Endüstriyel Mutfak",
+      "name": "UNOX CHEF TOP 10 GN 1/1 FIRIN DIK MODEL  ELEKTRIKLI  PLUS MODEL + KURULUM KITI GIRILMELI",
+      "id": "oztiryakiler-endustriyel-mutfak__9890-xcc10-13",
+      "dept": "pisirme",
+      "eski_kaynak": "atalay-ithal-2023",
+      "eski_fiyat_tl": 603344
+    },
+    {
+      "sku": "058.NO.33.GE",
+      "brand": "Santos",
+      "name": "Santos No 33 GE Bar Blender, 1.25 L, 600 W, Siyah",
+      "id": "santos__no-33-ge",
+      "dept": "icecek",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 23506
+    },
+    {
+      "sku": "058.NO.62",
+      "brand": "Santos",
+      "name": "Santos No 62 Bar Blender, 1.4 L, 1000 W, Siyah",
+      "id": "santos__no-62",
+      "dept": "icecek",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 96389
+    },
+    {
+      "sku": "197.PRESIDENT.A3",
+      "brand": "Faema",
+      "name": "Faema President GTI A/3 Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "id": "faema__president-a-3",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 1041155
+    },
+    {
+      "sku": "197.X30.S10",
+      "brand": "Faema",
+      "name": "Faema X30 S10 AutoSteam Süper Otomatik Espresso Kahve Makinesi",
+      "id": "faema__x30-s10",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 972256
+    },
+    {
+      "sku": "197.X30.CS10",
+      "brand": "Faema",
+      "name": "Faema X30 CS10 Milk PS Süper Otomatik Espresso Kahve Makinesi",
+      "id": "faema__x30-cs10",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 1081348
+    },
+    {
+      "sku": "197.X20.S10",
+      "brand": "Faema",
+      "name": "Faema X20 S10 AutoSteam Süper Otomatik Espresso Kahve Makinesi",
+      "id": "faema__x20-s10",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 750244
+    },
+    {
+      "sku": "197.X20.CS10",
+      "brand": "Faema",
+      "name": "Faema X20 CS10 Milk PS Süper Otomatik Espresso Kahve Makinesi",
+      "id": "faema__x20-cs10",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 831776
+    },
+    {
+      "sku": "197.X15.CS10",
+      "brand": "Faema",
+      "name": "Faema X15 CS10 Milk PS Süper Otomatik Espresso Kahve Makinesi",
+      "id": "faema__x15-cs10",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 545459
+    },
+    {
+      "sku": "197.MD.3000.OD",
+      "brand": "Faema",
+      "name": "Faema MD 3000 On Demand Kahve Değirmeni",
+      "id": "faema__md-3000-on-demand",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 155026
+    },
+    {
+      "sku": "197.MD.3000",
+      "brand": "Faema",
+      "name": "Faema MD 3000 Kahve Değirmeni, Saatte 3.3 kg Kapasiteli",
+      "id": "faema__md-3000",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 99139
+    },
+    {
+      "sku": "199.1007174",
+      "brand": "Animo",
+      "name": "Animo ComBi-Line CB 1x40 R Silindirik Filtre Kahve Makinesi, 40 L",
+      "id": "animo__1007174-cb-1x40-r",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 340290
+    },
+    {
+      "sku": "208.653570.MT20T",
+      "brand": "Dito Sama",
+      "name": "Dito Sama Küp Biçiminde Kesme Izgarası, 20x20 mm",
+      "id": "dito-sama__653570",
+      "dept": "kahve",
+      "eski_kaynak": "atalay-2025-ithal-pdf",
+      "eski_fiyat_tl": 13541
+    }
+  ],
+  "pdf_sitede_yok": [
+    {
+      "kod": "XLT-193",
+      "eur": 2080.0,
+      "sayfa": 22
+    },
+    {
+      "kod": "XCB-1001",
+      "eur": 2690.0,
+      "sayfa": 26
+    },
+    {
+      "kod": "XEBDC-01EU-C",
+      "eur": 4440.0,
+      "sayfa": 28
+    },
+    {
+      "kod": "XEBDC-01EU-D",
+      "eur": 5310.0,
+      "sayfa": 28
+    },
+    {
+      "kod": "XUC-001",
+      "eur": 400.0,
+      "sayfa": 28
+    },
+    {
+      "kod": "XEBHC-HCEU",
+      "eur": 2900.0,
+      "sayfa": 35
+    },
+    {
+      "kod": "XEAHL-HCFL",
+      "eur": 2770.0,
+      "sayfa": 38
+    },
+    {
+      "kod": "XCV-1001",
+      "eur": 2820.0,
+      "sayfa": 45
+    },
+    {
+      "kod": "XCV-4001",
+      "eur": 3220.0,
+      "sayfa": 45
+    },
+    {
+      "kod": "XEVHC-HC11",
+      "eur": 2770.0,
+      "sayfa": 54
+    },
+    {
+      "kod": "XEVTL-2011",
+      "eur": 2580.0,
+      "sayfa": 57
+    },
+    {
+      "kod": "XEVHC-HC21",
+      "eur": 3390.0,
+      "sayfa": 60
+    },
+    {
+      "kod": "XEVTL-2021",
+      "eur": 3040.0,
+      "sayfa": 62
+    },
+    {
+      "kod": "XECHC-HC13",
+      "eur": 2630.0,
+      "sayfa": 65
+    },
+    {
+      "kod": "XECHC-HC23",
+      "eur": 2630.0,
+      "sayfa": 65
+    },
+    {
+      "kod": "Arka",
+      "eur": 7540.0,
+      "sayfa": 71
+    },
+    {
+      "kod": "BLK2",
+      "eur": 3330.0,
+      "sayfa": 74
+    },
+    {
+      "kod": "CMX2",
+      "eur": 1910.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CMX3",
+      "eur": 2180.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX2",
+      "eur": 2090.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CSMX3",
+      "eur": 2300.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "Tepsisiz",
+      "eur": 2090.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VMX2",
+      "eur": 3070.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "VMX3",
+      "eur": 3470.0,
+      "sayfa": 75
+    },
+    {
+      "kod": "CS2",
+      "eur": 1770.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS2S",
+      "eur": 1820.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3",
+      "eur": 2010.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "CS3S",
+      "eur": 2130.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "VS2",
+      "eur": 3150.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "VS3",
+      "eur": 3510.0,
+      "sayfa": 76
+    },
+    {
+      "kod": "Ledli",
+      "eur": 4250.0,
+      "sayfa": 77
+    },
+    {
+      "kod": "TBT",
+      "eur": 2380.0,
+      "sayfa": 78
+    },
+    {
+      "kod": "V68",
+      "eur": 2940.0,
+      "sayfa": 80
+    },
+    {
+      "kod": "CK4",
+      "eur": 980.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK6",
+      "eur": 1150.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "SK26",
+      "eur": 2300.0,
+      "sayfa": 81
+    },
+    {
+      "kod": "CK24L",
+      "eur": 1440.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "CK26L",
+      "eur": 1590.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "SHK26L",
+      "eur": 1740.0,
+      "sayfa": 82
+    },
+    {
+      "kod": "S10N",
+      "eur": 3280.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S10NP",
+      "eur": 3220.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S4N",
+      "eur": 1950.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8N",
+      "eur": 2540.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "S8NP",
+      "eur": 2500.0,
+      "sayfa": 83
+    },
+    {
+      "kod": "CSS4L",
+      "eur": 1460.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "CSS6L",
+      "eur": 1620.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "Ledsiz",
+      "eur": 630.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "SHM",
+      "eur": 630.0,
+      "sayfa": 84
+    },
+    {
+      "kod": "C24L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C26L",
+      "eur": 1410.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4",
+      "eur": 920.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C4L",
+      "eur": 1130.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C6",
+      "eur": 1040.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "C6L",
+      "eur": 1290.0,
+      "sayfa": 86
+    },
+    {
+      "kod": "V24N",
+      "eur": 2050.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V26N",
+      "eur": 2320.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V26NP",
+      "eur": 2270.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28N",
+      "eur": 2590.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "V28NP",
+      "eur": 2510.0,
+      "sayfa": 87
+    },
+    {
+      "kod": "NO 55 BF",
+      "eur": 1850.0,
+      "sayfa": 89
+    },
+    {
+      "kod": "NO 75",
+      "eur": 2420.0,
+      "sayfa": 89
+    },
+    {
+      "kod": "NO 01 BAR",
+      "eur": 2490.0,
+      "sayfa": 90
+    },
+    {
+      "kod": "NO 06 A",
+      "eur": 1270.0,
+      "sayfa": 90
+    },
+    {
+      "kod": "NO 43 N",
+      "eur": 2215.0,
+      "sayfa": 90
+    },
+    {
+      "kod": "NO 63",
+      "eur": 6140.0,
+      "sayfa": 90
+    },
+    {
+      "kod": "13000 rpm-50 Hz. /  16000 rpm-60Hz",
+      "eur": 700.0,
+      "sayfa": 95
+    },
+    {
+      "kod": "15000 rpm / 50-60 Hz",
+      "eur": 3040.0,
+      "sayfa": 96
+    },
+    {
+      "kod": "NO 09",
+      "eur": 1560.0,
+      "sayfa": 97
+    },
+    {
+      "kod": "FRI8L",
+      "eur": 4220.0,
+      "sayfa": 115
+    },
+    {
+      "kod": "SCALDATAZZE",
+      "eur": 3190.0,
+      "sayfa": 115
+    },
+    {
+      "kod": "LEO 55",
+      "eur": 850.0,
+      "sayfa": 119
+    },
+    {
+      "kod": "M2E",
+      "eur": 720.0,
+      "sayfa": 119
+    },
+    {
+      "kod": "C18",
+      "eur": 2200.0,
+      "sayfa": 121
+    },
+    {
+      "kod": "MC6",
+      "eur": 730.0,
+      "sayfa": 122
+    },
+    {
+      "kod": "MC7",
+      "eur": 980.0,
+      "sayfa": 122
+    },
+    {
+      "kod": "Manuel",
+      "eur": 3310.0,
+      "sayfa": 122
+    },
+    {
+      "kod": "F4-C10",
+      "eur": 510.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F4D-C10",
+      "eur": 990.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F4P-C10",
+      "eur": 490.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F4T-C10",
+      "eur": 1450.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F6-C10",
+      "eur": 460.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F6D-C10",
+      "eur": 880.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F6P-C10",
+      "eur": 440.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "F6T-C10",
+      "eur": 1310.0,
+      "sayfa": 124
+    },
+    {
+      "kod": "A5-C18",
+      "eur": 510.0,
+      "sayfa": 125
+    },
+    {
+      "kod": "08420 - PASLANMAZ TERMOS",
+      "eur": 80.0,
+      "sayfa": 127
+    },
+    {
+      "kod": "10419 - TERMOS",
+      "eur": 210.0,
+      "sayfa": 128
+    },
+    {
+      "kod": "10537 - MT100 V",
+      "eur": 1130.0,
+      "sayfa": 128
+    },
+    {
+      "kod": "10587 - MT200 V",
+      "eur": 1810.0,
+      "sayfa": 128
+    },
+    {
+      "kod": "10597 - M22",
+      "eur": 410.0,
+      "sayfa": 128
+    },
+    {
+      "kod": "50241 - KONTEYNER",
+      "eur": 490.0,
+      "sayfa": 128
+    },
+    {
+      "kod": "1005398 - CB 2x10",
+      "eur": 6960.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005399 - CB 1x10 R",
+      "eur": 5410.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005400 - CB 1x10 L",
+      "eur": 5410.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005406 - CB 2x20",
+      "eur": 8620.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005407 - CB 1x20 R",
+      "eur": 6670.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005408 - CB 1x20 L",
+      "eur": 6670.0,
+      "sayfa": 129
+    },
+    {
+      "kod": "1005402 - CB 2x10 W",
+      "eur": 8320.0,
+      "sayfa": 130
+    },
+    {
+      "kod": "1005410 - CB 2x20 W",
+      "eur": 9990.0,
+      "sayfa": 130
+    },
+    {
+      "kod": "18225 W",
+      "eur": 8890.0,
+      "sayfa": 130
+    },
+    {
+      "kod": "18375 W",
+      "eur": 11750.0,
+      "sayfa": 130
+    },
+    {
+      "kod": "Medikal",
+      "eur": 6040.0,
+      "sayfa": 141
+    },
+    {
+      "kod": "Wok",
+      "eur": 3688.0,
+      "sayfa": 151
+    },
+    {
+      "kod": "218820-ELEKTR‹K",
+      "eur": 9076.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218821-ELEKTR‹K",
+      "eur": 13100.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218822-ELEKTR‹K",
+      "eur": 10883.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218823-ELEKTR‹K",
+      "eur": 16290.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218824-ELEKTR‹K",
+      "eur": 22638.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218825-ELEKTR‹K",
+      "eur": 29757.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218860-LPG",
+      "eur": 12339.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218861-LPG",
+      "eur": 16969.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218862-LPG",
+      "eur": 14097.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218863-LPG",
+      "eur": 20537.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218864-LPG",
+      "eur": 27437.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218865-LPG",
+      "eur": 36926.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218880-NG",
+      "eur": 12098.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218881-NG",
+      "eur": 16636.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218882-NG",
+      "eur": 13817.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218883-NG",
+      "eur": 20128.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218884-NG",
+      "eur": 26901.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218885-NG",
+      "eur": 36200.0,
+      "sayfa": 153
+    },
+    {
+      "kod": "218720-ELEKTR‹K",
+      "eur": 12527.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218721-ELEKTR‹K",
+      "eur": 16573.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218722-ELEKTR‹K",
+      "eur": 14656.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218723-ELEKTR‹K",
+      "eur": 19847.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218724-ELEKTR‹K",
+      "eur": 27297.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218725-ELEKTR‹K",
+      "eur": 34945.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218760-LPG",
+      "eur": 15857.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218761-LPG",
+      "eur": 20455.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218762-LPG",
+      "eur": 18098.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218763-LPG",
+      "eur": 23430.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218764-LPG",
+      "eur": 32272.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218765-LPG",
+      "eur": 42390.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218780-NG",
+      "eur": 15546.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218781-NG",
+      "eur": 20054.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218782-NG",
+      "eur": 17744.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218783-NG",
+      "eur": 24041.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218784-NG",
+      "eur": 31636.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218785-NG",
+      "eur": 41557.0,
+      "sayfa": 154
+    },
+    {
+      "kod": "218920-ELEKTR‹K",
+      "eur": 8170.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218921-ELEKTR‹K",
+      "eur": 11238.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218922-ELEKTR‹K",
+      "eur": 9773.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218923-ELEKTR‹K",
+      "eur": 14743.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218924-ELEKTR‹K",
+      "eur": 20362.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218925-ELEKTR‹K",
+      "eur": 26683.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218960-LPG",
+      "eur": 10349.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218961-LPG",
+      "eur": 13687.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218962-LPG",
+      "eur": 11903.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218963-LPG",
+      "eur": 17477.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218964-LPG",
+      "eur": 23238.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218965-LPG",
+      "eur": 31198.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218980-NG",
+      "eur": 10144.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218981-NG",
+      "eur": 13419.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218982-NG",
+      "eur": 11669.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218983-NG",
+      "eur": 17140.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218984-NG",
+      "eur": 22786.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218985-NG",
+      "eur": 30587.0,
+      "sayfa": 155
+    },
+    {
+      "kod": "218620-ELEKTR‹K",
+      "eur": 9651.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218621-ELEKTR‹K",
+      "eur": 12232.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218622-ELEKTR‹K",
+      "eur": 11328.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218623-ELEKTR‹K",
+      "eur": 16964.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218624-ELEKTR‹K",
+      "eur": 23366.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218625-ELEKTR‹K",
+      "eur": 30193.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218660-LPG",
+      "eur": 11914.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218661-LPG",
+      "eur": 14787.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218662-LPG",
+      "eur": 13690.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218663-LPG",
+      "eur": 19384.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218664-LPG",
+      "eur": 26297.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218665-LPG",
+      "eur": 33995.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218680-NG",
+      "eur": 11816.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218681-NG",
+      "eur": 14642.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218682-NG",
+      "eur": 13564.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218683-NG",
+      "eur": 19005.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218684-NG",
+      "eur": 25805.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "218685-NG",
+      "eur": 34675.0,
+      "sayfa": 156
+    },
+    {
+      "kod": "600094(KE180S)",
+      "eur": 10305.0,
+      "sayfa": 166
+    },
+    {
+      "kod": "600136 - BEYAZ",
+      "eur": 1351.0,
+      "sayfa": 171
+    },
+    {
+      "kod": "XB-613 G",
+      "eur": 7530.0,
+      "sayfa": 23
+    },
+    {
+      "kod": "XB-813 G",
+      "eur": 10380.0,
+      "sayfa": 24
+    },
+    {
+      "kod": "XEVC-0311-EPRM",
+      "eur": 7290.0,
+      "sayfa": 47
+    },
+    {
+      "kod": "XEVC-0511-EZRM",
+      "eur": 5390.0,
+      "sayfa": 66
+    },
+    {
+      "kod": "XEVC-0711-EZRM",
+      "eur": 7050.0,
+      "sayfa": 66
+    },
+    {
+      "kod": "XEVC-1011-EZRM",
+      "eur": 9510.0,
+      "sayfa": 66
+    },
+    {
+      "kod": "XEVL-2011-YPRS",
+      "eur": 31380.0,
+      "sayfa": 56
+    },
+    {
+      "kod": "XEVC-0621-GPRM",
+      "eur": 20360.0,
+      "sayfa": 58
+    },
+    {
+      "kod": "XEVC-1021-GPRM",
+      "eur": 27260.0,
+      "sayfa": 59
+    },
+    {
+      "kod": "XEVL-2021-YPRS",
+      "eur": 42150.0,
+      "sayfa": 61
+    },
+    {
+      "kod": "XECC-0523-EPRM",
+      "eur": 8480.0,
+      "sayfa": 63
+    },
+    {
+      "kod": "XECC-0513-EPRM",
+      "eur": 9430.0,
+      "sayfa": 64
+    },
+    {
+      "kod": "XECC-1013-EPRM",
+      "eur": 18070.0,
+      "sayfa": 64
+    },
+    {
+      "kod": "XEEC-1011-EPR",
+      "eur": 11090.0,
+      "sayfa": 68
+    },
+    {
+      "kod": "XEEC-1013-EPR",
+      "eur": 11090.0,
+      "sayfa": 68
+    },
+    {
+      "kod": "XV-513 G",
+      "eur": 7530.0,
+      "sayfa": 42
+    },
+    {
+      "kod": "XV-813 G",
+      "eur": 10380.0,
+      "sayfa": 43
+    }
+  ],
+  "sayilar": {
+    "guncellenen": 231,
+    "kaldirilan": 75,
+    "pdf_sitede_yok": 194,
+    "pdf_toplam": 441
+  }
+}
