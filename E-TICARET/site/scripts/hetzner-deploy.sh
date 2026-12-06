@@ -179,9 +179,11 @@ if [[ "${APP_MEM_SOFTENED}" == "1" && -n "${APP_CID}" ]]; then
 fi
 
 echo "[hetzner-deploy] eski/exited app container temizliği (çalışan dokunulmaz)..."
-docker ps -a --filter status=exited --format '{{.Names}}' | grep -E '(^|_)equsto-app-1$' | while read -r name; do
+# grep eşleşmezse exit 1 → pipefail deploy'u düşürmesin
+while read -r name; do
+  [[ -n "$name" ]] || continue
   docker rm "$name" >/dev/null 2>&1 || true
-done
+done < <(docker ps -a --filter status=exited --format '{{.Names}}' | grep -E '(^|_)equsto-app-1$' || true)
 
 # Image hazır; recreate yalnızca birkaç saniye — build süresince site kapalı değil.
 echo "[hetzner-deploy] yeni image ile app recreate (kısa kesinti)..."
