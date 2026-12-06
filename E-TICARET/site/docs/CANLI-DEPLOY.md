@@ -21,6 +21,8 @@ veya `deploy-canli.cmd` çift tık.
 
 `main` dalına merge/push → GitHub Actions **Hetzner deploy** (~3–5 dk).
 
+**Kesinti:** Deploy sırasında app **durdurulmaz**; image build app ayaktayken yapılır. Yalnızca yeni container’a geçişte kısa recreate olabilir. Zorunlu `--no-cache` için sunucuda `EQUSTO_DOCKER_NO_CACHE=1`.
+
 ## Kod klasörü
 
 | Ne | Yol |

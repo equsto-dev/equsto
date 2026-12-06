@@ -5,10 +5,37 @@
 	email {$ACME_EMAIL:admin@equsto.com}
 }
 
+# Deploy recreate sırasında birkaç sn app yoksa Caddy yeniden dener (bağlantı kopmasın).
+(app_upstream) {
+	reverse_proxy app:3000 {
+		lb_try_duration 15s
+		lb_try_interval 250ms
+		fail_duration 2s
+		transport http {
+			dial_timeout 3s
+			response_header_timeout 60s
+		}
+	}
+}
+
+(app_upstream_long) {
+	reverse_proxy app:3000 {
+		lb_try_duration 15s
+		lb_try_interval 250ms
+		fail_duration 2s
+		transport http {
+			dial_timeout 3s
+			read_timeout 5m
+			write_timeout 5m
+			response_header_timeout 5m
+		}
+	}
+}
+
 # DNS kesimi öncesi — yalnızca http://167.233.86.144 (https://IP çalışmaz)
 http://167.233.86.144 {
 	encode gzip zstd
-	reverse_proxy app:3000
+	import app_upstream
 }
 
 # DNS kesimi öncesi — hosts dosyası testi (https henüz sertifika alamaz)
@@ -16,18 +43,13 @@ http://equsto.com, http://www.equsto.com {
 	encode gzip zstd
 	handle /api/proje-akis* {
 		rewrite * /api/cms?kind=proje-akis
-		reverse_proxy app:3000
+		import app_upstream
 	}
 	handle /api/pfos/* {
-		reverse_proxy app:3000 {
-			transport http {
-				read_timeout 5m
-				write_timeout 5m
-			}
-		}
+		import app_upstream_long
 	}
 	handle {
-		reverse_proxy app:3000
+		import app_upstream
 	}
 }
 
@@ -35,18 +57,13 @@ equsto.com {
 	encode gzip zstd
 	handle /api/proje-akis* {
 		rewrite * /api/cms?kind=proje-akis
-		reverse_proxy app:3000
+		import app_upstream
 	}
 	handle /api/pfos/* {
-		reverse_proxy app:3000 {
-			transport http {
-				read_timeout 5m
-				write_timeout 5m
-			}
-		}
+		import app_upstream_long
 	}
 	handle {
-		reverse_proxy app:3000
+		import app_upstream
 	}
 }
 

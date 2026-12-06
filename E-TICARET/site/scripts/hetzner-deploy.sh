@@ -141,18 +141,57 @@ if [[ -f scripts/reprice-all-from-tcmb-kur.mjs ]]; then
   chown -R 1001:1001 public/data 2>/dev/null || true
 fi
 
-# Derleme, çalışan next-server ile aynı 4 GB RAM'de yarışınca host OOM oluyordu.
-echo "[hetzner-deploy] derleme için app durduruluyor (RAM)..."
-docker compose --env-file .env.production stop app || true
+# Sıfır / minimal kesinti:
+# - Eski davranış `stop app` + `--no-cache` derleme boyunca siteyi kapatıyordu.
+# - Host ~8 GB (CPX32): app ayakta kalırken cache'li build yapılabilir.
+# - Zorunlu temiz derleme: EQUSTO_DOCKER_NO_CACHE=1
+# - Düşük RAM'de app mem_limit geçici düşürülür; sonra geri alınır.
+export DOCKER_BUILDKIT=1
+FREE_MB="$(awk '/MemAvailable:/ {print int($2/1024)}' /proc/meminfo 2>/dev/null || echo 0)"
+echo "[hetzner-deploy] MemAvailable=${FREE_MB}MB — app derleme boyunca AYAKTA"
 
-docker compose --env-file .env.production build --pull --no-cache
+APP_CID="$(docker compose --env-file .env.production ps -q app 2>/dev/null || true)"
+APP_MEM_SOFTENED=0
+if [[ -n "${APP_CID}" && "${FREE_MB}" -gt 0 && "${FREE_MB}" -lt 1800 ]]; then
+  echo "[hetzner-deploy] düşük RAM — app memory soft-cap 2560m (container çalışır)"
+  docker update --memory 2560m --memory-swap 3072m "${APP_CID}" >/dev/null 2>&1 || true
+  APP_MEM_SOFTENED=1
+fi
 
-echo "[hetzner-deploy] eski app container adı çakışması temizliği..."
-docker ps -a --format '{{.Names}}' | grep -E '(^|_)equsto-app-1$' | while read -r name; do
-  docker rm -f "$name" >/dev/null 2>&1 || true
+BUILD_ARGS=(--pull)
+if [[ "${EQUSTO_DOCKER_NO_CACHE:-}" == "1" ]]; then
+  BUILD_ARGS+=(--no-cache)
+  echo "[hetzner-deploy] EQUSTO_DOCKER_NO_CACHE=1 — cache yok"
+else
+  echo "[hetzner-deploy] image build (cache açık, app ayakta)..."
+fi
+
+if ! docker compose --env-file .env.production build "${BUILD_ARGS[@]}"; then
+  echo "[hetzner-deploy] build başarısız — app hâlâ ayakta bırakılıyor"
+  if [[ "${APP_MEM_SOFTENED}" == "1" && -n "${APP_CID}" ]]; then
+    docker update --memory 4g --memory-swap 5g "${APP_CID}" >/dev/null 2>&1 || true
+  fi
+  exit 1
+fi
+
+if [[ "${APP_MEM_SOFTENED}" == "1" && -n "${APP_CID}" ]]; then
+  docker update --memory 4g --memory-swap 5g "${APP_CID}" >/dev/null 2>&1 || true
+fi
+
+echo "[hetzner-deploy] eski/exited app container temizliği (çalışan dokunulmaz)..."
+docker ps -a --filter status=exited --format '{{.Names}}' | grep -E '(^|_)equsto-app-1$' | while read -r name; do
+  docker rm "$name" >/dev/null 2>&1 || true
 done
 
+# Image hazır; recreate yalnızca birkaç saniye — build süresince site kapalı değil.
+echo "[hetzner-deploy] yeni image ile app recreate (kısa kesinti)..."
+docker compose --env-file .env.production up -d --remove-orphans --force-recreate app
 docker compose --env-file .env.production up -d --remove-orphans
+# Caddyfile volume değiştiyse reload (app recreate sırasında retry ayarları)
+docker compose --env-file .env.production exec -T caddy \
+  caddy reload --config /etc/caddy/Caddyfile \
+  || docker compose --env-file .env.production up -d caddy \
+  || true
 
 export EQUSTO_ENV_FILE=.env.production
 
