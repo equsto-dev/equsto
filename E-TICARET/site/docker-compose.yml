@@ -48,6 +48,8 @@ services:
       - ./public/data:/app/public/data
       # CafeMarkt galeri — git’teki dosyalar (S3 sync yokken origin’den servis)
       - ./public/images/catalog/cafemarkt:/app/public/images/catalog/cafemarkt:ro
+      # Faema resmi medya (faema.com) — git + origin volume
+      - ./public/images/catalog/faema:/app/public/images/catalog/faema:ro
       # Sparo — ölü üretici CDN; git + origin volume
       - ./public/images/catalog/sparo:/app/public/images/catalog/sparo:ro
       # Şelale — çay ocağı PDF seri görselleri; git + origin volume
