@@ -1,0 +1,1276 @@
+{
+  "generatedAt": "2026-12-06T00:10:59.944Z",
+  "dryRun": false,
+  "stats": {
+    "updated": 21,
+    "wouldUpdate": 0,
+    "unchanged": 44,
+    "fetched": 21,
+    "noGallery": 32,
+    "noUrl": 12,
+    "errors": []
+  },
+  "results": [
+    {
+      "id": "faema__e98-up-s-3",
+      "sku": "197.9580.E98A2.WH",
+      "url": "https://www.cafemarkt.com/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz",
+      "galleryFound": 5,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-93566-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29886-16-o.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29887-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29888-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29889-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-up-s-2",
+      "sku": "197.E98.UP.S2.TC",
+      "url": "https://www.cafemarkt.com/faema-e98-up-s-2-tall-cup-yari-otomatik-espresso-kahve-makinesi-2-gruplu-beyaz",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-s-2-tall-cup-yari-otomatik-espresso-kahve-makinesi-2-gruplu-beyaz-espresso-makineleri-faema-46029-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-up-s-2-tall-cup",
+      "sku": "197.E98.UP.S2.TC",
+      "url": "https://www.cafemarkt.com/faema-e98-up-s-2-tall-cup-yari-otomatik-espresso-kahve-makinesi-2-gruplu-beyaz",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-s-2-tall-cup-yari-otomatik-espresso-kahve-makinesi-2-gruplu-beyaz-espresso-makineleri-faema-46029-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-up-a-3",
+      "sku": "197.E98.UP.A3",
+      "url": "https://www.cafemarkt.com/faema-e98-up-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-beyaz",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-beyaz-espresso-makineleri-faema-46031-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-up-a-2",
+      "sku": "197.9580.E98A2.WH",
+      "url": "https://www.cafemarkt.com/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz",
+      "galleryFound": 5,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-93566-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29886-16-o.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29887-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29888-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29889-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-up-a-2-tall-cup",
+      "sku": "197.9580.E98A2.WH",
+      "url": "https://www.cafemarkt.com/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz",
+      "galleryFound": 5,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-93566-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29886-16-o.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29887-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29888-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-29889-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-s-1-legend",
+      "sku": "197.E61.S1",
+      "url": "https://www.cafemarkt.com/faema-e61-legend-s-1-jubile-yari-otomatik-espresso-kahve-makinesi-1-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-legend-s-1-jubile-yari-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-46035-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-s-2-legend",
+      "sku": "197.E61.S2",
+      "url": "https://www.cafemarkt.com/faema-e61-legend-s-2-jubile-yari-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-legend-s-2-jubile-yari-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46036-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-s-3-legend",
+      "sku": "197.E61.S3",
+      "url": "https://www.cafemarkt.com/faema-e61-legend-s-3-jubile-yari-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-legend-s-3-jubile-yari-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46037-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-a-2-jubil",
+      "sku": "197.E61.A2.WW",
+      "url": "https://www.cafemarkt.com/faema-e61-a-2-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-a-2-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46039-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-a-1-jubil",
+      "sku": "197.E61.A1.WW",
+      "url": "https://www.cafemarkt.com/faema-e61-a-1-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-1-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-a-1-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-46038-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-a-2-jubil-white-wood",
+      "sku": "197.E61.A2.WW",
+      "url": "https://www.cafemarkt.com/faema-e61-a-2-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-a-2-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46039-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e61-a-1-jubil-white-wood",
+      "sku": "197.E61.A1.WW",
+      "url": "https://www.cafemarkt.com/faema-e61-a-1-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-1-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-e61-a-1-jubile-white-wood-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-46038-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-3-touch-blue-pearl",
+      "sku": "197.E71.TOU.A3.BP",
+      "name": "Faema E71 A/3 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-2-touch-blue-pearl",
+      "sku": "197.E71.TOU.A2.BP",
+      "name": "Faema E71 A/2 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 2 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46057-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46063-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46063-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46057-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-3-touch-black",
+      "sku": "197.E71.TOU.A3.BL",
+      "name": "Faema E71 A/3 Touch Black Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46056-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46062-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46062-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46056-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-2-touch-black",
+      "sku": "197.E71.TOU.A2.BL",
+      "name": "Faema E71 A/2 Touch Black Tam Otomatik Espresso Kahve Makinesi, 2 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46055-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46061-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46061-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46055-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-3-5-button-bakir",
+      "sku": "197.E71.TOU.A3.BP",
+      "name": "Faema E71 A/3 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-2-5-button-bakir",
+      "sku": "197.E71.TOU.A3.BP",
+      "name": "Faema E71 A/3 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-3-5-button-siyah",
+      "sku": "197.E71.TOU.A3.BP",
+      "name": "Faema E71 A/3 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-2-5-button-siyah",
+      "sku": "197.E71.TOU.A3.BP",
+      "name": "Faema E71 A/3 Touch Blue Pearl Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu",
+      "galleryFound": 2,
+      "before": 2,
+      "after": 2,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg"
+      ]
+    },
+    {
+      "id": "faema__br9c",
+      "sku": "197.BR9C",
+      "url": "https://www.cafemarkt.com/faema-br9c-sut-sogutucu-unite",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-br9c-sut-sogutucu-unite-sut-sogutuculari-faema-46050-26-O.jpg"
+      ]
+    },
+    {
+      "id": "faema__xcompact-8",
+      "sku": "XCOMPACT.8",
+      "name": "Faema X Compact 8 Süper Otomatik Espresso Kahve Makinesi",
+      "url": "https://www.cafemarkt.com/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi",
+      "galleryFound": 7,
+      "before": 7,
+      "after": 7,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75829-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75830-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75831-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 113
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75832-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 125
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75841-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 173
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75842-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75843-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 254
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75843-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75842-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75830-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75829-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75831-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75832-39-b.jpg",
+        "images/catalog/cafemarkt/faema-x-compact-8-super-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-kahve-makinesi-alana-su-filtrasyon-indirimi-75841-39-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__president-a2",
+      "sku": "PRESIDENT.A2",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/24a6f4a723373ccf.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a2-wg",
+      "sku": "E71.A2.WG",
+      "name": "Faema E71 E A/2 Tam Otomatik Espresso Kahve Makinesi, 2 Gruplu, White Gold",
+      "url": "https://www.cafemarkt.com/faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold",
+      "galleryFound": 2,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46059-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46065-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "21618f42e6f1c4a9.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46065-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46059-26-b.jpg",
+        "images/catalog/cafemarkt/21618f42e6f1c4a9.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a3-wg",
+      "sku": "E71.A3.WG",
+      "name": "Faema E71 E A/3 Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu, White Gold",
+      "url": "https://www.cafemarkt.com/faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold",
+      "galleryFound": 2,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46060-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46066-26-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "d93c26eaf72bad03.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46066-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46060-26-b.jpg",
+        "images/catalog/cafemarkt/d93c26eaf72bad03.jpg"
+      ]
+    },
+    {
+      "id": "faema__me-a-64",
+      "sku": "ME.A.64",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/d9a7bbefba81e173.jpg"
+      ]
+    },
+    {
+      "id": "faema__groundb",
+      "sku": "GROUNDB",
+      "url": "https://www.cafemarkt.com/faema-groundbreaker-kahve-degirmeni",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/f41a172f04d620dd.jpg"
+      ]
+    },
+    {
+      "id": "faema__groundb-a",
+      "sku": "GROUNDB.A",
+      "url": "https://www.cafemarkt.com/faema-groundbreaker-kahve-degirmeni",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/b917a5cdd2c05619.jpg"
+      ]
+    },
+    {
+      "id": "faema__faemina-a1-gti-1",
+      "sku": "FAEMINA.A1.GTI.1",
+      "name": "Faema Faemina A/1 GTI Tam Otomatik Espresso Kahve Makinesi, 1 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu",
+      "galleryFound": 10,
+      "before": 10,
+      "after": 10,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74479-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 171
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74480-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 176
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74481-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 180
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74482-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 179
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74483-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 191
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74484-39-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 167
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74485-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74486-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74487-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74488-39-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74488-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74487-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74486-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74485-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74479-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74480-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74481-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74482-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74483-39-b.jpg",
+        "images/catalog/cafemarkt/faema-faemina-a-1-gti-tam-otomatik-espresso-kahve-makinesi-1-gruplu-espresso-makineleri-faema-74484-39-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71bg-a3",
+      "sku": "9580.E71BG.A3",
+      "name": "Faema E71E Full Otomatik Espresso Kahve Makinesi, 3 Gruplu, Beyaz-Gold-Ahşap",
+      "url": "https://www.cafemarkt.com/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap",
+      "galleryFound": 2,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 239
+        },
+        {
+          "rel": "9b2cbd9736bea815.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+        "images/catalog/cafemarkt/9b2cbd9736bea815.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a3",
+      "sku": "E71.A3",
+      "name": "Faema E71 Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "",
+      "galleryFound": 0,
+      "before": 4,
+      "after": 4,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "de40c15167af9281.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19042-11-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19043-11-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19044-11-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19044-11-b.jpg",
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19043-11-b.jpg",
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19042-11-b.jpg",
+        "images/catalog/cafemarkt/de40c15167af9281.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a2",
+      "sku": "E71.A2",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/41602884f7c0b21a.jpg"
+      ]
+    },
+    {
+      "id": "faema__9999-mdond-00",
+      "sku": "9999.MDOND.00",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/8cf2774ed5db309b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-prtga-2w",
+      "sku": "9580.PRTGA.2W",
+      "url": "https://www.cafemarkt.com/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz",
+      "galleryFound": 2,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/0d85c5b48917c264.jpg",
+        "images/catalog/cafemarkt/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-31377-17-b.jpg",
+        "images/catalog/cafemarkt/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-espresso-makineleri-faema-31378-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-prtga-2b",
+      "sku": "9580.PRTGA.2B",
+      "url": "https://www.cafemarkt.com/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah",
+      "galleryFound": 3,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-31379-17-b.jpg",
+        "images/catalog/cafemarkt/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-31380-17-b.jpg",
+        "images/catalog/cafemarkt/faema-prestige-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-31381-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71b-ga",
+      "sku": "9580.E71B.GA",
+      "name": "Faema E71E Full Otomatik Espresso Kahve Makinesi, 2 Gruplu, Beyaz-Gold-Ahşap",
+      "url": "https://www.cafemarkt.com/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap",
+      "galleryFound": 2,
+      "before": 5,
+      "after": 5,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 239
+        },
+        {
+          "rel": "71bac44f8af801c7.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31384-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31385-17-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 239
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31384-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+        "images/catalog/cafemarkt/71bac44f8af801c7.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31385-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71s3-00",
+      "sku": "9580.E71S3.00",
+      "name": "Faema E71 Full Otomatik GTi Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu",
+      "galleryFound": 2,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30390-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30396-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "a0c74b0196616bb3.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30396-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30390-17-b.jpg",
+        "images/catalog/cafemarkt/a0c74b0196616bb3.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-g3",
+      "sku": "9580.E71ES.G3",
+      "name": "Faema E71 E Full Otomatik Espresso Kahve Makinesi, 3 Gruplu, Gümüş",
+      "url": "",
+      "galleryFound": 0,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "061bec5e01548e2b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30389-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30395-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30395-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30389-17-b.jpg",
+        "images/catalog/cafemarkt/061bec5e01548e2b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-g2",
+      "sku": "9580.E71ES.G2",
+      "name": "Faema E71 E Full Otomatik Espresso Kahve Makinesi, 2 Gruplu, Gümüş",
+      "url": "",
+      "galleryFound": 0,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "fb1717974f5eec06.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30388-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30394-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30394-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30388-17-b.jpg",
+        "images/catalog/cafemarkt/fb1717974f5eec06.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-b3",
+      "sku": "9580.E71ES.B3",
+      "name": "Faema E71 E Full Otomatik Espresso Kahve Makinesi, 3 Gruplu, Siyah Bakır",
+      "url": "",
+      "galleryFound": 0,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "ffda944a457f569a.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30387-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30393-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30393-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30387-17-b.jpg",
+        "images/catalog/cafemarkt/ffda944a457f569a.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-b2",
+      "sku": "9580.E71ES.B2",
+      "name": "Faema E71 E Full Otomatik Espresso Kahve Makinesi, 2 Gruplu, Siyah Bakır",
+      "url": "",
+      "galleryFound": 0,
+      "before": 3,
+      "after": 3,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "15c839ced892be89.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30392-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30397-17-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 250
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30397-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30392-17-b.jpg",
+        "images/catalog/cafemarkt/15c839ced892be89.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71wg-00",
+      "sku": "9580.E71WG.00",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/73a0bff16c1088c0.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gumus-ahsap-espresso-makineleri-faema-29890-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gumus-ahsap-espresso-makineleri-faema-29893-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e7100-00",
+      "sku": "9580.E7100.00",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/4d25810438b4cc1d.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-gumus-ahsap-espresso-makineleri-faema-29891-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-gumus-ahsap-espresso-makineleri-faema-29892-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e98a2-va",
+      "sku": "9580.E98A2.VA",
+      "url": "",
+      "galleryFound": 0,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/12b0f3790f90a98e.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-29883-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-29884-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e98-up-tall-cup-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-espresso-makineleri-faema-29885-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__granditalia-x54",
+      "sku": "GRANDITALIA.X54",
+      "url": "https://www.cafemarkt.com/faema-granditalia-milkps-x54-super-otomatik-espresso-kahve-makinesi-saatte-260-fincan-kahve-kapasiteli",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/07c236f6fc2ef98e.jpg"
+      ]
+    },
+    {
+      "id": "faema__granditalia-x1",
+      "sku": "GRANDITALIA.X1",
+      "url": "https://www.cafemarkt.com/faema-granditalia-milkps-x54-super-otomatik-espresso-kahve-makinesi-saatte-260-fincan-kahve-kapasiteli",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/ae3e0e3278fe9c57.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-s3",
+      "sku": "ENOVA.S3",
+      "url": "https://www.cafemarkt.com/faema-enova-s3-yari-otomatik-espresso-kahve-makinesi-3-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/4aee33517a35c442.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-s2",
+      "sku": "ENOVA.S2",
+      "url": "https://www.cafemarkt.com/faema-enova-s2-yari-otomatik-espresso-kahve-makinesi-2-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/76e16248fecb93bd.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-s1",
+      "sku": "ENOVA.S1",
+      "url": "https://www.cafemarkt.com/faema-enova-s1-yari-otomatik-espresso-kahve-makinesi-1-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/e135ba43dbc1e96e.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-a3",
+      "sku": "ENOVA.A3",
+      "url": "https://www.cafemarkt.com/faema-enova-a3-otomatik-espresso-kahve-makinesi-3-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/9323a22bc6a09a11.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-a2",
+      "sku": "ENOVA.A2",
+      "url": "https://www.cafemarkt.com/faema-enova-a2-otomatik-espresso-kahve-makinesi-2-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/7775758462a9dd6f.jpg"
+      ]
+    },
+    {
+      "id": "faema__enova-a1",
+      "sku": "ENOVA.A1",
+      "url": "https://www.cafemarkt.com/faema-enova-a1-otomatik-espresso-kahve-makinesi-1-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/b95cda88f34ce129.jpg"
+      ]
+    },
+    {
+      "id": "faema__emblema-a4",
+      "sku": "EMBLEMA.A4",
+      "url": "https://www.cafemarkt.com/faema-emblema-a4-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-4-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/7bb474eeb173d2b1.jpg"
+      ]
+    },
+    {
+      "id": "faema__emblema-a3",
+      "sku": "EMBLEMA.A3",
+      "name": "Faema Emblema A3 Restyling Tall Cup Tam Otomatik Espresso Kahve Makinesi, 3 Gruplu",
+      "url": "https://www.cafemarkt.com/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu",
+      "galleryFound": 6,
+      "before": 6,
+      "after": 6,
+      "changed": true,
+      "classified": [
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38962-12-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38963-12-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        },
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38964-12-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 209
+        },
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38965-12-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 220
+        },
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38966-12-b.jpg",
+          "kind": "mekan",
+          "reason": "mid",
+          "score": 207
+        },
+        {
+          "rel": "faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38968-12-b.jpg",
+          "kind": "katalog",
+          "reason": "white",
+          "score": 255
+        }
+      ],
+      "images": [
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38968-12-b.jpg",
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38963-12-b.jpg",
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38962-12-b.jpg",
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38964-12-b.jpg",
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38965-12-b.jpg",
+        "images/catalog/cafemarkt/faema-emblema-a3-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-3-kollu-espresso-makineleri-faema-38966-12-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__emblema-a2",
+      "sku": "EMBLEMA.A2",
+      "url": "https://www.cafemarkt.com/faema-emblema-a2-restyling-otomatik-espresso-kahve-makinesi-tall-cup-versiyon-2-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/69e9334c22bea199.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-s3",
+      "sku": "E98.S3",
+      "url": "https://www.cafemarkt.com/faema-e98-s3-yari-otomatik-espresso-kahve-makinesi-3-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/58bf7cf31c488360.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-s2",
+      "sku": "E98.S2",
+      "url": "https://www.cafemarkt.com/faema-e98-up-s-2-tall-cup-yari-otomatik-espresso-kahve-makinesi-2-gruplu-beyaz",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/1aa4a55eb46838c6.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-a3",
+      "sku": "E98.A3",
+      "url": "https://www.cafemarkt.com/faema-e98-up-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-beyaz",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/38c62eabe60e5279.jpg"
+      ]
+    },
+    {
+      "id": "faema__e98-a2",
+      "sku": "E98.A2",
+      "url": "https://www.cafemarkt.com/faema-e98-a2-otomatik-espresso-kahve-makinesi-2-kollu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/386d07b6e1646d41.jpg"
+      ]
+    },
+    {
+      "id": "faema__barcode-ps-11",
+      "sku": "BARCODE.PS.11",
+      "url": "https://www.cafemarkt.com/faema-barcode-milkps-ps-11-super-otomatik-espresso-kahve-makinesi-2-ogutuculu-saatte-200-fincan-kahve-kapasiteli",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/0e6116d2478ae4c8.jpg"
+      ]
+    },
+    {
+      "id": "faema__barcode-c-s-11",
+      "sku": "BARCODE.C.S.11",
+      "url": "https://www.cafemarkt.com/faema-barcode-milkps-ps-11-super-otomatik-espresso-kahve-makinesi-2-ogutuculu-saatte-200-fincan-kahve-kapasiteli",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/030bf5ed9a12b4dd.jpg"
+      ]
+    },
+    {
+      "id": "faema__e91-a2",
+      "sku": "E91.A2",
+      "url": "https://www.cafemarkt.com/faema-e91-a-2-ambassador-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/36007e98ae4e5ddb.jpg"
+      ]
+    },
+    {
+      "id": "faema__e91-a3",
+      "sku": "E91.A3",
+      "url": "https://www.cafemarkt.com/faema-e91-a-2-ambassador-otomatik-espresso-kahve-makinesi-2-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/6aca7d7e8e77788d.jpg"
+      ]
+    },
+    {
+      "id": "faema__e91-a4",
+      "sku": "E91.A4",
+      "url": "https://www.cafemarkt.com/faema-e91-a-4-ambassador-otomatik-espresso-kahve-makinesi-4-gruplu",
+      "galleryFound": 1,
+      "changed": false,
+      "images": [
+        "images/catalog/cafemarkt/bb813bdb46ac202c.jpg"
+      ]
+    }
+  ]
+}
