@@ -5991,7 +5991,8 @@ html[data-theme="dark"] body.eq-shop:not(.admin-app):not(.bd-page) .eq-photo-upl
   }
 
   body.bd-page.besos .bd-hero-fullbleed .bd-hero-video .eq-yt__thumb,
-  body.bd-page.besos .bd-hero-fullbleed .bd-hero-video .eq-yt iframe {
+  body.bd-page.besos .bd-hero-fullbleed .bd-hero-video .eq-yt iframe,
+  body.bd-page.besos .bd-hero-fullbleed .bd-hero-yt-iframe {
     top: 0;
     left: 0;
     width: 100%;
