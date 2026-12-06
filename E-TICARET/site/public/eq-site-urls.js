@@ -1261,6 +1261,21 @@
         chunk.push("/images/" + file);
         chunk.push("/images/" + encodeDataRelPath(file));
       }
+      /* CafeMarkt dosyaları -O.jpg / -o.jpg karışık; Linux büyük/küçük harf ayırır. */
+      if (isCafeMarktGallery) {
+        var sizeAlt = file.replace(
+          /-([bok])(\.(?:jpe?g|png|webp))$/i,
+          function (_m, letter, ext) {
+            var swapped =
+              letter === letter.toUpperCase() ? letter.toLowerCase() : letter.toUpperCase();
+            return "-" + swapped + ext;
+          }
+        );
+        if (sizeAlt !== file) {
+          chunk.push("/images/" + sizeAlt);
+          chunk.push("/images/" + encodeDataRelPath(sizeAlt));
+        }
+      }
       var cdnFirst =
         isFiyatListesi || originFirstGallery ? "" : equstoCdnAssetHref("images/" + file);
       if (cdnFirst) chunk.push(cdnFirst);
