@@ -1,0 +1,425 @@
+{
+  "generatedAt": "2026-12-06T00:57:12.488Z",
+  "dryRun": false,
+  "updated": 21,
+  "results": [
+    {
+      "id": "faema__e71-a-3-touch-blue-pearl",
+      "sku": "197.E71.TOU.A3.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-2-touch-blue-pearl",
+      "sku": "197.E71.TOU.A2.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46063-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46057-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-3-touch-black",
+      "sku": "197.E71.TOU.A3.BL",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46062-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-black-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46056-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a-2-touch-black",
+      "sku": "197.E71.TOU.A2.BL",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46061-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-2-touch-black-tam-otomatik-espresso-kahve-makinesi-2-gruplu-espresso-makineleri-faema-46055-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-3-5-button-bakir",
+      "sku": "197.E71.TOU.A3.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-2-5-button-bakir",
+      "sku": "197.E71.TOU.A3.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-3-5-button-siyah",
+      "sku": "197.E71.TOU.A3.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-e-a-2-5-button-siyah",
+      "sku": "197.E71.TOU.A3.BP",
+      "line": "e71touch",
+      "before": 2,
+      "after": 8,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46064-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-a-3-touch-blue-pearl-tam-otomatik-espresso-kahve-makinesi-3-gruplu-espresso-makineleri-faema-46058-26-o.jpg",
+        "images/catalog/faema/e71touch/us235i2u5999a-07-main-1000x1000-08.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71touch/e71touch-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71touch/e71touch-01-hero-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a2-wg",
+      "sku": "E71.A2.WG",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46065-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-a-2-tam-otomatik-espresso-kahve-makinesi-2-gruplu-white-gold-espresso-makineleri-faema-46059-26-b.jpg",
+        "images/catalog/cafemarkt/21618f42e6f1c4a9.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a3-wg",
+      "sku": "E71.A3.WG",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46066-26-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-a-3-tam-otomatik-espresso-kahve-makinesi-3-gruplu-white-gold-espresso-makineleri-faema-46060-26-b.jpg",
+        "images/catalog/cafemarkt/d93c26eaf72bad03.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71bg-a3",
+      "sku": "9580.E71BG.A3",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+        "images/catalog/cafemarkt/9b2cbd9736bea815.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a3",
+      "sku": "E71.A3",
+      "line": "e71e",
+      "before": 4,
+      "after": 12,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19044-11-b.jpg",
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19043-11-b.jpg",
+        "images/catalog/cafemarkt/e71-3-gruplu-otomatik-espresso-kahve-makinesi-espresso-makineleri-faema-19042-11-b.jpg",
+        "images/catalog/cafemarkt/de40c15167af9281.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__e71-a2",
+      "sku": "E71.A2",
+      "line": "e71e",
+      "before": 1,
+      "after": 9,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/41602884f7c0b21a.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71b-ga",
+      "sku": "9580.E71B.GA",
+      "line": "e71e",
+      "before": 5,
+      "after": 13,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31384-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31382-17-b.jpg",
+        "images/catalog/cafemarkt/71bac44f8af801c7.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-3-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31383-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gold-ahsap-espresso-makineleri-faema-31385-17-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71s3-00",
+      "sku": "9580.E71S3.00",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30396-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-gti-espresso-kahve-makinesi-full-otomatik-3-gruplu-espresso-makineleri-faema-30390-17-b.jpg",
+        "images/catalog/cafemarkt/a0c74b0196616bb3.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-g3",
+      "sku": "9580.E71ES.G3",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30395-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-gumus-espresso-makineleri-faema-30389-17-b.jpg",
+        "images/catalog/cafemarkt/061bec5e01548e2b.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-g2",
+      "sku": "9580.E71ES.G2",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30394-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-gumus-espresso-makineleri-faema-30388-17-b.jpg",
+        "images/catalog/cafemarkt/fb1717974f5eec06.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-b3",
+      "sku": "9580.E71ES.B3",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30393-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-3-gruplu-siyah-bakir-espresso-makineleri-faema-30387-17-b.jpg",
+        "images/catalog/cafemarkt/ffda944a457f569a.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71es-b2",
+      "sku": "9580.E71ES.B2",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30397-17-b.jpg",
+        "images/catalog/cafemarkt/faema-e71-e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-bakir-espresso-makineleri-faema-30392-17-b.jpg",
+        "images/catalog/cafemarkt/15c839ced892be89.jpg",
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e71wg-00",
+      "sku": "9580.E71WG.00",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg",
+        "images/catalog/cafemarkt/73a0bff16c1088c0.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gumus-ahsap-espresso-makineleri-faema-29890-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-beyaz-gumus-ahsap-espresso-makineleri-faema-29893-16-b.jpg"
+      ]
+    },
+    {
+      "id": "faema__9580-e7100-00",
+      "sku": "9580.E7100.00",
+      "line": "e71e",
+      "before": 3,
+      "after": 11,
+      "changed": true,
+      "images": [
+        "images/catalog/faema/e71e/uh235c5k5999a-07-main-1000x1000-11.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-02-dettaglio-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-02.jpg",
+        "images/catalog/faema/e71e/e71e-09-caratteristica-1000x1000-03.jpg",
+        "images/catalog/faema/e71e/e71e-01-hero-1000x1000-01.jpg",
+        "images/catalog/faema/e71e/e71e-04-wow-1000x1000-01.jpg",
+        "images/catalog/cafemarkt/4d25810438b4cc1d.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-gumus-ahsap-espresso-makineleri-faema-29891-16-b.jpg",
+        "images/catalog/cafemarkt/faema-e71e-espresso-kahve-makinesi-full-otomatik-2-gruplu-siyah-gumus-ahsap-espresso-makineleri-faema-29892-16-b.jpg"
+      ]
+    }
+  ]
+}
