@@ -143,6 +143,9 @@ for (const [file, rows] of Object.entries(files)) {
           row.price = `${fmtTry(px.fiyat)} KDV dahil`;
           row.fiyat_havale_tl = px.havale;
           row.liste_fiyati_eur = priced.liste_eur;
+          row.satis_eur_indirimli = px.satis;
+          row.satis_oran = SATIS;
+          row.iskonto_oran = 50;
           row.fiyat_kaynak = "atalay-2026-ithal";
           row.kaynak_fiyat_listesi = "atalay-2026-ithal";
           row.kaynak = "atalay-2026-ithal-pdf";
@@ -176,6 +179,9 @@ for (const item of catalog.products) {
     fiyat_tl: px.fiyat,
     fiyat_havale_tl: px.havale,
     liste_fiyati_eur: item.liste_eur,
+    satis_eur_indirimli: px.satis,
+    satis_oran: SATIS,
+    iskonto_oran: 50,
     images: [],
     image: "",
     specs: `${item.brand} ${item.model}\nListe (EUR): ${item.liste_eur}\nSatış: liste × 0.50 + KDV %20\nKaynak: ATALAY 2026 İTHAL s.${item.page}`,

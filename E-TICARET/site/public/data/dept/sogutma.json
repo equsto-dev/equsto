@@ -155618,7 +155618,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 85
+    "pdf_page": 85,
+    "satis_eur_indirimli": 2270,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__vx3n",
@@ -155640,7 +155643,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 85
+    "pdf_page": 85,
+    "satis_eur_indirimli": 2765,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__tbt",
@@ -155662,7 +155668,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 85
+    "pdf_page": 85,
+    "satis_eur_indirimli": 1370,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__ck24l",
@@ -155684,7 +155693,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 86
+    "pdf_page": 86,
+    "satis_eur_indirimli": 865,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__ck26l",
@@ -155706,7 +155718,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 86
+    "pdf_page": 86,
+    "satis_eur_indirimli": 950,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__vmx3",
@@ -155728,7 +155743,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 2300,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__csmx2",
@@ -155750,7 +155768,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 1395,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__csmx3",
@@ -155772,7 +155793,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 1590,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__cmx2",
@@ -155794,7 +155818,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 1330,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__cmx3",
@@ -155816,7 +155843,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 1520,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__tapas",
@@ -155838,7 +155868,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 87
+    "pdf_page": 87,
+    "satis_eur_indirimli": 2030,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__vs3",
@@ -155860,7 +155893,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 88
+    "pdf_page": 88,
+    "satis_eur_indirimli": 1970,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__cs2s",
@@ -155882,7 +155918,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 88
+    "pdf_page": 88,
+    "satis_eur_indirimli": 1095,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__cs3s",
@@ -155904,7 +155943,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 88
+    "pdf_page": 88,
+    "satis_eur_indirimli": 1280,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__c6",
@@ -155926,7 +155968,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 89
+    "pdf_page": 89,
+    "satis_eur_indirimli": 685,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__c4",
@@ -155948,7 +155993,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 89
+    "pdf_page": 89,
+    "satis_eur_indirimli": 600,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__c4l",
@@ -155970,7 +156018,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 89
+    "pdf_page": 89,
+    "satis_eur_indirimli": 675,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__c6l",
@@ -155992,7 +156043,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 89
+    "pdf_page": 89,
+    "satis_eur_indirimli": 760,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__c24l",
@@ -156014,7 +156068,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 89
+    "pdf_page": 89,
+    "satis_eur_indirimli": 760,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__shm",
@@ -156036,7 +156093,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 90
+    "pdf_page": 90,
+    "satis_eur_indirimli": 380,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__bus-p12-c",
@@ -156058,7 +156118,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 90
+    "pdf_page": 90,
+    "satis_eur_indirimli": 645,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "sayl__bus-p12-g",
@@ -156080,6 +156143,9 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 90
+    "pdf_page": 90,
+    "satis_eur_indirimli": 650,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   }
 ]

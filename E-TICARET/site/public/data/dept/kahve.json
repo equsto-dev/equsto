@@ -56256,7 +56256,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 95
+    "pdf_page": 95,
+    "satis_eur_indirimli": 985,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "santos__no-67",
@@ -56278,7 +56281,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 95
+    "pdf_page": 95,
+    "satis_eur_indirimli": 1925,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "santos__no-01-bar",
@@ -56300,7 +56306,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 96
+    "pdf_page": 96,
+    "satis_eur_indirimli": 1245,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__president-a-3",
@@ -56322,7 +56331,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 107
+    "pdf_page": 107,
+    "satis_eur_indirimli": 13600,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x60-s10",
@@ -56344,7 +56356,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 114
+    "pdf_page": 114,
+    "satis_eur_indirimli": 17275,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x30-s10",
@@ -56366,7 +56381,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 115
+    "pdf_page": 115,
+    "satis_eur_indirimli": 12700,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x30-cs10",
@@ -56388,7 +56406,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 115
+    "pdf_page": 115,
+    "satis_eur_indirimli": 14125,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x20-s10",
@@ -56410,7 +56431,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 116
+    "pdf_page": 116,
+    "satis_eur_indirimli": 9800,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x20-cs10",
@@ -56432,7 +56456,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 116
+    "pdf_page": 116,
+    "satis_eur_indirimli": 10865,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__x-compact-2lt",
@@ -56454,7 +56481,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 117
+    "pdf_page": 117,
+    "satis_eur_indirimli": 2475,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__fri8l",
@@ -56476,7 +56506,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 118
+    "pdf_page": 118,
+    "satis_eur_indirimli": 2110,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "faema__fri4l-scaldatazze",
@@ -56498,7 +56531,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 118
+    "pdf_page": 118,
+    "satis_eur_indirimli": 2415,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__nettuno-a-1-tall-cup",
@@ -56520,7 +56556,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 121
+    "pdf_page": 121,
+    "satis_eur_indirimli": 1950,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__nettuno-a-3-tall-cup",
@@ -56542,7 +56581,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 121
+    "pdf_page": 121,
+    "satis_eur_indirimli": 3650,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__supra-83",
@@ -56564,7 +56606,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 123
+    "pdf_page": 123,
+    "satis_eur_indirimli": 960,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__supra-68-g",
@@ -56586,7 +56631,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 123
+    "pdf_page": 123,
+    "satis_eur_indirimli": 1110,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__mi20-touch",
@@ -56608,7 +56656,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 124
+    "pdf_page": 124,
+    "satis_eur_indirimli": 575,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__mi40-touch",
@@ -56630,7 +56681,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 124
+    "pdf_page": 124,
+    "satis_eur_indirimli": 665,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__mc6",
@@ -56652,7 +56706,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 125
+    "pdf_page": 125,
+    "satis_eur_indirimli": 365,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__leo-55",
@@ -56674,7 +56731,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 125
+    "pdf_page": 125,
+    "satis_eur_indirimli": 380,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__cps-tamper-c18",
@@ -56696,7 +56756,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 126
+    "pdf_page": 126,
+    "satis_eur_indirimli": 270,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__pogo-c83",
@@ -56718,7 +56781,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 126
+    "pdf_page": 126,
+    "satis_eur_indirimli": 120,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "casadio__puq-press-m7",
@@ -56740,7 +56806,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 126
+    "pdf_page": 126,
+    "satis_eur_indirimli": 907.5,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__10537-50241",
@@ -56762,7 +56831,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 132
+    "pdf_page": 132,
+    "satis_eur_indirimli": 105,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__50241-konteyner",
@@ -56784,7 +56856,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 132
+    "pdf_page": 132,
+    "satis_eur_indirimli": 245,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__10512-m102",
@@ -56806,7 +56881,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 132
+    "pdf_page": 132,
+    "satis_eur_indirimli": 1130,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005398-cb-2x10",
@@ -56828,7 +56906,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 3480,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005406-cb-2x20",
@@ -56850,7 +56931,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 4310,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005399-cb-1x10-r",
@@ -56872,7 +56956,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 2705,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005407-cb-1x20-r",
@@ -56894,7 +56981,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 3335,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005400-cb-1x10-l",
@@ -56916,7 +57006,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 2705,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005408-cb-1x20-l",
@@ -56938,7 +57031,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 133
+    "pdf_page": 133,
+    "satis_eur_indirimli": 3335,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1007174-cb-1x40-r",
@@ -56960,7 +57056,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 134
+    "pdf_page": 134,
+    "satis_eur_indirimli": 4445,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1007175-cb-1x40-l",
@@ -56982,7 +57081,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 134
+    "pdf_page": 134,
+    "satis_eur_indirimli": 4445,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1007173-cb-2x40",
@@ -57004,7 +57106,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 134
+    "pdf_page": 134,
+    "satis_eur_indirimli": 5875,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005402-cb-2x10-w",
@@ -57026,7 +57131,10 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 134
+    "pdf_page": 134,
+    "satis_eur_indirimli": 4160,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   },
   {
     "id": "animo__1005410-cb-2x20-w",
@@ -57048,6 +57156,9 @@
     "fiyat_kaynak": "atalay-2026-ithal",
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
-    "pdf_page": 134
+    "pdf_page": 134,
+    "satis_eur_indirimli": 4995,
+    "satis_oran": 0.5,
+    "iskonto_oran": 50
   }
 ]
