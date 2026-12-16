@@ -64419,8 +64419,10 @@
     "marka_urun_kodu": "DDB.02",
     "price": "₺7.632,00 KDV dahil",
     "fiyat_tl": 7632,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/ddb-02.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ddb-02.jpg",
     "specs": "Ön Yıkama Duş Bataryası\n\nÜrün kodu: DDB-02\nListe fiyatı (EUR): 210\n%45 iskonto → satış EUR: 115.5\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺6.360,00\nEqusto satış (KDV dahil): ₺7.632,00\nHavale / EFT: %2 indirim → ₺7.479,00\nKaynak: BYKITCHEN 2027 katalog s.85",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -64442,9 +64444,11 @@
     "marka_urun_kodu": "DBY.500D",
     "price": "₺63.601,00 KDV dahil",
     "fiyat_tl": 63601,
-    "images": [],
-    "image": "",
-    "specs": "Tezgah Altı Bulaşık Makinesi DBY-500D\n\nÜrün kodu: DBY-500D\nListe fiyatı (EUR): 1750\n%45 iskonto → satış EUR: 962.5\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺53.001,00\nEqusto satış (KDV dahil): ₺63.601,00\nHavale / EFT: %2 indirim → ₺62.329,00\nKaynak: BYKITCHEN 2027 katalog s.87",
+    "images": [
+      "images/catalog/bykitchen/dby-500d.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dby-500d.jpg",
+    "specs": "Drenaj pompası (standart)\n60-90-120-180 saniye olmak üzere 4 farklı program\nPaslanmaz çelik gövde rezistans\nManyetik kapı güvenlik sensörü\nKapak kapandığında programın durduğu yerden başlama özelliği\nEkonomik su, deterjan ve enerji tüketimi\nYıkama suyu sıcaklığı 55-60°\nÇalışma esnasında maks güç: 3.55 kW",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1750,
@@ -64452,7 +64456,8 @@
     "bykitchen_page": 87,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 62329,
-    "dept": "yikama"
+    "dept": "yikama",
+    "description": "Drenaj pompası (standart)"
   },
   {
     "id": "kefkat__fagor__co-350",

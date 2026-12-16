@@ -273992,9 +273992,11 @@
     "marka_urun_kodu": "DTTF.464",
     "price": "₺167.785,00 KDV dahil",
     "fiyat_tl": 167785,
-    "images": [],
-    "image": "",
-    "specs": "İki Katlı Taş Tabanlı Elektrikli Fırın DTTF-464\n\nÜrün kodu: DTTF-464\nListe fiyatı (USD): 4950\n%45 iskonto → satış USD: 2722.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺139.821,00\nEqusto satış (KDV dahil): ₺167.785,00\nHavale / EFT: %2 indirim → ₺164.429,00\nKaynak: BYKITCHEN 2027 katalog s.29",
+    "images": [
+      "images/catalog/bykitchen/dttf-464.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dttf-464.jpg",
+    "specs": "2 Katlı, 4 Tepsi Kapasiteli\nTaş taban ile eşit ısı dağılımı\nElektrikli çalışma sistemi\nPaslanmaz çelik (SS) rezistans\nDayanıklı ve şık dış tasarım\nKolay kullanım sağlayan dijital kontrol paneli\n8 Tepsi Kapasitesi\nSabit ve kontrollü sıcaklık ortamı",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 4950,
@@ -274002,7 +274004,8 @@
     "bykitchen_page": 29,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 164429,
-    "dept": "pisirme"
+    "dept": "pisirme",
+    "description": "2 Katlı, 4 Tepsi Kapasiteli"
   },
   {
     "id": "by-kitchen__dttf-466",
@@ -274015,9 +274018,11 @@
     "marka_urun_kodu": "DTTF.466",
     "price": "₺201.680,00 KDV dahil",
     "fiyat_tl": 201680,
-    "images": [],
-    "image": "",
-    "specs": "İki Katlı Taş Tabanlı Elektrikli Fırın DTTF-466\n\nÜrün kodu: DTTF-466\nListe fiyatı (USD): 5950\n%45 iskonto → satış USD: 3272.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺168.067,00\nEqusto satış (KDV dahil): ₺201.680,00\nHavale / EFT: %2 indirim → ₺197.646,00\nKaynak: BYKITCHEN 2027 katalog s.29",
+    "images": [
+      "images/catalog/bykitchen/dttf-466.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dttf-466.jpg",
+    "specs": "2 Katlı, 6 Tepsi Kapasiteli\nTaş taban ile eşit ısı dağılımı\nElektrikli çalışma sistemi\nPaslanmaz çelik (SS) rezistans\nDayanıklı ve şık dış tasarım\nKolay kullanım sağlayan dijital kontrol paneli\n8 Tepsi Kapasitesi\nSabit ve kontrollü sıcaklık ortamı",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 5950,
@@ -274025,7 +274030,8 @@
     "bykitchen_page": 29,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 197646,
-    "dept": "pisirme"
+    "dept": "pisirme",
+    "description": "2 Katlı, 6 Tepsi Kapasiteli"
   },
   {
     "id": "by-kitchen__ddp-10",
@@ -274038,8 +274044,10 @@
     "marka_urun_kodu": "DDP.10",
     "price": "₺301.674,00 KDV dahil",
     "fiyat_tl": 301674,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/ddp-10.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ddp-10.jpg",
     "specs": "poğaça, hatta sebze ve et gibi birçok ürünü pişirebilirsiniz.\n\nÜrün kodu: DDP-10\nListe fiyatı (USD): 8900\n%45 iskonto → satış USD: 4895\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺251.395,00\nEqusto satış (KDV dahil): ₺301.674,00\nHavale / EFT: %2 indirim → ₺295.641,00\nKaynak: BYKITCHEN 2027 katalog s.30",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -312102,15 +312110,18 @@
     "price": "₺67.453,00 KDV dahil",
     "fiyat_tl": 67453,
     "fiyat_havale_tl": 66104,
-    "images": [],
-    "image": "",
-    "specs": "Elektrikli Patisserie Fırın BYK.PFE-4\n\nÜrün kodu: BYK.PFE-4\nListe fiyatı (USD): 1990\n%55 satış fiyatı USD: 1094.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺56.211,00\nEqusto satış (KDV dahil): ₺67.453,00\nHavale / EFT: %2 indirim → ₺66.104,00\nKaynak: BYKITCHEN 2027 katalog s.27",
+    "images": [
+      "images/catalog/bykitchen/byk-pfe-4.jpg"
+    ],
+    "image": "images/catalog/bykitchen/byk-pfe-4.jpg",
+    "specs": "120 dakikaya kadar ayarlanabilir mekanik zamanlayıcı ile pişirme sürecini\nkolayca kontrol edin. Her seferinde mükemmel sonuçlar!\nİdeal nem dengesi sağlayarak daha yumuşak iç doku ve çıtır dış yüzeyler\nelde edin. Özellikle ekmek ve hamur işlerinde fark yaratır.\nFanların iki yönlü dönüşü sayesinde sıcak hava fırın içinde daha dengeli\ndolaşır.\nFarklı ürünleri aynı anda pişirme imkanı sunan, dayanıklı ve kullanışlı 4\nadet alüminyum tepsi ile birlikte gelir.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1990,
     "bykitchen_currency": "USD",
     "bykitchen_page": 27,
     "bykitchen_satis_oran": 0.55,
-    "dept": "pisirme"
+    "dept": "pisirme",
+    "description": "120 dakikaya kadar ayarlanabilir mekanik zamanlayıcı ile pişirme sürecini"
   }
 ]

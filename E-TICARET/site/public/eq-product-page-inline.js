@@ -2013,7 +2013,7 @@ window.searchFilter = window.searchFilter || function () {};
       if (/^bayi\b/i.test(t)) return true;
       if (/^equsto\b/i.test(t) && /(satış|fiyat|eur|tl|kar)/i.test(t)) return true;
       if (/^hesap\s*:/i.test(t)) return true;
-      if (/^kur\s*:/i.test(t)) return true;
+      if (/^kur\b/i.test(t)) return true;
       if (/^kaynak\s*:/i.test(t)) return true;
       if (/iskonto/i.test(t) && /liste|eur|bayi|kalan|%/i.test(t)) return true;
       return false;

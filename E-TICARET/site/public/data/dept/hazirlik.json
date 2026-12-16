@@ -51361,14 +51361,14 @@
     "category": "hazirlik",
     "brand": "By Kitchen",
     "name": "Sıcak Çikolata ve Salep Makinesi DHC-6",
-    "price": "₺13.219,00 KDV dahil",
-    "specs": "Sıcak Çikolata ve Salep Makinesi DHC-6\n\nÜrün kodu: DHC-6\nListe fiyatı (USD): 390\n%45 iskonto → satış USD: 214.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺11.016,00\nEqusto satış (KDV dahil): ₺13.219,00\nHavale / EFT: %2 indirim → ₺12.955,00\nKaynak: BYKITCHEN 2027 katalog s.12",
+    "price": "₺12.889,00 KDV dahil",
+    "specs": "Sıcak Çikolata ve Salep Makinesi DHC-6\n\nÜrün kodu: DHC-6\nListe fiyatı (USD): 390\n%45 iskonto → satış USD: 214.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.741,00\nEqusto satış (KDV dahil): ₺12.889,00\nHavale / EFT: %2 indirim → ₺12.631,00\nKaynak: BYKITCHEN 2027 katalog s.12",
     "images": [
       "images/catalog/cafemarkt/cb1874d7aa034894.jpg"
     ],
     "sku": "DHC.6",
     "model": "DHC.6",
-    "fiyat_tl": 13219,
+    "fiyat_tl": 12889,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -51402,7 +51402,9 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 12,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 12955
+    "fiyat_havale_tl": 12631,
+    "fiyat_tl_net": 10741,
+    "fiyat_manuel_dusum": 0.025
   },
   {
     "category": "hazirlik",
@@ -113273,9 +113275,11 @@
     "marka_urun_kodu": "BLM.22D",
     "price": "₺32.710,00 KDV dahil",
     "fiyat_tl": 32710,
-    "images": [],
-    "image": "",
-    "specs": "22 Lt. Karıştırıcılı Şerbetlik BLM-22D\n\nÜrün kodu: BLM-22D\nListe fiyatı (EUR): 900\n%45 iskonto → satış EUR: 495\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺27.258,00\nEqusto satış (KDV dahil): ₺32.710,00\nHavale / EFT: %2 indirim → ₺32.056,00\nKaynak: BYKITCHEN 2027 katalog s.5",
+    "images": [
+      "images/catalog/bykitchen/blm-22d.jpg"
+    ],
+    "image": "images/catalog/bykitchen/blm-22d.jpg",
+    "specs": "Yeni sistem kırılmaz musluk.\nElektromanyetik pompa / sessiz redüktör motoru.\nPaslanmaz çelik yan ve ön saclar.\nSessiz, dayanıklı, güçlü kompresör.\nDizaynı sayesinde kolay bakım ve temizlik sağlar.\nÜstün soğutma performansı.\nKarıştırıcılı ve fıskiyeli model seçenekleri.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 900,
@@ -113283,7 +113287,8 @@
     "bykitchen_page": 5,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 32056,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Yeni sistem kırılmaz musluk."
   },
   {
     "id": "by-kitchen__dpm-b",
@@ -113296,9 +113301,11 @@
     "marka_urun_kodu": "DPM.B",
     "price": "₺21.016,00 KDV dahil",
     "fiyat_tl": 21016,
-    "images": [],
-    "image": "",
-    "specs": "Set Üstü Popcorn Makinesi\n\nÜrün kodu: DPM-B\nListe fiyatı (USD): 620\n%45 iskonto → satış USD: 341\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺17.513,00\nEqusto satış (KDV dahil): ₺21.016,00\nHavale / EFT: %2 indirim → ₺20.596,00\nKaynak: BYKITCHEN 2027 katalog s.7",
+    "images": [
+      "images/catalog/bykitchen/dpm-b.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpm-b.jpg",
+    "specs": "Her detayıyla kullanıcı dostu bu makine, hem dayanıklı hem de fonksiyonel!\nPaslanmaz çelik dış gövde, teflon kaplı iç hazne\n3-5 dakikada hızlı hazırlık\nSıcak tutan taban ısıtıcısı\nKolay temizlik için kırıntı çekmecesi\n60W iç aydınlatma ile şık ve net görünüm\nLezzetli patlamış mısır keyfi artık daha pratik ve zahmetsiz!",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 620,
@@ -113306,7 +113313,8 @@
     "bykitchen_page": 7,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 20596,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Her detayıyla kullanıcı dostu bu makine, hem dayanıklı hem de fonksiyonel!"
   },
   {
     "id": "by-kitchen__dkm-01",
@@ -113319,9 +113327,11 @@
     "marka_urun_kodu": "DKM.01",
     "price": "₺10.169,00 KDV dahil",
     "fiyat_tl": 10169,
-    "images": [],
-    "image": "",
-    "specs": "Katı Meyve Sıkacağı DKM-01\n\nÜrün kodu: DKM-01\nListe fiyatı (USD): 300\n%45 iskonto → satış USD: 165\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺8.474,00\nEqusto satış (KDV dahil): ₺10.169,00\nHavale / EFT: %2 indirim → ₺9.966,00\nKaynak: BYKITCHEN 2027 katalog s.8",
+    "images": [
+      "images/catalog/bykitchen/dkm-01.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dkm-01.jpg",
+    "specs": "85 mm geniş besleme ağzı\nPaslanmaz çelik besleme borusu ve kapak\nPaslanmaz çelik ana gövde\nPaslanmaz çelik filtre sepeti\n3,0 L ekstra geniş posa haznesi\n1,0 L meyve suyu sürahisi\n2 kademeli hız ayarı\nDöner kontrol anahtarı",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 300,
@@ -113329,7 +113339,8 @@
     "bykitchen_page": 8,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 9966,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "85 mm geniş besleme ağzı"
   },
   {
     "id": "by-kitchen__ddm-28",
@@ -113342,9 +113353,11 @@
     "marka_urun_kodu": "DDM.28",
     "price": "₺179.648,00 KDV dahil",
     "fiyat_tl": 179648,
-    "images": [],
-    "image": "",
-    "specs": "Dondurma Yapma Makinesi DDM-28\n\nÜrün kodu: DDM-28\nListe fiyatı (USD): 5300\n%45 iskonto → satış USD: 2915\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺149.707,00\nEqusto satış (KDV dahil): ₺179.648,00\nHavale / EFT: %2 indirim → ₺176.055,00\nKaynak: BYKITCHEN 2027 katalog s.11",
+    "images": [
+      "images/catalog/bykitchen/ddm-28.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ddm-28.jpg",
+    "specs": "28 litre/saat kapasitesi ile yoğun kullanım ortamlarında bile yüksek verimlilik\nİster butik pastaneler, ister kafe ve restoranlar için ideal olan bu makine, her\ndaim taze ve kaliteli dondurma üretmenizi sağlar.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 5300,
@@ -113352,7 +113365,8 @@
     "bykitchen_page": 11,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 176055,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "28 litre/saat kapasitesi ile yoğun kullanım ortamlarında bile yüksek verimlilik"
   },
   {
     "id": "by-kitchen__dmo-25",
@@ -113365,9 +113379,11 @@
     "marka_urun_kodu": "DMO.25",
     "price": "₺26.778,00 KDV dahil",
     "fiyat_tl": 26778,
-    "images": [],
-    "image": "",
-    "specs": "Profesyonel Mikrodalga Fırın 25lt DMO-25\n\nÜrün kodu: DMO-25\nListe fiyatı (USD): 790\n%45 iskonto → satış USD: 434.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺22.315,00\nEqusto satış (KDV dahil): ₺26.778,00\nHavale / EFT: %2 indirim → ₺26.242,00\nKaynak: BYKITCHEN 2027 katalog s.25",
+    "images": [
+      "images/catalog/bykitchen/dmo-25.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dmo-25.jpg",
+    "specs": "Kontrol Paneli: Dokunmatik, LED ışıklı ekran\nMalzeme: Paslanmaz çelik iç ve dış gövde\nÇalışma Seviyeleri: Ayarlanabilir, farklı kullanım\nihtiyaçlarına uygun\nZamanlayıcı: 10 ila 8 dakika arasında ayarlanabilir süre\nseçeneği",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 790,
@@ -113375,22 +113391,25 @@
     "bykitchen_page": 25,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 26242,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Kontrol Paneli: Dokunmatik, LED ışıklı ekran"
   },
   {
     "id": "by-kitchen__dhp-f",
     "equsto_kod": "EQ-BYKITCHEN.DHP.F",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "profesyonel mutfaklar için ideal bir çözümdür.",
+    "name": "Hızlı Pişirme Fırını DHP-F",
     "sku": "DHP.F",
     "model": "DHP.F",
     "marka_urun_kodu": "DHP.F",
     "price": "₺328.790,00 KDV dahil",
     "fiyat_tl": 328790,
-    "images": [],
-    "image": "",
-    "specs": "profesyonel mutfaklar için ideal bir çözümdür.\n\nÜrün kodu: DHP-F\nListe fiyatı (USD): 9700\n%45 iskonto → satış USD: 5335\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺273.992,00\nEqusto satış (KDV dahil): ₺328.790,00\nHavale / EFT: %2 indirim → ₺322.214,00\nKaynak: BYKITCHEN 2027 katalog s.26",
+    "images": [
+      "images/catalog/bykitchen/dhp-f.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dhp-f.jpg",
+    "specs": "Siyah Paslanmaz Çelik Gövde\nHava Filtresi\nPaslanmaz Çelik Pişirme Haznesi\nSıcaklık Aralığı 93°C – 275°C\nÇift yönlü hızlı ve homojen pişirme\nYüksek performanslı çift magnetron sistemi\nHassas güç kontrollü inverter teknolojisi\n6 aşamalı programlanabilir pişirme",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 9700,
@@ -113398,7 +113417,8 @@
     "bykitchen_page": 26,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 322214,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Siyah Paslanmaz Çelik Gövde"
   },
   {
     "id": "by-kitchen__dasc-01",
@@ -113411,9 +113431,11 @@
     "marka_urun_kodu": "DASC.01",
     "price": "₺10.169,00 KDV dahil",
     "fiyat_tl": 10169,
-    "images": [],
-    "image": "",
-    "specs": "Ankastre Isıtıcı DASC-01\n\nÜrün kodu: DASC-01\nListe fiyatı (USD): 300\n%45 iskonto → satış USD: 165\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺8.474,00\nEqusto satış (KDV dahil): ₺10.169,00\nHavale / EFT: %2 indirim → ₺9.966,00\nKaynak: BYKITCHEN 2027 katalog s.34",
+    "images": [
+      "images/catalog/bykitchen/dasc-01.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dasc-01.jpg",
+    "specs": "Kimyasal anahtarlı düğme kontrolü\nTemperli siyah cam,\nPaslanmaz çelik saplı\nSıcaklık seviyeleri 60℃ ile 98℃ arasında\nKırmızı gösterge ışığı\n1,5M (açıkta kalan uzunluk 1,35M) VDE fişli kablo",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 300,
@@ -113421,7 +113443,8 @@
     "bykitchen_page": 34,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 9966,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Kimyasal anahtarlı düğme kontrolü"
   },
   {
     "id": "by-kitchen__dasc-02",
@@ -113434,9 +113457,11 @@
     "marka_urun_kodu": "DASC.02",
     "price": "₺11.525,00 KDV dahil",
     "fiyat_tl": 11525,
-    "images": [],
-    "image": "",
-    "specs": "Ankastre Isıtıcı DASC-02\n\nÜrün kodu: DASC-02\nListe fiyatı (USD): 340\n%45 iskonto → satış USD: 187\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺9.604,00\nEqusto satış (KDV dahil): ₺11.525,00\nHavale / EFT: %2 indirim → ₺11.295,00\nKaynak: BYKITCHEN 2027 katalog s.34",
+    "images": [
+      "images/catalog/bykitchen/dasc-02.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dasc-02.jpg",
+    "specs": "Kimyasal anahtarlı düğme kontrolü\nTemperli siyah cam\nPaslanmaz çelik saplı\nSıcaklık seviyeleri 60℃ ile 98℃ arasında\nKırmızı gösterge ışığı\n1,5M (açıkta kalan uzunluk 1,35M) VDE fişli kablo",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 340,
@@ -113444,7 +113469,8 @@
     "bykitchen_page": 34,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 11295,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Kimyasal anahtarlı düğme kontrolü"
   },
   {
     "id": "by-kitchen__deb-25",
@@ -113457,9 +113483,11 @@
     "marka_urun_kodu": "DEB.25",
     "price": "₺3.050,00 KDV dahil",
     "fiyat_tl": 3050,
-    "images": [],
-    "image": "",
-    "specs": "El Blender DEB-25\n\nÜrün kodu: DEB-25\nListe fiyatı (USD): 90\n%45 iskonto → satış USD: 49.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺2.542,00\nEqusto satış (KDV dahil): ₺3.050,00\nHavale / EFT: %2 indirim → ₺2.989,00\nKaynak: BYKITCHEN 2027 katalog s.35",
+    "images": [
+      "images/catalog/bykitchen/deb-25.jpg"
+    ],
+    "image": "images/catalog/bykitchen/deb-25.jpg",
+    "specs": "Ergonomik sap tasarımı sayesinde kullanımda rahatlık ve kontrol sağlar.\nDayanıklı paslanmaz çelik bıçaklar, etkili ve hassas performans sunar.\nKolay ve hızlı temizlenebilme özelliği ile bakım işlemleri pratik hale gelir.\n23 cm kol uzunluğu sayesinde farklı işler için geniş kullanım alanı sunar.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 90,
@@ -113467,7 +113495,8 @@
     "bykitchen_page": 35,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 2989,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Ergonomik sap tasarımı sayesinde kullanımda rahatlık ve kontrol sağlar."
   },
   {
     "id": "by-kitchen__ib250ev",
@@ -113480,9 +113509,11 @@
     "marka_urun_kodu": "IB250EV",
     "price": "₺12.541,00 KDV dahil",
     "fiyat_tl": 12541,
-    "images": [],
-    "image": "",
-    "specs": "Profesyonel El Blender IB250EV\n\nÜrün kodu: IB250EV\nListe fiyatı (USD): 370\n%45 iskonto → satış USD: 203.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.451,00\nEqusto satış (KDV dahil): ₺12.541,00\nHavale / EFT: %2 indirim → ₺12.290,00\nKaynak: BYKITCHEN 2027 katalog s.35",
+    "images": [
+      "images/catalog/bykitchen/ib250ev.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ib250ev.jpg",
+    "specs": "Hafif ve Güçlü Motor\nKolay kullanım ve temizlik için çıkarılabilir şaft\nLCD ekranlı hız anahtarı\nKonforlu kullanım için ergonomik sap\n8 Kademeli\nMaks Kapasite 10 Lt\nÖğütücü Kol Uzunluğu: 236,5 mm\nÖnerilen Öğütme Derinliği:150 mm",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 370,
@@ -113490,7 +113521,8 @@
     "bykitchen_page": 35,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 12290,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Hafif ve Güçlü Motor"
   },
   {
     "id": "by-kitchen__ib350tve",
@@ -113503,9 +113535,11 @@
     "marka_urun_kodu": "IB350TVE",
     "price": "₺16.609,00 KDV dahil",
     "fiyat_tl": 16609,
-    "images": [],
-    "image": "",
-    "specs": "Profesyonel El Blender IB350TVE\n\nÜrün kodu: IB350TVE\nListe fiyatı (USD): 490\n%45 iskonto → satış USD: 269.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺13.841,00\nEqusto satış (KDV dahil): ₺16.609,00\nHavale / EFT: %2 indirim → ₺16.277,00\nKaynak: BYKITCHEN 2027 katalog s.36",
+    "images": [
+      "images/catalog/bykitchen/ib350tve.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ib350tve.jpg",
+    "specs": "Şık tasarımlı, dayanıklı plastik gövdesi ile her mutfağın ihtiyacına\nuygun kullanım imkânı sunar.\nHavalandırmalı motoru ve termal aşırı ısınma koruması sayesinde\nuzun ömürlü ve güvenli kullanım sağlar.\nDeğişken hız kontrol anahtarı ile farklı tarifler için ideal karışım hızını\nkolayca ayarlayabilirsiniz.\nErgonomik sap tasarımı sayesinde uzun süreli kullanımlarda bile\nkonfor sunar.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 490,
@@ -113513,7 +113547,8 @@
     "bykitchen_page": 36,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 16277,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Şık tasarımlı, dayanıklı plastik gövdesi ile her mutfağın ihtiyacına"
   },
   {
     "id": "by-kitchen__ib500av",
@@ -113526,9 +113561,11 @@
     "marka_urun_kodu": "IB500AV",
     "price": "₺19.999,00 KDV dahil",
     "fiyat_tl": 19999,
-    "images": [],
-    "image": "",
-    "specs": "Profesyonel El Blender IB500AV\n\nÜrün kodu: IB500AV\nListe fiyatı (USD): 590\n%45 iskonto → satış USD: 324.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺16.666,00\nEqusto satış (KDV dahil): ₺19.999,00\nHavale / EFT: %2 indirim → ₺19.599,00\nKaynak: BYKITCHEN 2027 katalog s.36",
+    "images": [
+      "images/catalog/bykitchen/ib500av.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ib500av.jpg",
+    "specs": "Şık tasarımlı, dayanıklı plastik gövdesi ile her mutfağın ihtiyacına uygun\nkullanım imkânı sunar. Havalandırmalı motoru ve termal aşırı ısınma koruması\nsayesinde uzun ömürlü ve güvenli kullanım sağlar. Değişken hız kontrol\nanahtarı ile farklı tarifler için ideal karışım hızını kolayca ayarlayabilirsiniz.\nErgonomik sap tasarımı sayesinde uzun süreli kullanımlarda bile konfor sunar.\nTamamen paslanmaz çelikten üretilmiş yüksek performanslı bıçak ve gıda ile\ntemas eden tüm parçalar hijyenik kullanım için paslanmaz çelikten üretilmiştir.\nÖğütücü Kol uzunluğu 410mm",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 590,
@@ -113536,7 +113573,8 @@
     "bykitchen_page": 36,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 19599,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Şık tasarımlı, dayanıklı plastik gövdesi ile her mutfağın ihtiyacına uygun"
   },
   {
     "id": "by-kitchen__dsh-10",
@@ -113549,9 +113587,11 @@
     "marka_urun_kodu": "DSH.10",
     "price": "₺41.014,00 KDV dahil",
     "fiyat_tl": 41014,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinesi DSH-10\n\nÜrün kodu: DSH-10\nListe fiyatı (USD): 1210\n%45 iskonto → satış USD: 665.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺34.178,00\nEqusto satış (KDV dahil): ₺41.014,00\nHavale / EFT: %2 indirim → ₺40.194,00\nKaynak: BYKITCHEN 2027 katalog s.37",
+    "images": [
+      "images/catalog/bykitchen/dsh-10.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-10.jpg",
+    "specs": "Tek hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n250 dev/dk spiral yoğurma kolu hızı\n25 dev/dk kazan dönüş hızı\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi\nProfesyonel ve yoğun kullanıma uygun sağlam gövde",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1210,
@@ -113559,7 +113599,8 @@
     "bykitchen_page": 37,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 40194,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Tek hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-20",
@@ -113572,9 +113613,11 @@
     "marka_urun_kodu": "DSH.20",
     "price": "₺61.013,00 KDV dahil",
     "fiyat_tl": 61013,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinesi DSH-20\n\nÜrün kodu: DSH-20\nListe fiyatı (USD): 1800\n%45 iskonto → satış USD: 990\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺50.844,00\nEqusto satış (KDV dahil): ₺61.013,00\nHavale / EFT: %2 indirim → ₺59.793,00\nKaynak: BYKITCHEN 2027 katalog s.37",
+    "images": [
+      "images/catalog/bykitchen/dsh-20.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-20.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n125 / 250 dev/dk spiral yoğurma kolu hızı\n12,5 / 25 dev/dk kazan dönüş hızı\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi\nProfesyonel ve yoğun kullanıma uygun sağlam gövde",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1800,
@@ -113582,7 +113625,8 @@
     "bykitchen_page": 37,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 59793,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-30",
@@ -113595,9 +113639,11 @@
     "marka_urun_kodu": "DSH.30",
     "price": "₺81.011,00 KDV dahil",
     "fiyat_tl": 81011,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinesi DSH-30\n\nÜrün kodu: DSH-30\nListe fiyatı (USD): 2390\n%45 iskonto → satış USD: 1314.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺67.509,00\nEqusto satış (KDV dahil): ₺81.011,00\nHavale / EFT: %2 indirim → ₺79.391,00\nKaynak: BYKITCHEN 2027 katalog s.38",
+    "images": [
+      "images/catalog/bykitchen/dsh-30.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-30.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n125 / 250 dev/dk spiral yoğurma kolu hızı\n12,5 / 25 dev/dk kazan dönüş hızı\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi\nProfesyonel ve yoğun kullanıma uygun sağlam gövde",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2390,
@@ -113605,7 +113651,8 @@
     "bykitchen_page": 38,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 79391,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-40",
@@ -113618,9 +113665,11 @@
     "marka_urun_kodu": "DSH.40",
     "price": "₺89.485,00 KDV dahil",
     "fiyat_tl": 89485,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinesi DSH-40\n\nÜrün kodu: DSH-40\nListe fiyatı (USD): 2640\n%45 iskonto → satış USD: 1452\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺74.571,00\nEqusto satış (KDV dahil): ₺89.485,00\nHavale / EFT: %2 indirim → ₺87.695,00\nKaynak: BYKITCHEN 2027 katalog s.38",
+    "images": [
+      "images/catalog/bykitchen/dsh-40.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-40.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n125 / 250 dev/dk spiral yoğurma kolu hızı\n12,5 / 25 dev/dk kazan dönüş hızı\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi\nProfesyonel ve yoğun kullanıma uygun sağlam gövde",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2640,
@@ -113628,7 +113677,8 @@
     "bykitchen_page": 38,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 87695,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-60",
@@ -113641,9 +113691,11 @@
     "marka_urun_kodu": "DSH.60",
     "price": "₺118.297,00 KDV dahil",
     "fiyat_tl": 118297,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinesi DSH-60\n\nÜrün kodu: DSH-60\nListe fiyatı (USD): 3490\n%45 iskonto → satış USD: 1919.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺98.581,00\nEqusto satış (KDV dahil): ₺118.297,00\nHavale / EFT: %2 indirim → ₺115.931,00\nKaynak: BYKITCHEN 2027 katalog s.39",
+    "images": [
+      "images/catalog/bykitchen/dsh-60.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-60.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n125 / 250 dev/dk spiral yoğurma kolu hızı\n12,5 / 25 dev/dk kazan dönüş hızı\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi\nProfesyonel ve yoğun kullanıma uygun sağlam gövde",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3490,
@@ -113651,7 +113703,8 @@
     "bykitchen_page": 39,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 115931,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-10l",
@@ -113664,9 +113717,11 @@
     "marka_urun_kodu": "DSH.10L",
     "price": "₺76.944,00 KDV dahil",
     "fiyat_tl": 76944,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinası Kaldırılabilir Başlıklı DSH-10L\n\nÜrün kodu: DSH-10L\nListe fiyatı (USD): 2270\n%45 iskonto → satış USD: 1248.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺64.120,00\nEqusto satış (KDV dahil): ₺76.944,00\nHavale / EFT: %2 indirim → ₺75.405,00\nKaynak: BYKITCHEN 2027 katalog s.40",
+    "images": [
+      "images/catalog/bykitchen/dsh-10l.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-10l.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n105 / 168 dev/dk spiral yoğurma kolu hızı\n12 / 18 dev/dk kazan dönüş hızı\nAyarlanabilir makine başlığı ile pratik kullanım\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2270,
@@ -113674,7 +113729,8 @@
     "bykitchen_page": 40,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 75405,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-20l",
@@ -113687,9 +113743,11 @@
     "marka_urun_kodu": "DSH.20L",
     "price": "₺87.113,00 KDV dahil",
     "fiyat_tl": 87113,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinası Kaldırılabilir Başlıklı DSH-20L\n\nÜrün kodu: DSH-20L\nListe fiyatı (USD): 2570\n%45 iskonto → satış USD: 1413.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺72.594,00\nEqusto satış (KDV dahil): ₺87.113,00\nHavale / EFT: %2 indirim → ₺85.371,00\nKaynak: BYKITCHEN 2027 katalog s.40",
+    "images": [
+      "images/catalog/bykitchen/dsh-20l.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-20l.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n105 / 168 dev/dk spiral yoğurma kolu hızı\n12 / 18 dev/dk kazan dönüş hızı\nAyarlanabilir makine başlığı ile pratik kullanım\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2570,
@@ -113697,7 +113755,8 @@
     "bykitchen_page": 40,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 85371,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-30l",
@@ -113710,9 +113769,11 @@
     "marka_urun_kodu": "DSH.30L",
     "price": "₺110.501,00 KDV dahil",
     "fiyat_tl": 110501,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinası Kaldırılabilir Başlıklı DSH-30L\n\nÜrün kodu: DSH-30L\nListe fiyatı (USD): 3260\n%45 iskonto → satış USD: 1793\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺92.084,00\nEqusto satış (KDV dahil): ₺110.501,00\nHavale / EFT: %2 indirim → ₺108.291,00\nKaynak: BYKITCHEN 2027 katalog s.41",
+    "images": [
+      "images/catalog/bykitchen/dsh-30l.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-30l.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n105 / 168 dev/dk spiral yoğurma kolu hızı\n12 / 18 dev/dk kazan dönüş hızı\nAyarlanabilir makine başlığı ile pratik kullanım\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3260,
@@ -113720,7 +113781,8 @@
     "bykitchen_page": 41,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 108291,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dsh-40l",
@@ -113733,9 +113795,11 @@
     "marka_urun_kodu": "DSH.40L",
     "price": "₺132.872,00 KDV dahil",
     "fiyat_tl": 132872,
-    "images": [],
-    "image": "",
-    "specs": "Spiral Hamur Yoğurma Makinası Kaldırılabilir Başlıklı DSH-40L\n\nÜrün kodu: DSH-40L\nListe fiyatı (USD): 3920\n%45 iskonto → satış USD: 2156\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺110.727,00\nEqusto satış (KDV dahil): ₺132.872,00\nHavale / EFT: %2 indirim → ₺130.215,00\nKaynak: BYKITCHEN 2027 katalog s.41",
+    "images": [
+      "images/catalog/bykitchen/dsh-40l.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dsh-40l.jpg",
+    "specs": "Çift hızlı çalışma sistemi\nYoğun kullanıma uygun motor yapısı\n105 / 168 dev/dk spiral yoğurma kolu hızı\n12 / 18 dev/dk kazan dönüş hızı\nAyarlanabilir makine başlığı ile pratik kullanım\nPaslanmaz çelik yoğurma kazanı\nSpiral yoğurma sistemi ile homojen hamur karışımı\nKoruyucu metal kazan kafesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3920,
@@ -113743,7 +113807,8 @@
     "bykitchen_page": 41,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 130215,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift hızlı çalışma sistemi"
   },
   {
     "id": "by-kitchen__dm-10",
@@ -113756,9 +113821,11 @@
     "marka_urun_kodu": "DM.10",
     "price": "₺36.947,00 KDV dahil",
     "fiyat_tl": 36947,
-    "images": [],
-    "image": "",
-    "specs": "Planet Mikser DM-10\n\nÜrün kodu: DM-10\nListe fiyatı (USD): 1090\n%45 iskonto → satış USD: 599.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺30.789,00\nEqusto satış (KDV dahil): ₺36.947,00\nHavale / EFT: %2 indirim → ₺36.208,00\nKaynak: BYKITCHEN 2027 katalog s.42",
+    "images": [
+      "images/catalog/bykitchen/dm-10.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dm-10.jpg",
+    "specs": "Üç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 2 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza ekmek ve makarna hamuru)",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1090,
@@ -113766,7 +113833,8 @@
     "bykitchen_page": 42,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 36208,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Üç kademe hız ayarı vardır."
   },
   {
     "id": "by-kitchen__dm-20",
@@ -113779,9 +113847,11 @@
     "marka_urun_kodu": "DM.20",
     "price": "₺45.420,00 KDV dahil",
     "fiyat_tl": 45420,
-    "images": [],
-    "image": "",
-    "specs": "Planet Mikser DM-20\n\nÜrün kodu: DM-20\nListe fiyatı (USD): 1340\n%45 iskonto → satış USD: 737\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺37.850,00\nEqusto satış (KDV dahil): ₺45.420,00\nHavale / EFT: %2 indirim → ₺44.512,00\nKaynak: BYKITCHEN 2027 katalog s.43",
+    "images": [
+      "images/catalog/bykitchen/dm-20.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dm-20.jpg",
+    "specs": "Üç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 3 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1340,
@@ -113789,7 +113859,8 @@
     "bykitchen_page": 43,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 44512,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Üç kademe hız ayarı vardır."
   },
   {
     "id": "by-kitchen__dm-30",
@@ -113802,9 +113873,11 @@
     "marka_urun_kodu": "DM.30",
     "price": "₺55.589,00 KDV dahil",
     "fiyat_tl": 55589,
-    "images": [],
-    "image": "",
-    "specs": "Planet Mikser DM-30\n\nÜrün kodu: DM-30\nListe fiyatı (USD): 1640\n%45 iskonto → satış USD: 902\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺46.324,00\nEqusto satış (KDV dahil): ₺55.589,00\nHavale / EFT: %2 indirim → ₺54.477,00\nKaynak: BYKITCHEN 2027 katalog s.43",
+    "images": [
+      "images/catalog/bykitchen/dm-30.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dm-30.jpg",
+    "specs": "Üç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara\nkilit muhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için\nidealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden\nüretilmiştir.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1640,
@@ -113812,7 +113885,8 @@
     "bykitchen_page": 43,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 54477,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Üç kademe hız ayarı vardır."
   },
   {
     "id": "by-kitchen__ds1000",
@@ -113917,9 +113991,11 @@
     "marka_urun_kodu": "CVS101S",
     "price": "₺27.794,00 KDV dahil",
     "fiyat_tl": 27794,
-    "images": [],
-    "image": "",
-    "specs": "Vakum Makinesi CVS101S\n\nÜrün kodu: CVS101S\nListe fiyatı (USD): 820\n%45 iskonto → satış USD: 451\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺23.162,00\nEqusto satış (KDV dahil): ₺27.794,00\nHavale / EFT: %2 indirim → ₺27.238,00\nKaynak: BYKITCHEN 2027 katalog s.45",
+    "images": [
+      "images/catalog/bykitchen/cvs101s.jpg"
+    ],
+    "image": "images/catalog/bykitchen/cvs101s.jpg",
+    "specs": "Çift Pompa Sistemi: Güçlü ve etkili vakumlama performansı.\nYüksek Vakum Gücü: -95 kPa vakum basıncı.\nGeniş Vakum Haznesi: Yaklaşık 6 litre kapasite.\nAyarlanabilir Vakum Süresi: 35–60 saniye.\nAyarlanabilir Yapıştırma Süresi: 4–12 saniye.\nLED Dijital Ekran: Yapıştırma süresi geri sayım göstergesi.\nOtomatik Marinasyon Fonksiyonu: Gıdaların lezzetini\nartırmaya yardımcı olur.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 820,
@@ -113927,7 +114003,8 @@
     "bykitchen_page": 45,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 27238,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift Pompa Sistemi: Güçlü ve etkili vakumlama performansı."
   },
   {
     "id": "by-kitchen__dgd-250d",
@@ -113940,9 +114017,11 @@
     "marka_urun_kodu": "DGD.250D",
     "price": "₺67.792,00 KDV dahil",
     "fiyat_tl": 67792,
-    "images": [],
-    "image": "",
-    "specs": "Otomatik Gıda Dilimleme Makinesi DGD-250D\n\nÜrün kodu: DGD-250D\nListe fiyatı (USD): 2000\n%45 iskonto → satış USD: 1100\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺56.493,00\nEqusto satış (KDV dahil): ₺67.792,00\nHavale / EFT: %2 indirim → ₺66.436,00\nKaynak: BYKITCHEN 2027 katalog s.47",
+    "images": [
+      "images/catalog/bykitchen/dgd-250d.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dgd-250d.jpg",
+    "specs": "Üst gövdenin ileri geri hareketi ile standart kesim sağlar Adonize\nalüminyum gövde güçlü motor Hassas kalınlık ayarı Ürüne monte\nbileme aparatı İnsan gücüne ihtiyaç duymadan otomatik çalışma\nözelliği Dilim kalınlığı 0-15 mm\nDilim genişliği 185 mm",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2000,
@@ -113950,7 +114029,8 @@
     "bykitchen_page": 47,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 66436,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Üst gövdenin ileri geri hareketi ile standart kesim sağlar Adonize"
   },
   {
     "id": "by-kitchen__dgd-300d",
@@ -113963,9 +114043,11 @@
     "marka_urun_kodu": "DGD.300D",
     "price": "₺86.435,00 KDV dahil",
     "fiyat_tl": 86435,
-    "images": [],
-    "image": "",
-    "specs": "Otomatik Gıda Dilimleme Makinesi DGD-300D\n\nÜrün kodu: DGD-300D\nListe fiyatı (USD): 2550\n%45 iskonto → satış USD: 1402.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺72.029,00\nEqusto satış (KDV dahil): ₺86.435,00\nHavale / EFT: %2 indirim → ₺84.706,00\nKaynak: BYKITCHEN 2027 katalog s.47",
+    "images": [
+      "images/catalog/bykitchen/dgd-300d.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dgd-300d.jpg",
+    "specs": "Üst gövdenin ileri geri hareketi ile standart kesim sağlar Adonize\nalüminyum gövde güçlü motor Hassas kalınlık ayarı Ürüne monte\nbileme aparatı İnsan gücüne ihtiyaç duymadan otomatik çalışma\nözelliği\nDilim kalınlığı: 0-15\nDilim Genişliği: 220",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2550,
@@ -113973,7 +114055,8 @@
     "bykitchen_page": 47,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 84706,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Üst gövdenin ileri geri hareketi ile standart kesim sağlar Adonize"
   },
   {
     "id": "by-kitchen__hcs-300b",
@@ -113986,9 +114069,11 @@
     "marka_urun_kodu": "HCS.300B",
     "price": "₺233.882,00 KDV dahil",
     "fiyat_tl": 233882,
-    "images": [],
-    "image": "",
-    "specs": "Manuel Kollu Gıda Dilimleme Makinesi HCS-300B\n\nÜrün kodu: HCS-300B\nListe fiyatı (USD): 6900\n%45 iskonto → satış USD: 3795\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺194.902,00\nEqusto satış (KDV dahil): ₺233.882,00\nHavale / EFT: %2 indirim → ₺229.204,00\nKaynak: BYKITCHEN 2027 katalog s.48",
+    "images": [
+      "images/catalog/bykitchen/hcs-300b.jpg"
+    ],
+    "image": "images/catalog/bykitchen/hcs-300b.jpg",
+    "specs": "300 mm çapında S/S 420 paslanmaz çelik bıçak\nPaslanmaz çelik ve alüminyum gövde\n250 mm kesim genişliği\n180 mm kesim yüksekliği\nDayanıklı cam tabla\nDöküm demir el çarkı\nSağlam ve dayanıklı konstrüksiyon\nProfesyonel kullanıma uygun tasarım",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 6900,
@@ -113996,7 +114081,8 @@
     "bykitchen_page": 48,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 229204,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "300 mm çapında S/S 420 paslanmaz çelik bıçak"
   },
   {
     "id": "by-kitchen__dem-300",
@@ -114009,9 +114095,11 @@
     "marka_urun_kodu": "DEM.300",
     "price": "₺169.141,00 KDV dahil",
     "fiyat_tl": 169141,
-    "images": [],
-    "image": "",
-    "specs": "Set Üstü Et Açma Makinesi DEM-300\n\nÜrün kodu: DEM-300\nListe fiyatı (USD): 4990\n%45 iskonto → satış USD: 2744.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺140.951,00\nEqusto satış (KDV dahil): ₺169.141,00\nHavale / EFT: %2 indirim → ₺165.758,00\nKaynak: BYKITCHEN 2027 katalog s.50",
+    "images": [
+      "images/catalog/bykitchen/dem-300.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dem-300.jpg",
+    "specs": "İstenilen kalınlıkta et açma imkânı sunan\nayarlanabilir sistem.\nHomojen ve standart dilimleme imkânı.\nYoğun profesyonel kullanıma uygun tasarım.\nAyak pedalı ile pratik kullanım.\nKesim Genişliği: 300 mm\nAyarlanabilir Dilim Kalınlığı: 0,6 – 6 mm\nİşleme Hızı: 18 m/dakika",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 4990,
@@ -114019,7 +114107,8 @@
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 165758,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "İstenilen kalınlıkta et açma imkânı sunan"
   },
   {
     "id": "by-kitchen__dem-435",
@@ -114032,9 +114121,11 @@
     "marka_urun_kodu": "DEM.435",
     "price": "₺291.505,00 KDV dahil",
     "fiyat_tl": 291505,
-    "images": [],
-    "image": "",
-    "specs": "Et Açma Makinesi DEM-435\n\nÜrün kodu: DEM-435\nListe fiyatı (USD): 8600\n%45 iskonto → satış USD: 4730\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺242.921,00\nEqusto satış (KDV dahil): ₺291.505,00\nHavale / EFT: %2 indirim → ₺285.675,00\nKaynak: BYKITCHEN 2027 katalog s.50",
+    "images": [
+      "images/catalog/bykitchen/dem-435.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dem-435.jpg",
+    "specs": "İstenilen kalınlıkta et açma imkânı sunan\nayarlanabilir sistem.\nHomojen ve standart dilimleme imkânı.\nYoğun profesyonel kullanıma uygun tasarım.\nKesim Genişliği: 435 mm\nAyarlanabilir Dilim Kalınlığı: 0,6 - 6 mm\nİşleme Hızı: 24 m/dk.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 8600,
@@ -114042,7 +114133,8 @@
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 285675,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "İstenilen kalınlıkta et açma imkânı sunan"
   },
   {
     "id": "by-kitchen__dem-500",
@@ -114055,9 +114147,11 @@
     "marka_urun_kodu": "DEM.500",
     "price": "₺301.674,00 KDV dahil",
     "fiyat_tl": 301674,
-    "images": [],
-    "image": "",
-    "specs": "Et Açma Makinesi DEM-500\n\nÜrün kodu: DEM-500\nListe fiyatı (USD): 8900\n%45 iskonto → satış USD: 4895\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺251.395,00\nEqusto satış (KDV dahil): ₺301.674,00\nHavale / EFT: %2 indirim → ₺295.641,00\nKaynak: BYKITCHEN 2027 katalog s.50",
+    "images": [
+      "images/catalog/bykitchen/dem-500.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dem-500.jpg",
+    "specs": "İstenilen kalınlıkta et açma imkânı sunan\nayarlanabilir sistem.\nHomojen ve standart dilimleme imkânı.\nYoğun profesyonel kullanıma uygun tasarım.\nKesim Genişliği: 500 mm\nAyarlanabilir Dilim Kalınlığı: 0,6 - 6 mm\nİşleme Hızı: 24 m/dk",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 8900,
@@ -114065,7 +114159,8 @@
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 295641,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "İstenilen kalınlıkta et açma imkânı sunan"
   },
   {
     "id": "by-kitchen__dsa-03",
@@ -114101,9 +114196,11 @@
     "marka_urun_kodu": "DPDDI.120",
     "price": "₺127.788,00 KDV dahil",
     "fiyat_tl": 127788,
-    "images": [],
-    "image": "",
-    "specs": "Drop-In Pasta Teşhir Dolabı DPDDI-120\n\nÜrün kodu: DPDDI-120\nListe fiyatı (USD): 3770\n%45 iskonto → satış USD: 2073.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺106.490,00\nEqusto satış (KDV dahil): ₺127.788,00\nHavale / EFT: %2 indirim → ₺125.232,00\nKaynak: BYKITCHEN 2027 katalog s.63",
+    "images": [
+      "images/catalog/bykitchen/dpddi-120.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpddi-120.jpg",
+    "specs": "Müşterilerinize ürünlerinizi şık ve hijyenik bir şekilde sunmak için\ntasarlanmış olan cam teşhir dolabımız, hem estetik görünümüyle\nhem de fonksiyonelliğiyle öne çıkıyor.\ntemperli cam panelleri ile uzun ömürlü kullanım sağlar.\nteşhir alanı sunar.Yükseklik: 1300 mm\ntemizlenebilmesi, hijyen standartlarını korumanıza yardımcı olur.\nişletmeler için idealdir.\nGörsel şıklıkla birleştiğinde satışları artıran bu cam teşhir dolabı,",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3770,
@@ -114111,7 +114208,8 @@
     "bykitchen_page": 63,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 125232,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Müşterilerinize ürünlerinizi şık ve hijyenik bir şekilde sunmak için"
   },
   {
     "id": "by-kitchen__dpddi-90",
@@ -114124,9 +114222,11 @@
     "marka_urun_kodu": "DPDDI.90",
     "price": "₺112.535,00 KDV dahil",
     "fiyat_tl": 112535,
-    "images": [],
-    "image": "",
-    "specs": "Drop-In Pasta Teşhir Dolabı DPDDI-90\n\nÜrün kodu: DPDDI-90\nListe fiyatı (USD): 3320\n%45 iskonto → satış USD: 1826\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺93.779,00\nEqusto satış (KDV dahil): ₺112.535,00\nHavale / EFT: %2 indirim → ₺110.284,00\nKaynak: BYKITCHEN 2027 katalog s.63",
+    "images": [
+      "images/catalog/bykitchen/dpddi-90.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpddi-90.jpg",
+    "specs": "Müşterilerinize ürünlerinizi şık ve hijyenik bir şekilde sunmak için\ntasarlanmış olan cam teşhir dolabımız, hem estetik görünümüyle hem de\nfonksiyonelliğiyle öne çıkıyor.\npanelleri ile uzun ömürlü kullanım sağlar.\nsunar. Yükseklik: 1300 mm\ntemizlenebilmesi, hijyen standartlarını korumanıza yardımcı olur.\nidealdir.\nGörsel şıklıkla birleştiğinde satışları artıran bu cam teşhir dolabı,",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3320,
@@ -114134,7 +114234,8 @@
     "bykitchen_page": 63,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 110284,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Müşterilerinize ürünlerinizi şık ve hijyenik bir şekilde sunmak için"
   },
   {
     "id": "by-kitchen__sfj-90",
@@ -114147,9 +114248,11 @@
     "marka_urun_kodu": "SFJ.90",
     "price": "₺111.517,00 KDV dahil",
     "fiyat_tl": 111517,
-    "images": [],
-    "image": "",
-    "specs": "Önü Açık Perdeli İçecek Dolabı SFJ-90\n\nÜrün kodu: SFJ-90\nListe fiyatı (USD): 3290\n%45 iskonto → satış USD: 1809.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺92.931,00\nEqusto satış (KDV dahil): ₺111.517,00\nHavale / EFT: %2 indirim → ₺109.287,00\nKaynak: BYKITCHEN 2027 katalog s.65",
+    "images": [
+      "images/catalog/bykitchen/sfj-90.jpg"
+    ],
+    "image": "images/catalog/bykitchen/sfj-90.jpg",
+    "specs": "Çift katmanlı Low-E cam tasarımı\n3 adet raf ve 1 adet alt panel\n4 adet yatay LED aydınlatma\nÇevre dostu R290 soğutucu gaz\n3 adet DC fan ve 1 adet EC fan\nÖn 2 tekerleği frenli, toplam 4 tekerlek\nKendinden buharlaştırmalı su tepsisi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3290,
@@ -114157,7 +114260,8 @@
     "bykitchen_page": 65,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 109287,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Çift katmanlı Low-E cam tasarımı"
   },
   {
     "id": "by-kitchen__dbb-150p",
@@ -114170,8 +114274,10 @@
     "marka_urun_kodu": "DBB.150P",
     "price": "₺39.997,00 KDV dahil",
     "fiyat_tl": 39997,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dbb-150p.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dbb-150p.jpg",
     "specs": "201 kalite fırçalanmış paslanmaz çelik üst ve yan paneller.\n\nÜrün kodu: DBB-150P\nListe fiyatı (USD): 1180\n%45 iskonto → satış USD: 649\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺33.331,00\nEqusto satış (KDV dahil): ₺39.997,00\nHavale / EFT: %2 indirim → ₺39.197,00\nKaynak: BYKITCHEN 2027 katalog s.69",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -114193,9 +114299,11 @@
     "marka_urun_kodu": "DBB.350P",
     "price": "₺67.656,00 KDV dahil",
     "fiyat_tl": 67656,
-    "images": [],
-    "image": "",
-    "specs": "Paslanmaz Şişe Soğutucu Üç Kapı DBB-350P\n\nÜrün kodu: DBB-350P\nListe fiyatı (USD): 1996\n%45 iskonto → satış USD: 1097.8\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺56.380,00\nEqusto satış (KDV dahil): ₺67.656,00\nHavale / EFT: %2 indirim → ₺66.303,00\nKaynak: BYKITCHEN 2027 katalog s.69",
+    "images": [
+      "images/catalog/bykitchen/dbb-350p.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dbb-350p.jpg",
+    "specs": "201 kalite fırçalanmış paslanmaz çelik üst ve yan paneller.\nDayanıklı paslanmaz çelik kapı çerçeveleri ve ergonomik uzun bar tipi kapı kolları.\nFanlı soğutma sistemiyle homojen ve dengeli soğutma performansı.\n0°C ile +10°C arasında ayarlanabilir sıcaklık kontrolü.\nDijital kontrol paneli sayesinde kolay ve hassas sıcaklık ayarı.\nÇift katmanlı cam kapılar ile etkili ısı yalıtımı ve estetik ürün sunumu.\n6 adet krom kaplama raf ile düzenli ve pratik depolama imkânı.\nÜst bölümde yer alan yatay LED aydınlatma sayesinde ürünlerin dikkat çekici",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1996,
@@ -114203,7 +114311,8 @@
     "bykitchen_page": 69,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 66303,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "201 kalite fırçalanmış paslanmaz çelik üst ve yan paneller."
   },
   {
     "id": "by-kitchen__wc-22b",
@@ -114216,9 +114325,11 @@
     "marka_urun_kodu": "WC.22B",
     "price": "₺50.504,00 KDV dahil",
     "fiyat_tl": 50504,
-    "images": [],
-    "image": "",
-    "specs": "Şarap Dolabı WC-22B\n\nÜrün kodu: WC-22B\nListe fiyatı (USD): 1490\n%45 iskonto → satış USD: 819.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺42.087,00\nEqusto satış (KDV dahil): ₺50.504,00\nHavale / EFT: %2 indirim → ₺49.494,00\nKaynak: BYKITCHEN 2027 katalog s.71",
+    "images": [
+      "images/catalog/bykitchen/wc-22b.jpg"
+    ],
+    "image": "images/catalog/bykitchen/wc-22b.jpg",
+    "specs": "22 Şişe Tek Bölgeli (Kompresör) Şarap soğutucu, siyah.\nKompresörlü soğutma sistemi, fan ile direkt soğutma.\nCE&ERP standardı\nBeyaz Renk Seçeneği\nTek kapı, Çift katmanlı tam cam kapı;\nKapıda hassas yumuşak dokunuşlu elektronik panel;\nAhşap raflar* 8 adet, kaydırıcısız;\nKarbon filtre özelliği sayesinde kabinlerin içerisine temiz hava üflemesi sağlar",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1490,
@@ -114226,7 +114337,8 @@
     "bykitchen_page": 71,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 49494,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "22 Şişe Tek Bölgeli (Kompresör) Şarap soğutucu, siyah."
   },
   {
     "id": "by-kitchen__dbm-1000d",
@@ -114239,9 +114351,11 @@
     "marka_urun_kodu": "DBM.1000D",
     "price": "₺101.399,00 KDV dahil",
     "fiyat_tl": 101399,
-    "images": [],
-    "image": "",
-    "specs": "Giyotin Tip Bulaşık Makinesi DBM-1000D\n\nÜrün kodu: DBM-1000D\nListe fiyatı (EUR): 2790\n%45 iskonto → satış EUR: 1534.5\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺84.499,00\nEqusto satış (KDV dahil): ₺101.399,00\nHavale / EFT: %2 indirim → ₺99.371,00\nKaynak: BYKITCHEN 2027 katalog s.87",
+    "images": [
+      "images/catalog/bykitchen/dbm-1000d.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dbm-1000d.jpg",
+    "specs": "Drenaj pompası (standart)\n60-90-120-180 saniye olmak üzere 4 farklı program\nPaslanmaz çelik gövde rezistans\nManyetik kapı güvenlik sensörü\nKapak kapandığında programın durduğu yerden başlama özelliği\nEkonomik su, deterjan ve enerji tüketimi\nPaslanmaz çelik gövde.\nDijital kontrol paneli",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2790,
@@ -114249,7 +114363,8 @@
     "bykitchen_page": 87,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 99371,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Drenaj pompası (standart)"
   },
   {
     "id": "by-kitchen__ded-38",
@@ -114262,9 +114377,11 @@
     "marka_urun_kodu": "DED.38",
     "price": "₺44.743,00 KDV dahil",
     "fiyat_tl": 44743,
-    "images": [],
-    "image": "",
-    "specs": "Ekmek Dilimleme Makinesi DED-38\n\nÜrün kodu: DED-38\nListe fiyatı (USD): 1320\n%45 iskonto → satış USD: 726\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺37.286,00\nEqusto satış (KDV dahil): ₺44.743,00\nHavale / EFT: %2 indirim → ₺43.848,00\nKaynak: BYKITCHEN 2027 katalog s.49",
+    "images": [
+      "images/catalog/bykitchen/ded-38.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ded-38.jpg",
+    "specs": "38 adet bıçağı ve 10 mm sabit dilim kalınlığı sayesinde\nekmeklerin eşit ve düzgün şekilde dilimlenmesini sağlar.\nDayanıklı gövdesi ve pratik kullanımıyla fırın, pastane ve\nprofesyonel işletmeler için idealdir.\nBıçak Sayısı: 38 Adet\nEkmek Dilim Kalınlığı: 10 mm\nMaksimum Ekmek Uzunluğu: 380 mm",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1320,
@@ -114272,7 +114389,8 @@
     "bykitchen_page": 49,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 43848,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "38 adet bıçağı ve 10 mm sabit dilim kalınlığı sayesinde"
   },
   {
     "id": "kitchenaid__5kpmseob",
@@ -123254,16 +123372,19 @@
     "price": "₺21.016,00 KDV dahil",
     "fiyat_tl": 21016,
     "fiyat_havale_tl": 20596,
-    "images": [],
-    "image": "",
-    "specs": "Set Üstü Popcorn Makinesi DPM-S\n\nÜrün kodu: DPM-S\nListe fiyatı (USD): 620\n%55 satış fiyatı USD: 341\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺17.513,00\nEqusto satış (KDV dahil): ₺21.016,00\nHavale / EFT: %2 indirim → ₺20.596,00\nKaynak: BYKITCHEN 2027 katalog s.7",
+    "images": [
+      "images/catalog/bykitchen/dpm-s.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpm-s.jpg",
+    "specs": "Her detayıyla kullanıcı dostu bu makine, hem dayanıklı hem de fonksiyonel!\nPaslanmaz çelik dış gövde, teflon kaplı iç hazne\n3-5 dakikada hızlı hazırlık\nSıcak tutan taban ısıtıcısı\nKolay temizlik için kırıntı çekmecesi\n60W iç aydınlatma ile şık ve net görünüm\nLezzetli patlamış mısır keyfi artık daha pratik ve zahmetsiz!",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 620,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
     "bykitchen_satis_oran": 0.55,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Her detayıyla kullanıcı dostu bu makine, hem dayanıklı hem de fonksiyonel!"
   },
   {
     "id": "by-kitchen__dpm-ka",
@@ -123277,16 +123398,19 @@
     "price": "₺33.218,00 KDV dahil",
     "fiyat_tl": 33218,
     "fiyat_havale_tl": 32554,
-    "images": [],
-    "image": "",
-    "specs": "Arabalı Popcorn Makinesi DPM-KA\n\nÜrün kodu: DPM-KA\nListe fiyatı (USD): 980\n%55 satış fiyatı USD: 539\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺27.682,00\nEqusto satış (KDV dahil): ₺33.218,00\nHavale / EFT: %2 indirim → ₺32.554,00\nKaynak: BYKITCHEN 2027 katalog s.7",
+    "images": [
+      "images/catalog/bykitchen/dpm-ka.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpm-ka.jpg",
+    "specs": "Şık ve pratik tasarımıyla öne çıkan Arabalı Popcorn Makinesi, patlamış\nmısır keyfini her yere taşıyor.\nPaslanmaz çelik dış gövde, teflon iç hazne\n3-5 dakikada hızlı patlatma\nSıcak tutan taban ısıtıcısı\nKolay temizlik için kırıntı çekmecesi\nTekerlekli araba ile kolay taşıma\nKapaklı saklama bölmesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 980,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
     "bykitchen_satis_oran": 0.55,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Şık ve pratik tasarımıyla öne çıkan Arabalı Popcorn Makinesi, patlamış"
   },
   {
     "id": "by-kitchen__dpm-sa",
@@ -123300,16 +123424,19 @@
     "price": "₺33.218,00 KDV dahil",
     "fiyat_tl": 33218,
     "fiyat_havale_tl": 32554,
-    "images": [],
-    "image": "",
-    "specs": "Arabalı Popcorn Makinesi DPM-SA\n\nÜrün kodu: DPM-SA\nListe fiyatı (USD): 980\n%55 satış fiyatı USD: 539\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺27.682,00\nEqusto satış (KDV dahil): ₺33.218,00\nHavale / EFT: %2 indirim → ₺32.554,00\nKaynak: BYKITCHEN 2027 katalog s.7",
+    "images": [
+      "images/catalog/bykitchen/dpm-sa.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dpm-sa.jpg",
+    "specs": "Şık ve pratik tasarımıyla öne çıkan Arabalı Popcorn Makinesi, patlamış\nmısır keyfini her yere taşıyor.\nPaslanmaz çelik dış gövde, teflon iç hazne\n3-5 dakikada hızlı patlatma\nSıcak tutan taban ısıtıcısı\nKolay temizlik için kırıntı çekmecesi\nTekerlekli araba ile kolay taşıma\nKapaklı saklama bölmesi",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 980,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
     "bykitchen_satis_oran": 0.55,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Şık ve pratik tasarımıyla öne çıkan Arabalı Popcorn Makinesi, patlamış"
   },
   {
     "id": "by-kitchen__ddkb-t",
@@ -123346,16 +123473,19 @@
     "price": "₺124.296,00 KDV dahil",
     "fiyat_tl": 124296,
     "fiyat_havale_tl": 121810,
-    "images": [],
-    "image": "",
-    "specs": "Pizza Salata Hazırlık Dolabı DVA.150.80.01.PSY\n\nÜrün kodu: DVA.150.80.01.PSY\nListe fiyatı (EUR): 3420\n%55 satış fiyatı EUR: 1881\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺103.580,00\nEqusto satış (KDV dahil): ₺124.296,00\nHavale / EFT: %2 indirim → ₺121.810,00\nKaynak: BYKITCHEN 2027 katalog s.75",
+    "images": [
+      "images/catalog/bykitchen/dva-150-80-01-psy.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dva-150-80-01-psy.jpg",
+    "specs": "Sıcaklık ve defrost kontrollü dijital gösterge\nDefrost esnasında otomatik su buharlaştırma\nFanlı soğutma\n48mm kalınlığında ozon dostu poliüretan izolasyon\n45 derecede sabit kendiliğinden kapanan kapılar\nAlüminyum panelli bakır borular evaporatör\nPaslanmaz çelik gövdeler",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3420,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 75,
     "bykitchen_satis_oran": 0.55,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Sıcaklık ve defrost kontrollü dijital gösterge"
   },
   {
     "id": "by-kitchen__dva-200-80-01-psy",
@@ -123369,16 +123499,19 @@
     "price": "₺152.644,00 KDV dahil",
     "fiyat_tl": 152644,
     "fiyat_havale_tl": 149591,
-    "images": [],
-    "image": "",
-    "specs": "Pizza Salata Hazırlık Dolabı DVA.200.80.01.PSY\n\nÜrün kodu: DVA.200.80.01.PSY\nListe fiyatı (EUR): 4200\n%55 satış fiyatı EUR: 2310\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺127.203,00\nEqusto satış (KDV dahil): ₺152.644,00\nHavale / EFT: %2 indirim → ₺149.591,00\nKaynak: BYKITCHEN 2027 katalog s.75",
+    "images": [
+      "images/catalog/bykitchen/dva-200-80-01-psy.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dva-200-80-01-psy.jpg",
+    "specs": "Sıcaklık ve defrost kontrollü dijital gösterge\nDefrost esnasında otomatik su buharlaştırma\nFanlı soğutma\n48mm kalınlığında ozon dostu poliüretan izolasyon\n45 derecede sabit kendiliğinden kapanan kapılar\nAlüminyum panelli bakır borular evaporatör\nPaslanmaz çelik gövdeler",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 4200,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 75,
     "bykitchen_satis_oran": 0.55,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Sıcaklık ve defrost kontrollü dijital gösterge"
   },
   {
     "id": "by-kitchen__db-330h",
@@ -124129,9 +124262,11 @@
     "marka_urun_kodu": "DDM.16",
     "price": "₺98.298,00 KDV dahil",
     "fiyat_tl": 98298,
-    "images": [],
-    "image": "",
-    "specs": "Dondurma Yapma Makinesi DDM-16\n\nÜrün kodu: DDM-16\nListe fiyatı (USD): 2900\n%45 iskonto → satış USD: 1595\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺81.915,00\nEqusto satış (KDV dahil): ₺98.298,00\nHavale / EFT: %2 indirim → ₺96.332,00\nKaynak: BYKITCHEN 2027 katalog s.11",
+    "images": [
+      "images/catalog/bykitchen/ddm-16.jpg"
+    ],
+    "image": "images/catalog/bykitchen/ddm-16.jpg",
+    "specs": "7-9 Kg/saat kapasitesi ile yoğun kullanım ortamlarında bile yüksek verimlilik\nİster butik pastaneler, ister kafe ve restoranlar için ideal olan bu makine, her daim\ntaze ve kaliteli dondurma üretmenizi sağlar.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2900,
@@ -124139,7 +124274,8 @@
     "bykitchen_page": 11,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 96332,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "7-9 Kg/saat kapasitesi ile yoğun kullanım ortamlarında bile yüksek verimlilik"
   },
   {
     "id": "by-kitchen__dbb-250p",
@@ -124152,8 +124288,10 @@
     "marka_urun_kodu": "DBB.250P",
     "price": "₺52.538,00 KDV dahil",
     "fiyat_tl": 52538,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dbb-250p.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dbb-250p.jpg",
     "specs": "BAR ALTI ŞİŞE SOĞUTUCULAR\n\nÜrün kodu: DBB-250P\nListe fiyatı (USD): 1550\n%45 iskonto → satış USD: 852.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺43.782,00\nEqusto satış (KDV dahil): ₺52.538,00\nHavale / EFT: %2 indirim → ₺51.487,00\nKaynak: BYKITCHEN 2027 katalog s.69",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
