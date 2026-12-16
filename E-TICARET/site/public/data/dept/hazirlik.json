@@ -113930,7 +113930,7 @@
     "equsto_kod": "EQ-BYKITCHEN.DS1000",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "HAZIRLIK EKİPMANLARI",
+    "name": "Küp Kesme Diski",
     "sku": "DS1000",
     "model": "DS1000",
     "marka_urun_kodu": "DS1000",
@@ -113938,7 +113938,7 @@
     "fiyat_tl": 5423,
     "images": [],
     "image": "",
-    "specs": "HAZIRLIK EKİPMANLARI\n\nÜrün kodu: DS1000\nListe fiyatı (USD): 160\n%45 iskonto → satış USD: 88\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺4.519,00\nEqusto satış (KDV dahil): ₺5.423,00\nHavale / EFT: %2 indirim → ₺5.315,00\nKaynak: BYKITCHEN 2027 katalog s.44",
+    "specs": "Küp Kesme Diski\n\nÜrün kodu: DS1000\nListe fiyatı (USD): 160\n%45 iskonto → satış USD: 88\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺4.519,00\nEqusto satış (KDV dahil): ₺5.423,00\nHavale / EFT: %2 indirim → ₺5.315,00\nKaynak: BYKITCHEN 2027 katalog s.44",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 160,
@@ -113946,7 +113946,8 @@
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 5315,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Küp Kesme Diski"
   },
   {
     "id": "by-kitchen__ds2000",
@@ -113976,7 +113977,7 @@
     "equsto_kod": "EQ-BYKITCHEN.FS100",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Küp Kesme Diski",
+    "name": "Parmak Patates Kesme",
     "sku": "FS100",
     "model": "FS100",
     "marka_urun_kodu": "FS100",
@@ -113984,7 +113985,7 @@
     "fiyat_tl": 4406,
     "images": [],
     "image": "",
-    "specs": "Küp Kesme Diski\n\nÜrün kodu: FS100\nListe fiyatı (USD): 130\n%45 iskonto → satış USD: 71.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.672,00\nEqusto satış (KDV dahil): ₺4.406,00\nHavale / EFT: %2 indirim → ₺4.318,00\nKaynak: BYKITCHEN 2027 katalog s.44",
+    "specs": "Parmak Patates Kesme\n\nÜrün kodu: FS100\nListe fiyatı (USD): 130\n%45 iskonto → satış USD: 71.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.672,00\nEqusto satış (KDV dahil): ₺4.406,00\nHavale / EFT: %2 indirim → ₺4.318,00\nKaynak: BYKITCHEN 2027 katalog s.44",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 130,
@@ -113992,14 +113993,15 @@
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 4318,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Parmak Patates Kesme"
   },
   {
     "id": "by-kitchen__sa010",
     "equsto_kod": "EQ-BYKITCHEN.SA010",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "HAZIRLIK EKİPMANLARI",
+    "name": "Kesici Disk",
     "sku": "SA010",
     "model": "SA010",
     "marka_urun_kodu": "SA010",
@@ -114007,7 +114009,7 @@
     "fiyat_tl": 4068,
     "images": [],
     "image": "",
-    "specs": "HAZIRLIK EKİPMANLARI\n\nÜrün kodu: SA010\nListe fiyatı (USD): 120\n%45 iskonto → satış USD: 66\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.390,00\nEqusto satış (KDV dahil): ₺4.068,00\nHavale / EFT: %2 indirim → ₺3.987,00\nKaynak: BYKITCHEN 2027 katalog s.44",
+    "specs": "Kesici Disk\n\nÜrün kodu: SA010\nListe fiyatı (USD): 120\n%45 iskonto → satış USD: 66\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.390,00\nEqusto satış (KDV dahil): ₺4.068,00\nHavale / EFT: %2 indirim → ₺3.987,00\nKaynak: BYKITCHEN 2027 katalog s.44",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 120,
@@ -114015,7 +114017,8 @@
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 3987,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Kesici Disk"
   },
   {
     "id": "by-kitchen__cvs101s",
@@ -124327,7 +124330,7 @@
     "equsto_kod": "EQ-BYKITCHEN.DBB.250P",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "BAR ALTI ŞİŞE SOĞUTUCULAR",
+    "name": "Paslanmaz Şişe Soğutucu İki Kapı",
     "sku": "DBB.250P",
     "model": "DBB.250P",
     "marka_urun_kodu": "DBB.250P",
@@ -124337,7 +124340,7 @@
       "images/catalog/bykitchen/dbb-250p.jpg"
     ],
     "image": "images/catalog/bykitchen/dbb-250p.jpg",
-    "specs": "BAR ALTI ŞİŞE SOĞUTUCULAR\n\nÜrün kodu: DBB-250P\nListe fiyatı (USD): 1550\n%45 iskonto → satış USD: 852.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺43.782,00\nEqusto satış (KDV dahil): ₺52.538,00\nHavale / EFT: %2 indirim → ₺51.487,00\nKaynak: BYKITCHEN 2027 katalog s.69",
+    "specs": "Paslanmaz Şişe Soğutucu İki Kapı\n\nÜrün kodu: DBB-250P\nListe fiyatı (USD): 1550\n%45 iskonto → satış USD: 852.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺43.782,00\nEqusto satış (KDV dahil): ₺52.538,00\nHavale / EFT: %2 indirim → ₺51.487,00\nKaynak: BYKITCHEN 2027 katalog s.69",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1550,
@@ -124345,7 +124348,8 @@
     "bykitchen_page": 69,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 51487,
-    "dept": "hazirlik"
+    "dept": "hazirlik",
+    "description": "Paslanmaz Şişe Soğutucu İki Kapı"
   },
   {
     "id": "santos__no-33-ge",

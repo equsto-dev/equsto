@@ -52635,7 +52635,7 @@
     "equsto_kod": "EQ-BYKITCHEN.FCM.K",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "1 adet 2.5 litrelik vakum yalıtımlı kahve konteyneri ile birlikte",
+    "name": "2.5L Vakum Yalıtımlı Konteyner",
     "sku": "FCM.K",
     "model": "FCM.K",
     "marka_urun_kodu": "FCM.K",
@@ -52643,7 +52643,7 @@
     "fiyat_tl": 12541,
     "images": [],
     "image": "",
-    "specs": "1 adet 2.5 litrelik vakum yalıtımlı kahve konteyneri ile birlikte\n\nÜrün kodu: FCM-K\nListe fiyatı (USD): 370\n%45 iskonto → satış USD: 203.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.451,00\nEqusto satış (KDV dahil): ₺12.541,00\nHavale / EFT: %2 indirim → ₺12.290,00\nKaynak: BYKITCHEN 2027 katalog s.21",
+    "specs": "2.5L Vakum Yalıtımlı Konteyner\n\nÜrün kodu: FCM-K\nListe fiyatı (USD): 370\n%45 iskonto → satış USD: 203.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.451,00\nEqusto satış (KDV dahil): ₺12.541,00\nHavale / EFT: %2 indirim → ₺12.290,00\nKaynak: BYKITCHEN 2027 katalog s.21",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 370,
@@ -52651,7 +52651,8 @@
     "bykitchen_page": 21,
     "bykitchen_satis_oran": 0.55,
     "fiyat_havale_tl": 12290,
-    "dept": "kahve"
+    "dept": "kahve",
+    "description": "2.5L Vakum Yalıtımlı Konteyner"
   },
   {
     "id": "gtech__gt-2m-tc",
