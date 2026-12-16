@@ -188,6 +188,11 @@ async function installManifest(lineKey, manifest) {
   /** @type {{rel:string, kind:string, file:string}[]} */
   const installed = [];
   for (const item of manifest.items || []) {
+    /* Faema “MAIN” bazen ürün değil marka logosu (E71E UH235C5K5999A). */
+    if (/uh235c5k5999a-07-main/i.test(item.file || "")) {
+      console.log("[skip logo]", lineKey, item.file);
+      continue;
+    }
     const kind = classifyOfficialFile(item.file);
     const name = outName(item.file);
     const destAbs = path.join(destDir, name);
