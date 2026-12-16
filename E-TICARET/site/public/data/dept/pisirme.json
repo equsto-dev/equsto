@@ -141998,8 +141998,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc10-e1.jpg"
     ],
-    "sku": "9890.XBC10.E1",
-    "model": "9890.XBC10.E1",
+    "sku": "XEBC-10EU-E1RM",
+    "model": "XEBC-10EU-E1RM",
     "liste_fiyati": 13470,
     "liste_fiyati_eur": 13470,
     "liste_fiyati_tl": null,
@@ -142028,7 +142028,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc10-e1",
-    "urun_kodu": "9890.XBC10.E1",
+    "urun_kodu": "XEBC-10EU-E1RM",
     "barkod": "8696676864781",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142039,7 +142039,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-10EU-E1RM",
-    "pdf_sayfa": 33
+    "pdf_sayfa": 33,
+    "marka_urun_kodu": "XEBC-10EU-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -142078,8 +142079,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc10-ep.jpg"
     ],
-    "sku": "9890.XBC10.EP",
-    "model": "9890.XBC10.EP",
+    "sku": "XEBC-10EU-EPRM",
+    "model": "XEBC-10EU-EPRM",
     "liste_fiyati": 18070,
     "liste_fiyati_eur": 18070,
     "liste_fiyati_tl": null,
@@ -142108,7 +142109,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc10-ep",
-    "urun_kodu": "9890.XBC10.EP",
+    "urun_kodu": "XEBC-10EU-EPRM",
     "barkod": "8696676945015",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142120,7 +142121,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-10EU-EPRM",
-    "pdf_sayfa": 34
+    "pdf_sayfa": 34,
+    "marka_urun_kodu": "XEBC-10EU-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -142158,8 +142160,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc10-gp.jpg"
     ],
-    "sku": "9890.XBC10.GP",
-    "model": "9890.XBC10.GP",
+    "sku": "XEBC-10EU-GPRM",
+    "model": "XEBC-10EU-GPRM",
     "liste_fiyati": 19020,
     "liste_fiyati_eur": 19020,
     "liste_fiyati_tl": null,
@@ -142188,7 +142190,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc10-gp",
-    "urun_kodu": "9890.XBC10.GP",
+    "urun_kodu": "XEBC-10EU-GPRM",
     "barkod": "8696676410643",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142199,7 +142201,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-10EU-GPRM",
-    "pdf_sayfa": 34
+    "pdf_sayfa": 34,
+    "marka_urun_kodu": "XEBC-10EU-GPRM"
   },
   {
     "category": "kombi-firin",
@@ -142438,10 +142441,10 @@
   {
     "category": "linemiss-linemicro-serisi-firinlar",
     "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX BAKERTOP 4 TEPSI 600*400 FIRIN ELEKTRIKLI ONE MODEL + KURULUM KITI GIRILMELI",
+    "name": "Unox Bakertop One Combi Patiseri Fırın, 4 Tepsi 400x600, Elektrikli",
     "price": "₺246.146,00 KDV dahil",
     "specs": "UNOX BAKERTOP 4 TEPSI 600*400 FIRIN ELEKTRIKLI ONE MODEL + KURULUM KITI GIRILMELI\nFiyat (KDV dahil): ₺246.146,00",
-    "aciklama": "One Electric 50 / 60 Hz.\n\n380-415V 3N~ / 220-240V 3~ / 220-240V 1N~\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
+    "aciklama": "Unox Bakertop One Combi Patiseri Fırın, 4 Tepsi 400x600, Elektrikli",
     "teknik_ozellikler": [
       "Genişlik: 860 mm",
       "Derinlik: 967 mm",
@@ -142473,8 +142476,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc04-e1.jpg"
     ],
-    "sku": "9890.XBC04.E1",
-    "model": "9890.XBC04.E1",
+    "sku": "XEBC-04EU-E1RM",
+    "model": "XEBC-04EU-E1RM",
     "liste_fiyati": 7450,
     "liste_fiyati_eur": 7450,
     "liste_fiyati_tl": null,
@@ -142503,19 +142506,20 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc04-e1",
-    "urun_kodu": "9890.XBC04.E1",
+    "urun_kodu": "XEBC-04EU-E1RM",
     "barkod": "8696676455392",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
       89
     ],
     "olcu_etiket": "860×967×657 mm",
-    "description": "One Electric 50 / 60 Hz.\n380-415V 3N~ / 220-240V 3~ / 220-240V 1N~",
+    "description": "Unox Bakertop One Combi Patiseri Fırın, 4 Tepsi 400x600, Elektrikli",
     "fiyat_bekleniyor": false,
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-04EU-E1RM",
-    "pdf_sayfa": 29
+    "pdf_sayfa": 29,
+    "marka_urun_kodu": "XEBC-04EU-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -142553,8 +142557,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc04-ep.jpg"
     ],
-    "sku": "9890.XBC04.EP",
-    "model": "9890.XBC04.EP",
+    "sku": "XEBC-04EU-EPRM",
+    "model": "XEBC-04EU-EPRM",
     "liste_fiyati": 9030,
     "liste_fiyati_eur": 9030,
     "liste_fiyati_tl": null,
@@ -142583,7 +142587,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc04-ep",
-    "urun_kodu": "9890.XBC04.EP",
+    "urun_kodu": "XEBC-04EU-EPRM",
     "barkod": "8696676462024",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142594,7 +142598,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-04EU-EPRM",
-    "pdf_sayfa": 30
+    "pdf_sayfa": 30,
+    "marka_urun_kodu": "XEBC-04EU-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -142633,8 +142638,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc06-e1.jpg"
     ],
-    "sku": "9890.XBC06.E1",
-    "model": "9890.XBC06.E1",
+    "sku": "XEBC-06EU-E1RM",
+    "model": "XEBC-06EU-E1RM",
     "liste_fiyati": 9270,
     "liste_fiyati_eur": 9270,
     "liste_fiyati_tl": null,
@@ -142663,7 +142668,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc06-e1",
-    "urun_kodu": "9890.XBC06.E1",
+    "urun_kodu": "XEBC-06EU-E1RM",
     "barkod": "8696676457396",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142674,7 +142679,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-06EU-E1RM",
-    "pdf_sayfa": 31
+    "pdf_sayfa": 31,
+    "marka_urun_kodu": "XEBC-06EU-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -142712,8 +142718,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc06-ep.jpg"
     ],
-    "sku": "9890.XBC06.EP",
-    "model": "9890.XBC06.EP",
+    "sku": "XEBC-06EU-EPRM",
+    "model": "XEBC-06EU-EPRM",
     "liste_fiyati": 12680,
     "liste_fiyati_eur": 12680,
     "liste_fiyati_tl": null,
@@ -142742,7 +142748,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc06-ep",
-    "urun_kodu": "9890.XBC06.EP",
+    "urun_kodu": "XEBC-06EU-EPRM",
     "barkod": "8696676453176",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142753,7 +142759,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-06EU-EPRM",
-    "pdf_sayfa": 32
+    "pdf_sayfa": 32,
+    "marka_urun_kodu": "XEBC-06EU-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -142792,8 +142799,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc06-gp.jpg"
     ],
-    "sku": "9890.XBC06.GP",
-    "model": "9890.XBC06.GP",
+    "sku": "XEBC-06EU-GPRM",
+    "model": "XEBC-06EU-GPRM",
     "liste_fiyati": 13790,
     "liste_fiyati_eur": 13790,
     "liste_fiyati_tl": null,
@@ -142822,7 +142829,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc06-gp",
-    "urun_kodu": "9890.XBC06.GP",
+    "urun_kodu": "XEBC-06EU-GPRM",
     "barkod": "8696676453183",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142834,7 +142841,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBC-06EU-GPRM",
-    "pdf_sayfa": 32
+    "pdf_sayfa": 32,
+    "marka_urun_kodu": "XEBC-06EU-GPRM"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -142859,8 +142867,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xbc16-eu.jpg"
     ],
-    "sku": "9890.XBC16.EU",
-    "model": "9890.XBC16.EU",
+    "sku": "XEBTL-16EU",
+    "model": "XEBTL-16EU",
     "liste_fiyati": 2470,
     "liste_fiyati_eur": 2470,
     "liste_fiyati_tl": null,
@@ -142889,14 +142897,15 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xbc16-eu",
-    "urun_kodu": "9890.XBC16.EU",
+    "urun_kodu": "XEBTL-16EU",
     "barkod": "8696676454869",
     "pdf_eslesme": false,
     "fiyat_bekleniyor": false,
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEBTL-16EU",
-    "pdf_sayfa": 38
+    "pdf_sayfa": 38,
+    "marka_urun_kodu": "XEBTL-16EU"
   },
   {
     "category": "kombi-firin",
@@ -142935,8 +142944,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x1011-e1.jpg"
     ],
-    "sku": "9890.X1011.E1",
-    "model": "9890.X1011.E1",
+    "sku": "XEVC-1011-E1RM",
+    "model": "XEVC-1011-E1RM",
     "liste_fiyati": 12040,
     "liste_fiyati_eur": 12040,
     "liste_fiyati_tl": null,
@@ -142965,7 +142974,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x1011-e1",
-    "urun_kodu": "9890.X1011.E1",
+    "urun_kodu": "XEVC-1011-E1RM",
     "barkod": "8696676457624",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -142976,7 +142985,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-1011-E1RM",
-    "pdf_sayfa": 52
+    "pdf_sayfa": 52,
+    "marka_urun_kodu": "XEVC-1011-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -143014,8 +143024,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x1011-ep.jpg"
     ],
-    "sku": "9890.X1011.EP",
-    "model": "9890.X1011.EP",
+    "sku": "XEVC-1011-EPRM",
+    "model": "XEVC-1011-EPRM",
     "liste_fiyati": 16800,
     "liste_fiyati_eur": 16800,
     "liste_fiyati_tl": null,
@@ -143044,7 +143054,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x1011-ep",
-    "urun_kodu": "9890.X1011.EP",
+    "urun_kodu": "XEVC-1011-EPRM",
     "barkod": "8696676467579",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143055,7 +143065,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-1011-EPRM",
-    "pdf_sayfa": 53
+    "pdf_sayfa": 53,
+    "marka_urun_kodu": "XEVC-1011-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -143093,8 +143104,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x1011-eg.jpg"
     ],
-    "sku": "9890.X1011.EG",
-    "model": "9890.X1011.EG",
+    "sku": "XEVC-1011-GPRM",
+    "model": "XEVC-1011-GPRM",
     "liste_fiyati": 18460,
     "liste_fiyati_eur": 18460,
     "liste_fiyati_tl": null,
@@ -143123,7 +143134,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x1011-eg",
-    "urun_kodu": "9890.X1011.EG",
+    "urun_kodu": "XEVC-1011-GPRM",
     "barkod": "8696676454852",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143134,7 +143145,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-1011-GPRM",
-    "pdf_sayfa": 53
+    "pdf_sayfa": 53,
+    "marka_urun_kodu": "XEVC-1011-GPRM"
   },
   {
     "category": "kombi-firin",
@@ -143172,8 +143184,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x1021-ep.jpg"
     ],
-    "sku": "9890.X1021.EP",
-    "model": "9890.X1021.EP",
+    "sku": "XEVC-1021-EPRM",
+    "model": "XEVC-1021-EPRM",
     "liste_fiyati": 24880,
     "liste_fiyati_eur": 24880,
     "liste_fiyati_tl": null,
@@ -143202,7 +143214,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x1021-ep",
-    "urun_kodu": "9890.X1021.EP",
+    "urun_kodu": "XEVC-1021-EPRM",
     "barkod": "8696676515317",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143213,7 +143225,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-1021-EPRM",
-    "pdf_sayfa": 59
+    "pdf_sayfa": 59,
+    "marka_urun_kodu": "XEVC-1021-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -143251,8 +143264,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x1021-eg.jpg"
     ],
-    "sku": "9890.X1021.EG",
-    "model": "9890.X1021.EG",
+    "sku": "XEVC-1021-GPRM",
+    "model": "XEVC-1021-GPRM",
     "liste_fiyati": 27260,
     "liste_fiyati_eur": 27260,
     "liste_fiyati_tl": null,
@@ -143281,7 +143294,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x1021-eg",
-    "urun_kodu": "9890.X1021.EG",
+    "urun_kodu": "XEVC-1021-GPRM",
     "barkod": "8696676944940",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143292,7 +143305,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-1021-GPRM",
-    "pdf_sayfa": 59
+    "pdf_sayfa": 59,
+    "marka_urun_kodu": "XEVC-1021-GPRM"
   },
   {
     "category": "kombi-firin",
@@ -143331,8 +143345,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x2011-e1.jpg"
     ],
-    "sku": "9890.X2011.E1",
-    "model": "9890.X2011.E1",
+    "sku": "XEVL-2011-E1RS",
+    "model": "XEVL-2011-E1RS",
     "liste_fiyati": 22500,
     "liste_fiyati_eur": 22500,
     "liste_fiyati_tl": null,
@@ -143361,7 +143375,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x2011-e1",
-    "urun_kodu": "9890.X2011.E1",
+    "urun_kodu": "XEVL-2011-E1RS",
     "barkod": "8696676455965",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143372,7 +143386,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVL-2011-E1RS",
-    "pdf_sayfa": 55
+    "pdf_sayfa": 55,
+    "marka_urun_kodu": "XEVL-2011-E1RS"
   },
   {
     "category": "kombi-firin",
@@ -143566,8 +143581,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x2021-eg.jpg"
     ],
-    "sku": "9890.X2021.EG",
-    "model": "9890.X2021.EG",
+    "sku": "XEVL-2021-GPRS",
+    "model": "XEVL-2021-GPRS",
     "liste_fiyati": 47460,
     "liste_fiyati_eur": 47460,
     "liste_fiyati_tl": null,
@@ -143596,7 +143611,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x2021-eg",
-    "urun_kodu": "9890.X2021.EG",
+    "urun_kodu": "XEVL-2021-GPRS",
     "barkod": "8696676449568",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143608,7 +143623,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVL-2021-GPRS",
-    "pdf_sayfa": 61
+    "pdf_sayfa": 61,
+    "marka_urun_kodu": "XEVL-2021-GPRS"
   },
   {
     "category": "kombi-firin",
@@ -143647,8 +143663,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0511-e1.jpg"
     ],
-    "sku": "9890.X0511.E1",
-    "model": "9890.X0511.E1",
+    "sku": "XEVC-0511-E1RM",
+    "model": "XEVC-0511-E1RM",
     "liste_fiyati": 7290,
     "liste_fiyati_eur": 7290,
     "liste_fiyati_tl": null,
@@ -143677,7 +143693,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0511-e1",
-    "urun_kodu": "9890.X0511.E1",
+    "urun_kodu": "XEVC-0511-E1RM",
     "barkod": "8696676458003",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143688,7 +143704,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0511-E1RM",
-    "pdf_sayfa": 48
+    "pdf_sayfa": 48,
+    "marka_urun_kodu": "XEVC-0511-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -143726,8 +143743,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0511-ep.jpg"
     ],
-    "sku": "9890.X0511.EP",
-    "model": "9890.X0511.EP",
+    "sku": "XEVC-0511-EPRM",
+    "model": "XEVC-0511-EPRM",
     "liste_fiyati": 8870,
     "liste_fiyati_eur": 8870,
     "liste_fiyati_tl": null,
@@ -143756,7 +143773,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0511-ep",
-    "urun_kodu": "9890.X0511.EP",
+    "urun_kodu": "XEVC-0511-EPRM",
     "barkod": "8696676447946",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143767,7 +143784,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0511-EPRM",
-    "pdf_sayfa": 49
+    "pdf_sayfa": 49,
+    "marka_urun_kodu": "XEVC-0511-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -143805,8 +143823,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0511-eg.jpg"
     ],
-    "sku": "9890.X0511.EG",
-    "model": "9890.X0511.EG",
+    "sku": "XEVC-0511-GPRM",
+    "model": "XEVC-0511-GPRM",
     "liste_fiyati": 10540,
     "liste_fiyati_eur": 10540,
     "liste_fiyati_tl": null,
@@ -143835,7 +143853,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0511-eg",
-    "urun_kodu": "9890.X0511.EG",
+    "urun_kodu": "XEVC-0511-GPRM",
     "barkod": "8696676468637",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143846,7 +143864,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0511-GPRM",
-    "pdf_sayfa": 49
+    "pdf_sayfa": 49,
+    "marka_urun_kodu": "XEVC-0511-GPRM"
   },
   {
     "category": "kombi-firin",
@@ -143885,8 +143904,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0711-e1.jpg"
     ],
-    "sku": "9890.X0711.E1",
-    "model": "9890.X0711.E1",
+    "sku": "XEVC-0711-E1RM",
+    "model": "XEVC-0711-E1RM",
     "liste_fiyati": 9510,
     "liste_fiyati_eur": 9510,
     "liste_fiyati_tl": null,
@@ -143915,7 +143934,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0711-e1",
-    "urun_kodu": "9890.X0711.E1",
+    "urun_kodu": "XEVC-0711-E1RM",
     "barkod": "8696676456382",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -143926,7 +143945,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0711-E1RM",
-    "pdf_sayfa": 50
+    "pdf_sayfa": 50,
+    "marka_urun_kodu": "XEVC-0711-E1RM"
   },
   {
     "category": "kombi-firin",
@@ -143964,8 +143984,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0711-ep.jpg"
     ],
-    "sku": "9890.X0711.EP",
-    "model": "9890.X0711.EP",
+    "sku": "XEVC-0711-EPRM",
+    "model": "XEVC-0711-EPRM",
     "liste_fiyati": 12600,
     "liste_fiyati_eur": 12600,
     "liste_fiyati_tl": null,
@@ -143994,7 +144014,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0711-ep",
-    "urun_kodu": "9890.X0711.EP",
+    "urun_kodu": "XEVC-0711-EPRM",
     "barkod": "8696676455989",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -144005,7 +144025,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0711-EPRM",
-    "pdf_sayfa": 51
+    "pdf_sayfa": 51,
+    "marka_urun_kodu": "XEVC-0711-EPRM"
   },
   {
     "category": "kombi-firin",
@@ -144043,8 +144064,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-x0711-eg.jpg"
     ],
-    "sku": "9890.X0711.EG",
-    "model": "9890.X0711.EG",
+    "sku": "XEVC-0711-GPRM",
+    "model": "XEVC-0711-GPRM",
     "liste_fiyati": 13630,
     "liste_fiyati_eur": 13630,
     "liste_fiyati_tl": null,
@@ -144073,7 +144094,7 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-x0711-eg",
-    "urun_kodu": "9890.X0711.EG",
+    "urun_kodu": "XEVC-0711-GPRM",
     "barkod": "8696676464448",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
@@ -144084,7 +144105,8 @@
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XEVC-0711-GPRM",
-    "pdf_sayfa": 51
+    "pdf_sayfa": 51,
+    "marka_urun_kodu": "XEVC-0711-GPRM"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -144166,8 +144188,8 @@
     "images": [
       "images/catalog/ozti/cafemarkt/ozti-9890-xecc0-523epr.jpg"
     ],
-    "sku": "9890.XECC0.523EPR",
-    "model": "9890.XECC0.523EPR",
+    "sku": "XECC-0523-EPRM",
+    "model": "XECC-0523-EPRM",
     "liste_fiyati": 8480,
     "liste_fiyati_eur": 8480,
     "liste_fiyati_tl": null,
@@ -144196,14 +144218,15 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xecc0-523epr",
-    "urun_kodu": "9890.XECC0.523EPR",
+    "urun_kodu": "XECC-0523-EPRM",
     "barkod": "8696676454876",
     "pdf_eslesme": false,
     "fiyat_bekleniyor": false,
     "fiyat_kaynak": "atalay-ithal-2023",
     "satis_oran": 0.5,
     "pdf_kod": "XECC-0523-EPRM",
-    "pdf_sayfa": 63
+    "pdf_sayfa": 63,
+    "marka_urun_kodu": "XECC-0523-EPRM"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -262103,7 +262126,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Gastrotech CC9030 Krom Kaplama Farkı, GPI9030 Modelleri",
     "sku": "CC9030",
     "model": "CC9030",
     "marka_urun_kodu": "CC9030",
@@ -262117,8 +262140,8 @@
       "CC9030",
       "Gastrotech Ürün Adı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "GPI9030 modelleri için krom kaplama farkı.",
+    "aciklama": "GPI9030 modelleri için krom kaplama farkı.",
     "urun_kategori": "pisirme",
     "price": "₺47.364,00 KDV dahil",
     "fiyat_tl": 47364,
@@ -262136,7 +262159,7 @@
     "gastrotech_page": 48,
     "gastrotech_model": "CC9030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: CC9030",
+    "specs": "GPI9030.. modelleri için krom kaplama farkı\nÜrün kodu: CC9030\nKaynak: Gastrotech 2025-2027 katalog s.48",
     "gastrotech_image": "images/catalog/gastrotech/web/cc9030.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -279323,72 +279346,6 @@
     "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
   },
   {
-    "id": "kefkat__salva__5-b",
-    "dept": "pisirme",
-    "category": "konveksiyonel-firinlar",
-    "brand": "Salva",
-    "name": "Salva 5* B",
-    "price": "₺294.631,00 KDV dahil",
-    "specs": "",
-    "images": [
-      "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
-    ],
-    "sku": "SALVA-5-B",
-    "model": "5* B",
-    "fiyat_tl": 294631,
-    "kaynak_fiyat_listesi": "kef-katalog-2025",
-    "fiyat_kaynak": "kef-katalog-2025",
-    "fiyat_kilit": true,
-    "oem_brand": "Salva",
-    "equsto_kod": "SALVA-5-B",
-    "marka_kodu": "SALVA",
-    "marka_urun_kodu": "5* B",
-    "kategori_yolu": [
-      "Pişirme",
-      "Pastane ve pizza fırınları"
-    ],
-    "keywords": [
-      "Salva",
-      "5* B",
-      "Salva 5* B"
-    ],
-    "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
-  },
-  {
-    "id": "kefkat__salva__5-b-2",
-    "dept": "pisirme",
-    "category": "konveksiyonel-firinlar",
-    "brand": "Salva",
-    "name": "Salva 5* B",
-    "price": "₺348.427,00 KDV dahil",
-    "specs": "",
-    "images": [
-      "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
-    ],
-    "sku": "SALVA-5-B",
-    "model": "5* B",
-    "fiyat_tl": 348427,
-    "kaynak_fiyat_listesi": "kef-katalog-2025",
-    "fiyat_kaynak": "kef-katalog-2025",
-    "fiyat_kilit": true,
-    "oem_brand": "Salva",
-    "equsto_kod": "SALVA-5-B",
-    "marka_kodu": "SALVA",
-    "marka_urun_kodu": "5* B",
-    "kategori_yolu": [
-      "Pişirme",
-      "Pastane ve pizza fırınları"
-    ],
-    "keywords": [
-      "Salva",
-      "5* B",
-      "Salva 5* B"
-    ],
-    "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
-  },
-  {
     "id": "kefkat__salva__basic-9",
     "dept": "pisirme",
     "category": "konveksiyonel-firinlar",
@@ -279516,39 +279473,6 @@
       "Salva",
       "20*",
       "Salva 20*"
-    ],
-    "fiyat_bekleniyor": false,
-    "image": "images/catalog/kef/p61-675-474.jpg"
-  },
-  {
-    "id": "kefkat__salva__20-b",
-    "dept": "pisirme",
-    "category": "konveksiyonel-firinlar",
-    "brand": "Salva",
-    "name": "Salva 20* B",
-    "price": "₺41.805,00 KDV dahil",
-    "specs": "",
-    "images": [
-      "images/catalog/kef/p61-675-474.jpg"
-    ],
-    "sku": "SALVA-20-B",
-    "model": "20* B",
-    "fiyat_tl": 41805,
-    "kaynak_fiyat_listesi": "kef-katalog-2025",
-    "fiyat_kaynak": "kef-katalog-2025",
-    "fiyat_kilit": true,
-    "oem_brand": "Salva",
-    "equsto_kod": "SALVA-20-B",
-    "marka_kodu": "SALVA",
-    "marka_urun_kodu": "20* B",
-    "kategori_yolu": [
-      "Pişirme",
-      "Pastane ve pizza fırınları"
-    ],
-    "keywords": [
-      "Salva",
-      "20* B",
-      "Salva 20* B"
     ],
     "fiyat_bekleniyor": false,
     "image": "images/catalog/kef/p61-675-474.jpg"
