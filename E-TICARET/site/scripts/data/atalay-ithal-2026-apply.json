@@ -1,0 +1,1185 @@
+{
+  "eur": 55.0663,
+  "tcmbDate": "16.12.2026",
+  "updated": 20,
+  "removed": 72,
+  "added": 65,
+  "kept": 66,
+  "removed_rows": [
+    {
+      "id": "santos__no-28",
+      "brand": "Santos",
+      "sku": "058.NO.28",
+      "model": "NO 28",
+      "file": "hazirlik.json",
+      "fiyat_tl": 168173
+    },
+    {
+      "id": "santos__no-02",
+      "brand": "Santos",
+      "sku": "058.NO.02",
+      "model": "NO 02",
+      "file": "hazirlik.json",
+      "fiyat_tl": 51542
+    },
+    {
+      "id": "dito-sama__600411",
+      "brand": "Dito Sama",
+      "sku": "208.600411",
+      "model": "600411",
+      "file": "hazirlik.json",
+      "fiyat_tl": 104141
+    },
+    {
+      "id": "dito-sama__600412",
+      "brand": "Dito Sama",
+      "sku": "208.600412",
+      "model": "600412",
+      "file": "hazirlik.json",
+      "fiyat_tl": 115937
+    },
+    {
+      "id": "dito-sama__600415",
+      "brand": "Dito Sama",
+      "sku": "208.600415",
+      "model": "600415",
+      "file": "hazirlik.json",
+      "fiyat_tl": 116762
+    },
+    {
+      "id": "dito-sama__600413",
+      "brand": "Dito Sama",
+      "sku": "208.600413",
+      "model": "600413",
+      "file": "hazirlik.json",
+      "fiyat_tl": 188029
+    },
+    {
+      "id": "dito-sama__600414",
+      "brand": "Dito Sama",
+      "sku": "208.600414",
+      "model": "600414",
+      "file": "hazirlik.json",
+      "fiyat_tl": 181950
+    },
+    {
+      "id": "dito-sama__650109",
+      "brand": "Dito Sama",
+      "sku": "208.650109",
+      "model": "650109",
+      "file": "hazirlik.json",
+      "fiyat_tl": 29570
+    },
+    {
+      "id": "dito-sama__650094",
+      "brand": "Dito Sama",
+      "sku": "208.650094",
+      "model": "650094",
+      "file": "hazirlik.json",
+      "fiyat_tl": 24978
+    },
+    {
+      "id": "dito-sama__600960",
+      "brand": "Dito Sama",
+      "sku": "208.600960",
+      "model": "600960",
+      "file": "hazirlik.json",
+      "fiyat_tl": 43745
+    },
+    {
+      "id": "dito-sama__600959",
+      "brand": "Dito Sama",
+      "sku": "208.600959",
+      "model": "600959",
+      "file": "hazirlik.json",
+      "fiyat_tl": 49990
+    },
+    {
+      "id": "dito-sama__600965",
+      "brand": "Dito Sama",
+      "sku": "208.600965",
+      "model": "600965",
+      "file": "hazirlik.json",
+      "fiyat_tl": 53128
+    },
+    {
+      "id": "dito-sama__600967",
+      "brand": "Dito Sama",
+      "sku": "208.600967",
+      "model": "600967",
+      "file": "hazirlik.json",
+      "fiyat_tl": 71828
+    },
+    {
+      "id": "dito-sama__600443",
+      "brand": "Dito Sama",
+      "sku": "208.600443",
+      "model": "600443",
+      "file": "hazirlik.json",
+      "fiyat_tl": 71531
+    },
+    {
+      "id": "dito-sama__600445",
+      "brand": "Dito Sama",
+      "sku": "208.600445",
+      "model": "600445",
+      "file": "hazirlik.json",
+      "fiyat_tl": 84714
+    },
+    {
+      "id": "dito-sama__600446",
+      "brand": "Dito Sama",
+      "sku": "208.600446",
+      "model": "600446",
+      "file": "hazirlik.json",
+      "fiyat_tl": 90198
+    },
+    {
+      "id": "dito-sama__600444",
+      "brand": "Dito Sama",
+      "sku": "208.600444",
+      "model": "600444",
+      "file": "hazirlik.json",
+      "fiyat_tl": 84318
+    },
+    {
+      "id": "dito-sama__600448",
+      "brand": "Dito Sama",
+      "sku": "208.600448",
+      "model": "600448",
+      "file": "hazirlik.json",
+      "fiyat_tl": 93337
+    },
+    {
+      "id": "dito-sama__600450",
+      "brand": "Dito Sama",
+      "sku": "208.600450",
+      "model": "600450",
+      "file": "hazirlik.json",
+      "fiyat_tl": 95221
+    },
+    {
+      "id": "dito-sama__600453",
+      "brand": "Dito Sama",
+      "sku": "208.600453",
+      "model": "600453",
+      "file": "hazirlik.json",
+      "fiyat_tl": 96542
+    },
+    {
+      "id": "dito-sama__600091-k120s",
+      "brand": "Dito Sama",
+      "sku": "208.600091",
+      "model": "600091 (K120S)",
+      "file": "hazirlik.json",
+      "fiyat_tl": 290453
+    },
+    {
+      "id": "dito-sama__600092-k180s",
+      "brand": "Dito Sama",
+      "sku": "208.600092",
+      "model": "600092(K180S)",
+      "file": "hazirlik.json",
+      "fiyat_tl": 317347
+    },
+    {
+      "id": "dito-sama__600093-ke120s",
+      "brand": "Dito Sama",
+      "sku": "208.600093",
+      "model": "600093 (KE120S)",
+      "file": "hazirlik.json",
+      "fiyat_tl": 292171
+    },
+    {
+      "id": "dito-sama__600976",
+      "brand": "Dito Sama",
+      "sku": "208.600976",
+      "model": "600976",
+      "file": "hazirlik.json",
+      "fiyat_tl": 49990
+    },
+    {
+      "id": "dito-sama__600974",
+      "brand": "Dito Sama",
+      "sku": "208.600974",
+      "model": "600974",
+      "file": "hazirlik.json",
+      "fiyat_tl": 56233
+    },
+    {
+      "id": "dito-sama__600981",
+      "brand": "Dito Sama",
+      "sku": "208.600981",
+      "model": "600981",
+      "file": "hazirlik.json",
+      "fiyat_tl": 59340
+    },
+    {
+      "id": "dito-sama__600984",
+      "brand": "Dito Sama",
+      "sku": "208.600984",
+      "model": "600984",
+      "file": "hazirlik.json",
+      "fiyat_tl": 78106
+    },
+    {
+      "id": "dito-sama__600434",
+      "brand": "Dito Sama",
+      "sku": "208.600434",
+      "model": "600434",
+      "file": "hazirlik.json",
+      "fiyat_tl": 130441
+    },
+    {
+      "id": "dito-sama__600437",
+      "brand": "Dito Sama",
+      "sku": "208.600437",
+      "model": "600437",
+      "file": "hazirlik.json",
+      "fiyat_tl": 130969
+    },
+    {
+      "id": "dito-sama__600431",
+      "brand": "Dito Sama",
+      "sku": "208.600431",
+      "model": "600431",
+      "file": "hazirlik.json",
+      "fiyat_tl": 129548
+    },
+    {
+      "id": "dito-sama__600142-xbe10",
+      "brand": "Dito Sama",
+      "sku": "208.600142",
+      "model": "600142-XBE10",
+      "file": "hazirlik.json",
+      "fiyat_tl": 148151
+    },
+    {
+      "id": "dito-sama__600155-xbe20-setustu",
+      "brand": "Dito Sama",
+      "sku": "208.600155",
+      "model": "600155 - XBE20 - Setüstü",
+      "file": "hazirlik.json",
+      "fiyat_tl": 218624
+    },
+    {
+      "id": "dito-sama__600141-xbm10",
+      "brand": "Dito Sama",
+      "sku": "208.600141",
+      "model": "600141-XBM10",
+      "file": "hazirlik.json",
+      "fiyat_tl": 175970
+    },
+    {
+      "id": "dito-sama__600157-xbe20-standli",
+      "brand": "Dito Sama",
+      "sku": "208.600157",
+      "model": "600157 - XBE20 - Standlı",
+      "file": "hazirlik.json",
+      "fiyat_tl": 227710
+    },
+    {
+      "id": "dito-sama__600145-xbm20-setustu",
+      "brand": "Dito Sama",
+      "sku": "208.600145",
+      "model": "600145 - XBM20 - Setüstü",
+      "file": "hazirlik.json",
+      "fiyat_tl": 217303
+    },
+    {
+      "id": "dito-sama__600150-xbm20-standli",
+      "brand": "Dito Sama",
+      "sku": "208.600150",
+      "model": "600150 - XBM20 - Standlı",
+      "file": "hazirlik.json",
+      "fiyat_tl": 227116
+    },
+    {
+      "id": "dito-sama__600167-xbe30",
+      "brand": "Dito Sama",
+      "sku": "208.600167",
+      "model": "600167-XBE30",
+      "file": "hazirlik.json",
+      "fiyat_tl": 256686
+    },
+    {
+      "id": "dito-sama__600175-mbe40",
+      "brand": "Dito Sama",
+      "sku": "208.600175",
+      "model": "600175-MBE40",
+      "file": "hazirlik.json",
+      "fiyat_tl": 409363
+    },
+    {
+      "id": "dito-sama__600163-xbm30",
+      "brand": "Dito Sama",
+      "sku": "208.600163",
+      "model": "600163-XBM30",
+      "file": "hazirlik.json",
+      "fiyat_tl": 243470
+    },
+    {
+      "id": "dito-sama__600176-mbe40",
+      "brand": "Dito Sama",
+      "sku": "208.600176",
+      "model": "600176-MBE40",
+      "file": "hazirlik.json",
+      "fiyat_tl": 443658
+    },
+    {
+      "id": "dito-sama__600187-xbe80",
+      "brand": "Dito Sama",
+      "sku": "208.600187",
+      "model": "600187-XBE80",
+      "file": "hazirlik.json",
+      "fiyat_tl": 905422
+    },
+    {
+      "id": "dito-sama__600177-bmx60",
+      "brand": "Dito Sama",
+      "sku": "208.600177",
+      "model": "600177-BMX60",
+      "file": "hazirlik.json",
+      "fiyat_tl": 697536
+    },
+    {
+      "id": "dito-sama__600186-bmxe80",
+      "brand": "Dito Sama",
+      "sku": "208.600186",
+      "model": "600186-BMXE80",
+      "file": "hazirlik.json",
+      "fiyat_tl": 875389
+    },
+    {
+      "id": "dito-sama__600181-bmxe60",
+      "brand": "Dito Sama",
+      "sku": "208.600181",
+      "model": "600181-BMXE60",
+      "file": "hazirlik.json",
+      "fiyat_tl": 779938
+    },
+    {
+      "id": "dito-sama__600182-xbe60",
+      "brand": "Dito Sama",
+      "sku": "208.600182",
+      "model": "600182-XBE60",
+      "file": "hazirlik.json",
+      "fiyat_tl": 808483
+    },
+    {
+      "id": "dito-sama__602184",
+      "brand": "Dito Sama",
+      "sku": "208.602184",
+      "model": "602184",
+      "file": "hazirlik.json",
+      "fiyat_tl": 138602
+    },
+    {
+      "id": "dito-sama__600524",
+      "brand": "Dito Sama",
+      "sku": "208.600524",
+      "model": "600524",
+      "file": "hazirlik.json",
+      "fiyat_tl": 45430
+    },
+    {
+      "id": "dito-sama__600521",
+      "brand": "Dito Sama",
+      "sku": "208.600521",
+      "model": "600521",
+      "file": "hazirlik.json",
+      "fiyat_tl": 81938
+    },
+    {
+      "id": "dito-sama__600522",
+      "brand": "Dito Sama",
+      "sku": "208.600522",
+      "model": "600522",
+      "file": "hazirlik.json",
+      "fiyat_tl": 96179
+    },
+    {
+      "id": "dito-sama__600523",
+      "brand": "Dito Sama",
+      "sku": "208.600523",
+      "model": "600523",
+      "file": "hazirlik.json",
+      "fiyat_tl": 145078
+    },
+    {
+      "id": "dito-sama__601524-lva100",
+      "brand": "Dito Sama",
+      "sku": "208.601524",
+      "model": "601524-LVA100",
+      "file": "hazirlik.json",
+      "fiyat_tl": 378372
+    },
+    {
+      "id": "sayl__pak-caa",
+      "brand": "Sayl",
+      "sku": "PAK.CAA",
+      "model": "PAK.CAA",
+      "file": "hazirlik.json",
+      "fiyat_tl": 275882
+    },
+    {
+      "id": "sayl__ck6l",
+      "brand": "Sayl",
+      "sku": "CK6L",
+      "model": "CK6L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 48569
+    },
+    {
+      "id": "sayl__ck4l",
+      "brand": "Sayl",
+      "sku": "CK4L",
+      "model": "CK4L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 43943
+    },
+    {
+      "id": "sayl__vs8np",
+      "brand": "Sayl",
+      "sku": "VS8NP",
+      "model": "VS8NP",
+      "file": "hazirlik.json",
+      "fiyat_tl": 73018
+    },
+    {
+      "id": "sayl__vs10np",
+      "brand": "Sayl",
+      "sku": "VS10NP",
+      "model": "VS10NP",
+      "file": "hazirlik.json",
+      "fiyat_tl": 88217
+    },
+    {
+      "id": "sayl__honda",
+      "brand": "Sayl",
+      "sku": "HONDA",
+      "model": "HONDA",
+      "file": "hazirlik.json",
+      "fiyat_tl": 82930
+    },
+    {
+      "id": "sayl__vx3s",
+      "brand": "Sayl",
+      "sku": "VX3S",
+      "model": "VX3S",
+      "file": "hazirlik.json",
+      "fiyat_tl": 151652
+    },
+    {
+      "id": "sayl__buf360",
+      "brand": "Sayl",
+      "sku": "BUF360",
+      "model": "BUF360",
+      "file": "hazirlik.json",
+      "fiyat_tl": 140419
+    },
+    {
+      "id": "sayl__sk28s",
+      "brand": "Sayl",
+      "sku": "SK28S",
+      "model": "SK28S",
+      "file": "hazirlik.json",
+      "fiyat_tl": 105066
+    },
+    {
+      "id": "sayl__pak-cac",
+      "brand": "Sayl",
+      "sku": "PAK.CAC",
+      "model": "PAK.CAC",
+      "file": "hazirlik.json",
+      "fiyat_tl": 249120
+    },
+    {
+      "id": "sayl__vx2s",
+      "brand": "Sayl",
+      "sku": "VX2S",
+      "model": "VX2S",
+      "file": "hazirlik.json",
+      "fiyat_tl": 124890
+    },
+    {
+      "id": "sayl__shk6l",
+      "brand": "Sayl",
+      "sku": "SHK6L",
+      "model": "SHK6L",
+      "file": "hazirlik.json",
+      "fiyat_tl": 51542
+    },
+    {
+      "id": "sayl__pak-cca",
+      "brand": "Sayl",
+      "sku": "PAK.CCA",
+      "model": "PAK.CCA",
+      "file": "hazirlik.json",
+      "fiyat_tl": 261676
+    },
+    {
+      "id": "faema__e61-a-2-jubil-white-wood",
+      "brand": "Faema",
+      "sku": "197.E61.A2.WW",
+      "model": "E61 A/2 Jubilè White&Wood",
+      "file": "kahve.json",
+      "fiyat_tl": 582491
+    },
+    {
+      "id": "faema__e61-a-1-jubil-white-wood",
+      "brand": "Faema",
+      "sku": "197.E61.A1.WW",
+      "model": "E61 A/1 Jubilè White&Wood",
+      "file": "kahve.json",
+      "fiyat_tl": 458262
+    },
+    {
+      "id": "faema__e71-e-a-3-5-button-bakir",
+      "brand": "Faema",
+      "sku": "197.E71.TOU.A3.BP",
+      "model": "E71 E A/3 5 Button Bakır",
+      "file": "kahve.json",
+      "fiyat_tl": 956832
+    },
+    {
+      "id": "faema__e71-e-a-2-5-button-bakir",
+      "brand": "Faema",
+      "sku": "197.E71.TOU.A3.BP",
+      "model": "E71 E A/2 5 Button Bakır",
+      "file": "kahve.json",
+      "fiyat_tl": 817074
+    },
+    {
+      "id": "animo__10592-m21",
+      "brand": "Animo",
+      "sku": "199.10592",
+      "model": "10592 - M21",
+      "file": "kahve.json",
+      "fiyat_tl": 7930
+    },
+    {
+      "id": "sayl__vs8n",
+      "brand": "Sayl",
+      "sku": "VS8N",
+      "model": "VS8N",
+      "file": "servis.json",
+      "fiyat_tl": 75661
+    },
+    {
+      "id": "sayl__vs10n",
+      "brand": "Sayl",
+      "sku": "VS10N",
+      "model": "VS10N",
+      "file": "servis.json",
+      "fiyat_tl": 91520
+    },
+    {
+      "id": "sayl__all",
+      "brand": "Sayl",
+      "sku": "ALL",
+      "model": "ALL",
+      "file": "sogutma.json",
+      "fiyat_tl": 57820
+    }
+  ],
+  "added_rows": [
+    {
+      "id": "sayl__vx2n",
+      "brand": "Sayl",
+      "model": "VX2N",
+      "fiyat_tl": 150001,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__vx3n",
+      "brand": "Sayl",
+      "model": "VX3N",
+      "fiyat_tl": 182710,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__tbt",
+      "brand": "Sayl",
+      "model": "TBT",
+      "fiyat_tl": 90529,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__ck24l",
+      "brand": "Sayl",
+      "model": "CK24L",
+      "fiyat_tl": 57158,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__ck26l",
+      "brand": "Sayl",
+      "model": "CK26L",
+      "fiyat_tl": 62776,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__vmx3",
+      "brand": "Sayl",
+      "model": "VMX3",
+      "fiyat_tl": 151982,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__csmx2",
+      "brand": "Sayl",
+      "model": "CSMX2",
+      "fiyat_tl": 92180,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__csmx3",
+      "brand": "Sayl",
+      "model": "CSMX3",
+      "fiyat_tl": 105066,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__cmx2",
+      "brand": "Sayl",
+      "model": "CMX2",
+      "fiyat_tl": 87886,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__cmx3",
+      "brand": "Sayl",
+      "model": "CMX3",
+      "fiyat_tl": 100441,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__tapas",
+      "brand": "Sayl",
+      "model": "TAPAS",
+      "fiyat_tl": 134142,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__vs3",
+      "brand": "Sayl",
+      "model": "VS3",
+      "fiyat_tl": 130177,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__cs2s",
+      "brand": "Sayl",
+      "model": "CS2S",
+      "fiyat_tl": 72358,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__cs3s",
+      "brand": "Sayl",
+      "model": "CS3S",
+      "fiyat_tl": 84582,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__c6",
+      "brand": "Sayl",
+      "model": "C6",
+      "fiyat_tl": 45264,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__c4",
+      "brand": "Sayl",
+      "model": "C4",
+      "fiyat_tl": 39648,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__c4l",
+      "brand": "Sayl",
+      "model": "C4L",
+      "fiyat_tl": 44604,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__c6l",
+      "brand": "Sayl",
+      "model": "C6L",
+      "fiyat_tl": 50220,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__c24l",
+      "brand": "Sayl",
+      "model": "C24L",
+      "fiyat_tl": 50220,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__shm",
+      "brand": "Sayl",
+      "model": "SHM",
+      "fiyat_tl": 25110,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__bus-p12-c",
+      "brand": "Sayl",
+      "model": "BUS-P12-C",
+      "fiyat_tl": 42622,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "sayl__bus-p12-g",
+      "brand": "Sayl",
+      "model": "BUS-P12-G",
+      "fiyat_tl": 42952,
+      "dept": "sogutma.json"
+    },
+    {
+      "id": "santos__40662b",
+      "brand": "Santos",
+      "model": "#40662B",
+      "fiyat_tl": 65088,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "santos__no-67",
+      "brand": "Santos",
+      "model": "NO 67",
+      "fiyat_tl": 127204,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "santos__no-01-bar",
+      "brand": "Santos",
+      "model": "NO 01 BAR",
+      "fiyat_tl": 82270,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "santos__no-33-ge",
+      "brand": "Santos",
+      "model": "NO 33 GE",
+      "fiyat_tl": 23789,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "santos__33100",
+      "brand": "Santos",
+      "model": "#33100",
+      "fiyat_tl": 26762,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "santos__4p-polikarbon-hazne",
+      "brand": "Santos",
+      "model": "4P Polikarbon Hazne",
+      "fiyat_tl": 10903,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "faema__president-a-3",
+      "brand": "Faema",
+      "model": "President A/3",
+      "fiyat_tl": 898682,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x60-s10",
+      "brand": "Faema",
+      "model": "X60 S10",
+      "fiyat_tl": 1141524,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x30-s10",
+      "brand": "Faema",
+      "model": "X30 S10",
+      "fiyat_tl": 839210,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x30-cs10",
+      "brand": "Faema",
+      "model": "X30 CS10",
+      "fiyat_tl": 933373,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x20-s10",
+      "brand": "Faema",
+      "model": "X20 S10",
+      "fiyat_tl": 647580,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x20-cs10",
+      "brand": "Faema",
+      "model": "X20 CS10",
+      "fiyat_tl": 717954,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__x-compact-2lt",
+      "brand": "Faema",
+      "model": "X COMPACT 2lt.",
+      "fiyat_tl": 163547,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__fri8l",
+      "brand": "Faema",
+      "model": "FRI8L",
+      "fiyat_tl": 139428,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "faema__fri4l-scaldatazze",
+      "brand": "Faema",
+      "model": "FRI4L + SCALDATAZZE",
+      "fiyat_tl": 159582,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__nettuno-a-1-tall-cup",
+      "brand": "Casadio",
+      "model": "NETTUNO A/1 Tall Cup",
+      "fiyat_tl": 128855,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__nettuno-a-3-tall-cup",
+      "brand": "Casadio",
+      "model": "NETTUNO A/3 Tall Cup",
+      "fiyat_tl": 241190,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__supra-83",
+      "brand": "Casadio",
+      "model": "SUPRA 83",
+      "fiyat_tl": 63437,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__supra-68-g",
+      "brand": "Casadio",
+      "model": "SUPRA 68 G",
+      "fiyat_tl": 73349,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__mi20-touch",
+      "brand": "Casadio",
+      "model": "MI20 TOUCH",
+      "fiyat_tl": 37996,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__mi40-touch",
+      "brand": "Casadio",
+      "model": "MI40 TOUCH",
+      "fiyat_tl": 43943,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__mc6",
+      "brand": "Casadio",
+      "model": "MC6",
+      "fiyat_tl": 24119,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__leo-55",
+      "brand": "Casadio",
+      "model": "LEO 55",
+      "fiyat_tl": 25110,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__cps-tamper-c18",
+      "brand": "Casadio",
+      "model": "CPS TAMPER - C18",
+      "fiyat_tl": 17842,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__pogo-c83",
+      "brand": "Casadio",
+      "model": "POGO - C83",
+      "fiyat_tl": 7930,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__puq-press-m7",
+      "brand": "Casadio",
+      "model": "PUQ PRESS M7",
+      "fiyat_tl": 59968,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "casadio__ice-b100-c10-polikarbon",
+      "brand": "Casadio",
+      "model": "ICE B100-C10 Polikarbon",
+      "fiyat_tl": 21145,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "casadio__ice-b102-c10-paslanmaz-celik",
+      "brand": "Casadio",
+      "model": "ICE B102-C10 Paslanmaz Çelik",
+      "fiyat_tl": 27754,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "casadio__ice-b103-c10-paslanmaz-celik",
+      "brand": "Casadio",
+      "model": "ICE B103-C10 Paslanmaz Çelik",
+      "fiyat_tl": 37996,
+      "dept": "hazirlik.json"
+    },
+    {
+      "id": "animo__10537-50241",
+      "brand": "Animo",
+      "model": "10537 + 50241",
+      "fiyat_tl": 6938,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__50241-konteyner",
+      "brand": "Animo",
+      "model": "50241 - KONTEYNER",
+      "fiyat_tl": 16189,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__10512-m102",
+      "brand": "Animo",
+      "model": "10512 - M102",
+      "fiyat_tl": 74670,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005398-cb-2x10",
+      "brand": "Animo",
+      "model": "1005398 - CB 2x10",
+      "fiyat_tl": 229957,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005406-cb-2x20",
+      "brand": "Animo",
+      "model": "1005406 - CB 2x20",
+      "fiyat_tl": 284803,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005399-cb-1x10-r",
+      "brand": "Animo",
+      "model": "1005399 - CB 1x10 R",
+      "fiyat_tl": 178745,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005407-cb-1x20-r",
+      "brand": "Animo",
+      "model": "1005407 - CB 1x20 R",
+      "fiyat_tl": 220375,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005400-cb-1x10-l",
+      "brand": "Animo",
+      "model": "1005400 - CB 1x10 L",
+      "fiyat_tl": 178745,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005408-cb-1x20-l",
+      "brand": "Animo",
+      "model": "1005408 - CB 1x20 L",
+      "fiyat_tl": 220375,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1007174-cb-1x40-r",
+      "brand": "Animo",
+      "model": "1007174 - CB 1x40 R",
+      "fiyat_tl": 293724,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1007175-cb-1x40-l",
+      "brand": "Animo",
+      "model": "1007175 - CB 1x40 L",
+      "fiyat_tl": 293724,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1007173-cb-2x40",
+      "brand": "Animo",
+      "model": "1007173 - CB 2x40",
+      "fiyat_tl": 388218,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005402-cb-2x10-w",
+      "brand": "Animo",
+      "model": "1005402 - CB 2x10 W",
+      "fiyat_tl": 274891,
+      "dept": "kahve.json"
+    },
+    {
+      "id": "animo__1005410-cb-2x20-w",
+      "brand": "Animo",
+      "model": "1005410 - CB 2x20 W",
+      "fiyat_tl": 330067,
+      "dept": "kahve.json"
+    }
+  ],
+  "updated_rows": [
+    {
+      "id": "santos__no-11",
+      "model": "NO 11",
+      "liste": 690,
+      "old_tl": 21806,
+      "new_tl": 22798
+    },
+    {
+      "id": "santos__no-11-c",
+      "model": "NO 11 C",
+      "liste": 960,
+      "old_tl": 30066,
+      "new_tl": 31718
+    },
+    {
+      "id": "santos__no-10",
+      "model": "NO 10",
+      "liste": 1230,
+      "old_tl": 37666,
+      "new_tl": 40639
+    },
+    {
+      "id": "santos__no-70",
+      "model": "NO 70",
+      "liste": 1700,
+      "old_tl": 52368,
+      "new_tl": 56167
+    },
+    {
+      "id": "santos__no-50",
+      "model": "NO 50",
+      "liste": 2570,
+      "old_tl": 84582,
+      "new_tl": 84912
+    },
+    {
+      "id": "santos__no-68",
+      "model": "NO 68",
+      "liste": 5160,
+      "old_tl": 158591,
+      "new_tl": 170485
+    },
+    {
+      "id": "santos__no-65",
+      "model": "NO 65",
+      "liste": 8200,
+      "old_tl": 252094,
+      "new_tl": 270926
+    },
+    {
+      "id": "santos__no-37",
+      "model": "NO 37",
+      "liste": 1950,
+      "old_tl": 61123,
+      "new_tl": 64428
+    },
+    {
+      "id": "santos__no-53",
+      "model": "NO 53",
+      "liste": 2160,
+      "old_tl": 70044,
+      "new_tl": 71366
+    },
+    {
+      "id": "santos__no-54-n",
+      "model": "NO 54 N",
+      "liste": 1130,
+      "old_tl": 34526,
+      "new_tl": 37334
+    },
+    {
+      "id": "sayl__tw",
+      "model": "TW",
+      "liste": 4210,
+      "old_tl": 115969,
+      "new_tl": 139098
+    },
+    {
+      "id": "sayl__sk6s",
+      "model": "SK6S",
+      "liste": 3140,
+      "old_tl": 91520,
+      "new_tl": 103745
+    },
+    {
+      "id": "sayl__sk6sp",
+      "model": "SK6SP",
+      "liste": 3070,
+      "old_tl": 90529,
+      "new_tl": 101432
+    },
+    {
+      "id": "sayl__cpak-rac",
+      "model": "CPAK.RAC",
+      "liste": 8080,
+      "old_tl": 223019,
+      "new_tl": 266962
+    },
+    {
+      "id": "sayl__cpak-raa",
+      "model": "CPAK.RAA",
+      "liste": 8500,
+      "old_tl": 236896,
+      "new_tl": 280838
+    },
+    {
+      "id": "sayl__sk8s",
+      "model": "SK8S",
+      "liste": 3350,
+      "old_tl": 97798,
+      "new_tl": 110683
+    },
+    {
+      "id": "sayl__pak-rca",
+      "model": "PAK.RCA",
+      "liste": 8770,
+      "old_tl": 242843,
+      "new_tl": 289759
+    },
+    {
+      "id": "sayl__pak-rac",
+      "model": "PAK.RAC",
+      "liste": 8660,
+      "old_tl": 242182,
+      "new_tl": 286124
+    },
+    {
+      "id": "sayl__pak-raa",
+      "model": "PAK.RAA",
+      "liste": 9310,
+      "old_tl": 258041,
+      "new_tl": 307601
+    },
+    {
+      "id": "sayl__sk8sp",
+      "model": "SK8SP",
+      "liste": 3280,
+      "old_tl": 96145,
+      "new_tl": 108371
+    }
+  ]
+}
