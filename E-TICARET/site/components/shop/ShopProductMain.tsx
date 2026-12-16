@@ -60,8 +60,13 @@ const SKELETON_HTML =
 function mainHtml(ssr: ProductSsr | null | undefined): string {
   let article = "";
   if (ssr) {
+    const brandFirst = ssr.brand.trim().split(/\s+/)[0] || "";
     const title =
-      ssr.brand && !ssr.name.toLowerCase().includes(ssr.brand.toLowerCase()) ? `${ssr.brand} ${ssr.name}` : ssr.name;
+      ssr.brand &&
+      brandFirst.length > 2 &&
+      !ssr.name.toLowerCase().includes(ssr.brand.toLowerCase())
+        ? `${ssr.brand} ${ssr.name}`
+        : ssr.name;
     article =
       '<article class="eq-product-seo-only">' +
       `<h1>${escHtml(title)}</h1>` +

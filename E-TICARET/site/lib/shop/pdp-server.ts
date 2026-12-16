@@ -243,8 +243,10 @@ function shortBrandLabel(brand: string): string {
   const b = brand.trim();
   if (!b) return "";
   // "Atalay Endüstriyel Mutfak Ekipmanları" → "Atalay"
+  // "By Kitchen" ilk kelimesi başlıkta "By …" diye kalır; ekleme.
   const first = b.split(/\s+/)[0] || b;
-  return first.length >= 2 ? first : b;
+  if (first.length <= 2) return "";
+  return first;
 }
 
 export function buildProductMetadata(
