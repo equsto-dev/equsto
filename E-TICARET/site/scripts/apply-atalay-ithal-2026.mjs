@@ -144,6 +144,7 @@ for (const [file, rows] of Object.entries(files)) {
           row.fiyat_havale_tl = px.havale;
           row.liste_fiyati_eur = priced.liste_eur;
           row.satis_eur_indirimli = px.satis;
+          row.satis_fiyati_eur = px.satis;
           row.satis_oran = SATIS;
           row.iskonto_oran = 50;
           row.fiyat_kaynak = "atalay-2026-ithal";
@@ -180,6 +181,7 @@ for (const item of catalog.products) {
     fiyat_havale_tl: px.havale,
     liste_fiyati_eur: item.liste_eur,
     satis_eur_indirimli: px.satis,
+    satis_fiyati_eur: px.satis,
     satis_oran: SATIS,
     iskonto_oran: 50,
     images: [],

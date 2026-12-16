@@ -155621,7 +155621,8 @@
     "pdf_page": 85,
     "satis_eur_indirimli": 2270,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 2270
   },
   {
     "id": "sayl__vx3n",
@@ -155646,7 +155647,8 @@
     "pdf_page": 85,
     "satis_eur_indirimli": 2765,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 2765
   },
   {
     "id": "sayl__tbt",
@@ -155671,7 +155673,8 @@
     "pdf_page": 85,
     "satis_eur_indirimli": 1370,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1370
   },
   {
     "id": "sayl__ck24l",
@@ -155696,7 +155699,8 @@
     "pdf_page": 86,
     "satis_eur_indirimli": 865,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 865
   },
   {
     "id": "sayl__ck26l",
@@ -155721,7 +155725,8 @@
     "pdf_page": 86,
     "satis_eur_indirimli": 950,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 950
   },
   {
     "id": "sayl__vmx3",
@@ -155746,7 +155751,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 2300,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 2300
   },
   {
     "id": "sayl__csmx2",
@@ -155771,7 +155777,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 1395,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1395
   },
   {
     "id": "sayl__csmx3",
@@ -155796,7 +155803,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 1590,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1590
   },
   {
     "id": "sayl__cmx2",
@@ -155821,7 +155829,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 1330,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1330
   },
   {
     "id": "sayl__cmx3",
@@ -155846,7 +155855,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 1520,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1520
   },
   {
     "id": "sayl__tapas",
@@ -155871,7 +155881,8 @@
     "pdf_page": 87,
     "satis_eur_indirimli": 2030,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 2030
   },
   {
     "id": "sayl__vs3",
@@ -155896,7 +155907,8 @@
     "pdf_page": 88,
     "satis_eur_indirimli": 1970,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1970
   },
   {
     "id": "sayl__cs2s",
@@ -155921,7 +155933,8 @@
     "pdf_page": 88,
     "satis_eur_indirimli": 1095,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1095
   },
   {
     "id": "sayl__cs3s",
@@ -155946,7 +155959,8 @@
     "pdf_page": 88,
     "satis_eur_indirimli": 1280,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 1280
   },
   {
     "id": "sayl__c6",
@@ -155971,7 +155985,8 @@
     "pdf_page": 89,
     "satis_eur_indirimli": 685,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 685
   },
   {
     "id": "sayl__c4",
@@ -155996,7 +156011,8 @@
     "pdf_page": 89,
     "satis_eur_indirimli": 600,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 600
   },
   {
     "id": "sayl__c4l",
@@ -156021,7 +156037,8 @@
     "pdf_page": 89,
     "satis_eur_indirimli": 675,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 675
   },
   {
     "id": "sayl__c6l",
@@ -156046,7 +156063,8 @@
     "pdf_page": 89,
     "satis_eur_indirimli": 760,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 760
   },
   {
     "id": "sayl__c24l",
@@ -156071,7 +156089,8 @@
     "pdf_page": 89,
     "satis_eur_indirimli": 760,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 760
   },
   {
     "id": "sayl__shm",
@@ -156096,7 +156115,8 @@
     "pdf_page": 90,
     "satis_eur_indirimli": 380,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 380
   },
   {
     "id": "sayl__bus-p12-c",
@@ -156121,7 +156141,8 @@
     "pdf_page": 90,
     "satis_eur_indirimli": 645,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 645
   },
   {
     "id": "sayl__bus-p12-g",
@@ -156146,6 +156167,7 @@
     "pdf_page": 90,
     "satis_eur_indirimli": 650,
     "satis_oran": 0.5,
-    "iskonto_oran": 50
+    "iskonto_oran": 50,
+    "satis_fiyati_eur": 650
   }
 ]
