@@ -51056,9 +51056,9 @@
   {
     "category": "hazirlik",
     "brand": "By Kitchen",
-    "name": "Sebze Doğrama Makinesi VC-65MS",
+    "name": "By Kitchen Sebze Doğrama Makinesi VC-65MS",
     "price": "₺42.709,00 KDV dahil",
-    "specs": "Ürün Adı\n\nÜrün kodu: VC-65MS\nListe fiyatı (USD): 1260\n%45 iskonto → satış USD: 693\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺35.591,00\nEqusto satış (KDV dahil): ₺42.709,00\nHavale / EFT: %2 indirim → ₺41.855,00\nKaynak: BYKITCHEN 2027 katalog s.44",
+    "specs": "By Kitchen Sebze Doğrama Makinesi VC-65MS\n\nÜrün kodu: VC-65MS\nListe fiyatı (USD): 1260\n%45 iskonto → satış USD: 693\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺35.591,00\nEqusto satış (KDV dahil): ₺42.709,00\nHavale / EFT: %2 indirim → ₺41.855,00\nKaynak: BYKITCHEN 2027 katalog s.44",
     "images": [
       "images/catalog/cafemarkt/768d0ada33338307.jpg",
       "images/catalog/cafemarkt/by-kitchen-vc-65ms-sebze-dograma-makinesi-5-diskli-sebze-dograma-makineleri-by-kitchen-86063-43-b.jpg",
@@ -51091,9 +51091,9 @@
       "By Kitchen",
       "VC.65MS",
       "116.VC.65MS",
-      "Sebze Doğrama Makinesi VC-65MS"
+      "By Kitchen Sebze Doğrama Makinesi VC-65MS"
     ],
-    "description": "Sebze Doğrama Makinesi VC-65MS",
+    "description": "By Kitchen Sebze Doğrama Makinesi VC-65MS",
     "image": "images/catalog/cafemarkt/768d0ada33338307.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 42404,
@@ -51118,7 +51118,8 @@
       "yukseklik_mm": 535
     },
     "olcu_etiket": "325×620×535 mm",
-    "fiyat_havale_tl": 41855
+    "fiyat_havale_tl": 41855,
+    "aciklama": "By Kitchen Sebze Doğrama Makinesi VC-65MS"
   },
   {
     "category": "hazirlik",
@@ -76576,7 +76577,7 @@
   {
     "category": "hazirlik",
     "brand": "KitchenAid",
-    "name": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Kırmızı",
+    "name": "KitchenAid 5KSM70JPXEER",
     "price": "₺76.663,00 KDV dahil",
     "specs": "KitchenAid 5KSM70JPXEER\nÜrün kodu: 5KSM70JPXEER",
     "images": [
@@ -76614,9 +76615,9 @@
       "KitchenAid",
       "5KSM70JPXEER",
       "055.5KSM70JPXEER",
-      "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Kırmızı"
+      "KitchenAid 5KSM70JPXEER"
     ],
-    "description": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Kırmızı",
+    "description": "KitchenAid 5KSM70JPXEER",
     "image": "images/catalog/cafemarkt/cb9b866795f3bdca.jpg",
     "fiyat_bekleniyor": false,
     "liste_fiyati_eur": 2150,
@@ -76632,12 +76633,13 @@
     "bayi_iskonto": 0.47,
     "fiyat_kaynagi": "gastrotech-2025-2027",
     "gastrotech_page": 202,
-    "gastrotech_model": "5KSM70JPXEER"
+    "gastrotech_model": "5KSM70JPXEER",
+    "aciklama": "KitchenAid 5KSM70JPXEER"
   },
   {
     "category": "hazirlik",
     "brand": "KitchenAid",
-    "name": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Siyah",
+    "name": "KitchenAid 5KSM70JPXEOB",
     "price": "₺76.663,00 KDV dahil",
     "specs": "5KSM70JPXEWH\nÜrün kodu: 5KSM70JPXEOB",
     "images": [
@@ -76676,9 +76678,9 @@
       "KitchenAid",
       "5KSM70JPXEOB",
       "055.5KSM70JPXEOB",
-      "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Siyah"
+      "KitchenAid 5KSM70JPXEOB"
     ],
-    "description": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Siyah",
+    "description": "KitchenAid 5KSM70JPXEOB",
     "image": "images/catalog/cafemarkt/8e150d283d94bcd7.jpg",
     "fiyat_bekleniyor": false,
     "liste_fiyati_eur": 2150,
@@ -76694,7 +76696,8 @@
     "bayi_iskonto": 0.47,
     "fiyat_kaynagi": "gastrotech-2025-2027",
     "gastrotech_page": 202,
-    "gastrotech_model": "5KSM70JPXEOB"
+    "gastrotech_model": "5KSM70JPXEOB",
+    "aciklama": "KitchenAid 5KSM70JPXEOB"
   },
   {
     "category": "hazirlik",
@@ -76822,7 +76825,7 @@
   {
     "category": "hazirlik",
     "brand": "KitchenAid",
-    "name": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Gümüş",
+    "name": "KitchenAid 5KSM70JPXECU",
     "price": "₺76.663,00 KDV dahil",
     "specs": "5KSM70JPXEER\nÜrün kodu: 5KSM70JPXECU",
     "images": [
@@ -76860,9 +76863,9 @@
       "KitchenAid",
       "5KSM70JPXECU",
       "055.5KSM70JPXECU",
-      "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Gümüş"
+      "KitchenAid 5KSM70JPXECU"
     ],
-    "description": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Gümüş",
+    "description": "KitchenAid 5KSM70JPXECU",
     "image": "images/catalog/cafemarkt/779128fe64244a7b.jpg",
     "fiyat_bekleniyor": false,
     "liste_fiyati_eur": 2150,
@@ -76878,7 +76881,8 @@
     "bayi_iskonto": 0.47,
     "fiyat_kaynagi": "gastrotech-2025-2027",
     "gastrotech_page": 202,
-    "gastrotech_model": "5KSM70JPXECU"
+    "gastrotech_model": "5KSM70JPXECU",
+    "aciklama": "KitchenAid 5KSM70JPXECU"
   },
   {
     "category": "hazirlik",
@@ -76999,7 +77003,7 @@
   {
     "category": "hazirlik",
     "brand": "KitchenAid",
-    "name": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Beyaz",
+    "name": "KitchenAid 5KSM70JPXEWH",
     "price": "₺76.663,00 KDV dahil",
     "specs": "KitchenAid 5KSM70JPXEWH\nÜrün kodu: 5KSM70JPXEWH",
     "images": [
@@ -77038,9 +77042,9 @@
       "KitchenAid",
       "5KSM70JPXEWH",
       "055.5KSM70JPXEWH",
-      "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Beyaz"
+      "KitchenAid 5KSM70JPXEWH"
     ],
-    "description": "KitchenAid 5KSM70JPX Heavy Duty Kaldırılabilir Kaseli Stand Mikser, 6.6 L, Beyaz",
+    "description": "KitchenAid 5KSM70JPXEWH",
     "image": "images/catalog/cafemarkt/4b8bf54eea3abbe3.jpg",
     "fiyat_bekleniyor": false,
     "liste_fiyati_eur": 2150,
@@ -77056,7 +77060,8 @@
     "bayi_iskonto": 0.47,
     "fiyat_kaynagi": "gastrotech-2025-2027",
     "gastrotech_page": 202,
-    "gastrotech_model": "5KSM70JPXEWH"
+    "gastrotech_model": "5KSM70JPXEWH",
+    "aciklama": "KitchenAid 5KSM70JPXEWH"
   },
   {
     "category": "hazirlik",
@@ -88163,7 +88168,7 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech VC-65MS Sebze Doğrama Makinesi, 5 Diskli",
+    "name": "Sebze Doğrama Makinesi",
     "price": "₺50.634,00 KDV dahil",
     "specs": "Ürün Adı\nÜrün kodu: VC-65MS\nÖlçü: 325x620x535 mm",
     "images": [
@@ -88198,9 +88203,9 @@
       "Gtech",
       "VC.65MS",
       "144.VC.65MS",
-      "Gtech VC-65MS Sebze Doğrama Makinesi, 5 Diskli"
+      "Sebze Doğrama Makinesi"
     ],
-    "description": "Gtech VC-65MS Sebze Doğrama Makinesi, 5 Diskli",
+    "description": "Sebze Doğrama Makinesi",
     "image": "images/catalog/cafemarkt/a60f1dcf746db133.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 42195,
@@ -88220,7 +88225,8 @@
       "derinlik_mm": 620,
       "yukseklik_mm": 535
     },
-    "olcu_etiket": "325×620×535 mm"
+    "olcu_etiket": "325×620×535 mm",
+    "aciklama": "Sebze Doğrama Makinesi"
   },
   {
     "category": "hazirlik",
@@ -88394,7 +88400,7 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Siyah",
+    "name": "Bar Blender",
     "price": "₺51.703,00 KDV dahil",
     "specs": "Karıştırmadan\nÜrün kodu: GT-E8\nÖlçü: 220x250x420 mm",
     "images": [
@@ -88429,9 +88435,9 @@
       "Gtech",
       "GT.E8",
       "144.GT.E8",
-      "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Siyah"
+      "Bar Blender"
     ],
-    "description": "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Siyah",
+    "description": "Bar Blender",
     "image": "images/catalog/cafemarkt/3b09ed2b10ca8bec.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 43086,
@@ -88451,7 +88457,8 @@
       "derinlik_mm": 250,
       "yukseklik_mm": 420
     },
-    "olcu_etiket": "220×250×420 mm"
+    "olcu_etiket": "220×250×420 mm",
+    "aciklama": "Bar Blender"
   },
   {
     "category": "hazirlik",
@@ -88504,9 +88511,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Beyaz",
+    "name": "Bar Blender",
     "price": "₺51.703,00 KDV dahil",
-    "specs": "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Beyaz\nFiyat (KDV dahil): ₺51.703,00",
+    "specs": "Bar Blender\nFiyat (KDV dahil): ₺51.703,00",
     "images": [
       "images/catalog/cafemarkt/83c1951eeb884cf9.jpg"
     ],
@@ -88537,9 +88544,9 @@
       "Gtech",
       "GT.E8.WH",
       "144.GT.E8.WH",
-      "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Beyaz"
+      "Bar Blender"
     ],
-    "description": "Gtech GT-E8 Bar Blender, Gürültü Önleyici Kapaklı, 1.2 L, 1500 W, Beyaz",
+    "description": "Bar Blender",
     "image": "images/catalog/cafemarkt/83c1951eeb884cf9.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -88548,14 +88555,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 249,
     "gastrotech_model": "GT-E8",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Bar Blender"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Kırmızı",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺25.316,00 KDV dahil",
-    "specs": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Kırmızı\nFiyat (KDV dahil): ₺25.316,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺25.316,00",
     "images": [
       "images/catalog/cafemarkt/207b229069adf662.jpg",
       "images/catalog/cafemarkt/gtech-ef708-professional-set-ustu-mikser-4-8-l-kirmizi-stand-mikserler-gtech-49176-29-b.jpg",
@@ -88594,9 +88602,9 @@
       "Gtech",
       "EF708.RED",
       "144.EF708.RED",
-      "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Kırmızı"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Kırmızı",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/207b229069adf662.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -88605,12 +88613,13 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech SP1180 Bar Blender, Gürültü Önleyici Kapaklı, 2.5 L, 1680 W, Siyah",
+    "name": "Gürüktü Önleyicili Bar Blender",
     "price": "₺32.092,00 KDV dahil",
     "specs": "D Series\nÜrün kodu: SP1180\nÖlçü: 250x250x570 mm",
     "images": [
@@ -88643,9 +88652,9 @@
       "Gtech",
       "SP1180",
       "144.SP1180",
-      "Gtech SP1180 Bar Blender, Gürültü Önleyici Kapaklı, 2.5 L, 1680 W, Siyah"
+      "Gürüktü Önleyicili Bar Blender"
     ],
-    "description": "Gtech SP1180 Bar Blender, Gürültü Önleyici Kapaklı, 2.5 L, 1680 W, Siyah",
+    "description": "Gürüktü Önleyicili Bar Blender",
     "image": "images/catalog/cafemarkt/915edc7ed53980f3.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 26743,
@@ -88665,7 +88674,8 @@
       "derinlik_mm": 250,
       "yukseklik_mm": 570
     },
-    "olcu_etiket": "250×250×570 mm"
+    "olcu_etiket": "250×250×570 mm",
+    "aciklama": "Gürüktü Önleyicili Bar Blender"
   },
   {
     "category": "hazirlik",
@@ -88840,9 +88850,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech Gıda Dilimleme Makinesi, 220 mm",
+    "name": "çelikten mamül İtalyan menşeili bıçak",
     "price": "₺24.604,00 KDV dahil",
-    "specs": "Gtech MS220ST-U\nÜrün kodu: MS220ST-U\nÖlçü: 520x460x380 mm",
+    "specs": "çelikten mamül İtalyan menşeili bıçak\nÜrün kodu: MS220ST-U\nÖlçü: 520x460x380 mm",
     "images": [
       "images/catalog/cafemarkt/0de8d4d744cd4016.jpg"
     ],
@@ -88869,13 +88879,13 @@
       "Stok: MS220ST.U"
     ],
     "keywords": [
-      "Gtech",
-      "Gtech",
+      "çelikten mamül İtalyan menşeili bıçak",
+      "çelikten mamül İtalyan menşeili bıçak",
       "MS220ST.U",
       "144.MS220ST.U",
-      "Gtech Gıda Dilimleme Makinesi, 220 mm"
+      "çelikten mamül İtalyan menşeili bıçak"
     ],
-    "description": "Gtech Gıda Dilimleme Makinesi, 220 mm",
+    "description": "çelikten mamül İtalyan menşeili bıçak",
     "image": "images/catalog/cafemarkt/0de8d4d744cd4016.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 20503,
@@ -88895,14 +88905,15 @@
       "derinlik_mm": 460,
       "yukseklik_mm": 380
     },
-    "olcu_etiket": "520×460×380 mm"
+    "olcu_etiket": "520×460×380 mm",
+    "aciklama": "çelikten mamül İtalyan menşeili bıçak"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech Gıda Dilimleme Makinesi, 250 mm",
+    "name": "Gıda Dilimleme Makinesi",
     "price": "₺26.387,00 KDV dahil",
-    "specs": "Gtech MS250ST-U\nÜrün kodu: MS250ST-U\nÖlçü: 520x460x380 mm",
+    "specs": "Gıda Dilimleme Makinesi\nÜrün kodu: MS250ST-U\nÖlçü: 520x460x380 mm",
     "images": [
       "images/catalog/cafemarkt/57c9bc6a65b5f395.jpg"
     ],
@@ -88933,9 +88944,9 @@
       "Gtech",
       "MS250ST.U",
       "144.MS250ST.U",
-      "Gtech Gıda Dilimleme Makinesi, 250 mm"
+      "Gıda Dilimleme Makinesi"
     ],
-    "description": "Gtech Gıda Dilimleme Makinesi, 250 mm",
+    "description": "Gıda Dilimleme Makinesi",
     "image": "images/catalog/cafemarkt/57c9bc6a65b5f395.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 21989,
@@ -88955,7 +88966,8 @@
       "derinlik_mm": 460,
       "yukseklik_mm": 380
     },
-    "olcu_etiket": "520×460×380 mm"
+    "olcu_etiket": "520×460×380 mm",
+    "aciklama": "Gıda Dilimleme Makinesi"
   },
   {
     "category": "hazirlik",
@@ -89146,9 +89158,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech Gıda Dilimleme Makinesi, 300 mm",
+    "name": "0-13mm dilimleme aralığı",
     "price": "₺41.006,00 KDV dahil",
-    "specs": "Gtech MS300ST-U\nÜrün kodu: MS300ST-U\nÖlçü: 650x530x460 mm",
+    "specs": "0-13mm dilimleme aralığı\nÜrün kodu: MS300ST-U\nÖlçü: 650x530x460 mm",
     "images": [
       "images/catalog/cafemarkt/ddddcfbe7792d286.jpg"
     ],
@@ -89179,9 +89191,9 @@
       "Gtech",
       "MS300ST.U",
       "144.MS300ST.U",
-      "Gtech Gıda Dilimleme Makinesi, 300 mm"
+      "0-13mm dilimleme aralığı"
     ],
-    "description": "Gtech Gıda Dilimleme Makinesi, 300 mm",
+    "description": "0-13mm dilimleme aralığı",
     "image": "images/catalog/cafemarkt/ddddcfbe7792d286.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 34172,
@@ -89201,7 +89213,8 @@
       "derinlik_mm": 530,
       "yukseklik_mm": 460
     },
-    "olcu_etiket": "650×530×460 mm"
+    "olcu_etiket": "650×530×460 mm",
+    "aciklama": "0-13mm dilimleme aralığı"
   },
   {
     "category": "hazirlik",
@@ -89299,9 +89312,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Kırmızı",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺26.921,00 KDV dahil",
-    "specs": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Kırmızı\nFiyat (KDV dahil): ₺26.921,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺26.921,00",
     "images": [
       "images/catalog/cafemarkt/1026da3c995db28e.jpg"
     ],
@@ -89332,9 +89345,9 @@
       "Gtech",
       "EF708.S.RED",
       "144.EF708.S.RED",
-      "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Kırmızı"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Kırmızı",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/1026da3c995db28e.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -89343,7 +89356,8 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708-S",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
@@ -89487,7 +89501,7 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech FC-3MC Sebze Doğrama ve Parçalama Makinesi, 3.3 L + 2 Bıçak",
+    "name": "3,3 Lt. + 2 Bıçaklı",
     "price": "₺37.084,00 KDV dahil",
     "specs": "Makinesi\nÜrün kodu: FC-3MC\nÖlçü: 240x260x460 mm",
     "images": [
@@ -89520,9 +89534,9 @@
       "Gtech",
       "FC.3MC",
       "144.FC.3MC",
-      "Gtech FC-3MC Sebze Doğrama ve Parçalama Makinesi, 3.3 L + 2 Bıçak"
+      "3,3 Lt. + 2 Bıçaklı"
     ],
-    "description": "Gtech FC-3MC Sebze Doğrama ve Parçalama Makinesi, 3.3 L + 2 Bıçak",
+    "description": "3,3 Lt. + 2 Bıçaklı",
     "image": "images/catalog/cafemarkt/99973e2d459a2141.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 30903,
@@ -89542,14 +89556,15 @@
       "derinlik_mm": 260,
       "yukseklik_mm": 460
     },
-    "olcu_etiket": "240×260×460 mm"
+    "olcu_etiket": "240×260×460 mm",
+    "aciklama": "3,3 Lt. + 2 Bıçaklı"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech FC-3MP Sebze Parçalama Makinesi, 3.3 L",
+    "name": "Sebze Parçalama Makinesi",
     "price": "₺33.518,00 KDV dahil",
-    "specs": "Gtech FC-3MP\nÜrün kodu: FC-3MP\nÖlçü: 240x260x370 mm",
+    "specs": "Sebze Parçalama Makinesi\nÜrün kodu: FC-3MP\nÖlçü: 240x260x370 mm",
     "images": [
       "images/catalog/cafemarkt/7f5bcebd75f7b601.jpg"
     ],
@@ -89580,9 +89595,9 @@
       "Gtech",
       "FC.3MP",
       "144.FC.3MP",
-      "Gtech FC-3MP Sebze Parçalama Makinesi, 3.3 L"
+      "Sebze Parçalama Makinesi"
     ],
-    "description": "Gtech FC-3MP Sebze Parçalama Makinesi, 3.3 L",
+    "description": "Sebze Parçalama Makinesi",
     "image": "images/catalog/cafemarkt/7f5bcebd75f7b601.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 27932,
@@ -89602,12 +89617,13 @@
       "derinlik_mm": 260,
       "yukseklik_mm": 370
     },
-    "olcu_etiket": "240×260×370 mm"
+    "olcu_etiket": "240×260×370 mm",
+    "aciklama": "Sebze Parçalama Makinesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech VC-10MF Sebze Doğrama Makinesi, 2 Bıçaklı",
+    "name": "Sebze Doğrama Makinesi",
     "price": "₺39.223,00 KDV dahil",
     "specs": "Makinesi\nÜrün kodu: VC-10MF\nÖlçü: 240x260x370 mm",
     "images": [
@@ -89640,9 +89656,9 @@
       "Gtech",
       "VC.10MF",
       "144.VC.10MF",
-      "Gtech VC-10MF Sebze Doğrama Makinesi, 2 Bıçaklı"
+      "Sebze Doğrama Makinesi"
     ],
-    "description": "Gtech VC-10MF Sebze Doğrama Makinesi, 2 Bıçaklı",
+    "description": "Sebze Doğrama Makinesi",
     "image": "images/catalog/cafemarkt/ddd3dd96e5a43973.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 32686,
@@ -89662,14 +89678,15 @@
       "derinlik_mm": 260,
       "yukseklik_mm": 370
     },
-    "olcu_etiket": "240×260×370 mm"
+    "olcu_etiket": "240×260×370 mm",
+    "aciklama": "Sebze Doğrama Makinesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech FC-2MP Sebze Parçalama Makinesi, 2.4 L",
+    "name": "Sebze Parçalama Makinesi",
     "price": "₺32.092,00 KDV dahil",
-    "specs": "Gtech FC-2MP\nÜrün kodu: FC-2MP\nÖlçü: 240x260x320 mm",
+    "specs": "Sebze Parçalama Makinesi\nÜrün kodu: FC-2MP\nÖlçü: 240x260x320 mm",
     "images": [
       "images/catalog/cafemarkt/65bfb8c5add0e982.jpg"
     ],
@@ -89700,9 +89717,9 @@
       "Gtech",
       "FC.2MP",
       "144.FC.2MP",
-      "Gtech FC-2MP Sebze Parçalama Makinesi, 2.4 L"
+      "Sebze Parçalama Makinesi"
     ],
-    "description": "Gtech FC-2MP Sebze Parçalama Makinesi, 2.4 L",
+    "description": "Sebze Parçalama Makinesi",
     "image": "images/catalog/cafemarkt/65bfb8c5add0e982.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 26743,
@@ -89722,14 +89739,15 @@
       "derinlik_mm": 260,
       "yukseklik_mm": 320
     },
-    "olcu_etiket": "240×260×320 mm"
+    "olcu_etiket": "240×260×320 mm",
+    "aciklama": "Sebze Parçalama Makinesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech FC-2MC Sebze Doğrama ve Parçalama Makinesi, 2.4 L + 2 Bıçak",
+    "name": "VE VC-10MF kodlu ürünlere 2mm rende",
     "price": "₺35.657,00 KDV dahil",
-    "specs": "Gtech FC-2MC\nÜrün kodu: FC-2MC\nÖlçü: 240x260x440 mm",
+    "specs": "VE VC-10MF kodlu ürünlere 2mm rende\nÜrün kodu: FC-2MC\nÖlçü: 240x260x440 mm",
     "images": [
       "images/catalog/cafemarkt/385d4cb401503612.jpg"
     ],
@@ -89760,9 +89778,9 @@
       "Gtech",
       "FC.2MC",
       "144.FC.2MC",
-      "Gtech FC-2MC Sebze Doğrama ve Parçalama Makinesi, 2.4 L + 2 Bıçak"
+      "VE VC-10MF kodlu ürünlere 2mm rende"
     ],
-    "description": "Gtech FC-2MC Sebze Doğrama ve Parçalama Makinesi, 2.4 L + 2 Bıçak",
+    "description": "VE VC-10MF kodlu ürünlere 2mm rende",
     "image": "images/catalog/cafemarkt/385d4cb401503612.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 29714,
@@ -89782,7 +89800,8 @@
       "derinlik_mm": 260,
       "yukseklik_mm": 440
     },
-    "olcu_etiket": "240×260×440 mm"
+    "olcu_etiket": "240×260×440 mm",
+    "aciklama": "VE VC-10MF kodlu ürünlere 2mm rende"
   },
   {
     "category": "hazirlik",
@@ -89833,7 +89852,7 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech IP10F 3 Hızlı Planet Mikser, 10 L",
+    "name": "Planet Mikser 3 Hızlı",
     "price": "₺47.780,00 KDV dahil",
     "specs": "Ürün Adı\nÜrün kodu: IP10F\nÖlçü: 430x500x700 mm",
     "images": [
@@ -89866,9 +89885,9 @@
       "Gtech",
       "IP10F",
       "144.IP10F",
-      "Gtech IP10F 3 Hızlı Planet Mikser, 10 L"
+      "Planet Mikser 3 Hızlı"
     ],
-    "description": "Gtech IP10F 3 Hızlı Planet Mikser, 10 L",
+    "description": "Planet Mikser 3 Hızlı",
     "image": "images/catalog/cafemarkt/88ea9823408f7d77.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 39817,
@@ -89888,12 +89907,13 @@
       "derinlik_mm": 500,
       "yukseklik_mm": 700
     },
-    "olcu_etiket": "430×500×700 mm"
+    "olcu_etiket": "430×500×700 mm",
+    "aciklama": "Planet Mikser 3 Hızlı"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech IP20F 3 Hızlı Planet Mikser, 20 L",
+    "name": "Planet Mikser 3 Hızlı",
     "price": "₺57.052,00 KDV dahil",
     "specs": "Genel Özellikler\nÜrün kodu: IP20F\nÖlçü: 460x530x800 mm",
     "images": [
@@ -89926,9 +89946,9 @@
       "Gtech",
       "IP20F",
       "144.IP20F",
-      "Gtech IP20F 3 Hızlı Planet Mikser, 20 L"
+      "Planet Mikser 3 Hızlı"
     ],
-    "description": "Gtech IP20F 3 Hızlı Planet Mikser, 20 L",
+    "description": "Planet Mikser 3 Hızlı",
     "image": "images/catalog/cafemarkt/8600501ea1ae5da0.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 47543,
@@ -89948,14 +89968,15 @@
       "derinlik_mm": 530,
       "yukseklik_mm": 800
     },
-    "olcu_etiket": "460×530×800 mm"
+    "olcu_etiket": "460×530×800 mm",
+    "aciklama": "Planet Mikser 3 Hızlı"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Siyah",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺26.921,00 KDV dahil",
-    "specs": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Siyah\nFiyat (KDV dahil): ₺26.921,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺26.921,00",
     "images": [
       "images/catalog/cafemarkt/fcbd979a0a47dc74.jpg"
     ],
@@ -89986,9 +90007,9 @@
       "Gtech",
       "EF708.S.BL",
       "144.EF708.S.BL",
-      "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Siyah"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Siyah",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/fcbd979a0a47dc74.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -89997,14 +90018,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708-S",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Gri",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺26.921,00 KDV dahil",
-    "specs": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Gri\nFiyat (KDV dahil): ₺26.921,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺26.921,00",
     "images": [
       "images/catalog/cafemarkt/3b838468ea429079.jpg"
     ],
@@ -90035,9 +90057,9 @@
       "Gtech",
       "EF708.S.GR",
       "144.EF708.S.GR",
-      "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Gri"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Gri",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/3b838468ea429079.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90046,14 +90068,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708-S",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Beyaz",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺26.921,00 KDV dahil",
-    "specs": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Beyaz\nFiyat (KDV dahil): ₺26.921,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺26.921,00",
     "images": [
       "images/catalog/cafemarkt/dc68a3fa5c6b131d.jpg"
     ],
@@ -90084,9 +90107,9 @@
       "Gtech",
       "EF708.S.WH",
       "144.EF708.S.WH",
-      "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Beyaz"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708-S Professional Krom Set Üstü Mikser, 4.8 L, Beyaz",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/dc68a3fa5c6b131d.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90095,7 +90118,8 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708-S",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
@@ -90159,9 +90183,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Beyaz",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺25.316,00 KDV dahil",
-    "specs": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Beyaz\nFiyat (KDV dahil): ₺25.316,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺25.316,00",
     "images": [
       "images/catalog/cafemarkt/74d40a7f5e8b50c3.jpg",
       "images/catalog/cafemarkt/gtech-ef708-professional-set-ustu-mikser-4-8-l-beyaz-stand-mikserler-gtech-49171-29-b.jpg",
@@ -90200,9 +90224,9 @@
       "Gtech",
       "EF708.WH",
       "144.EF708.WH",
-      "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Beyaz"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Beyaz",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/74d40a7f5e8b50c3.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90211,14 +90235,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Gri",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺25.316,00 KDV dahil",
-    "specs": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Gri\nFiyat (KDV dahil): ₺25.316,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺25.316,00",
     "images": [
       "images/catalog/cafemarkt/ddf195f3736a819e.jpg",
       "images/catalog/cafemarkt/gtech-ef708-professional-set-ustu-mikser-4-8-l-gri-stand-mikserler-gtech-49177-29-b.jpg",
@@ -90256,9 +90281,9 @@
       "Gtech",
       "EF708.GR",
       "144.EF708.GR",
-      "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Gri"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Gri",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/ddf195f3736a819e.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90267,14 +90292,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Siyah",
+    "name": "Professional Set Üstü Mikser",
     "price": "₺25.316,00 KDV dahil",
-    "specs": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Siyah\nFiyat (KDV dahil): ₺25.316,00",
+    "specs": "Professional Set Üstü Mikser\nFiyat (KDV dahil): ₺25.316,00",
     "images": [
       "images/catalog/cafemarkt/a0f5070813515789.jpg"
     ],
@@ -90305,9 +90331,9 @@
       "Gtech",
       "EF708.BL",
       "144.EF708.BL",
-      "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Siyah"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gtech EF708 Professional Set Üstü Mikser, 4.8 L, Siyah",
+    "description": "Professional Set Üstü Mikser",
     "image": "images/catalog/cafemarkt/a0f5070813515789.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90316,12 +90342,13 @@
     "iskonto_oran": 47,
     "gastrotech_page": 198,
     "gastrotech_model": "EF708",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Professional Set Üstü Mikser"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech SP1180D Dijital Bar Blender, Gürültü Önleyici Kapaklı, 5 Programlı, 2.5 L, 1680 W, Siyah",
+    "name": "Gürüktü Önleyicili Bar Blender",
     "price": "₺38.510,00 KDV dahil",
     "specs": "SP1180D Series\nÜrün kodu: SP1180D\nÖlçü: 250x250x570 mm",
     "images": [
@@ -90354,9 +90381,9 @@
       "Gtech",
       "SP1180D",
       "144.SP1180D",
-      "Gtech SP1180D Dijital Bar Blender, Gürültü Önleyici Kapaklı, 5 Programlı, 2.5 L, 1680 W, Siyah"
+      "Gürüktü Önleyicili Bar Blender"
     ],
-    "description": "Gtech SP1180D Dijital Bar Blender, Gürültü Önleyici Kapaklı, 5 Programlı, 2.5 L, 1680 W, Siyah",
+    "description": "Gürüktü Önleyicili Bar Blender",
     "image": "images/catalog/cafemarkt/def46dead5520b50.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 32092,
@@ -90376,14 +90403,15 @@
       "derinlik_mm": 250,
       "yukseklik_mm": 570
     },
-    "olcu_etiket": "250×250×570 mm"
+    "olcu_etiket": "250×250×570 mm",
+    "aciklama": "Gürüktü Önleyicili Bar Blender"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech B20 Planet Mikser, 3 Hızlı, 20 kg",
+    "name": "Silindir Tip Filtre Kahve Makinesi",
     "price": "₺328.048,00 KDV dahil",
-    "specs": "Gtech B20\nÜrün kodu: B20\nÖlçü: 1173x600x947 mm",
+    "specs": "Silindir Tip Filtre Kahve Makinesi\nÜrün kodu: B20\nÖlçü: 1173x600x947 mm",
     "images": [
       "images/catalog/cafemarkt/fe6efb8f668a02e5.jpg"
     ],
@@ -90414,9 +90442,9 @@
       "Gtech",
       "B20",
       "144.B20",
-      "Gtech B20 Planet Mikser, 3 Hızlı, 20 kg"
+      "Silindir Tip Filtre Kahve Makinesi"
     ],
-    "description": "Gtech B20 Planet Mikser, 3 Hızlı, 20 kg",
+    "description": "Silindir Tip Filtre Kahve Makinesi",
     "image": "images/catalog/cafemarkt/fe6efb8f668a02e5.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 273373,
@@ -90436,14 +90464,15 @@
       "derinlik_mm": 600,
       "yukseklik_mm": 947
     },
-    "olcu_etiket": "1173×600×947 mm"
+    "olcu_etiket": "1173×600×947 mm",
+    "aciklama": "Silindir Tip Filtre Kahve Makinesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech B10 Planet Mikser, 3 Hızlı, 10 kg",
+    "name": "Silindir Tip Filtre Kahve Makinesi",
     "price": "₺259.229,00 KDV dahil",
-    "specs": "Gtech B10\nÜrün kodu: B10\nÖlçü: 955x512x840 mm",
+    "specs": "Silindir Tip Filtre Kahve Makinesi\nÜrün kodu: B10\nÖlçü: 955x512x840 mm",
     "images": [
       "images/catalog/cafemarkt/9c9ed343d96a9f1d.jpg"
     ],
@@ -90474,9 +90503,9 @@
       "Gtech",
       "B10",
       "144.B10",
-      "Gtech B10 Planet Mikser, 3 Hızlı, 10 kg"
+      "Silindir Tip Filtre Kahve Makinesi"
     ],
-    "description": "Gtech B10 Planet Mikser, 3 Hızlı, 10 kg",
+    "description": "Silindir Tip Filtre Kahve Makinesi",
     "image": "images/catalog/cafemarkt/9c9ed343d96a9f1d.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 216024,
@@ -90496,12 +90525,13 @@
       "derinlik_mm": 512,
       "yukseklik_mm": 840
     },
-    "olcu_etiket": "955×512×840 mm"
+    "olcu_etiket": "955×512×840 mm",
+    "aciklama": "Silindir Tip Filtre Kahve Makinesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech MS300AS Otomatik Gıda Dilimleme Makinesi, 300 mm",
+    "name": "Otomatik Gıda Dilimleme Makinesi",
     "price": "₺103.406,00 KDV dahil",
     "specs": "Otomatik Gıda Dilimleme Makinesi\nÜrün kodu: MS300AS\nÖlçü: 660x600x700 mm",
     "images": [
@@ -90534,9 +90564,9 @@
       "Gtech",
       "MS300AS",
       "144.MS300AS",
-      "Gtech MS300AS Otomatik Gıda Dilimleme Makinesi, 300 mm"
+      "Otomatik Gıda Dilimleme Makinesi"
     ],
-    "description": "Gtech MS300AS Otomatik Gıda Dilimleme Makinesi, 300 mm",
+    "description": "Otomatik Gıda Dilimleme Makinesi",
     "image": "images/catalog/cafemarkt/d6c7bf30dfb16283.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 86172,
@@ -90556,7 +90586,8 @@
       "derinlik_mm": 600,
       "yukseklik_mm": 700
     },
-    "olcu_etiket": "660×600×700 mm"
+    "olcu_etiket": "660×600×700 mm",
+    "aciklama": "Otomatik Gıda Dilimleme Makinesi"
   },
   {
     "category": "hazirlik",
@@ -90658,9 +90689,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech RTW120-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 120 L",
+    "name": "Soğuk Teşhir Ünitesi",
     "price": "₺60.618,00 KDV dahil",
-    "specs": "Gtech RTW120-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 120 L\nFiyat (KDV dahil): ₺60.618,00",
+    "specs": "Soğuk Teşhir Ünitesi\nFiyat (KDV dahil): ₺60.618,00",
     "images": [
       "images/catalog/cafemarkt/50f495e16db53182.jpg"
     ],
@@ -90691,9 +90722,9 @@
       "Gtech",
       "RTW120.4",
       "144.RTW120.4",
-      "Gtech RTW120-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 120 L"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gtech RTW120-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 120 L",
+    "description": "Soğuk Teşhir Ünitesi",
     "image": "images/catalog/cafemarkt/50f495e16db53182.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90702,7 +90733,8 @@
     "iskonto_oran": 47,
     "gastrotech_page": 206,
     "gastrotech_model": "RTW120",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Soğuk Teşhir Ünitesi"
   },
   {
     "category": "hazirlik",
@@ -90806,9 +90838,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech Pasta Teşhir Dolabı, 160 L",
+    "name": "Soğuk Teşhir Ünitesi",
     "price": "₺67.748,00 KDV dahil",
-    "specs": "Gtech RTW160\nÜrün kodu: RTW160\nÖlçü: 870x570x660 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RTW160\nÖlçü: 870x570x660 mm",
     "images": [
       "images/catalog/cafemarkt/730c7f963b62cac5.jpg"
     ],
@@ -90839,9 +90871,9 @@
       "Gtech",
       "RTW160",
       "144.RTW160",
-      "Gtech Pasta Teşhir Dolabı, 160 L"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gtech Pasta Teşhir Dolabı, 160 L",
+    "description": "Soğuk Teşhir Ünitesi",
     "image": "images/catalog/cafemarkt/730c7f963b62cac5.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 56457,
@@ -90861,14 +90893,15 @@
       "derinlik_mm": 570,
       "yukseklik_mm": 660
     },
-    "olcu_etiket": "870×570×660 mm"
+    "olcu_etiket": "870×570×660 mm",
+    "aciklama": "Soğuk Teşhir Ünitesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech Pasta Teşhir Dolabı, 120 L",
+    "name": "Soğuk Teşhir Ünitesi",
     "price": "₺60.618,00 KDV dahil",
-    "specs": "Gtech RTW120\nÜrün kodu: RTW120\nÖlçü: 690x570x690 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RTW120\nÖlçü: 690x570x690 mm",
     "images": [
       "images/catalog/cafemarkt/8c83ea09c25321fd.jpg"
     ],
@@ -90899,9 +90932,9 @@
       "Gtech",
       "RTW120",
       "144.RTW120",
-      "Gtech Pasta Teşhir Dolabı, 120 L"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gtech Pasta Teşhir Dolabı, 120 L",
+    "description": "Soğuk Teşhir Ünitesi",
     "image": "images/catalog/cafemarkt/8c83ea09c25321fd.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 50515,
@@ -90921,14 +90954,15 @@
       "derinlik_mm": 570,
       "yukseklik_mm": 690
     },
-    "olcu_etiket": "690×570×690 mm"
+    "olcu_etiket": "690×570×690 mm",
+    "aciklama": "Soğuk Teşhir Ünitesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech RTW160-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 160 L",
+    "name": "Soğuk Teşhir Ünitesi",
     "price": "₺67.748,00 KDV dahil",
-    "specs": "Gtech RTW160-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 160 L\nFiyat (KDV dahil): ₺67.748,00",
+    "specs": "Soğuk Teşhir Ünitesi\nFiyat (KDV dahil): ₺67.748,00",
     "images": [
       "images/catalog/cafemarkt/b223356aaea4e031.jpg"
     ],
@@ -90959,9 +90993,9 @@
       "Gtech",
       "RTW160.4",
       "144.RTW160.4",
-      "Gtech RTW160-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 160 L"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gtech RTW160-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 160 L",
+    "description": "Soğuk Teşhir Ünitesi",
     "image": "images/catalog/cafemarkt/b223356aaea4e031.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -90970,14 +91004,15 @@
     "iskonto_oran": 47,
     "gastrotech_page": 206,
     "gastrotech_model": "RTW160",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Soğuk Teşhir Ünitesi"
   },
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech RTW202L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 202 L",
+    "name": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "price": "₺99.127,00 KDV dahil",
-    "specs": "Gtech RTW202L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 202 L\nFiyat (KDV dahil): ₺99.127,00",
+    "specs": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)\nFiyat (KDV dahil): ₺99.127,00",
     "images": [
       "images/catalog/cafemarkt/017ffa9853e32a25.jpg"
     ],
@@ -91008,9 +91043,9 @@
       "Gtech",
       "RTW202L.4",
       "144.RTW202L.4",
-      "Gtech RTW202L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 202 L"
+      "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
     ],
-    "description": "Gtech RTW202L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 202 L",
+    "description": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "image": "images/catalog/cafemarkt/017ffa9853e32a25.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -91019,7 +91054,8 @@
     "iskonto_oran": 47,
     "gastrotech_page": 206,
     "gastrotech_model": "RTW202",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
   },
   {
     "category": "hazirlik",
@@ -91078,9 +91114,9 @@
   {
     "category": "hazirlik",
     "brand": "Gtech",
-    "name": "Gtech RTW252L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 252 L",
+    "name": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "price": "₺114.103,00 KDV dahil",
-    "specs": "Gtech RTW252L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 252 L\nFiyat (KDV dahil): ₺114.103,00",
+    "specs": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)\nFiyat (KDV dahil): ₺114.103,00",
     "images": [
       "images/catalog/cafemarkt/99686b6a4f0a1947.jpg"
     ],
@@ -91111,9 +91147,9 @@
       "Gtech",
       "RTW252L.4",
       "144.RTW252L.4",
-      "Gtech RTW252L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 252 L"
+      "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
     ],
-    "description": "Gtech RTW252L-4 Hava Perdeli Sistem Pasta Teşhir Dolabı, 252 L",
+    "description": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "image": "images/catalog/cafemarkt/99686b6a4f0a1947.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_kaynagi": "gastrotech-2025-2027",
@@ -91122,7 +91158,8 @@
     "iskonto_oran": 47,
     "gastrotech_page": 206,
     "gastrotech_model": "RTW252",
-    "kur_eur_try": 56.065
+    "kur_eur_try": 56.065,
+    "aciklama": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
   },
   {
     "category": "hazirlik",
@@ -112022,7 +112059,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SYM2500",
+    "name": "Sebze Yıkama Makinesi",
     "sku": "SYM2500",
     "model": "SYM2500",
     "marka_urun_kodu": "SYM2500",
@@ -112034,10 +112071,10 @@
     "keywords": [
       "Gastrotech",
       "SYM2500",
-      "Gastrotech SYM2500"
+      "Sebze Yıkama Makinesi"
     ],
-    "description": "Gastrotech SYM2500",
-    "aciklama": "Gastrotech SYM2500",
+    "description": "Sebze Yıkama Makinesi",
+    "aciklama": "Sebze Yıkama Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺973.088,00 KDV dahil",
     "fiyat_tl": 973088,
@@ -112055,7 +112092,7 @@
     "gastrotech_page": 177,
     "gastrotech_model": "SYM2500",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SYM2500\nÜrün kodu: SYM2500\nÖlçü: 2500x1070x1510 mm",
+    "specs": "Sebze Yıkama Makinesi\nÜrün kodu: SYM2500\nÖlçü: 2500x1070x1510 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/sym2500.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/803958bd-6afa-4154-8d6c-5888c9c9ad11/file/",
@@ -112122,7 +112159,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Genel Özellikler",
+    "name": "Devrilir Sebze Yıkama Makinesi",
     "sku": "SYM300",
     "model": "SYM300",
     "marka_urun_kodu": "SYM300",
@@ -112132,12 +112169,12 @@
     ],
     "image": "images/catalog/gastrotech/web/sym300.jpg",
     "keywords": [
-      "Gastrotech",
+      "Devrilir Sebze Yıkama Makinesi",
       "SYM300",
-      "Gastrotech Genel Özellikler"
+      "Devrilir Sebze Yıkama Makinesi"
     ],
-    "description": "Gastrotech Genel Özellikler",
-    "aciklama": "Gastrotech Genel Özellikler",
+    "description": "Devrilir Sebze Yıkama Makinesi",
+    "aciklama": "Devrilir Sebze Yıkama Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺554.828,00 KDV dahil",
     "fiyat_tl": 554828,
@@ -112155,7 +112192,7 @@
     "gastrotech_page": 178,
     "gastrotech_model": "SYM300",
     "fiyat_bekleniyor": false,
-    "specs": "Genel Özellikler\nÜrün kodu: SYM300\nÖlçü: 1600x950x900 mm",
+    "specs": "Devrilir Sebze Yıkama Makinesi\nÜrün kodu: SYM300\nÖlçü: 1600x950x900 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/sym300.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/c4914330-4dee-4324-8ef4-88dce1fb17dd/file/",
@@ -112172,7 +112209,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech MOD275AF",
+    "name": "Gıda Dilimleme Makinesi",
     "sku": "MOD250AF",
     "model": "MOD250AF",
     "marka_urun_kodu": "MOD250AF",
@@ -112184,10 +112221,10 @@
     "keywords": [
       "Gastrotech",
       "MOD250AF",
-      "Gastrotech MOD275AF"
+      "Gıda Dilimleme Makinesi"
     ],
-    "description": "Gastrotech MOD275AF",
-    "aciklama": "Gastrotech MOD275AF",
+    "description": "Gıda Dilimleme Makinesi",
+    "aciklama": "Gıda Dilimleme Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺28.169,00 KDV dahil",
     "fiyat_tl": 28169,
@@ -112221,7 +112258,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Genel Özellikler",
+    "name": "Gıda Dilimleme Makinesi",
     "sku": "MOD275AF",
     "model": "MOD275AF",
     "marka_urun_kodu": "MOD275AF",
@@ -112233,10 +112270,10 @@
     "keywords": [
       "Gastrotech",
       "MOD275AF",
-      "Gastrotech Genel Özellikler"
+      "Gıda Dilimleme Makinesi"
     ],
-    "description": "Gastrotech Genel Özellikler",
-    "aciklama": "Gastrotech Genel Özellikler",
+    "description": "Gıda Dilimleme Makinesi",
+    "aciklama": "Gıda Dilimleme Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺39.936,00 KDV dahil",
     "fiyat_tl": 39936,
@@ -112271,7 +112308,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech MOD300C",
+    "name": "Gıda Dilimleme Makinesi",
     "sku": "MOD300C",
     "model": "MOD300C",
     "marka_urun_kodu": "MOD300C",
@@ -112283,10 +112320,10 @@
     "keywords": [
       "Gastrotech",
       "MOD300C",
-      "Gastrotech MOD300C"
+      "Gıda Dilimleme Makinesi"
     ],
-    "description": "Gastrotech MOD300C",
-    "aciklama": "Gastrotech MOD300C",
+    "description": "Gıda Dilimleme Makinesi",
+    "aciklama": "Gıda Dilimleme Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺45.284,00 KDV dahil",
     "fiyat_tl": 45284,
@@ -112304,7 +112341,7 @@
     "gastrotech_page": 179,
     "gastrotech_model": "MOD300C",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech MOD300C\nÜrün kodu: MOD300C\nÖlçü: 690x560x440 mm",
+    "specs": "Gıda Dilimleme Makinesi\nÜrün kodu: MOD300C\nÖlçü: 690x560x440 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/mod300c.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112365,7 +112402,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech C-254",
+    "name": "Vakum Makinesi",
     "sku": "C-254",
     "model": "C-254",
     "marka_urun_kodu": "C-254",
@@ -112377,10 +112414,10 @@
     "keywords": [
       "Gastrotech",
       "C-254",
-      "Gastrotech C-254"
+      "Vakum Makinesi"
     ],
-    "description": "Gastrotech C-254",
-    "aciklama": "Gastrotech C-254",
+    "description": "Vakum Makinesi",
+    "aciklama": "Vakum Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺106.615,00 KDV dahil",
     "fiyat_tl": 106615,
@@ -112398,7 +112435,7 @@
     "gastrotech_page": 180,
     "gastrotech_model": "C-254",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech C-254\nÜrün kodu: C-254\nÖlçü: 357x475x335 mm",
+    "specs": "Vakum Makinesi\nÜrün kodu: C-254\nÖlçü: 357x475x335 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/c-254.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112414,7 +112451,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech C-308",
+    "name": "Vakum Makinesi",
     "sku": "C-308",
     "model": "C-308",
     "marka_urun_kodu": "C-308",
@@ -112426,10 +112463,10 @@
     "keywords": [
       "Gastrotech",
       "C-308",
-      "Gastrotech C-308"
+      "Vakum Makinesi"
     ],
-    "description": "Gastrotech C-308",
-    "aciklama": "Gastrotech C-308",
+    "description": "Vakum Makinesi",
+    "aciklama": "Vakum Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺130.150,00 KDV dahil",
     "fiyat_tl": 130150,
@@ -112447,7 +112484,7 @@
     "gastrotech_page": 180,
     "gastrotech_model": "C-308",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech C-308\nÜrün kodu: C-308\nÖlçü: 385x470x370 mm",
+    "specs": "Vakum Makinesi\nÜrün kodu: C-308\nÖlçü: 385x470x370 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/c-308.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112463,7 +112500,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech C-312",
+    "name": "Vakum Makinesi",
     "sku": "C-312",
     "model": "C-312",
     "marka_urun_kodu": "C-312",
@@ -112475,10 +112512,10 @@
     "keywords": [
       "Gastrotech",
       "C-312",
-      "Gastrotech C-312"
+      "Vakum Makinesi"
     ],
-    "description": "Gastrotech C-312",
-    "aciklama": "Gastrotech C-312",
+    "description": "Vakum Makinesi",
+    "aciklama": "Vakum Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺145.838,00 KDV dahil",
     "fiyat_tl": 145838,
@@ -112496,7 +112533,7 @@
     "gastrotech_page": 180,
     "gastrotech_model": "C-312",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech C-312\nÜrün kodu: C-312\nÖlçü: 415x585x400 mm",
+    "specs": "Vakum Makinesi\nÜrün kodu: C-312\nÖlçü: 415x585x400 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/c-312.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112512,7 +112549,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech C-62",
+    "name": "Vakum Makinesi",
     "sku": "C-62",
     "model": "C-62",
     "marka_urun_kodu": "C-62",
@@ -112524,10 +112561,10 @@
     "keywords": [
       "Gastrotech",
       "C-62",
-      "Gastrotech C-62"
+      "Vakum Makinesi"
     ],
-    "description": "Gastrotech C-62",
-    "aciklama": "Gastrotech C-62",
+    "description": "Vakum Makinesi",
+    "aciklama": "Vakum Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺427.888,00 KDV dahil",
     "fiyat_tl": 427888,
@@ -112545,7 +112582,7 @@
     "gastrotech_page": 180,
     "gastrotech_model": "C-62",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech C-62\nÜrün kodu: C-62\nÖlçü: 772x682x1034 mm",
+    "specs": "Vakum Makinesi\nÜrün kodu: C-62\nÖlçü: 772x682x1034 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/c-62.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112561,7 +112598,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech C420",
+    "name": "Vakum Makinesi",
     "sku": "C420",
     "model": "C420",
     "marka_urun_kodu": "C420",
@@ -112573,10 +112610,10 @@
     "keywords": [
       "Gastrotech",
       "C420",
-      "Gastrotech C420"
+      "Vakum Makinesi"
     ],
-    "description": "Gastrotech C420",
-    "aciklama": "Gastrotech C420",
+    "description": "Vakum Makinesi",
+    "aciklama": "Vakum Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺178.286,00 KDV dahil",
     "fiyat_tl": 178286,
@@ -112594,7 +112631,7 @@
     "gastrotech_page": 180,
     "gastrotech_model": "C420",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech C420\nÜrün kodu: C420\nÖlçü: 510x585x435 mm",
+    "specs": "Vakum Makinesi\nÜrün kodu: C420\nÖlçü: 510x585x435 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/c420.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112610,7 +112647,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SS-08C",
+    "name": "Sebze ve Meyve Kurutucu",
     "sku": "SS-08C",
     "model": "SS-08C",
     "marka_urun_kodu": "SS-08C",
@@ -112620,12 +112657,12 @@
     ],
     "image": "images/catalog/gastrotech/web/ss-08c.jpg",
     "keywords": [
-      "Gastrotech",
+      "Sebze ve Meyve Kurutucu",
       "SS-08C",
-      "Gastrotech SS-08C"
+      "Sebze ve Meyve Kurutucu"
     ],
-    "description": "Gastrotech SS-08C",
-    "aciklama": "Gastrotech SS-08C",
+    "description": "Sebze ve Meyve Kurutucu",
+    "aciklama": "Sebze ve Meyve Kurutucu",
     "urun_kategori": "hazirlik",
     "price": "₺16.759,00 KDV dahil",
     "fiyat_tl": 16759,
@@ -112643,7 +112680,7 @@
     "gastrotech_page": 181,
     "gastrotech_model": "SS-08C",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SS-08C\nÜrün kodu: SS-08C\nÖlçü: 350x450x320 mm",
+    "specs": "Sebze ve Meyve Kurutucu\nÜrün kodu: SS-08C\nÖlçü: 350x450x320 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ss-08c.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ss-08c-sebze-ve-meyve-kurutucu-8-tepsi-kapasiteli-sebze-kurutma-makineleri-gtech-144ss08c-16293-19-B.png",
@@ -112660,7 +112697,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SS-10H",
+    "name": "Sebze ve Meyve Kurutucu",
     "sku": "SS-10H",
     "model": "SS-10H",
     "marka_urun_kodu": "SS-10H",
@@ -112670,12 +112707,12 @@
     ],
     "image": "images/catalog/gastrotech/web/ss-10h.jpg",
     "keywords": [
-      "Gastrotech",
+      "Sebze ve Meyve Kurutucu",
       "SS-10H",
-      "Gastrotech SS-10H"
+      "Sebze ve Meyve Kurutucu"
     ],
-    "description": "Gastrotech SS-10H",
-    "aciklama": "Gastrotech SS-10H",
+    "description": "Sebze ve Meyve Kurutucu",
+    "aciklama": "Sebze ve Meyve Kurutucu",
     "urun_kategori": "hazirlik",
     "price": "₺23.177,00 KDV dahil",
     "fiyat_tl": 23177,
@@ -112693,7 +112730,7 @@
     "gastrotech_page": 181,
     "gastrotech_model": "SS-10H",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SS-10H\nÜrün kodu: SS-10H\nÖlçü: 350x400x430 mm",
+    "specs": "Sebze ve Meyve Kurutucu\nÜrün kodu: SS-10H\nÖlçü: 350x400x430 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ss-10h.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ss-10h-sebze-ve-meyve-kurutucu-10-tepsi-kapasiteli-sebze-kurutma-makineleri-gtech-ss-10h-16294-19-B.png",
@@ -112710,7 +112747,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SS-12H",
+    "name": "Sebze ve Meyve Kurutucu",
     "sku": "SS-12H",
     "model": "SS-12H",
     "marka_urun_kodu": "SS-12H",
@@ -112720,12 +112757,12 @@
     ],
     "image": "images/catalog/gastrotech/web/ss-12h.jpg",
     "keywords": [
-      "Gastrotech",
+      "Sebze ve Meyve Kurutucu",
       "SS-12H",
-      "Gastrotech SS-12H"
+      "Sebze ve Meyve Kurutucu"
     ],
-    "description": "Gastrotech SS-12H",
-    "aciklama": "Gastrotech SS-12H",
+    "description": "Sebze ve Meyve Kurutucu",
+    "aciklama": "Sebze ve Meyve Kurutucu",
     "urun_kategori": "hazirlik",
     "price": "₺42.788,00 KDV dahil",
     "fiyat_tl": 42788,
@@ -112743,7 +112780,7 @@
     "gastrotech_page": 181,
     "gastrotech_model": "SS-12H",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SS-12H\nÜrün kodu: SS-12H\nÖlçü: 470x570x550 mm",
+    "specs": "Sebze ve Meyve Kurutucu\nÜrün kodu: SS-12H\nÖlçü: 470x570x550 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ss-12h.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ss-12h-sebze-ve-meyve-kurutucu-12-tepsi-kapasiteli-sebze-kurutma-makineleri-gtech-144ss12h-16295-19-B.png",
@@ -112770,7 +112807,7 @@
     ],
     "image": "images/catalog/gastrotech/web/ss-24h.jpg",
     "keywords": [
-      "Gastrotech",
+      "Sebze ve Meyve Kurutucu",
       "SS-24H",
       "Sebze ve Meyve Kurutucu"
     ],
@@ -112820,7 +112857,7 @@
     ],
     "image": "images/catalog/gastrotech/web/dfd-20a.jpg",
     "keywords": [
-      "Gastrotech",
+      "Sebze ve Meyve Kurutucu",
       "DFD-20A",
       "Sebze ve Meyve Kurutucu"
     ],
@@ -112854,7 +112891,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech İki Hızlı Cihaz Farkı",
+    "name": "Set Üstü Hamur Açma Makinesi",
     "sku": "GP-B",
     "model": "GP-B",
     "marka_urun_kodu": "GP-B",
@@ -112866,10 +112903,10 @@
     "keywords": [
       "Gastrotech",
       "GP-B",
-      "Gastrotech İki Hızlı Cihaz Farkı"
+      "Set Üstü Hamur Açma Makinesi"
     ],
-    "description": "Gastrotech İki Hızlı Cihaz Farkı",
-    "aciklama": "Gastrotech İki Hızlı Cihaz Farkı",
+    "description": "Set Üstü Hamur Açma Makinesi",
+    "aciklama": "Set Üstü Hamur Açma Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺295.956,00 KDV dahil",
     "fiyat_tl": 295956,
@@ -112897,7 +112934,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SPA-A22",
+    "name": "22 Ad x",
     "sku": "SPA-A22",
     "model": "SPA-A22",
     "marka_urun_kodu": "SPA-A22",
@@ -112907,12 +112944,12 @@
     ],
     "image": "images/catalog/gastrotech/web/spa-a22.jpg",
     "keywords": [
-      "Gastrotech",
+      "22 Ad x",
       "SPA-A22",
-      "Gastrotech SPA-A22"
+      "22 Ad x"
     ],
-    "description": "Gastrotech SPA-A22",
-    "aciklama": "Gastrotech SPA-A22",
+    "description": "22 Ad x",
+    "aciklama": "22 Ad x",
     "urun_kategori": "hazirlik",
     "price": "₺927.091,00 KDV dahil",
     "fiyat_tl": 927091,
@@ -112930,7 +112967,7 @@
     "gastrotech_page": 185,
     "gastrotech_model": "SPA-A22",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SPA-A22\nÜrün kodu: SPA-A22",
+    "specs": "22 Ad x\nÜrün kodu: SPA-A22",
     "gastrotech_image": "images/catalog/gastrotech/web/spa-a22.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -112940,7 +112977,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech SPA-M22",
+    "name": "22 Ad x",
     "sku": "SPA-M22",
     "model": "SPA-M22",
     "marka_urun_kodu": "SPA-M22",
@@ -112950,12 +112987,12 @@
     ],
     "image": "images/catalog/gastrotech/web/spa-m22.jpg",
     "keywords": [
-      "Gastrotech",
+      "22 Ad x",
       "SPA-M22",
-      "Gastrotech SPA-M22"
+      "22 Ad x"
     ],
-    "description": "Gastrotech SPA-M22",
-    "aciklama": "Gastrotech SPA-M22",
+    "description": "22 Ad x",
+    "aciklama": "22 Ad x",
     "urun_kategori": "hazirlik",
     "price": "₺570.517,00 KDV dahil",
     "fiyat_tl": 570517,
@@ -112973,7 +113010,7 @@
     "gastrotech_page": 185,
     "gastrotech_model": "SPA-M22",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech SPA-M22\nÜrün kodu: SPA-M22",
+    "specs": "22 Ad x\nÜrün kodu: SPA-M22",
     "gastrotech_image": "images/catalog/gastrotech/web/spa-m22.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -112983,7 +113020,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech IP30F",
+    "name": "Planet Mikser 3 Hızlı",
     "sku": "IP30F",
     "model": "IP30F",
     "marka_urun_kodu": "IP30F",
@@ -112995,10 +113032,10 @@
     "keywords": [
       "Gastrotech",
       "IP30F",
-      "Gastrotech IP30F"
+      "Planet Mikser 3 Hızlı"
     ],
-    "description": "Gastrotech IP30F",
-    "aciklama": "Gastrotech IP30F",
+    "description": "Planet Mikser 3 Hızlı",
+    "aciklama": "Planet Mikser 3 Hızlı",
     "urun_kategori": "hazirlik",
     "price": "₺65.966,00 KDV dahil",
     "fiyat_tl": 65966,
@@ -113016,7 +113053,7 @@
     "gastrotech_page": 197,
     "gastrotech_model": "IP30F",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech IP30F\nÜrün kodu: IP30F\nÖlçü: 430x430x910 mm",
+    "specs": "Planet Mikser 3 Hızlı\nÜrün kodu: IP30F\nÖlçü: 430x430x910 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ip30f.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -113082,7 +113119,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Çırpıcı",
+    "name": "El Mikseri Parçalayıcı",
     "sku": "WIK185",
     "model": "WIK185",
     "marka_urun_kodu": "WIK185",
@@ -113094,10 +113131,10 @@
     "keywords": [
       "Gastrotech",
       "WIK185",
-      "Çırpıcı"
+      "El Mikseri Parçalayıcı"
     ],
-    "description": "Çırpıcı",
-    "aciklama": "Çırpıcı",
+    "description": "El Mikseri Parçalayıcı",
+    "aciklama": "El Mikseri Parçalayıcı",
     "urun_kategori": "hazirlik",
     "price": "₺6.419,00 KDV dahil",
     "fiyat_tl": 6419,
@@ -113115,7 +113152,7 @@
     "gastrotech_page": 197,
     "gastrotech_model": "WIK185",
     "fiyat_bekleniyor": false,
-    "specs": "Çırpıcı\nÜrün kodu: WIK185",
+    "specs": "El Mikseri Parçalayıcı\nÜrün kodu: WIK185",
     "gastrotech_image": "images/catalog/gastrotech/web/wik185.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -113125,7 +113162,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Genel Özellikler",
+    "name": "Professional Set Üstü Mikser",
     "sku": "EF708",
     "model": "EF708",
     "marka_urun_kodu": "EF708",
@@ -113137,10 +113174,10 @@
     "keywords": [
       "Gastrotech",
       "EF708",
-      "Gastrotech Genel Özellikler"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gastrotech Genel Özellikler",
-    "aciklama": "Gastrotech Genel Özellikler",
+    "description": "Professional Set Üstü Mikser",
+    "aciklama": "Professional Set Üstü Mikser",
     "urun_kategori": "hazirlik",
     "price": "₺25.316,00 KDV dahil",
     "fiyat_tl": 25316,
@@ -113175,7 +113212,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech EF708-S",
+    "name": "Professional Set Üstü Mikser",
     "sku": "EF708-S",
     "model": "EF708-S",
     "marka_urun_kodu": "EF708-S",
@@ -113187,10 +113224,10 @@
     "keywords": [
       "Gastrotech",
       "EF708-S",
-      "Gastrotech EF708-S"
+      "Professional Set Üstü Mikser"
     ],
-    "description": "Gastrotech EF708-S",
-    "aciklama": "Gastrotech EF708-S",
+    "description": "Professional Set Üstü Mikser",
+    "aciklama": "Professional Set Üstü Mikser",
     "urun_kategori": "hazirlik",
     "price": "₺26.921,00 KDV dahil",
     "fiyat_tl": 26921,
@@ -113208,7 +113245,7 @@
     "gastrotech_page": 198,
     "gastrotech_model": "EF708-S",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech EF708-S\nÜrün kodu: EF708-S\nÖlçü: 347x184x364 mm",
+    "specs": "Professional Set Üstü Mikser\nÜrün kodu: EF708-S\nÖlçü: 347x184x364 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ef708-s.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ef708-s-professional-krom-set-ustu-mikser-48-l-siyah-set-ustu-mikserler-gtech-ef708s-8511-18-B.jpg",

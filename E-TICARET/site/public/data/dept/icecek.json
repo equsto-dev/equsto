@@ -11565,9 +11565,9 @@
   {
     "category": "icecek",
     "brand": "Gtech",
-    "name": "Gtech CJ8E Katı Meyve Sıkacağı",
+    "name": "Katı Meyve Presi",
     "price": "₺24.998,47 KDV dahil",
-    "specs": "Gtech CJ8E Katı Meyve Sıkacağı\nFiyat (KDV dahil): ₺24.998,47",
+    "specs": "Katı Meyve Presi\nFiyat (KDV dahil): ₺24.998,47",
     "images": [
       "images/catalog/cafemarkt/c33cf37599d52e27.jpg",
       "images/catalog/cafemarkt/gtech-cj8e-kati-meyve-sikacagi-kati-meyve-ve-narenciye-sikacaklari-gtech-82355-42-b.jpg",
@@ -11611,7 +11611,7 @@
       "Gtech",
       "CJ8E",
       "144.CJ8E",
-      "Gtech CJ8E Katı Meyve Sıkacağı"
+      "Katı Meyve Presi"
     ],
     "description": "Meyve ve sebzelerden taze su hazırlamak için kullanılan bir katı meyve sıkacağıdır. 500 W motor gücüyle içecek hazırlığına yardımcı olur. 100 kg/saat olarak belirtilen işleme değeri, gıda besleme kapasitesidir ve aynı miktarda meyve suyu çıkacağı anlamına gelmez.\nMeyveyi sıkmadan önce hazırlayın\nGıdayı yıkayın, sert çekirdekleri ve yenmeyecek bölümleri ayırın. Ürünü besleme ağzına uygun boyuta getirin. Sıkım randımanı meyvenin olgunluğuna ve yapısına göre değişir. Posayı düzenli boşaltın ve kalıntıların süzgeçte birikmesine izin vermeyin.\nMeyve ve sebzelerden su çıkarma\nPosa ile meyve suyunu ayıran sıkma düzeni",
     "image": "images/catalog/cafemarkt/c33cf37599d52e27.jpg",
@@ -11627,7 +11627,7 @@
   {
     "category": "icecek",
     "brand": "Gtech",
-    "name": "Gtech CJ8 Katı Meyve Sıkacağı",
+    "name": "Katı Meyve Presi",
     "price": "₺46.711,00 KDV dahil",
     "specs": "Katı Meyve Presi\nÜrün kodu: CJ8\nÖlçü: 240x400x530 mm",
     "images": [
@@ -11660,9 +11660,9 @@
       "Gtech",
       "CJ8",
       "144.CJ8",
-      "Gtech CJ8 Katı Meyve Sıkacağı"
+      "Katı Meyve Presi"
     ],
-    "description": "Gtech CJ8 Katı Meyve Sıkacağı",
+    "description": "Katı Meyve Presi",
     "image": "images/catalog/cafemarkt/9899db08f0b571ae.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 38926,
@@ -11682,14 +11682,15 @@
       "derinlik_mm": 400,
       "yukseklik_mm": 530
     },
-    "olcu_etiket": "240×400×530 mm"
+    "olcu_etiket": "240×400×530 mm",
+    "aciklama": "Katı Meyve Presi"
   },
   {
     "category": "icecek",
     "brand": "Gtech",
-    "name": "Gtech CJ5 Narenciye Sıkacağı",
+    "name": "Narenciye Sıkacağı",
     "price": "₺11.767,00 KDV dahil",
-    "specs": "Gtech CJ5\nÜrün kodu: CJ5\nÖlçü: 300x245x405 mm",
+    "specs": "Narenciye Sıkacağı\nÜrün kodu: CJ5\nÖlçü: 300x245x405 mm",
     "images": [
       "images/catalog/cafemarkt/209547477d7bb154.jpg"
     ],
@@ -11720,9 +11721,9 @@
       "Gtech",
       "CJ5",
       "144.CJ5",
-      "Gtech CJ5 Narenciye Sıkacağı"
+      "Narenciye Sıkacağı"
     ],
-    "description": "Gtech CJ5 Narenciye Sıkacağı",
+    "description": "Narenciye Sıkacağı",
     "image": "images/catalog/cafemarkt/209547477d7bb154.jpg",
     "fiyat_bekleniyor": false,
     "fiyat_tl_net": 9806,
@@ -11742,14 +11743,15 @@
       "derinlik_mm": 245,
       "yukseklik_mm": 405
     },
-    "olcu_etiket": "300×245×405 mm"
+    "olcu_etiket": "300×245×405 mm",
+    "aciklama": "Narenciye Sıkacağı"
   },
   {
     "category": "icecek",
     "brand": "Gtech",
-    "name": "Gtech CJ50MH Kollu Narenciye Sıkacağı",
+    "name": "Kollu Narenciye Sıkacağı",
     "price": "₺15.749,33 KDV dahil",
-    "specs": "Gtech CJ50MH Kollu Narenciye Sıkacağı\nFiyat (KDV dahil): ₺15.749,33",
+    "specs": "Kollu Narenciye Sıkacağı\nFiyat (KDV dahil): ₺15.749,33",
     "images": [
       "images/catalog/cafemarkt/bcd239aeffec86ce.jpg"
     ],
@@ -11787,7 +11789,7 @@
       "Gtech",
       "CJ.50MH",
       "144.CJ.50MH",
-      "Gtech CJ50MH Kollu Narenciye Sıkacağı"
+      "Kollu Narenciye Sıkacağı"
     ],
     "description": "250 W motoruyla portakal, limon ve uygun narenciyelerin suyunu hazırlamak için kullanılan bir narenciye sıkacağıdır. Kollu yapı, yarım meyveye baskı uygulamayı kolaylaştırır. Çıkarılabilir sıkıcı haznesi, servis sonrası kalıntıları temizlemeyi kolaylaştırır.\nTaze servis için hazırlık\nMeyveleri yıkayıp ikiye bölün. Sıkım konisine uygun şekilde yerleştirin ve baskıyı kontrollü uygulayın. Elde edilen su miktarı meyvenin boyutuna ve olgunluğuna göre değişir. Akış ağzının altına uygun bardak veya kap koyarak tezgahı düzenli tutun.\nAlüminyum döküm gövde\nÇıkarılabilir sıkıcı haznesi\nKol yardımıyla baskı uygulama",
     "image": "images/catalog/cafemarkt/bcd239aeffec86ce.jpg",

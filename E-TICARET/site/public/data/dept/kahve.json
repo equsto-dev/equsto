@@ -21453,7 +21453,7 @@
   {
     "category": "kahve-makineleri",
     "brand": "Gtech",
-    "name": "Gtech ST-530ED PID Ev Tipi Öğütücülü Barista Espresso Kahve Makinesi, 1 Gruplu",
+    "name": "PID Yarı Profesyonel Kahve Makinesi",
     "price": "₺39.580,00 KDV dahil",
     "specs": "Yarı Profesyonel Kahve Makinesi 2 Lt. 390x370x410\nÜrün kodu: ST-530ED\nÖlçü: 390x370x410 mm",
     "images": [
@@ -21494,7 +21494,7 @@
       "Gtech",
       "ST.530ED",
       "144.ST.530ED",
-      "Gtech ST-530ED PID Ev Tipi Öğütücülü Barista Espresso Kahve Makinesi, 1 Gruplu"
+      "PID Yarı Profesyonel Kahve Makinesi"
     ],
     "description": "Yarı Profesyonel Kahve Makinesi 2 Lt. 390x370x410",
     "image": "images/catalog/cafemarkt/50ef41a215b0a37c.jpg",
@@ -21523,7 +21523,7 @@
   {
     "category": "kahve-makineleri",
     "brand": "Gtech",
-    "name": "Gtech AC-517EC Ev Tipi Öğütücülü Barista Espresso Kahve Makinesi, 1 Gruplu",
+    "name": "Yarı Profesyonel Kahve Makinesi",
     "price": "₺26.387,00 KDV dahil",
     "specs": "Yarı Profesyonel Kahve Makinesi 2 Lt. 390x370x410\nÜrün kodu: AC-517EC\nÖlçü: 390x370x410 mm",
     "images": [
@@ -21563,7 +21563,7 @@
       "Gtech",
       "AC.517EC",
       "144.AC.517EC",
-      "Gtech AC-517EC Ev Tipi Öğütücülü Barista Espresso Kahve Makinesi, 1 Gruplu"
+      "Yarı Profesyonel Kahve Makinesi"
     ],
     "description": "Yarı Profesyonel Kahve Makinesi 2 Lt. 390x370x410",
     "image": "images/catalog/cafemarkt/29f6040f090438c9.jpg",
@@ -50796,7 +50796,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RTR120",
+    "name": "Sıcak Teşhir Ünitesi",
     "sku": "RTR120",
     "model": "RTR120",
     "marka_urun_kodu": "RTR120",
@@ -50808,10 +50808,10 @@
     "keywords": [
       "Gastrotech",
       "RTR120",
-      "Gastrotech RTR120"
+      "Sıcak Teşhir Ünitesi"
     ],
-    "description": "Gastrotech RTR120",
-    "aciklama": "Gastrotech RTR120",
+    "description": "Sıcak Teşhir Ünitesi",
+    "aciklama": "Sıcak Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺39.223,00 KDV dahil",
     "fiyat_tl": 39223,
@@ -50829,7 +50829,7 @@
     "gastrotech_page": 206,
     "gastrotech_model": "RTR120",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RTR120\nÜrün kodu: RTR120\nÖlçü: 670x570x670 mm",
+    "specs": "Sıcak Teşhir Ünitesi\nÜrün kodu: RTR120\nÖlçü: 670x570x670 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtr120.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-sicak-teshir-unitesi-120-l-sicak-teshir-urunleri-gtech-rtr120-8506-18-B.jpg",
@@ -50846,7 +50846,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech Genel Özellikler",
+    "name": "Sıcak Teşhir Ünitesi",
     "sku": "RTR160",
     "model": "RTR160",
     "marka_urun_kodu": "RTR160",
@@ -50858,10 +50858,10 @@
     "keywords": [
       "Gastrotech",
       "RTR160",
-      "Gastrotech Genel Özellikler"
+      "Sıcak Teşhir Ünitesi"
     ],
-    "description": "Gastrotech Genel Özellikler",
-    "aciklama": "Gastrotech Genel Özellikler",
+    "description": "Sıcak Teşhir Ünitesi",
+    "aciklama": "Sıcak Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺44.572,00 KDV dahil",
     "fiyat_tl": 44572,
@@ -50896,7 +50896,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RTW202",
+    "name": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "sku": "RTW202",
     "model": "RTW202",
     "marka_urun_kodu": "RTW202",
@@ -50908,10 +50908,10 @@
     "keywords": [
       "Gastrotech",
       "RTW202",
-      "Gastrotech RTW202"
+      "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
     ],
-    "description": "Gastrotech RTW202",
-    "aciklama": "Gastrotech RTW202",
+    "description": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
+    "aciklama": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "urun_kategori": "kahve",
     "price": "₺99.127,00 KDV dahil",
     "fiyat_tl": 99127,
@@ -50929,7 +50929,7 @@
     "gastrotech_page": 206,
     "gastrotech_model": "RTW202",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RTW202\nÜrün kodu: RTW202\nÖlçü: 1219x568x686 mm",
+    "specs": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)\nÜrün kodu: RTW202\nÖlçü: 1219x568x686 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtw202.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/gtech-rtw202l-4-hava-perdeli-sistem-pasta-teshir-dolabi-202-l-pasta-teshir-uniteleri-gtech-2025-12-B.jpg",
@@ -50946,7 +50946,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RTW252",
+    "name": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "sku": "RTW252",
     "model": "RTW252",
     "marka_urun_kodu": "RTW252",
@@ -50958,10 +50958,10 @@
     "keywords": [
       "Gastrotech",
       "RTW252",
-      "Gastrotech RTW252"
+      "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)"
     ],
-    "description": "Gastrotech RTW252",
-    "aciklama": "Gastrotech RTW252",
+    "description": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
+    "aciklama": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)",
     "urun_kategori": "kahve",
     "price": "₺114.103,00 KDV dahil",
     "fiyat_tl": 114103,
@@ -50979,7 +50979,7 @@
     "gastrotech_page": 206,
     "gastrotech_model": "RTW252",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RTW252\nÜrün kodu: RTW252\nÖlçü: 1524x568x686 mm",
+    "specs": "Soğuk Teşhir Ünitesi (Hava Perdeli Sistem)\nÜrün kodu: RTW252\nÖlçü: 1524x568x686 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtw252.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/gtech-rtw252l-4-hava-perdeli-sistem-pasta-teshir-dolabi-252-l-pasta-teshir-uniteleri-gtech-2024-12-B.jpg",
@@ -50996,7 +50996,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech ARC100B",
+    "name": "Silindir Dikey",
     "sku": "ARC100B",
     "model": "ARC100B",
     "marka_urun_kodu": "ARC100B",
@@ -51008,10 +51008,10 @@
     "keywords": [
       "Gastrotech",
       "ARC100B",
-      "Gastrotech ARC100B"
+      "Silindir Dikey"
     ],
-    "description": "Gastrotech ARC100B",
-    "aciklama": "Gastrotech ARC100B",
+    "description": "Silindir Dikey",
+    "aciklama": "Silindir Dikey",
     "urun_kategori": "kahve",
     "price": "₺73.454,00 KDV dahil",
     "fiyat_tl": 73454,
@@ -51029,7 +51029,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "ARC100B",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech ARC100B\nÜrün kodu: ARC100B\nÖlçü: 480x480x1030 mm",
+    "specs": "Silindir Dikey\nÜrün kodu: ARC100B\nÖlçü: 480x480x1030 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/arc100b.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/gtech-arc100b-dik-tip-soguk-pasta-teshir-unitesi-100-l-pasta-teshir-uniteleri-gtech-4378-25-B.webp",
@@ -51046,7 +51046,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RT215C",
+    "name": "Soğuk Teşhir Ünitesi",
     "sku": "RT215C",
     "model": "RT215C",
     "marka_urun_kodu": "RT215C",
@@ -51058,10 +51058,10 @@
     "keywords": [
       "Gastrotech",
       "RT215C",
-      "Gastrotech RT215C"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gastrotech RT215C",
-    "aciklama": "Gastrotech RT215C",
+    "description": "Soğuk Teşhir Ünitesi",
+    "aciklama": "Soğuk Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺82.726,00 KDV dahil",
     "fiyat_tl": 82726,
@@ -51079,7 +51079,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "RT215C",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RT215C\nÜrün kodu: RT215C\nÖlçü: 515x485x1590 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RT215C\nÖlçü: 515x485x1590 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rt215c.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51095,7 +51095,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RT68B",
+    "name": "Soğuk Teşhir Ünitesi",
     "sku": "RT68B",
     "model": "RT68B",
     "marka_urun_kodu": "RT68B",
@@ -51107,10 +51107,10 @@
     "keywords": [
       "Gastrotech",
       "RT68B",
-      "Gastrotech RT68B"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gastrotech RT68B",
-    "aciklama": "Gastrotech RT68B",
+    "description": "Soğuk Teşhir Ünitesi",
+    "aciklama": "Soğuk Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺42.076,00 KDV dahil",
     "fiyat_tl": 42076,
@@ -51128,7 +51128,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "RT68B",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RT68B\nÜrün kodu: RT68B\nÖlçü: 452x406x891 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RT68B\nÖlçü: 452x406x891 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rt68b.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51144,7 +51144,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RT98B",
+    "name": "Soğuk Teşhir Ünitesi",
     "sku": "RT98B",
     "model": "RT98B",
     "marka_urun_kodu": "RT98B",
@@ -51156,10 +51156,10 @@
     "keywords": [
       "Gastrotech",
       "RT98B",
-      "Gastrotech RT98B"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gastrotech RT98B",
-    "aciklama": "Gastrotech RT98B",
+    "description": "Soğuk Teşhir Ünitesi",
+    "aciklama": "Soğuk Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺47.068,00 KDV dahil",
     "fiyat_tl": 47068,
@@ -51177,7 +51177,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "RT98B",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RT98B\nÜrün kodu: RT98B\nÖlçü: 452x406x1116 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RT98B\nÖlçü: 452x406x1116 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rt98b.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51193,7 +51193,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Silindir Dikey Soğuk Teşhir Ünitesi",
+    "name": "Soğuk Teşhir Ünitesi",
     "sku": "RTW118B",
     "model": "RTW118B",
     "marka_urun_kodu": "RTW118B",
@@ -51205,10 +51205,10 @@
     "keywords": [
       "Gastrotech",
       "RTW118B",
-      "Silindir Dikey Soğuk Teşhir Ünitesi"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Silindir Dikey Soğuk Teşhir Ünitesi",
-    "aciklama": "Silindir Dikey Soğuk Teşhir Ünitesi",
+    "description": "Soğuk Teşhir Ünitesi",
+    "aciklama": "Soğuk Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺53.130,00 KDV dahil",
     "fiyat_tl": 53130,
@@ -51226,7 +51226,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "RTW118B",
     "fiyat_bekleniyor": false,
-    "specs": "Silindir Dikey Soğuk Teşhir Ünitesi\nÜrün kodu: RTW118B\nÖlçü: 695x882x417 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RTW118B\nÖlçü: 695x882x417 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtw118b.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51242,7 +51242,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech RTW128B",
+    "name": "Soğuk Teşhir Ünitesi",
     "sku": "RTW128B",
     "model": "RTW128B",
     "marka_urun_kodu": "RTW128B",
@@ -51254,10 +51254,10 @@
     "keywords": [
       "Gastrotech",
       "RTW128B",
-      "Gastrotech RTW128B"
+      "Soğuk Teşhir Ünitesi"
     ],
-    "description": "Gastrotech RTW128B",
-    "aciklama": "Gastrotech RTW128B",
+    "description": "Soğuk Teşhir Ünitesi",
+    "aciklama": "Soğuk Teşhir Ünitesi",
     "urun_kategori": "kahve",
     "price": "₺53.130,00 KDV dahil",
     "fiyat_tl": 53130,
@@ -51275,7 +51275,7 @@
     "gastrotech_page": 207,
     "gastrotech_model": "RTW128B",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech RTW128B\nÜrün kodu: RTW128B\nÖlçü: 685x874x419 mm",
+    "specs": "Soğuk Teşhir Ünitesi\nÜrün kodu: RTW128B\nÖlçü: 685x874x419 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtw128b.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51427,8 +51427,8 @@
     "id": "gastrotech__b2016-de",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Otomatik Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera B2016-DE Otomatik Kahve Makinesi",
     "sku": "B2016-DE",
     "model": "B2016-DE",
     "marka_urun_kodu": "B2016-DE",
@@ -51438,12 +51438,12 @@
     ],
     "image": "images/catalog/gastrotech/web/b2016-de.jpg",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "B2016-DE",
-      "Gastrotech Otomatik Kahve Makinesi"
+      "Bezzera B2016-DE Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech Otomatik Kahve Makinesi",
-    "aciklama": "Gastrotech Otomatik Kahve Makinesi",
+    "description": "Bezzera B2016-DE Otomatik Kahve Makinesi",
+    "aciklama": "Bezzera B2016-DE Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺233.556,00 KDV dahil",
     "fiyat_tl": 233556,
@@ -51461,17 +51461,18 @@
     "gastrotech_page": 211,
     "gastrotech_model": "B2016-DE",
     "fiyat_bekleniyor": false,
-    "specs": "Otomatik Kahve Makinesi\nÜrün kodu: B2016-DE",
+    "specs": "Bezzera B2016-DE Otomatik Kahve Makinesi\nÜrün kodu: B2016-DE",
     "gastrotech_image": "images/catalog/gastrotech/web/b2016-de.jpg",
     "gastrotech_image_source": "pdf-normalize",
-    "fiyat_kaynak": "gastrotech-2025-2027"
+    "fiyat_kaynak": "gastrotech-2025-2027",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__b2016-pm",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Otomatik Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera B2016-PM Yarı Otomatik Kahve Makinesi",
     "sku": "B2016-PM",
     "model": "B2016-PM",
     "marka_urun_kodu": "B2016-PM",
@@ -51481,12 +51482,12 @@
     ],
     "image": "images/catalog/gastrotech/web/b2016-pm.jpg",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "B2016-PM",
-      "Gastrotech Otomatik Kahve Makinesi"
+      "Bezzera B2016-PM Yarı Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech Otomatik Kahve Makinesi",
-    "aciklama": "Gastrotech Otomatik Kahve Makinesi",
+    "description": "Bezzera B2016-PM Yarı Otomatik Kahve Makinesi",
+    "aciklama": "Bezzera B2016-PM Yarı Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺156.893,00 KDV dahil",
     "fiyat_tl": 156893,
@@ -51507,14 +51508,15 @@
     "specs": "Otomatik Kahve Makinesi\nÜrün kodu: B2016-PM",
     "gastrotech_image": "images/catalog/gastrotech/web/b2016-pm.jpg",
     "gastrotech_image_source": "pdf-normalize",
-    "fiyat_kaynak": "gastrotech-2025-2027"
+    "fiyat_kaynak": "gastrotech-2025-2027",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__1gr",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Otomatik Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera 1GR Otomatik Kahve Makinesi",
     "sku": "1GR",
     "model": "1GR",
     "marka_urun_kodu": "1GR",
@@ -51524,12 +51526,12 @@
     ],
     "image": "images/catalog/gastrotech/web/1gr.jpg",
     "keywords": [
-      "Gastrotech",
+      "Bezzera 1GR Otomatik Kahve Makinesi",
       "1GR",
-      "Gastrotech Otomatik Kahve Makinesi"
+      "Bezzera 1GR Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech Otomatik Kahve Makinesi",
-    "aciklama": "Gastrotech Otomatik Kahve Makinesi",
+    "description": "Bezzera 1GR Otomatik Kahve Makinesi",
+    "aciklama": "Bezzera 1GR Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺313.784,00 KDV dahil",
     "fiyat_tl": 313784,
@@ -51556,14 +51558,15 @@
       "derinlik_mm": 565,
       "yukseklik_mm": 525
     },
-    "olcu_etiket": "644×565×525 mm"
+    "olcu_etiket": "644×565×525 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__2gr",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Otomatik Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera 2GR Otomatik Kahve Makinesi",
     "sku": "2GR",
     "model": "2GR",
     "marka_urun_kodu": "2GR",
@@ -51573,12 +51576,12 @@
     ],
     "image": "images/catalog/gastrotech/web/2gr.png",
     "keywords": [
-      "Gastrotech",
+      "Bezzera 2GR Otomatik Kahve Makinesi",
       "2GR",
-      "Gastrotech Otomatik Kahve Makinesi"
+      "Bezzera 2GR Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech Otomatik Kahve Makinesi",
-    "aciklama": "Gastrotech Otomatik Kahve Makinesi",
+    "description": "Bezzera 2GR Otomatik Kahve Makinesi",
+    "aciklama": "Bezzera 2GR Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺677.490,00 KDV dahil",
     "fiyat_tl": 677490,
@@ -51605,14 +51608,15 @@
       "derinlik_mm": 680,
       "yukseklik_mm": 560
     },
-    "olcu_etiket": "820×680×560 mm"
+    "olcu_etiket": "820×680×560 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__3gr",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Otomatik Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera 3GR Otomatik Kahve Makinesi",
     "sku": "3GR",
     "model": "3GR",
     "marka_urun_kodu": "3GR",
@@ -51622,12 +51626,12 @@
     ],
     "image": "images/catalog/gastrotech/web/3gr.jpg",
     "keywords": [
-      "Gastrotech",
+      "Bezzera 3GR Otomatik Kahve Makinesi",
       "3GR",
-      "Gastrotech Otomatik Kahve Makinesi"
+      "Bezzera 3GR Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech Otomatik Kahve Makinesi",
-    "aciklama": "Gastrotech Otomatik Kahve Makinesi",
+    "description": "Bezzera 3GR Otomatik Kahve Makinesi",
+    "aciklama": "Bezzera 3GR Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺891.433,00 KDV dahil",
     "fiyat_tl": 891433,
@@ -51654,14 +51658,15 @@
       "derinlik_mm": 680,
       "yukseklik_mm": 560
     },
-    "olcu_etiket": "1050×680×560 mm"
+    "olcu_etiket": "1050×680×560 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__f10",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech F10",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee F10 Süper Otomatik Kahve Makinesi",
     "sku": "F10",
     "model": "F10",
     "marka_urun_kodu": "F10",
@@ -51671,12 +51676,12 @@
     ],
     "image": "images/catalog/gastrotech/web/f10.jpg",
     "keywords": [
-      "Gastrotech",
+      "Dr Coffee",
       "F10",
-      "Gastrotech F10"
+      "Dr Coffee F10 Süper Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech F10",
-    "aciklama": "Gastrotech F10",
+    "description": "Dr Coffee F10 Süper Otomatik Kahve Makinesi",
+    "aciklama": "Dr Coffee F10 Süper Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺92.710,00 KDV dahil",
     "fiyat_tl": 92710,
@@ -51694,7 +51699,7 @@
     "gastrotech_page": 222,
     "gastrotech_model": "F10",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech F10\nÜrün kodu: F10\nÖlçü: 340x500x430 mm",
+    "specs": "Dr Coffee F10 Süper Otomatik Kahve Makinesi\nÜrün kodu: F10\nÖlçü: 340x500x430 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/f10.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51703,14 +51708,15 @@
       "derinlik_mm": 500,
       "yukseklik_mm": 430
     },
-    "olcu_etiket": "340×500×430 mm"
+    "olcu_etiket": "340×500×430 mm",
+    "oem_brand": "Dr Coffee"
   },
   {
     "id": "gastrotech__br9ci",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Süt Soğutucu",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee BR9CI Süt Soğutucu",
     "sku": "BR9CI",
     "model": "BR9CI",
     "marka_urun_kodu": "BR9CI",
@@ -51720,12 +51726,12 @@
     ],
     "image": "images/catalog/gastrotech/web/br9ci.jpg",
     "keywords": [
-      "Gastrotech",
+      "Dr Coffee",
       "BR9CI",
-      "Gastrotech Süt Soğutucu"
+      "Dr Coffee BR9CI Süt Soğutucu"
     ],
-    "description": "Gastrotech Süt Soğutucu",
-    "aciklama": "Gastrotech Süt Soğutucu",
+    "description": "Dr Coffee BR9CI Süt Soğutucu",
+    "aciklama": "Dr Coffee BR9CI Süt Soğutucu",
     "urun_kategori": "kahve",
     "price": "₺42.788,00 KDV dahil",
     "fiyat_tl": 42788,
@@ -51743,7 +51749,7 @@
     "gastrotech_page": 223,
     "gastrotech_model": "BR9CI",
     "fiyat_bekleniyor": false,
-    "specs": "Süt Soğutucu\nÜrün kodu: BR9CI\nÖlçü: 224x465x512 mm",
+    "specs": "Dr Coffee BR9CI Süt Soğutucu\nÜrün kodu: BR9CI\nÖlçü: 224x465x512 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/br9ci.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51752,14 +51758,15 @@
       "derinlik_mm": 465,
       "yukseklik_mm": 512
     },
-    "olcu_etiket": "224×465×512 mm"
+    "olcu_etiket": "224×465×512 mm",
+    "oem_brand": "Dr Coffee"
   },
   {
     "id": "gastrotech__br9cn",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech BR9CN",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee BR9CN Süt Soğutucu",
     "sku": "BR9CN",
     "model": "BR9CN",
     "marka_urun_kodu": "BR9CN",
@@ -51769,12 +51776,12 @@
     ],
     "image": "images/catalog/gastrotech/web/br9cn.jpg",
     "keywords": [
-      "Gastrotech",
+      "Dr Coffee",
       "BR9CN",
-      "Gastrotech BR9CN"
+      "Dr Coffee BR9CN Süt Soğutucu"
     ],
-    "description": "Gastrotech BR9CN",
-    "aciklama": "Gastrotech BR9CN",
+    "description": "Dr Coffee BR9CN Süt Soğutucu",
+    "aciklama": "Dr Coffee BR9CN Süt Soğutucu",
     "urun_kategori": "kahve",
     "price": "₺35.657,00 KDV dahil",
     "fiyat_tl": 35657,
@@ -51792,7 +51799,7 @@
     "gastrotech_page": 223,
     "gastrotech_model": "BR9CN",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech BR9CN\nÜrün kodu: BR9CN\nÖlçü: 224x465x512 mm",
+    "specs": "Dr Coffee BR9CN Süt Soğutucu\nÜrün kodu: BR9CN\nÖlçü: 224x465x512 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/br9cn.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51801,14 +51808,15 @@
       "derinlik_mm": 465,
       "yukseklik_mm": 512
     },
-    "olcu_etiket": "224×465×512 mm"
+    "olcu_etiket": "224×465×512 mm",
+    "oem_brand": "Dr Coffee"
   },
   {
     "id": "gastrotech__rtrw-15l",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Süt Soğutucu ve Fincan Isıtıcı",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı",
     "sku": "RTRW-15L",
     "model": "RTRW-15L",
     "marka_urun_kodu": "RTRW-15L",
@@ -51818,12 +51826,12 @@
     ],
     "image": "images/catalog/gastrotech/web/rtrw-15l.jpg",
     "keywords": [
-      "Gastrotech",
+      "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı",
       "RTRW-15L",
-      "Süt Soğutucu ve Fincan Isıtıcı"
+      "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı"
     ],
-    "description": "Süt Soğutucu ve Fincan Isıtıcı",
-    "aciklama": "Süt Soğutucu ve Fincan Isıtıcı",
+    "description": "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı",
+    "aciklama": "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı",
     "urun_kategori": "kahve",
     "price": "₺80.230,00 KDV dahil",
     "fiyat_tl": 80230,
@@ -51841,7 +51849,7 @@
     "gastrotech_page": 223,
     "gastrotech_model": "RTRW-15L",
     "fiyat_bekleniyor": false,
-    "specs": "Süt Soğutucu ve Fincan Isıtıcı\nÜrün kodu: RTRW-15L\nÖlçü: 310x430x640 mm",
+    "specs": "Dr Coffee RTRW-15L Süt Soğutucu ve Fincan Isıtıcı\nÜrün kodu: RTRW-15L\nÖlçü: 310x430x640 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/rtrw-15l.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51850,14 +51858,15 @@
       "derinlik_mm": 430,
       "yukseklik_mm": 640
     },
-    "olcu_etiket": "310×430×640 mm"
+    "olcu_etiket": "310×430×640 mm",
+    "oem_brand": "Dr Coffee"
   },
   {
     "id": "gastrotech__top-mn",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Yarı Profesyonel Kahve",
+    "brand": "Bezzera",
+    "name": "Bezzera TOP-MN Yarı Profesyonel Kahve",
     "sku": "TOP-MN",
     "model": "TOP-MN",
     "marka_urun_kodu": "TOP-MN",
@@ -51867,12 +51876,12 @@
     ],
     "image": "images/catalog/gastrotech/web/top-mn.jpg",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "TOP-MN",
-      "Gastrotech Yarı Profesyonel Kahve"
+      "Bezzera TOP-MN Yarı Profesyonel Kahve"
     ],
-    "description": "Gastrotech Yarı Profesyonel Kahve",
-    "aciklama": "Gastrotech Yarı Profesyonel Kahve",
+    "description": "Bezzera TOP-MN Yarı Profesyonel Kahve",
+    "aciklama": "Bezzera TOP-MN Yarı Profesyonel Kahve",
     "urun_kategori": "kahve",
     "price": "₺150.653,00 KDV dahil",
     "fiyat_tl": 150653,
@@ -51890,7 +51899,7 @@
     "gastrotech_page": 225,
     "gastrotech_model": "TOP-MN",
     "fiyat_bekleniyor": false,
-    "specs": "Yarı Profesyonel Kahve\nÜrün kodu: TOP-MN\nÖlçü: 250x428x213 mm",
+    "specs": "Bezzera TOP-MN Yarı Profesyonel Kahve\nÜrün kodu: TOP-MN\nÖlçü: 250x428x213 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/top-mn.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -51899,14 +51908,15 @@
       "derinlik_mm": 428,
       "yukseklik_mm": 213
     },
-    "olcu_etiket": "250×428×213 mm"
+    "olcu_etiket": "250×428×213 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__f71",
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech DEĞİRMENİ-ON DEMOND 1.200 Kg **71 mm",
+    "name": "KAHVE DEĞİRMENİ-ON DEMOND",
     "sku": "F71",
     "model": "F71",
     "marka_urun_kodu": "F71",
@@ -51916,12 +51926,12 @@
     ],
     "image": "images/catalog/gastrotech/web/f71.jpg",
     "keywords": [
-      "Gastrotech",
+      "KAHVE DEĞİRMENİ-ON DEMOND",
       "F71",
-      "Gastrotech DEĞİRMENİ-ON DEMOND 1.200 Kg **71 mm"
+      "KAHVE DEĞİRMENİ-ON DEMOND"
     ],
-    "description": "Gastrotech DEĞİRMENİ-ON DEMOND 1.200 Kg **71 mm",
-    "aciklama": "Gastrotech DEĞİRMENİ-ON DEMOND 1.200 Kg **71 mm",
+    "description": "KAHVE DEĞİRMENİ-ON DEMOND",
+    "aciklama": "KAHVE DEĞİRMENİ-ON DEMOND",
     "urun_kategori": "kahve",
     "price": "₺96.275,00 KDV dahil",
     "fiyat_tl": 96275,
@@ -51955,7 +51965,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech Değirmeni On Demand DARK-T",
+    "name": "Kahve Değirmeni On Demand DARK-T",
     "sku": "F83",
     "model": "F83",
     "marka_urun_kodu": "F83",
@@ -51967,10 +51977,10 @@
     "keywords": [
       "Gastrotech",
       "F83",
-      "Gastrotech Değirmeni On Demand DARK-T"
+      "Kahve Değirmeni On Demand DARK-T"
     ],
-    "description": "Gastrotech Değirmeni On Demand DARK-T",
-    "aciklama": "Gastrotech Değirmeni On Demand DARK-T",
+    "description": "Kahve Değirmeni On Demand DARK-T",
+    "aciklama": "Kahve Değirmeni On Demand DARK-T",
     "urun_kategori": "kahve",
     "price": "₺112.321,00 KDV dahil",
     "fiyat_tl": 112321,
@@ -52213,7 +52223,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech E STANDART BIÇAK",
+    "name": "F64 EVO DARK-T BIÇAK",
     "sku": "F64",
     "model": "F64",
     "marka_urun_kodu": "F64",
@@ -52225,10 +52235,10 @@
     "keywords": [
       "Gastrotech",
       "F64",
-      "Gastrotech E STANDART BIÇAK"
+      "F64 EVO DARK-T BIÇAK"
     ],
-    "description": "Gastrotech E STANDART BIÇAK",
-    "aciklama": "Gastrotech E STANDART BIÇAK",
+    "description": "F64 EVO DARK-T BIÇAK",
+    "aciklama": "F64 EVO DARK-T BIÇAK",
     "urun_kategori": "kahve",
     "price": "₺5.884,00 KDV dahil",
     "fiyat_tl": 5884,
@@ -52256,7 +52266,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech KDM450İS",
+    "name": "Bar Mikseri",
     "sku": "KDM450G",
     "model": "KDM450G",
     "marka_urun_kodu": "KDM450G",
@@ -52268,10 +52278,10 @@
     "keywords": [
       "Gastrotech",
       "KDM450G",
-      "Gastrotech KDM450İS"
+      "Bar Mikseri"
     ],
-    "description": "Gastrotech KDM450İS",
-    "aciklama": "Gastrotech KDM450İS",
+    "description": "Bar Mikseri",
+    "aciklama": "Bar Mikseri",
     "urun_kategori": "kahve",
     "price": "₺14.620,00 KDV dahil",
     "fiyat_tl": 14620,
@@ -52305,7 +52315,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech KDM450K",
+    "name": "Bar Mikseri",
     "sku": "KDM450K",
     "model": "KDM450K",
     "marka_urun_kodu": "KDM450K",
@@ -52317,10 +52327,10 @@
     "keywords": [
       "Gastrotech",
       "KDM450K",
-      "Gastrotech KDM450K"
+      "Bar Mikseri"
     ],
-    "description": "Gastrotech KDM450K",
-    "aciklama": "Gastrotech KDM450K",
+    "description": "Bar Mikseri",
+    "aciklama": "Bar Mikseri",
     "urun_kategori": "kahve",
     "price": "₺14.620,00 KDV dahil",
     "fiyat_tl": 14620,
@@ -52338,7 +52348,7 @@
     "gastrotech_page": 244,
     "gastrotech_model": "KDM450K",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech KDM450K\nÜrün kodu: KDM450K\nÖlçü: 155x190x472 mm",
+    "specs": "Bar Mikseri\nÜrün kodu: KDM450K\nÖlçü: 155x190x472 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/kdm450k.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -52354,7 +52364,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech Genel Özellikler",
+    "name": "Bar Mikseri",
     "sku": "KDM450S",
     "model": "KDM450S",
     "marka_urun_kodu": "KDM450S",
@@ -52366,10 +52376,10 @@
     "keywords": [
       "Gastrotech",
       "KDM450S",
-      "Gastrotech Genel Özellikler"
+      "Bar Mikseri"
     ],
-    "description": "Gastrotech Genel Özellikler",
-    "aciklama": "Gastrotech Genel Özellikler",
+    "description": "Bar Mikseri",
+    "aciklama": "Bar Mikseri",
     "urun_kategori": "kahve",
     "price": "₺14.620,00 KDV dahil",
     "fiyat_tl": 14620,
@@ -52452,7 +52462,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gastrotech",
-    "name": "Gastrotech EJ02CS",
+    "name": "Katı Meyve Presi",
     "sku": "EJ02CS",
     "model": "EJ02CS",
     "marka_urun_kodu": "EJ02CS",
@@ -52464,10 +52474,10 @@
     "keywords": [
       "Gastrotech",
       "EJ02CS",
-      "Gastrotech EJ02CS"
+      "Katı Meyve Presi"
     ],
-    "description": "Gastrotech EJ02CS",
-    "aciklama": "Gastrotech EJ02CS",
+    "description": "Katı Meyve Presi",
+    "aciklama": "Katı Meyve Presi",
     "urun_kategori": "kahve",
     "price": "₺10.697,00 KDV dahil",
     "fiyat_tl": 10697,
@@ -52485,7 +52495,7 @@
     "gastrotech_page": 245,
     "gastrotech_model": "EJ02CS",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech EJ02CS\nÜrün kodu: EJ02CS\nÖlçü: 319x210x393 mm",
+    "specs": "Katı Meyve Presi\nÜrün kodu: EJ02CS\nÖlçü: 319x210x393 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ej02cs.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ej02cs-kati-meyve-presi-kati-meyve-sikacagi-gtech-ej02cs-18691-21-B.jpg",
@@ -52648,7 +52658,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gtech",
-    "name": "Gtech Otomatik Kahve Makinesi",
+    "name": "Yarı Otomatik Kahve Makinesi",
     "sku": "GT-2M-TC",
     "model": "GT-2M-TC",
     "marka_urun_kodu": "GT-2M-TC",
@@ -52658,10 +52668,10 @@
     "keywords": [
       "Gtech",
       "GT-2M-TC",
-      "Gtech Otomatik Kahve Makinesi"
+      "Yarı Otomatik Kahve Makinesi"
     ],
-    "description": "Gtech Otomatik Kahve Makinesi",
-    "aciklama": "Gtech Otomatik Kahve Makinesi",
+    "description": "Yarı Otomatik Kahve Makinesi",
+    "aciklama": "Yarı Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺142.630,00 KDV dahil",
     "fiyat_tl": 142630,
@@ -52693,7 +52703,7 @@
     "dept": "kahve",
     "category": "kahve",
     "brand": "Gtech",
-    "name": "Gtech Otomatik Kahve Makinesi",
+    "name": "Otomatik Kahve Makinesi",
     "sku": "GT-2V-TC",
     "model": "GT-2V-TC",
     "marka_urun_kodu": "GT-2V-TC",
@@ -52703,10 +52713,10 @@
     "keywords": [
       "Gtech",
       "GT-2V-TC",
-      "Gtech Otomatik Kahve Makinesi"
+      "Otomatik Kahve Makinesi"
     ],
-    "description": "Gtech Otomatik Kahve Makinesi",
-    "aciklama": "Gtech Otomatik Kahve Makinesi",
+    "description": "Otomatik Kahve Makinesi",
+    "aciklama": "Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺149.761,00 KDV dahil",
     "fiyat_tl": 149761,
@@ -52737,8 +52747,8 @@
     "id": "gastrotech__b2013al-2gr",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech B2013AL-2GR",
+    "brand": "Bezzera",
+    "name": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 2 Gruplu",
     "sku": "B2013AL-2GR",
     "model": "B2013AL-2GR",
     "marka_urun_kodu": "B2013AL-2GR",
@@ -52746,12 +52756,12 @@
     "images": [],
     "image": "",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "B2013AL-2GR",
-      "Gastrotech B2013AL-2GR"
+      "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 2 Gruplu"
     ],
-    "description": "Gastrotech B2013AL-2GR",
-    "aciklama": "Gastrotech B2013AL-2GR",
+    "description": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 2 Gruplu",
+    "aciklama": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 2 Gruplu",
     "urun_kategori": "kahve",
     "price": "₺206.813,00 KDV dahil",
     "fiyat_tl": 206813,
@@ -52770,20 +52780,21 @@
     "gastrotech_page": 211,
     "gastrotech_model": "B2013AL-2GR",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech B2013AL-2GR\nÜrün kodu: B2013AL-2GR\nÖlçü: 670x495x520 mm",
+    "specs": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 2 Gruplu\nÜrün kodu: B2013AL-2GR\nÖlçü: 670x495x520 mm",
     "olculer": {
       "genislik_mm": 670,
       "derinlik_mm": 495,
       "yukseklik_mm": 520
     },
-    "olcu_etiket": "670×495×520 mm"
+    "olcu_etiket": "670×495×520 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__b2013al-3gr",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech B2013AL-3GR",
+    "brand": "Bezzera",
+    "name": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 3 Gruplu",
     "sku": "B2013AL-3GR",
     "model": "B2013AL-3GR",
     "marka_urun_kodu": "B2013AL-3GR",
@@ -52791,12 +52802,12 @@
     "images": [],
     "image": "",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "B2013AL-3GR",
-      "Gastrotech B2013AL-3GR"
+      "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 3 Gruplu"
     ],
-    "description": "Gastrotech B2013AL-3GR",
-    "aciklama": "Gastrotech B2013AL-3GR",
+    "description": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 3 Gruplu",
+    "aciklama": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 3 Gruplu",
     "urun_kategori": "kahve",
     "price": "₺254.237,00 KDV dahil",
     "fiyat_tl": 254237,
@@ -52815,20 +52826,21 @@
     "gastrotech_page": 211,
     "gastrotech_model": "B2013AL-3GR",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech B2013AL-3GR\nÜrün kodu: B2013AL-3GR\nÖlçü: 850x495x520 mm",
+    "specs": "Bezzera B2013 AL Pistonlu Espresso Kahve Makinesi, 3 Gruplu\nÜrün kodu: B2013AL-3GR\nÖlçü: 850x495x520 mm",
     "olculer": {
       "genislik_mm": 850,
       "derinlik_mm": 495,
       "yukseklik_mm": 520
     },
-    "olcu_etiket": "850×495×520 mm"
+    "olcu_etiket": "850×495×520 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "gastrotech__f12",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech COFFEE EXPRESS",
+    "brand": "Dr Coffee",
+    "name": "Dr Coffee F12 Süper Otomatik Kahve Makinesi",
     "sku": "F12",
     "model": "F12",
     "marka_urun_kodu": "F12",
@@ -52836,12 +52848,12 @@
     "images": [],
     "image": "",
     "keywords": [
-      "Gastrotech",
+      "Dr Coffee",
       "F12",
-      "Gastrotech COFFEE EXPRESS"
+      "Dr Coffee F12 Süper Otomatik Kahve Makinesi"
     ],
-    "description": "Gastrotech COFFEE EXPRESS",
-    "aciklama": "Gastrotech COFFEE EXPRESS",
+    "description": "Dr Coffee F12 Süper Otomatik Kahve Makinesi",
+    "aciklama": "Dr Coffee F12 Süper Otomatik Kahve Makinesi",
     "urun_kategori": "kahve",
     "price": "₺131.932,00 KDV dahil",
     "fiyat_tl": 131932,
@@ -52866,14 +52878,15 @@
       "derinlik_mm": 500,
       "yukseklik_mm": 580
     },
-    "olcu_etiket": "410×500×580 mm"
+    "olcu_etiket": "410×500×580 mm",
+    "oem_brand": "Dr Coffee"
   },
   {
     "id": "gastrotech__bz10pm",
     "dept": "kahve",
     "category": "kahve",
-    "brand": "Gastrotech",
-    "name": "Gastrotech Yarı Profesyonel Kahve Makinesi",
+    "brand": "Bezzera",
+    "name": "Bezzera BZ10PM Yarı Otomatik Espresso Kahve Makinesi, 1 Gruplu",
     "sku": "BZ10PM",
     "model": "BZ10PM",
     "marka_urun_kodu": "BZ10PM",
@@ -52881,12 +52894,12 @@
     "images": [],
     "image": "",
     "keywords": [
-      "Gastrotech",
+      "Bezzera",
       "BZ10PM",
-      "Gastrotech Yarı Profesyonel Kahve Makinesi"
+      "Bezzera BZ10PM Yarı Otomatik Espresso Kahve Makinesi, 1 Gruplu"
     ],
-    "description": "Gastrotech Yarı Profesyonel Kahve Makinesi",
-    "aciklama": "Gastrotech Yarı Profesyonel Kahve Makinesi",
+    "description": "Bezzera BZ10PM Yarı Otomatik Espresso Kahve Makinesi, 1 Gruplu",
+    "aciklama": "Bezzera BZ10PM Yarı Otomatik Espresso Kahve Makinesi, 1 Gruplu",
     "urun_kategori": "kahve",
     "price": "₺99.127,00 KDV dahil",
     "fiyat_tl": 99127,
@@ -52905,13 +52918,14 @@
     "gastrotech_page": 224,
     "gastrotech_model": "BZ10PM",
     "fiyat_bekleniyor": false,
-    "specs": "Yarı Profesyonel Kahve Makinesi\nÜrün kodu: BZ10PM\nÖlçü: 250x450x375 mm",
+    "specs": "Bezzera BZ10PM Yarı Otomatik Espresso Kahve Makinesi, 1 Gruplu\nÜrün kodu: BZ10PM\nÖlçü: 250x450x375 mm",
     "olculer": {
       "genislik_mm": 250,
       "derinlik_mm": 450,
       "yukseklik_mm": 375
     },
-    "olcu_etiket": "250×450×375 mm"
+    "olcu_etiket": "250×450×375 mm",
+    "oem_brand": "Bezzera"
   },
   {
     "id": "puqpress__m4",
