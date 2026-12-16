@@ -3862,8 +3862,8 @@
     "brand": "Santos",
     "oem_brand": "Santos",
     "name": "Santos NO 66 Bar Blender, 1.5 L",
-    "liste_fiyati_eur": 2120.0,
-    "satis_eur_indirimli": 1060.0,
+    "liste_fiyati_eur": 2120,
+    "satis_eur_indirimli": 1060,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "fiyat_tl": 70044,
@@ -3927,7 +3927,7 @@
     "kdv_oran": 20,
     "olcu_etiket": "233×197×393 mm",
     "description": "Santos NO 66 Bar Blender, 1.5 LOptimizasyonu  sağlanmış 9 ayrı program modu. Ultra sessiz fırçasız (brushless) motor. Kokteyl,  smoothie ve milkshake yapımı için üstün motor gücü.  Patentli çift yönlü  bıçağı ile buz kırma ve donuk meyve işlemede rakiplerinin yetişemediği  performansa sahiptir.   Kapak ve Bıçak  Güvenliği  Santos No 66 Blender;  kapağı üzerinde bulunan manyetik sensör yardımı ile kapak açıldığı anda güç  keser. Haznenin gövde üzerinden kaldırıldığı anda bıçak dönmesi durarak, dişli  mekanizmayı korumaya alır.  Ultra Sessiz  Santos No 66 üzerinde  gürültü önleme kapağı olmadan, gürültü önleyici blenderlardan bile daha  sessizdir. Blender marketinde kapaksız sınıfında en sessiz blender olma  özelliği taşıyor.  Çift Yönlü Bıçak  Marketteki diğer  blenderlardan farklı olarak Santos No 66 bıçakları çift yönlü olarak dönebilir.  Çift yönlü dönüş içecek yapımlarında ekstra hız ve parçalama gücü sunar.   Teknik Özellikler  Derinlik:  233 mm  Genişlik:  197 mm  Yükseklik:  393 mm  Ağırlık:  6.2 kg  Hazne  Kapasitesi: 1.5 LitreTeknik Özellikleri  Motor  Hızı: Çoklu devir  Voltaj:  220 V – 1N  Güç: 1250  W  Ölçüleri: 197x233x393  mm  Ağırlık: 6,2  kg",
-    "satis_fiyati_eur": 1060.0,
+    "satis_fiyati_eur": 1060,
     "para_birimi": "EUR",
     "pdf_kod": "NO 66",
     "pdf_sayfa": 96
@@ -10829,14 +10829,14 @@
     "category": "icecek",
     "brand": "By Kitchen",
     "name": "By Kitchen DMPS-01 Kollu Narenciye Sıkacağı",
-    "price": "₺4.430,00 KDV dahil",
-    "specs": "By Kitchen DMPS-01 Kollu Narenciye Sıkacağı\n\nÜrün kodu: DMPS-01",
+    "price": "₺4.542,00 KDV dahil",
+    "specs": "By Kitchen DMPS-01 Kollu Narenciye Sıkacağı\n\nÜrün kodu: DMPS-01\nListe fiyatı (USD): 134\n%45 iskonto → satış USD: 73.7\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.785,00\nEqusto satış (KDV dahil): ₺4.542,00\nHavale / EFT: %2 indirim → ₺4.451,00\nKaynak: BYKITCHEN 2027 katalog s.8",
     "images": [
       "images/catalog/cafemarkt/e3169deb1f4bb156.jpg"
     ],
     "sku": "DMPS.01",
     "model": "DMPS.01",
-    "fiyat_tl": 4430,
+    "fiyat_tl": 4542,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -10869,7 +10869,8 @@
     "bykitchen_liste": 134,
     "bykitchen_currency": "USD",
     "bykitchen_page": 8,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 4451
   },
   {
     "category": "icecek",

@@ -6493,177 +6493,6 @@
   },
   {
     "category": "servis",
-    "brand": "By Kitchen",
-    "name": "By Kitchen DŞD-1/3 GN 1/3 Chafing Dish, Elektrikli",
-    "price": "₺8.641,51 KDV dahil",
-    "specs": "By Kitchen DŞD-1/3 GN 1/3 Chafing Dish, Elektrikli\nFiyat (KDV dahil): ₺8.641,51",
-    "images": [
-      "images/catalog/cafemarkt/99877658316c3f81.jpg"
-    ],
-    "sku": "DSD.1.3",
-    "model": "DSD.1.3",
-    "fiyat_tl": 8641.51,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "servis",
-    "id": "by-kitchen__dsd-1-3",
-    "equsto_kod": "EQ-BYKITCHEN.DSD.1.3",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "DSD.1.3",
-    "urun_kategori": "Servis",
-    "urun_alt_kategori": "Servis",
-    "alt_kategori_1": "servis",
-    "alt_kategori_2": "Servis",
-    "kategori_yolu": [
-      "Servis",
-      "servis"
-    ],
-    "teknik_ozellikler": [
-      "Stok: DSD.1.3",
-      "Ölçü: 560x430x190 mm",
-      "Ağırlık: 1 kg",
-      "Güç: 220V 50,60 Hz / 300-800W",
-      "Kapak Türü: Normal",
-      "Konum: Set Üstü",
-      "Şekil: Dikdörtgen",
-      "Garanti Bilgisi: 1 Yıl",
-      "Elektrik voltaj: 220 V"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "DSD.1.3",
-      "116.DSD.1.3",
-      "By Kitchen DŞD-1/3 GN 1/3 Chafing Dish, Elektrikli"
-    ],
-    "description": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "image": "images/catalog/cafemarkt/99877658316c3f81.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "olculer": {
-      "genislik_mm": 560,
-      "derinlik_mm": 430,
-      "yukseklik_mm": 190
-    },
-    "olcu_etiket": "560×430×190 mm"
-  },
-  {
-    "category": "servis",
-    "brand": "By Kitchen",
-    "name": "By Kitchen DŞD-1/2 GN 1/2 Chafing Dish, Elektrikli",
-    "price": "₺8.353,44 KDV dahil",
-    "specs": "By Kitchen DŞD-1/2 GN 1/2 Chafing Dish, Elektrikli\nFiyat (KDV dahil): ₺8.353,44",
-    "images": [
-      "images/catalog/cafemarkt/a14dd886b1675722.jpg"
-    ],
-    "sku": "DSD.1.2",
-    "model": "DSD.1.2",
-    "fiyat_tl": 8353.44,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "servis",
-    "id": "by-kitchen__dsd-1-2",
-    "equsto_kod": "EQ-BYKITCHEN.DSD.1.2",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "DSD.1.2",
-    "urun_kategori": "Servis",
-    "urun_alt_kategori": "Servis",
-    "alt_kategori_1": "servis",
-    "alt_kategori_2": "Servis",
-    "kategori_yolu": [
-      "Servis",
-      "servis"
-    ],
-    "teknik_ozellikler": [
-      "Stok: DSD.1.2",
-      "Ölçü: 560x430x190 mm",
-      "Ağırlık: 1 kg",
-      "Güç: 220V 50,60 Hz / 300-800W",
-      "Kapak Türü: Normal",
-      "Konum: Set Üstü",
-      "Şekil: Dikdörtgen",
-      "Garanti Bilgisi: 1 Yıl",
-      "Elektrik voltaj: 220 V"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "DSD.1.2",
-      "116.DSD.1.2",
-      "By Kitchen DŞD-1/2 GN 1/2 Chafing Dish, Elektrikli"
-    ],
-    "description": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "image": "images/catalog/cafemarkt/a14dd886b1675722.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "olculer": {
-      "genislik_mm": 560,
-      "derinlik_mm": 430,
-      "yukseklik_mm": 190
-    },
-    "olcu_etiket": "560×430×190 mm"
-  },
-  {
-    "category": "servis",
-    "brand": "By Kitchen",
-    "name": "By Kitchen DŞD-1/1 GN 1/1 Chafing Dish, Elektrikli",
-    "price": "₺7.777,30 KDV dahil",
-    "specs": "By Kitchen DŞD-1/1 GN 1/1 Chafing Dish, Elektrikli\nFiyat (KDV dahil): ₺7.777,30",
-    "images": [
-      "images/catalog/cafemarkt/0200c608159e9e2e.jpg"
-    ],
-    "sku": "DSD.1.1",
-    "model": "DSD.1.1",
-    "fiyat_tl": 7777.3,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "servis",
-    "id": "by-kitchen__dsd-1-1",
-    "equsto_kod": "EQ-BYKITCHEN.DSD.1.1",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "DSD.1.1",
-    "urun_kategori": "Servis",
-    "urun_alt_kategori": "Servis",
-    "alt_kategori_1": "servis",
-    "alt_kategori_2": "Servis",
-    "kategori_yolu": [
-      "Servis",
-      "servis"
-    ],
-    "teknik_ozellikler": [
-      "Stok: DSD.1.1",
-      "Ölçü: 560x430x190 mm",
-      "Ağırlık: 1 kg",
-      "Güç: 220V 50,60 Hz / 300-800W",
-      "Kapak Türü: Normal",
-      "Konum: Set Üstü",
-      "Şekil: Dikdörtgen",
-      "Garanti Bilgisi: 1 Yıl",
-      "Elektrik voltaj: 220 V"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "DSD.1.1",
-      "116.DSD.1.1",
-      "By Kitchen DŞD-1/1 GN 1/1 Chafing Dish, Elektrikli"
-    ],
-    "description": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "image": "images/catalog/cafemarkt/0200c608159e9e2e.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Yemeklerinizi ideal sıcaklıkta sunmanın en pratik yolu.\nPaslanmaz çelik gövde, GN uyumlu tasarım ve güvenilir ısıtma sistemiyle chafing dish modellerimiz, endüstriyel mutfakların vazgeçilmezidir.",
-    "olculer": {
-      "genislik_mm": 560,
-      "derinlik_mm": 430,
-      "yukseklik_mm": 190
-    },
-    "olcu_etiket": "560×430×190 mm"
-  },
-  {
-    "category": "servis",
     "brand": "Sayl",
     "name": "Sayl Standart Sushi Cuba GN VS8N Sushi Dolabı",
     "price": "₺75.661,00 KDV dahil",
@@ -6718,9 +6547,9 @@
       "yukseklik_mm": 245
     },
     "olcu_etiket": "1788×395×245 mm",
-    "liste_fiyati_eur": 2290.0,
-    "satis_fiyati_eur": 1145.0,
-    "satis_eur_indirimli": 1145.0,
+    "liste_fiyati_eur": 2290,
+    "satis_fiyati_eur": 1145,
+    "satis_eur_indirimli": 1145,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kur_eur_try": 55.0663,
@@ -6787,9 +6616,9 @@
       "yukseklik_mm": 245
     },
     "olcu_etiket": "2140×395×245 mm",
-    "liste_fiyati_eur": 2770.0,
-    "satis_fiyati_eur": 1385.0,
-    "satis_eur_indirimli": 1385.0,
+    "liste_fiyati_eur": 2770,
+    "satis_fiyati_eur": 1385,
+    "satis_eur_indirimli": 1385,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kur_eur_try": 55.0663,
@@ -7700,7 +7529,7 @@
       "yukseklik_mm": 1290
     },
     "olcu_etiket": "620×680×1290 mm",
-    "liste_fiyati_eur": 5995.0,
+    "liste_fiyati_eur": 5995,
     "satis_fiyati_eur": 2637.8,
     "satis_eur_indirimli": 2637.8,
     "iskonto_oran": 60,

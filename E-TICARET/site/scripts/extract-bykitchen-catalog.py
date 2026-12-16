@@ -20,7 +20,7 @@ import fitz
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF = Path(r"C:\D Disk\FİYAT LİSTELERİ\BYKITCHEN 2027.pdf")
+PDF = Path(r"C:\D Disk\FİYAT LİSTELERİ") / "BY KI\u0307TCHEN KATALOG 2027.pdf"
 OUT = ROOT / "scripts/data/bykitchen/bykitchen-catalog-extracted.json"
 DEPT = ROOT / "public/data/dept"
 

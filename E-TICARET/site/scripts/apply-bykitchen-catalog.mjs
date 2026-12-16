@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 import { fetchTcmbEurUsdRates } from "./fetch-tcmb-kur.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CATALOG = path.join(ROOT, "scripts/data/bykitchen/bykitchen-catalog-extracted.json");
+const CATALOG = path.join(ROOT, "scripts/data/bykitchen/bykitchen-catalog-extracted-2027.json");
 const DEPT_DIR = path.join(ROOT, "public/data/dept");
 const REPORT = path.join(ROOT, "scripts/data/bykitchen/bykitchen-apply-report.json");
 const REPORT_MD = path.join(ROOT, "scripts/data/bykitchen/bykitchen-apply-report.md");
@@ -21,6 +21,8 @@ const REPORT_MD = path.join(ROOT, "scripts/data/bykitchen/bykitchen-apply-report
 const KDV = 20;
 const SATIS_ORAN = 0.55; // %45 iskonto
 const DRY = process.argv.includes("--dry-run");
+/** Katalogda yok ama sitede kalacak model (kullanıcı kararı). */
+const KEEP_NORMS = new Set(["DHC3"]);
 
 function norm(s) {
   return String(s || "")
@@ -82,6 +84,19 @@ function computePrice(item, rates) {
     price: `${fmtTry(kdvDahil)} KDV dahil`,
     havale_tl: Math.round(kdvDahil * 0.98),
   };
+}
+
+function rowNorms(row) {
+  return [row.sku, row.model, row.marka_urun_kodu, String(row.id || "").replace(/^by-kitchen__/, "")]
+    .filter(Boolean)
+    .map((k) => norm(k));
+}
+
+function writeDept(abs, rows) {
+  const prev = fs.existsSync(abs) ? fs.readFileSync(abs, "utf8") : "[\n";
+  const pretty = prev.includes("\n");
+  const text = pretty ? JSON.stringify(rows, null, 2) + "\n" : JSON.stringify(rows);
+  fs.writeFileSync(abs, text, "utf8");
 }
 
 function isByKitchenRow(r) {
@@ -192,6 +207,7 @@ async function main() {
     unchanged: [],
     locked_skip: [],
     unmatched_site: [],
+    removed: [],
     suspicious: [],
   };
 
@@ -303,24 +319,39 @@ async function main() {
     }
   }
 
-  // sitede olup katalogda olmayan
-  for (const [n, hit] of byNorm) {
-    if (!catalogNorms.has(n)) {
-      report.unmatched_site.push({
-        id: hit.row.id,
-        sku: hit.row.sku,
-        fiyat_tl: hit.row.fiyat_tl,
-        kaynak: hit.row.fiyat_kaynak || hit.row.kaynak_fiyat_listesi,
+  // Katalogda olmayan By Kitchen satırlarını kaldır. DHC-3 sitede kalır.
+  for (const [file, rows] of Object.entries(files)) {
+    const next = [];
+    for (const row of rows) {
+      if (!isByKitchenRow(row)) {
+        next.push(row);
+        continue;
+      }
+      const keys = rowNorms(row);
+      if (keys.some((k) => KEEP_NORMS.has(k) || catalogNorms.has(k))) {
+        next.push(row);
+        continue;
+      }
+      report.removed.push({
+        id: row.id,
+        sku: row.sku || "",
+        name: row.name || "",
+        fiyat_tl: row.fiyat_tl,
+        file,
       });
     }
+    if (next.length !== rows.length) {
+      files[file] = next;
+      if (!DRY) dirtyFiles.add(file);
+    }
   }
+  report.unmatched_site = report.removed;
 
   if (!DRY) {
     for (const f of dirtyFiles) {
       const rows = files[f];
       if (!rows) continue;
-      const abs = path.join(DEPT_DIR, f);
-      fs.writeFileSync(abs, JSON.stringify(rows, null, 2) + "\n", "utf8");
+      writeDept(path.join(DEPT_DIR, f), rows);
     }
     console.log(`[bykitchen-apply] yazılan dept: ${[...dirtyFiles].join(", ")}`);
   }
@@ -334,7 +365,7 @@ async function main() {
   md.push(`- Kur USD: **${rates.usdTry}** | EUR: **${rates.eurTry}**`);
   md.push(`- Formül: liste × **0.55** (%45 iskonto) + KDV %20`);
   md.push(`- Katalog: **${report.catalog_count}** | Güncellenen: **${report.updated.length}** | Yeni: **${report.added.length}** | Aynı: **${report.unchanged.length}**`);
-  md.push(`- Kilitli atlanan: **${report.locked_skip.length}** | Sitede olup katalogda yok: **${report.unmatched_site.length}** | Şüpheli atlanan: **${report.suspicious.length}**`);
+  md.push(`- Kilitli atlanan: **${report.locked_skip.length}** | Katalogda yok, silinen: **${report.removed.length}** (DHC-3 tutuldu) | Şüpheli atlanan: **${report.suspicious.length}**`);
   md.push("");
   md.push("## Fiyatı değişen (ilk 40)");
   for (const u of report.updated.slice(0, 40)) {

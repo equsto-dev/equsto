@@ -21815,78 +21815,15 @@
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
-    "name": "By Kitchen Barista Duo Ev Tipi Öğütücülü Espresso Kahve Makinesi",
-    "price": "₺30.297,76 KDV dahil",
-    "specs": "By Kitchen Barista Duo Ev Tipi Öğütücülü Espresso Kahve Makinesi\nFiyat (KDV dahil): ₺30.297,76",
-    "images": [
-      "images/catalog/cafemarkt/74187facf3067f52.jpg",
-      "images/catalog/cafemarkt/by-kitchen-barista-duo-ev-tipi-ogutuculu-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-78734-40-b.jpg",
-      "images/catalog/cafemarkt/by-kitchen-barista-duo-ev-tipi-ogutuculu-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-84024-40-b.jpg",
-      "images/catalog/cafemarkt/by-kitchen-barista-duo-ev-tipi-ogutuculu-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-84025-40-b.jpg",
-      "images/catalog/cafemarkt/by-kitchen-barista-duo-ev-tipi-ogutuculu-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-84026-40-b.jpg"
-    ],
-    "sku": "BAR.DUO",
-    "model": "BAR.DUO",
-    "fiyat_tl": 30297.76,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__bar-duo",
-    "equsto_kod": "EQ-BYKITCHEN.BAR.DUO",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BAR.DUO",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BAR.DUO",
-      "Çift pompa sistemi: 20 bar kahve sistemi +5 bar ısıtma ve buhar sistemi",
-      "Çift kazan yapısı: 1500 W kahve kazanı +1300 W buhar kazanı",
-      "Ölçü: 395x430x560 mm",
-      "Ağırlık: 16.5 kg",
-      "Güç: 2800 W, 220-240V, 50/60Hz",
-      "Makine Tipi: Geleneksel Gruplu Makineler",
-      "Grup Sayısı: 1 Gruplu",
-      "Teknoloji: Yarı Otomatik",
-      "Voltaj (V): 220 V Monofaze",
-      "Garanti Bilgisi: 1 Yıl"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BAR.DUO",
-      "116.BAR.DUO",
-      "By Kitchen Barista Duo Ev Tipi Öğütücülü Espresso Kahve Makinesi"
-    ],
-    "description": "LED Ekranlı\nPaslanmaz çelik gövde\nBekleme süresini kısaltır\nTermal koruma, akış ölçer ve otomatik basınç tahliye cihazı\nPID+NTC hassas sıcaklık düzenleme teknolojisi\nNot: Ürün ticari kullanıma uygun değildir . Ticari kullanımlarda garanti dışı kalmaktadır.",
-    "image": "images/catalog/cafemarkt/74187facf3067f52.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "LED Ekranlı\nPaslanmaz çelik gövde\nBekleme süresini kısaltır\nTermal koruma, akış ölçer ve otomatik basınç tahliye cihazı\nPID+NTC hassas sıcaklık düzenleme teknolojisi\nNot: Ürün ticari kullanıma uygun değildir . Ticari kullanımlarda garanti dışı kalmaktadır.",
-    "olculer": {
-      "genislik_mm": 395,
-      "derinlik_mm": 430,
-      "yukseklik_mm": 560
-    },
-    "olcu_etiket": "395×430×560 mm"
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
     "name": "By Kitchen FCM-01 Tek Potlu Filtre Kahve Makinesi, 1.8 L",
-    "price": "₺12.565,00 KDV dahil",
-    "specs": "By Kitchen FCM-01 Tek Potlu Filtre Kahve Makinesi, 1.8 L\n\nÜrün kodu: FCM-01",
+    "price": "₺12.881,00 KDV dahil",
+    "specs": "By Kitchen FCM-01 Tek Potlu Filtre Kahve Makinesi, 1.8 L\n\nÜrün kodu: FCM-01\nListe fiyatı (USD): 380\n%45 iskonto → satış USD: 209\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.734,00\nEqusto satış (KDV dahil): ₺12.881,00\nHavale / EFT: %2 indirim → ₺12.623,00\nKaynak: BYKITCHEN 2027 katalog s.20",
     "images": [
       "images/catalog/cafemarkt/93c146d15e56f73d.jpg"
     ],
     "sku": "FCM.01",
     "model": "FCM.01",
-    "fiyat_tl": 12565,
+    "fiyat_tl": 12881,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -21919,20 +21856,21 @@
     "bykitchen_liste": 380,
     "bykitchen_currency": "USD",
     "bykitchen_page": 20,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 12623
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen FCM-02D Filtre Kahve Makinesi",
-    "price": "₺22.486,00 KDV dahil",
-    "specs": "By Kitchen FCM-02D Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02D",
+    "price": "₺23.050,00 KDV dahil",
+    "specs": "By Kitchen FCM-02D Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02D\nListe fiyatı (USD): 680\n%45 iskonto → satış USD: 374\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺19.208,00\nEqusto satış (KDV dahil): ₺23.050,00\nHavale / EFT: %2 indirim → ₺22.589,00\nKaynak: BYKITCHEN 2027 katalog s.20",
     "images": [
       "images/catalog/cafemarkt/8573d7f23fb219a4.jpg"
     ],
     "sku": "FCM.02D",
     "model": "FCM.02D",
-    "fiyat_tl": 22486,
+    "fiyat_tl": 23050,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -21965,20 +21903,21 @@
     "bykitchen_liste": 680,
     "bykitchen_currency": "USD",
     "bykitchen_page": 20,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 22589
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen FCM-CP Filtre Kahve Makinesi Cam Potu",
-    "price": "₺992,00 KDV dahil",
-    "specs": "By Kitchen FCM-CP Filtre Kahve Makinesi Cam Potu\n\nÜrün kodu: FCM-CP",
+    "price": "₺1.016,00 KDV dahil",
+    "specs": "By Kitchen FCM-CP Filtre Kahve Makinesi Cam Potu\n\nÜrün kodu: FCM-CP\nListe fiyatı (USD): 30\n%45 iskonto → satış USD: 16.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺847,00\nEqusto satış (KDV dahil): ₺1.016,00\nHavale / EFT: %2 indirim → ₺996,00\nKaynak: BYKITCHEN 2027 katalog s.21",
     "images": [
       "images/catalog/cafemarkt/c2b65cd1ca5c53b9.jpg"
     ],
     "sku": "FCM.CP",
     "model": "FCM.CP",
-    "fiyat_tl": 992,
+    "fiyat_tl": 1016,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -22011,118 +21950,15 @@
     "bykitchen_liste": 30,
     "bykitchen_currency": "USD",
     "bykitchen_page": 21,
-    "bykitchen_satis_oran": 0.55
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen Barista One Espresso Kahve Makinesi",
-    "price": "₺47.813,94 KDV dahil",
-    "specs": "By Kitchen Barista One Espresso Kahve Makinesi\nFiyat (KDV dahil): ₺47.813,94",
-    "images": [
-      "images/catalog/cafemarkt/6d773a715c19d757.jpg"
-    ],
-    "sku": "BARISTA.ONE",
-    "model": "BARISTA.ONE",
-    "fiyat_tl": 47813.94,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__barista-one",
-    "equsto_kod": "EQ-BYKITCHEN.BARISTA.ONE",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BARISTA.ONE",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BARISTA.ONE",
-      "Tek fincan çekimi: 30 ml",
-      "Çift fincan çekimi: 60 ml",
-      "Ölçü: 449x322x517 mm",
-      "Ağırlık: 16.5 kg",
-      "Güç: 230V 50Hz / 3550W",
-      "Su Tankı Kapasitesi: 3.7 L",
-      "Makine Tipi: Geleneksel Gruplu Makineler",
-      "Grup Sayısı: 1 Gruplu",
-      "Teknoloji: Yarı Otomatik",
-      "Voltaj (V): 220 V Monofaze",
-      "Garanti Bilgisi: 1 Yıl"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BARISTA.ONE",
-      "116.BARISTA.ONE",
-      "By Kitchen Barista One Espresso Kahve Makinesi"
-    ],
-    "description": "By Kitchen Barista One Espresso Kahve Makinesi",
-    "image": "images/catalog/cafemarkt/6d773a715c19d757.jpg",
-    "fiyat_bekleniyor": false,
-    "olculer": {
-      "genislik_mm": 449,
-      "derinlik_mm": 322,
-      "yukseklik_mm": 517
-    },
-    "olcu_etiket": "449×322×517 mm"
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen DEI İğneli WDT Kahve Dağıtıcı",
-    "price": "₺1.152,15 KDV dahil",
-    "specs": "By Kitchen DEI İğneli WDT Kahve Dağıtıcı\nFiyat (KDV dahil): ₺1.152,15",
-    "images": [
-      "images/catalog/cafemarkt/e8dcec4e3235d7c6.jpg"
-    ],
-    "sku": "DEI",
-    "model": "DEI",
-    "fiyat_tl": 1152.15,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__dei",
-    "equsto_kod": "EQ-BYKITCHEN.DEI",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "DEI",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: DEI",
-      "Malzeme: Alüminyum Alaşım",
-      "Renk: Siyah",
-      "Alt Çap: 0.3x8 mm"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "DEI",
-      "116.DEI",
-      "By Kitchen DEI İğneli WDT Kahve Dağıtıcı"
-    ],
-    "description": "By Kitchen DEI İğneli WDT Kahve Dağıtıcı",
-    "image": "images/catalog/cafemarkt/e8dcec4e3235d7c6.jpg",
-    "fiyat_bekleniyor": false
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 996
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen BOT-S Otomatik Kahve Tamper, Siyah",
-    "price": "₺25.792,00 KDV dahil",
-    "specs": "By Kitchen BOT-S Otomatik Kahve Tamper, Siyah\n\nÜrün kodu: BOT-S",
+    "price": "₺26.438,00 KDV dahil",
+    "specs": "By Kitchen BOT-S Otomatik Kahve Tamper, Siyah\n\nÜrün kodu: BOT-S\nListe fiyatı (USD): 780\n%45 iskonto → satış USD: 429\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺22.032,00\nEqusto satış (KDV dahil): ₺26.438,00\nHavale / EFT: %2 indirim → ₺25.909,00\nKaynak: BYKITCHEN 2027 katalog s.15",
     "images": [
       "images/catalog/cafemarkt/47af5452d0c6504b.jpg",
       "images/catalog/cafemarkt/by-kitchen-bot-s-otomatik-kahve-tamper-siyah-kahve-tamper-by-kitchen-75895-39-b.jpg",
@@ -22130,7 +21966,7 @@
     ],
     "sku": "BOT.S",
     "model": "BOT.S",
-    "fiyat_tl": 25792,
+    "fiyat_tl": 26438,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -22163,20 +21999,21 @@
     "bykitchen_liste": 780,
     "bykitchen_currency": "USD",
     "bykitchen_page": 15,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 25909
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen FCM-02 Çift Potlu Filtre Kahve Makinesi",
-    "price": "₺13.558,00 KDV dahil",
-    "specs": "By Kitchen FCM-02 Çift Potlu Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02",
+    "price": "₺13.897,00 KDV dahil",
+    "specs": "By Kitchen FCM-02 Çift Potlu Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02\nListe fiyatı (USD): 410\n%45 iskonto → satış USD: 225.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺11.581,00\nEqusto satış (KDV dahil): ₺13.897,00\nHavale / EFT: %2 indirim → ₺13.619,00\nKaynak: BYKITCHEN 2027 katalog s.20",
     "images": [
       "images/catalog/cafemarkt/054f9b6c38463076.jpg"
     ],
     "sku": "FCM.02",
     "model": "FCM.02",
-    "fiyat_tl": 13558,
+    "fiyat_tl": 13897,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -22209,75 +22046,21 @@
     "bykitchen_liste": 410,
     "bykitchen_currency": "USD",
     "bykitchen_page": 20,
-    "bykitchen_satis_oran": 0.55
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah",
-    "price": "₺3.200,40 KDV dahil",
-    "specs": "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah\nFiyat (KDV dahil): ₺3.200,40",
-    "images": [
-      "images/catalog/cafemarkt/c585ea57e76d8501.jpg",
-      "images/catalog/cafemarkt/by-kitchen-bpc-syh-kahve-posa-cekmecesi-knock-box-siyah-posalik-kahve-cekmecesi-by-kitchen-74802-39-b.jpg",
-      "images/catalog/cafemarkt/by-kitchen-bpc-syh-kahve-posa-cekmecesi-knock-box-siyah-posalik-kahve-cekmecesi-by-kitchen-74803-39-b.jpg",
-      "images/catalog/cafemarkt/by-kitchen-bpc-syh-kahve-posa-cekmecesi-knock-box-siyah-posalik-kahve-cekmecesi-by-kitchen-74804-39-b.jpg"
-    ],
-    "sku": "BPC.SYH",
-    "model": "BPC.SYH",
-    "fiyat_tl": 3200.4,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__bpc-syh",
-    "equsto_kod": "EQ-BYKITCHEN.BPC.SYH",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BPC.SYH",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BPC.SYH",
-      "Net Ölçüler: 25x37x8 cm",
-      "Paket Ölçüsü: 27x39x10 cm",
-      "Net Ağırlık: 3.6 kg",
-      "Paket Ağırlığı: 4 kg"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BPC.SYH",
-      "116.BPC.SYH",
-      "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah"
-    ],
-    "description": "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah",
-    "image": "images/catalog/cafemarkt/c585ea57e76d8501.jpg",
-    "fiyat_bekleniyor": false,
-    "olculer": {
-      "genislik_mm": 250,
-      "derinlik_mm": 370,
-      "yukseklik_mm": 80
-    },
-    "olcu_etiket": "250×370×80 mm"
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 13619
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen FCM-02K Filtre Kahve Makinesi",
-    "price": "₺32.736,00 KDV dahil",
-    "specs": "By Kitchen FCM-02K Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02K",
+    "price": "₺33.557,00 KDV dahil",
+    "specs": "By Kitchen FCM-02K Filtre Kahve Makinesi\n\nÜrün kodu: FCM-02K\nListe fiyatı (USD): 990\n%45 iskonto → satış USD: 544.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺27.964,00\nEqusto satış (KDV dahil): ₺33.557,00\nHavale / EFT: %2 indirim → ₺32.886,00\nKaynak: BYKITCHEN 2027 katalog s.21",
     "images": [
       "images/catalog/cafemarkt/d088a630fa71786e.jpg"
     ],
     "sku": "FCM.02K",
     "model": "FCM.02K",
-    "fiyat_tl": 32736,
+    "fiyat_tl": 33557,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -22310,14 +22093,15 @@
     "bykitchen_liste": 990,
     "bykitchen_currency": "USD",
     "bykitchen_page": 21,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 32886
   },
   {
     "category": "kahve-makineleri",
     "brand": "By Kitchen",
     "name": "By Kitchen BOT-B Otomatik Kahve Tamper, Beyaz",
-    "price": "₺25.792,00 KDV dahil",
-    "specs": "By Kitchen BOT-B Otomatik Kahve Tamper, Beyaz\n\nÜrün kodu: BOT-B",
+    "price": "₺26.438,00 KDV dahil",
+    "specs": "By Kitchen BOT-B Otomatik Kahve Tamper, Beyaz\n\nÜrün kodu: BOT-B\nListe fiyatı (USD): 780\n%45 iskonto → satış USD: 429\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺22.032,00\nEqusto satış (KDV dahil): ₺26.438,00\nHavale / EFT: %2 indirim → ₺25.909,00\nKaynak: BYKITCHEN 2027 katalog s.15",
     "images": [
       "images/catalog/cafemarkt/851c763840ac597d.jpg",
       "images/catalog/cafemarkt/by-kitchen-bot-b-otomatik-kahve-tamper-beyaz-kahve-tamper-by-kitchen-75897-39-b.jpg",
@@ -22325,7 +22109,7 @@
     ],
     "sku": "BOT.B",
     "model": "BOT.B",
-    "fiyat_tl": 25792,
+    "fiyat_tl": 26438,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -22358,186 +22142,8 @@
     "bykitchen_liste": 780,
     "bykitchen_currency": "USD",
     "bykitchen_page": 15,
-    "bykitchen_satis_oran": 0.55
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen BCM Otomatik Espresso Kahve Makinesi",
-    "price": "₺70.088,69 KDV dahil",
-    "specs": "By Kitchen BCM Otomatik Espresso Kahve Makinesi\nFiyat (KDV dahil): ₺70.088,69",
-    "images": [
-      "images/catalog/cafemarkt/e5621d1fb914d12e.jpg",
-      "images/catalog/cafemarkt/otomatik-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-12360-94-b.jpg",
-      "images/catalog/cafemarkt/otomatik-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-12361-94-b.jpg",
-      "images/catalog/cafemarkt/otomatik-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-12362-94-b.jpg",
-      "images/catalog/cafemarkt/otomatik-espresso-kahve-makinesi-espresso-makineleri-by-kitchen-12363-94-b.jpg",
-      "images/catalog/cafemarkt/bezzera-arcadia-de-pid-tall-cup-tam-otomatik-espresso-kahve-makinesi-3-gruplu-mat-siyah-espresso-makineleri-bezzera-kahve-makinesi-alana-su-filtrasyon-indirimi-77196-40-b.png",
-      "images/catalog/cafemarkt/bezzera-arcadia-de-pid-tall-cup-tam-otomatik-espresso-kahve-makinesi-3-gruplu-mat-siyah-espresso-makineleri-bezzera-kahve-makinesi-alana-su-filtrasyon-indirimi-77197-40-b.png",
-      "images/catalog/cafemarkt/carimali-cento-tall-cup-tam-otomatik-espresso-kahve-makinesi-2-gruplu-siyah-espresso-makineleri-carimali-89953-44-b.jpg",
-      "images/catalog/cafemarkt/carimali-cento-tall-cup-tam-otomatik-espresso-kahve-makinesi-2-gruplu-siyah-espresso-makineleri-carimali-89954-44-b.jpg",
-      "images/catalog/cafemarkt/carimali-nimble-tall-cup-tam-otomatik-espresso-kahve-makinesi-2-gruplu-siyah-espresso-makineleri-carimali-89959-44-b.jpg"
-    ],
-    "sku": "BCM",
-    "model": "BCM",
-    "fiyat_tl": 70088.69,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__bcm",
-    "equsto_kod": "EQ-BYKITCHEN.BCM",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BCM",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BCM",
-      "Ebat: 450x302x625 mm",
-      "Güç: 1,4 kW",
-      "Makine Tipi: Süper Otomatik Makineler",
-      "Grup Sayısı: 1 Gruplu",
-      "Teknoloji: Tam Otomatik",
-      "Garanti Bilgisi: 1 Yıl"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BCM",
-      "116.BCM",
-      "By Kitchen BCM Otomatik Espresso Kahve Makinesi"
-    ],
-    "description": "Tamamı dokunmatik dijital panel\nTek dokunuşla espresso, cappucino, latte yapabilme özelliği\nOtomatik yıkama özellikli demleme sistemi\nSu kaynağından otomatik su alabilme",
-    "image": "images/catalog/cafemarkt/e5621d1fb914d12e.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Tamamı dokunmatik dijital panel\nTek dokunuşla espresso, cappucino, latte yapabilme özelliği\nOtomatik yıkama özellikli demleme sistemi\nSu kaynağından otomatik su alabilme",
-    "olculer": {
-      "genislik_mm": 450,
-      "derinlik_mm": 302,
-      "yukseklik_mm": 625
-    },
-    "olcu_etiket": "450×302×625 mm"
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen BCM-PRO Tam Otomatik Espresso Kahve Makinesi",
-    "price": "₺102.412,70 KDV dahil",
-    "specs": "By Kitchen BCM-PRO Tam Otomatik Espresso Kahve Makinesi\nFiyat (KDV dahil): ₺102.412,70",
-    "images": [
-      "images/catalog/cafemarkt/8386bc036ac775fe.jpg"
-    ],
-    "sku": "BCM.PRO",
-    "model": "BCM.PRO",
-    "fiyat_tl": 102412.7,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__bcm-pro",
-    "equsto_kod": "EQ-BYKITCHEN.BCM.PRO",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BCM.PRO",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BCM.PRO",
-      "Ölçü: 511x390x582 mm",
-      "Ağırlık: 18.5 kg",
-      "Güç: 2.7 kW-220V, 50 Hz",
-      "Hazne Kapasitesi: 1 kg",
-      "Makine Tipi: Süper Otomatik Makineler",
-      "Grup Sayısı: 1 Gruplu",
-      "Teknoloji: Tam Otomatik",
-      "Garanti Bilgisi: 1 Yıl",
-      "Elektrik voltaj: 220 V"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BCM.PRO",
-      "116.BCM.PRO",
-      "By Kitchen BCM-PRO Tam Otomatik Espresso Kahve Makinesi"
-    ],
-    "description": "Çok daha yüksek verimlilik için çift pompa ve ikili ısıtma sistemi\n1 kg’lık büyük çekirdek haznesi\n6 L’lik büyük su deposu\nKahve telvesi ve atık su için entegre büyük taban\nEspresso, Americano, Cappuccıno, Latte, Macchıato, Hot Milk/Cream\nMusluk suyu bağlantısı 3,5”\nRenkli TFT dokunmatik ekran\nÇift kahve ve süt çıkışı ve iki fincan latte için tek dokunuş\nBir seferde birden fazla fincan",
-    "image": "images/catalog/cafemarkt/8386bc036ac775fe.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "Çok daha yüksek verimlilik için çift pompa ve ikili ısıtma sistemi\n1 kg’lık büyük çekirdek haznesi\n6 L’lik büyük su deposu\nKahve telvesi ve atık su için entegre büyük taban\nEspresso, Americano, Cappuccıno, Latte, Macchıato, Hot Milk/Cream\nMusluk suyu bağlantısı 3,5”\nRenkli TFT dokunmatik ekran\nÇift kahve ve süt çıkışı ve iki fincan latte için tek dokunuş\nBir seferde birden fazla fincan",
-    "olculer": {
-      "genislik_mm": 511,
-      "derinlik_mm": 390,
-      "yukseklik_mm": 582
-    },
-    "olcu_etiket": "511×390×582 mm"
-  },
-  {
-    "category": "kahve-makineleri",
-    "brand": "By Kitchen",
-    "name": "By Kitchen BCM-PROLUX Otomatik Kahve Makinesi",
-    "price": "₺108.813,50 KDV dahil",
-    "specs": "By Kitchen BCM-PROLUX Otomatik Kahve Makinesi\nFiyat (KDV dahil): ₺108.813,50",
-    "images": [
-      "images/catalog/cafemarkt/f581c555a63f9323.jpg"
-    ],
-    "sku": "BCM.PROLUX",
-    "model": "BCM.PROLUX",
-    "fiyat_tl": 108813.5,
-    "kaynak_fiyat_listesi": "cafemarkt-plp",
-    "fiyat_kaynak": "cafemarkt",
-    "oem_brand": "By Kitchen",
-    "dept": "kahve",
-    "id": "by-kitchen__bcm-prolux",
-    "equsto_kod": "EQ-BYKITCHEN.BCM.PROLUX",
-    "marka_kodu": "BYKITCHEN",
-    "marka_urun_kodu": "BCM.PROLUX",
-    "urun_kategori": "Kahve",
-    "urun_alt_kategori": "Kahve",
-    "alt_kategori_1": "kahve",
-    "alt_kategori_2": "Kahve",
-    "kategori_yolu": [
-      "Kahve",
-      "kahve"
-    ],
-    "teknik_ozellikler": [
-      "Stok: BCM.PROLUX",
-      "Ağırlık: 18,5 kg",
-      "Güç: 2,7 kW-220 V, 50Hz",
-      "Çekirdek Hazne Kapasitesi: 1 kg",
-      "Makine Tipi: Süper Otomatik Makineler",
-      "Grup Sayısı: 1 Gruplu",
-      "Teknoloji: Tam Otomatik",
-      "Garanti Bilgisi: 1 Yıl",
-      "Elektrik voltaj: 220 V"
-    ],
-    "keywords": [
-      "By Kitchen",
-      "By Kitchen",
-      "BCM.PROLUX",
-      "116.BCM.PROLUX",
-      "By Kitchen BCM-PROLUX Otomatik Kahve Makinesi"
-    ],
-    "description": "7\" LCD dokunmatik ekran,\nAndroid sistem, daha işlevsel uygulama mevcut\n20’den fazla programlanabilir ve özelleştirilebilir içecek\nMarka tanıtımı ve reklamı için programlanabilir video\nBüyük 1000g çekirdek haznesi\nMusluk suyu bağlantısı ve isteğe bağlı 6 L su deposu\nAynı anda birden fazla ürün alma\nYüksek verimlilik için kahve ve süt/köpük aynı anda yapılabilir\nOpsiyonel drenaj borusu ve otomatik atık atma sistemi\nİsteğe bağlı ödeme sistemi\nKendi kendini yıkama özelliği\n2lt kapasiteli geniş posa çekmecesi",
-    "image": "images/catalog/cafemarkt/f581c555a63f9323.jpg",
-    "fiyat_bekleniyor": false,
-    "aciklama": "7\" LCD dokunmatik ekran,\nAndroid sistem, daha işlevsel uygulama mevcut\n20’den fazla programlanabilir ve özelleştirilebilir içecek\nMarka tanıtımı ve reklamı için programlanabilir video\nBüyük 1000g çekirdek haznesi\nMusluk suyu bağlantısı ve isteğe bağlı 6 L su deposu\nAynı anda birden fazla ürün alma\nYüksek verimlilik için kahve ve süt/köpük aynı anda yapılabilir\nOpsiyonel drenaj borusu ve otomatik atık atma sistemi\nİsteğe bağlı ödeme sistemi\nKendi kendini yıkama özelliği\n2lt kapasiteli geniş posa çekmecesi",
-    "olculer": {
-      "genislik_mm": 511,
-      "derinlik_mm": 390,
-      "yukseklik_mm": 582
-    },
-    "olcu_etiket": "511×390×582 mm"
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 25909
   },
   {
     "category": "kahve-makineleri",
@@ -55375,17 +54981,18 @@
     "sku": "FCM.K",
     "model": "FCM.K",
     "marka_urun_kodu": "FCM.K",
-    "price": "₺12.235,00 KDV dahil",
-    "fiyat_tl": 12235,
+    "price": "₺12.541,00 KDV dahil",
+    "fiyat_tl": 12541,
     "images": [],
     "image": "",
-    "specs": "1 adet 2.5 litrelik vakum yalıtımlı kahve konteyneri ile birlikte\n\nÜrün kodu: FCM-K",
+    "specs": "1 adet 2.5 litrelik vakum yalıtımlı kahve konteyneri ile birlikte\n\nÜrün kodu: FCM-K\nListe fiyatı (USD): 370\n%45 iskonto → satış USD: 203.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺10.451,00\nEqusto satış (KDV dahil): ₺12.541,00\nHavale / EFT: %2 indirim → ₺12.290,00\nKaynak: BYKITCHEN 2027 katalog s.21",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 370,
     "bykitchen_currency": "USD",
     "bykitchen_page": 21,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "fiyat_havale_tl": 12290
   },
   {
     "id": "gtech__gt-2m-tc",
