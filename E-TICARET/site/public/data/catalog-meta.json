@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-16T14-32-10",
-  "rebuiltAt": "2026-12-16T14:32:10.617Z",
-  "ekipmanlar": 16951,
+  "version": "2026-12-16T14-33-21",
+  "rebuiltAt": "2026-12-16T14:33:21.228Z",
+  "ekipmanlar": 16941,
   "withImage": 16709,
   "brands": 134,
   "deptCounts": {
@@ -20,7 +20,7 @@
     "servis": 515,
     "set-ustu-mutfak": 1510,
     "sogutma": 2423,
-    "sogutma.json": 48,
+    "sogutma.json": 38,
     "tasima": 173,
     "tezgah": 566,
     "yikama": 910,
@@ -30,5 +30,5 @@
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1292
+  "productsEnStale": 1282
 }

@@ -1,7 +1,7 @@
 {
   "source": "C:\\D Disk\\FİYAT LİSTELERİ\\BY KİTCHEN KATALOG 2027.pdf",
   "pages": 88,
-  "count": 211,
+  "count": 197,
   "pricing_note": "liste × 0.55 (%55 satış) + KDV %20",
   "products": [
     {
@@ -1307,104 +1307,6 @@
       "name_tr": "By Kitchen DVA.255.70.02 Tezgah Tipi Derin Dondurucu, 542 L",
       "page": 77,
       "liste_fiyat": 3920,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-184A-ABS",
-      "name_tr": "Brema CB-184A ABS Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 1690,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-184A",
-      "name_tr": "Brema CB-184A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 1800,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-249A",
-      "name_tr": "Brema CB-249A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 2110,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-416A",
-      "name_tr": "Brema CB-416A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 2550,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-640A",
-      "name_tr": "Brema CB-640A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 3680,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-955A",
-      "name_tr": "Brema CB-955A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 4090,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-1265A",
-      "name_tr": "Brema CB-1265A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 5300,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-1565A",
-      "name_tr": "Brema CB-1565A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 5490,
-      "currency": "EUR"
-    },
-    {
-      "model": "CB-300A",
-      "name_tr": "Brema CB-300A Küp Buz Makinesi",
-      "page": 83,
-      "liste_fiyat": 8450,
-      "currency": "EUR"
-    },
-    {
-      "model": "GB-902A",
-      "name_tr": "Brema GB-902A Kar Buz Makinesi",
-      "page": 84,
-      "liste_fiyat": 4550,
-      "currency": "EUR"
-    },
-    {
-      "model": "GB-1540A",
-      "name_tr": "Brema GB-1540A Kar Buz Makinesi",
-      "page": 84,
-      "liste_fiyat": 5490,
-      "currency": "EUR"
-    },
-    {
-      "model": "G-510A",
-      "name_tr": "Brema G-510A Kar Buz Makinesi",
-      "page": 84,
-      "liste_fiyat": 8750,
-      "currency": "EUR"
-    },
-    {
-      "model": "BIN-200",
-      "name_tr": "Brema BIN-200 Buz Makinesi Haznesi, 200 kg",
-      "page": 84,
-      "liste_fiyat": 2580,
-      "currency": "EUR"
-    },
-    {
-      "model": "BIN-350",
-      "name_tr": "Brema BIN-350 Buz Makinesi Haznesi, 350 kg",
-      "page": 84,
-      "liste_fiyat": 3590,
       "currency": "EUR"
     },
     {

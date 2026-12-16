@@ -303,6 +303,11 @@ async function main() {
       report.suspicious.push({ ...item, reason: "model-şüpheli" });
       continue;
     }
+    // Brema Kroom kataloğundan durur; Bykitchen listesinden eklenmez ve fiyatı ezilmez.
+    if (/^brema\b/i.test(item.name_tr || "")) {
+      report.skipped_brema = (report.skipped_brema || 0) + 1;
+      continue;
+    }
 
     const key = norm(item.model);
     catalogNorms.add(key);
