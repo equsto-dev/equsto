@@ -117745,7 +117745,8 @@
     "bykitchen_currency": "EUR",
     "bykitchen_page": 5,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 32056
+    "fiyat_havale_tl": 32056,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dpm-b",
@@ -117767,7 +117768,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 20596
+    "fiyat_havale_tl": 20596,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dkm-01",
@@ -117789,7 +117791,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 8,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 9966
+    "fiyat_havale_tl": 9966,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ddm-28",
@@ -117811,7 +117814,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 11,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 176055
+    "fiyat_havale_tl": 176055,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dmo-25",
@@ -117833,7 +117837,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 25,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 26242
+    "fiyat_havale_tl": 26242,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dhp-f",
@@ -117855,7 +117860,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 26,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 322214
+    "fiyat_havale_tl": 322214,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dasc-01",
@@ -117877,7 +117883,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 34,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 9966
+    "fiyat_havale_tl": 9966,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dasc-02",
@@ -117899,7 +117906,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 34,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 11295
+    "fiyat_havale_tl": 11295,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__deb-25",
@@ -117921,7 +117929,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 35,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 2989
+    "fiyat_havale_tl": 2989,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ib250ev",
@@ -117943,7 +117952,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 35,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 12290
+    "fiyat_havale_tl": 12290,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ib350tve",
@@ -117965,7 +117975,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 36,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 16277
+    "fiyat_havale_tl": 16277,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ib500av",
@@ -117987,7 +117998,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 36,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 19599
+    "fiyat_havale_tl": 19599,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-10",
@@ -118009,7 +118021,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 37,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 40194
+    "fiyat_havale_tl": 40194,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-20",
@@ -118031,7 +118044,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 37,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 59793
+    "fiyat_havale_tl": 59793,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-30",
@@ -118053,7 +118067,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 38,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 79391
+    "fiyat_havale_tl": 79391,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-40",
@@ -118075,7 +118090,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 38,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 87695
+    "fiyat_havale_tl": 87695,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-60",
@@ -118097,7 +118113,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 39,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 115931
+    "fiyat_havale_tl": 115931,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-10l",
@@ -118119,7 +118136,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 40,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 75405
+    "fiyat_havale_tl": 75405,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-20l",
@@ -118141,7 +118159,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 40,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 85371
+    "fiyat_havale_tl": 85371,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-30l",
@@ -118163,7 +118182,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 41,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 108291
+    "fiyat_havale_tl": 108291,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsh-40l",
@@ -118185,7 +118205,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 41,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 130215
+    "fiyat_havale_tl": 130215,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dm-10",
@@ -118207,7 +118228,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 42,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 36208
+    "fiyat_havale_tl": 36208,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dm-20",
@@ -118229,7 +118251,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 43,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 44512
+    "fiyat_havale_tl": 44512,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dm-30",
@@ -118251,7 +118274,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 43,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 54477
+    "fiyat_havale_tl": 54477,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ds1000",
@@ -118273,7 +118297,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 5315
+    "fiyat_havale_tl": 5315,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ds2000",
@@ -118295,7 +118320,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 4982
+    "fiyat_havale_tl": 4982,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__fs100",
@@ -118317,7 +118343,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 4318
+    "fiyat_havale_tl": 4318,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__sa010",
@@ -118339,7 +118366,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 44,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 3987
+    "fiyat_havale_tl": 3987,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__cvs101s",
@@ -118361,7 +118389,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 45,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 27238
+    "fiyat_havale_tl": 27238,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dgd-250d",
@@ -118383,7 +118412,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 47,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 66436
+    "fiyat_havale_tl": 66436,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dgd-300d",
@@ -118405,7 +118435,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 47,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 84706
+    "fiyat_havale_tl": 84706,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__hcs-300b",
@@ -118427,7 +118458,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 48,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 229204
+    "fiyat_havale_tl": 229204,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dem-300",
@@ -118449,7 +118481,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 165758
+    "fiyat_havale_tl": 165758,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dem-435",
@@ -118471,7 +118504,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 285675
+    "fiyat_havale_tl": 285675,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dem-500",
@@ -118493,7 +118527,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 50,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 295641
+    "fiyat_havale_tl": 295641,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dsa-03",
@@ -118515,7 +118550,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 52,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 9433
+    "fiyat_havale_tl": 9433,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dpddi-120",
@@ -118537,7 +118573,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 63,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 125232
+    "fiyat_havale_tl": 125232,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dpddi-90",
@@ -118559,7 +118596,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 63,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 110284
+    "fiyat_havale_tl": 110284,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__sfj-90",
@@ -118581,7 +118619,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 65,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 109287
+    "fiyat_havale_tl": 109287,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dbb-150p",
@@ -118603,7 +118642,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 69,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 39197
+    "fiyat_havale_tl": 39197,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dbb-350p",
@@ -118625,7 +118665,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 69,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 66303
+    "fiyat_havale_tl": 66303,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__wc-22b",
@@ -118647,7 +118688,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 71,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 49494
+    "fiyat_havale_tl": 49494,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dbm-1000d",
@@ -118669,7 +118711,8 @@
     "bykitchen_currency": "EUR",
     "bykitchen_page": 87,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 99371
+    "fiyat_havale_tl": 99371,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ded-38",
@@ -118691,7 +118734,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 49,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 43848
+    "fiyat_havale_tl": 43848,
+    "dept": "hazirlik.json"
   },
   {
     "id": "kitchenaid__5kpmseob",
@@ -127714,7 +127758,8 @@
     "bykitchen_liste": 620,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dpm-ka",
@@ -127736,7 +127781,8 @@
     "bykitchen_liste": 980,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dpm-sa",
@@ -127758,7 +127804,8 @@
     "bykitchen_liste": 980,
     "bykitchen_currency": "USD",
     "bykitchen_page": 7,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__ddkb-t",
@@ -127780,7 +127827,8 @@
     "bykitchen_liste": 57,
     "bykitchen_currency": "USD",
     "bykitchen_page": 51,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dva-150-80-01-psy",
@@ -127802,7 +127850,8 @@
     "bykitchen_liste": 3420,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 75,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dva-200-80-01-psy",
@@ -127824,7 +127873,8 @@
     "bykitchen_liste": 4200,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 75,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__db-330h",
@@ -127846,7 +127896,8 @@
     "bykitchen_liste": 0.67,
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__db-330s",
@@ -127868,7 +127919,8 @@
     "bykitchen_liste": 0.67,
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__db-375",
@@ -127890,7 +127942,8 @@
     "bykitchen_liste": 0.67,
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__db-500",
@@ -127912,7 +127965,8 @@
     "bykitchen_liste": 0.67,
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dtm-6",
@@ -127931,7 +127985,8 @@
     "specs": "By Kitchen DTM-6 Çay Makinesi, 6 L\nÜrün kodu: DTM-6\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 22
+    "bykitchen_page": 22,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dtm-10",
@@ -127950,7 +128005,8 @@
     "specs": "By Kitchen DTM-10 Çay Makinesi, 10 L\nÜrün kodu: DTM-10\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 22
+    "bykitchen_page": 22,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dtm-20",
@@ -127969,7 +128025,8 @@
     "specs": "By Kitchen DTM-20 Çay Makinesi, 20 L\nÜrün kodu: DTM-20\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 22
+    "bykitchen_page": 22,
+    "dept": "hazirlik.json"
   },
   {
     "id": "by-kitchen__dtm-30",
@@ -127988,7 +128045,8 @@
     "specs": "By Kitchen DTM-30 Çay Makinesi, 30 L\nÜrün kodu: DTM-30\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 22
+    "bykitchen_page": 22,
+    "dept": "hazirlik.json"
   },
   {
     "category": "hazirlik",

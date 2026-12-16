@@ -333,16 +333,17 @@ async function main() {
         };
         const deptFile = guessDeptFile(item);
         if (!DRY) {
-          if (!files[deptFile]) files[deptFile] = [];
-          files[deptFile].push(row);
-          byNorm.set(key, { file: deptFile, index: files[deptFile].length - 1, row });
-          dirtyFiles.add(deptFile);
-        }
-        report.added.push({
-          id: row.id,
-          model: item.model,
-          page: item.page,
-          liste: null,
+        if (!files[deptFile]) files[deptFile] = [];
+        row.dept = deptFile.replace(/\.json$/, "");
+        files[deptFile].push(row);
+        byNorm.set(key, { file: deptFile, index: files[deptFile].length - 1, row });
+        dirtyFiles.add(deptFile);
+      }
+      report.added.push({
+        id: row.id,
+        model: item.model,
+        page: item.page,
+        liste: null,
           currency: "",
           fiyat_tl: null,
           dept: deptFile,
@@ -382,6 +383,7 @@ async function main() {
       const row = makeNewRow(item, px);
       if (!DRY) {
         if (!files[deptFile]) files[deptFile] = [];
+        row.dept = deptFile.replace(/\.json$/, "");
         files[deptFile].push(row);
         byNorm.set(key, { file: deptFile, index: files[deptFile].length - 1, row });
         dirtyFiles.add(deptFile);

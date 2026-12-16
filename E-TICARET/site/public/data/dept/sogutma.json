@@ -145171,7 +145171,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 96332
+    "fiyat_havale_tl": 96332,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-125",
@@ -145193,7 +145194,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 35875
+    "fiyat_havale_tl": 35875,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-70",
@@ -145215,7 +145217,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 21591
+    "fiyat_havale_tl": 21591,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-95",
@@ -145237,7 +145240,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 29564
+    "fiyat_havale_tl": 29564,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-120",
@@ -145259,7 +145263,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 36539
+    "fiyat_havale_tl": 36539,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-160",
@@ -145281,7 +145286,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 42851
+    "fiyat_havale_tl": 42851,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dbt-202",
@@ -145303,7 +145309,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 65772
+    "fiyat_havale_tl": 65772,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dst-09",
@@ -145325,7 +145332,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 58,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 55806
+    "fiyat_havale_tl": 55806,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dts-104l",
@@ -145347,7 +145355,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 58132
+    "fiyat_havale_tl": 58132,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dts-64l",
@@ -145369,7 +145378,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 51820
+    "fiyat_havale_tl": 51820,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dts-84l",
@@ -145391,7 +145401,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 56138
+    "fiyat_havale_tl": 56138,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dst-58",
@@ -145413,7 +145424,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 41855
+    "fiyat_havale_tl": 41855,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dst-78",
@@ -145435,7 +145447,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 42519
+    "fiyat_havale_tl": 42519,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dst-98",
@@ -145457,7 +145470,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 46106
+    "fiyat_havale_tl": 46106,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__pd-115",
@@ -145479,7 +145493,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 72,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 46838
+    "fiyat_havale_tl": 46838,
+    "dept": "sogutma.json"
   },
   {
     "id": "gastrotech__cgl3",
@@ -155049,7 +155064,8 @@
     "bykitchen_liste": 1890,
     "bykitchen_currency": "USD",
     "bykitchen_page": 58,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dst-06-02",
@@ -155071,7 +155087,8 @@
     "bykitchen_liste": 1930,
     "bykitchen_currency": "USD",
     "bykitchen_page": 57,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__private-ice",
@@ -155093,7 +155110,8 @@
     "bykitchen_liste": 550,
     "bykitchen_currency": "USD",
     "bykitchen_page": 81,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__by-370k-s",
@@ -155115,7 +155133,8 @@
     "bykitchen_liste": 865,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 70,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__by-yd400-p",
@@ -155137,7 +155156,8 @@
     "bykitchen_liste": 956,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 78,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__by-yd500-p",
@@ -155159,7 +155179,8 @@
     "bykitchen_liste": 1047,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 79,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__by-yd600-p",
@@ -155181,7 +155202,8 @@
     "bykitchen_liste": 1245,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 80,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-150-60-01",
@@ -155203,7 +155225,8 @@
     "bykitchen_liste": 2370,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-200-60-01",
@@ -155225,7 +155248,8 @@
     "bykitchen_liste": 2745,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-255-60-01",
@@ -155247,7 +155271,8 @@
     "bykitchen_liste": 3510,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-150-70-01",
@@ -155269,7 +155294,8 @@
     "bykitchen_liste": 2485,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-200-70-01",
@@ -155291,7 +155317,8 @@
     "bykitchen_liste": 2920,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-255-70-01",
@@ -155313,7 +155340,8 @@
     "bykitchen_liste": 3685,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-70-80-01",
@@ -155335,7 +155363,8 @@
     "bykitchen_liste": 2790,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 74,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-140-80-01",
@@ -155357,7 +155386,8 @@
     "bykitchen_liste": 3725,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 74,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-70-80-02",
@@ -155379,7 +155409,8 @@
     "bykitchen_liste": 3300,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 76,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-140-80-02",
@@ -155401,7 +155432,8 @@
     "bykitchen_liste": 4440,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 76,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-150-60-02",
@@ -155423,7 +155455,8 @@
     "bykitchen_liste": 2870,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-200-60-02",
@@ -155445,7 +155478,8 @@
     "bykitchen_liste": 3205,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-255-60-02",
@@ -155467,7 +155501,8 @@
     "bykitchen_liste": 3860,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-150-70-02",
@@ -155489,7 +155524,8 @@
     "bykitchen_liste": 2930,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-200-70-02",
@@ -155511,7 +155547,8 @@
     "bykitchen_liste": 3260,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__dva-255-70-02",
@@ -155533,7 +155570,8 @@
     "bykitchen_liste": 3920,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-184a-abs",
@@ -155555,7 +155593,8 @@
     "bykitchen_liste": 1690,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-184a",
@@ -155577,7 +155616,8 @@
     "bykitchen_liste": 1800,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-249a",
@@ -155599,7 +155639,8 @@
     "bykitchen_liste": 2110,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-416a",
@@ -155621,7 +155662,8 @@
     "bykitchen_liste": 2550,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-640a",
@@ -155643,7 +155685,8 @@
     "bykitchen_liste": 3680,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-955a",
@@ -155665,7 +155708,8 @@
     "bykitchen_liste": 4090,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-1565a",
@@ -155687,7 +155731,8 @@
     "bykitchen_liste": 5490,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__cb-300a",
@@ -155709,7 +155754,8 @@
     "bykitchen_liste": 8450,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 83,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__gb-902a",
@@ -155731,7 +155777,8 @@
     "bykitchen_liste": 4550,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 84,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__gb-1540a",
@@ -155753,7 +155800,8 @@
     "bykitchen_liste": 5490,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 84,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "sogutma.json"
   },
   {
     "id": "by-kitchen__diamond-1",

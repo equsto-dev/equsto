@@ -273978,7 +273978,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 29,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 164429
+    "fiyat_havale_tl": 164429,
+    "dept": "pisirme.json"
   },
   {
     "id": "by-kitchen__dttf-466",
@@ -274000,7 +274001,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 29,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 197646
+    "fiyat_havale_tl": 197646,
+    "dept": "pisirme.json"
   },
   {
     "id": "by-kitchen__ddp-10",
@@ -274022,7 +274024,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 30,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 295641
+    "fiyat_havale_tl": 295641,
+    "dept": "pisirme.json"
   },
   {
     "id": "gastrotech__maestro202e",
@@ -312183,6 +312186,7 @@
     "bykitchen_liste": 1990,
     "bykitchen_currency": "USD",
     "bykitchen_page": 27,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "pisirme.json"
   }
 ]

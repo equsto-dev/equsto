@@ -53070,7 +53070,8 @@
     "bykitchen_currency": "USD",
     "bykitchen_page": 21,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 12290
+    "fiyat_havale_tl": 12290,
+    "dept": "kahve.json"
   },
   {
     "id": "gtech__gt-2m-tc",
@@ -56305,7 +56306,8 @@
     "bykitchen_liste": 500,
     "bykitchen_currency": "USD",
     "bykitchen_page": 14,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__barista-one",
@@ -56327,7 +56329,8 @@
     "bykitchen_liste": 1660,
     "bykitchen_currency": "USD",
     "bykitchen_page": 17,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__barista-duo",
@@ -56349,7 +56352,8 @@
     "bykitchen_liste": 990,
     "bykitchen_currency": "USD",
     "bykitchen_page": 17,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__dmt",
@@ -56371,7 +56375,8 @@
     "bykitchen_liste": 26,
     "bykitchen_currency": "USD",
     "bykitchen_page": 16,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__dei",
@@ -56393,7 +56398,8 @@
     "bykitchen_liste": 36,
     "bykitchen_currency": "USD",
     "bykitchen_page": 16,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__dct",
@@ -56415,7 +56421,8 @@
     "bykitchen_liste": 40,
     "bykitchen_currency": "USD",
     "bykitchen_page": 16,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__ddt",
@@ -56437,7 +56444,8 @@
     "bykitchen_liste": 30,
     "bykitchen_currency": "USD",
     "bykitchen_page": 16,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__kpc",
@@ -56459,7 +56467,8 @@
     "bykitchen_liste": 100,
     "bykitchen_currency": "USD",
     "bykitchen_page": 16,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__cunill-tron",
@@ -56481,7 +56490,8 @@
     "bykitchen_liste": 648,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 14,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__cunill-space-tron",
@@ -56503,7 +56513,8 @@
     "bykitchen_liste": 780,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 14,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__es100-b",
@@ -56525,7 +56536,8 @@
     "bykitchen_liste": 4690,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 18,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__es100-s",
@@ -56547,7 +56559,8 @@
     "bykitchen_liste": 4690,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 18,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__es100-3-b",
@@ -56569,7 +56582,8 @@
     "bykitchen_liste": 6200,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 18,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   },
   {
     "id": "by-kitchen__es100-3-s",
@@ -56591,6 +56605,7 @@
     "bykitchen_liste": 6200,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 18,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "kahve.json"
   }
 ]

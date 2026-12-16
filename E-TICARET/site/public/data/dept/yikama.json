@@ -64428,7 +64428,8 @@
     "bykitchen_currency": "EUR",
     "bykitchen_page": 85,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 7479
+    "fiyat_havale_tl": 7479,
+    "dept": "yikama.json"
   },
   {
     "id": "by-kitchen__dby-500d",
@@ -64450,7 +64451,8 @@
     "bykitchen_currency": "EUR",
     "bykitchen_page": 87,
     "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 62329
+    "fiyat_havale_tl": 62329,
+    "dept": "yikama.json"
   },
   {
     "id": "kefkat__fagor__co-350",
@@ -65455,7 +65457,8 @@
     "bykitchen_liste": 190,
     "bykitchen_currency": "USD",
     "bykitchen_page": 86,
-    "bykitchen_satis_oran": 0.55
+    "bykitchen_satis_oran": 0.55,
+    "dept": "yikama.json"
   },
   {
     "id": "by-kitchen__dhy-01",
@@ -65474,7 +65477,8 @@
     "specs": "By Kitchen DHY-01 Ön Yıkama Hortumu, 6 m\nÜrün kodu: DHY-01\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 85
+    "bykitchen_page": 85,
+    "dept": "yikama.json"
   },
   {
     "id": "by-kitchen__dhy-02",
@@ -65493,7 +65497,8 @@
     "specs": "By Kitchen DHY-02 Ön Yıkama Hortumu, 10 m\nÜrün kodu: DHY-02\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 85
+    "bykitchen_page": 85,
+    "dept": "yikama.json"
   },
   {
     "id": "by-kitchen__dhy-03",
@@ -65512,6 +65517,7 @@
     "specs": "By Kitchen DHY-03 Ön Yıkama Hortumu, 15 m\nÜrün kodu: DHY-03\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
-    "bykitchen_page": 85
+    "bykitchen_page": 85,
+    "dept": "yikama.json"
   }
 ]
