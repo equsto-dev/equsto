@@ -312162,5 +312162,27 @@
       "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını"
     ],
     "specs": "Dirmak DFM 06 Dijital Elektrikli Konveksiyonlu Pastane Fırını\n\nDirmak DFM serisi elektrikli konveksiyonlu pastane fırını: pastane ve fırın ürünlerinde homojen ısı dağılımı ile eşit pişirme.\n\nÜrün kodu: DFM.06\nÖlçüler (G×D×Y): 945×860×815 mm\nAğırlık: 115 kg"
+  },
+  {
+    "id": "by-kitchen__byk-pfe-4",
+    "equsto_kod": "EQ-BYKITCHEN.BYK.PFE.4",
+    "marka_kodu": "BYKITCHEN",
+    "brand": "By Kitchen",
+    "name": "By Kitchen BYK.PFE-4 Pişirici",
+    "sku": "BYK.PFE.4",
+    "model": "BYK.PFE.4",
+    "marka_urun_kodu": "BYK.PFE.4",
+    "price": "₺67.453,00 KDV dahil",
+    "fiyat_tl": 67453,
+    "fiyat_havale_tl": 66104,
+    "images": [],
+    "image": "",
+    "specs": "By Kitchen BYK.PFE-4 Pişirici\n\nÜrün kodu: BYK.PFE-4\nListe fiyatı (USD): 1990\n%55 satış fiyatı USD: 1094.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺56.211,00\nEqusto satış (KDV dahil): ₺67.453,00\nHavale / EFT: %2 indirim → ₺66.104,00\nKaynak: BYKITCHEN 2027 katalog s.27",
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_liste": 1990,
+    "bykitchen_currency": "USD",
+    "bykitchen_page": 27,
+    "bykitchen_satis_oran": 0.55
   }
 ]

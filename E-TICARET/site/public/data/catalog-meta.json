@@ -1,15 +1,15 @@
 {
-  "version": "2026-12-16T14-11-56",
-  "rebuiltAt": "2026-12-16T14:11:56.533Z",
-  "ekipmanlar": 16879,
+  "version": "2026-12-16T14-25-47",
+  "rebuiltAt": "2026-12-16T14:25:47.314Z",
+  "ekipmanlar": 16951,
   "withImage": 16709,
   "brands": 134,
   "deptCounts": {
     "araba": 92,
     "davlumbaz": 228,
     "dolap": 793,
-    "hazirlik": 2157,
-    "unknown": 67,
+    "hazirlik": 2159,
+    "unknown": 131,
     "icecek": 563,
     "istif": 284,
     "kahve": 968,
@@ -17,7 +17,7 @@
     "pisirme": 4869,
     "servis": 515,
     "set-ustu-mutfak": 1510,
-    "sogutma": 2417,
+    "sogutma": 2423,
     "tasima": 173,
     "tezgah": 566,
     "yikama": 910
@@ -26,5 +26,5 @@
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1220
+  "productsEnStale": 1292
 }

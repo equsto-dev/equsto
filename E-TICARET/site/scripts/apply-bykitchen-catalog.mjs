@@ -1,8 +1,7 @@
 /**
  * BYKITCHEN 2027 katalog → Equsto dept güncelle / ekle.
  *
- * Fiyat: liste × 0.55 (%45 iskonto) → TCMB USD/EUR → +KDV %20
- * (Kullanıcı: "%55 iskonto var; satışa %45 iskonto + KDV yaz")
+ * Fiyat: liste × 0.55 (%55 satış) → TCMB USD/EUR → +KDV %20
  *
  *   node scripts/apply-bykitchen-catalog.mjs --dry-run
  *   node scripts/apply-bykitchen-catalog.mjs
@@ -19,7 +18,7 @@ const REPORT = path.join(ROOT, "scripts/data/bykitchen/bykitchen-apply-report.js
 const REPORT_MD = path.join(ROOT, "scripts/data/bykitchen/bykitchen-apply-report.md");
 
 const KDV = 20;
-const SATIS_ORAN = 0.55; // %45 iskonto
+const SATIS_ORAN = 0.55; // liste fiyatının %55'i, üzerine KDV
 const DRY = process.argv.includes("--dry-run");
 /** Katalogda yok ama sitede kalacak model (kullanıcı kararı). */
 const KEEP_NORMS = new Set(["DHC3"]);
@@ -116,7 +115,7 @@ function loadDept() {
   /** @type {Map<string, {file:string, index:number, row:any}>} */
   const byNorm = new Map();
   const files = {};
-  for (const f of fs.readdirSync(DEPT_DIR).filter((x) => x.endsWith(".json"))) {
+  for (const f of fs.readdirSync(DEPT_DIR).filter((x) => x.endsWith(".json") && !x.includes("_items"))) {
     const rows = JSON.parse(fs.readFileSync(path.join(DEPT_DIR, f), "utf8"));
     if (!Array.isArray(rows)) continue;
     files[f] = rows;
@@ -134,7 +133,7 @@ function loadDept() {
 
 function guessDeptFile(item) {
   const name = `${item.name_tr || ""} ${item.model || ""}`.toLowerCase();
-  if (/buz|soğuk|dolap|teşhir|şarap|dondurucu|freezer|ice/.test(name)) return "sogutma.json";
+  if (/buz|soğ|dolap|teşhir|şarap|dondurucu|freezer|ice|pasta/.test(name)) return "sogutma.json";
   if (/bulaşık|yika|rinser|duş|hortum|djr|ddb/.test(name)) return "yikama.json";
   if (/kahve|espresso|tamper|filtre|değirmen|degirmen/.test(name)) return "kahve.json";
   if (/ocak|fırın|fritöz|ızgara|pişir|dog|roller|çikolata/.test(name)) return "pisirme.json";
@@ -147,7 +146,7 @@ function buildSpecs(item, px) {
     "",
     `Ürün kodu: ${item.model}`,
     `Liste fiyatı (${px.currency}): ${px.liste}`,
-    `%45 iskonto → satış ${px.currency}: ${px.satis_fx}`,
+    `%55 satış fiyatı ${px.currency}: ${px.satis_fx}`,
     `Kur (${px.currency}/TRY): ${px.kur}`,
     `Equsto satış (KDV hariç): ${fmtTry(px.satis_tl_net)}`,
     `Equsto satış (KDV dahil): ${fmtTry(px.fiyat_tl)}`,
@@ -236,6 +235,23 @@ async function main() {
     return hits;
   }
 
+  function findManufacturerHits(key) {
+    const hits = [];
+    const seen = new Set();
+    for (const [file, rows] of Object.entries(files)) {
+      rows.forEach((row, index) => {
+        if (isByKitchenRow(row)) return;
+        const blob = `${row.brand || ""} ${row.name || ""}`;
+        if (!/brema|kroom|krom mutfak|magister|cunill/i.test(blob)) return;
+        const keys = [row.sku, row.model, row.marka_urun_kodu].map((k) => norm(k)).filter(Boolean);
+        if (!keys.includes(key) || seen.has(row.id)) return;
+        seen.add(row.id);
+        hits.push({ file, index, row });
+      });
+    }
+    return hits;
+  }
+
   function applyToRow(row, item, px, file) {
     if (row.fiyat_kilit) {
       report.locked_skip.push({
@@ -292,12 +308,76 @@ async function main() {
     catalogNorms.add(key);
     for (const a of MODEL_ALIASES[key] || []) catalogNorms.add(a);
 
+    if (item.fiyat_yok) {
+      const hits = findHits(key);
+      if (!hits.length) {
+        const sku = skuFromModel(item.model);
+        const row = {
+          id: slugId(item.model),
+          equsto_kod: `EQ-BYKITCHEN.${sku}`,
+          marka_kodu: "BYKITCHEN",
+          brand: "By Kitchen",
+          name: item.name_tr || `By Kitchen ${item.model}`,
+          sku,
+          model: sku,
+          marka_urun_kodu: sku,
+          price: "Fiyat sorunuz",
+          fiyat_tl: null,
+          fiyat_bekleniyor: true,
+          images: [],
+          image: "",
+          specs: `${item.name_tr || item.model}\nÜrün kodu: ${item.model}\nKaynak: BYKITCHEN 2027 katalog s.${item.page}\nListe fiyatı katalogda yok.`,
+          fiyat_kaynak: "bykitchen-2027-catalog",
+          kaynak_fiyat_listesi: "BYKITCHEN 2027",
+          bykitchen_page: item.page,
+        };
+        const deptFile = guessDeptFile(item);
+        if (!DRY) {
+          if (!files[deptFile]) files[deptFile] = [];
+          files[deptFile].push(row);
+          byNorm.set(key, { file: deptFile, index: files[deptFile].length - 1, row });
+          dirtyFiles.add(deptFile);
+        }
+        report.added.push({
+          id: row.id,
+          model: item.model,
+          page: item.page,
+          liste: null,
+          currency: "",
+          fiyat_tl: null,
+          dept: deptFile,
+          name: row.name,
+        });
+      }
+      continue;
+    }
+
     const px = computePrice(item, rates);
     const hits = findHits(key);
+    const mfrHits = findManufacturerHits(key);
+    for (const hit of mfrHits) applyToRow(hit.row, item, px, hit.file);
 
-    if (hits.length) {
+    if (hits.length && mfrHits.length) {
+      for (const hit of hits) {
+        const imgs = hit.row.images || [];
+        if (!imgs.length && !hit.row.image) {
+          report.removed.push({
+            id: hit.row.id,
+            sku: hit.row.sku || "",
+            name: hit.row.name || "",
+            fiyat_tl: hit.row.fiyat_tl,
+            file: hit.file,
+            reason: "aynı model mevcut kartta",
+          });
+          hit.row.__drop = true;
+          dirtyFiles.add(hit.file);
+        } else {
+          applyToRow(hit.row, item, px, hit.file);
+        }
+      }
+    } else if (hits.length) {
       for (const hit of hits) applyToRow(hit.row, item, px, hit.file);
-    } else {
+    } else if (!mfrHits.length) {
       const deptFile = guessDeptFile(item);
       const row = makeNewRow(item, px);
       if (!DRY) {
@@ -323,6 +403,7 @@ async function main() {
   for (const [file, rows] of Object.entries(files)) {
     const next = [];
     for (const row of rows) {
+      if (row.__drop) continue;
       if (!isByKitchenRow(row)) {
         next.push(row);
         continue;
@@ -363,7 +444,7 @@ async function main() {
   md.push(`# BYKITCHEN 2027 apply ${DRY ? "(DRY-RUN)" : ""}`);
   md.push("");
   md.push(`- Kur USD: **${rates.usdTry}** | EUR: **${rates.eurTry}**`);
-  md.push(`- Formül: liste × **0.55** (%45 iskonto) + KDV %20`);
+  md.push(`- Formül: liste × **0.55** (%55 satış) + KDV %20`);
   md.push(`- Katalog: **${report.catalog_count}** | Güncellenen: **${report.updated.length}** | Yeni: **${report.added.length}** | Aynı: **${report.unchanged.length}**`);
   md.push(`- Kilitli atlanan: **${report.locked_skip.length}** | Katalogda yok, silinen: **${report.removed.length}** (DHC-3 tutuldu) | Şüpheli atlanan: **${report.suspicious.length}**`);
   md.push("");
@@ -377,7 +458,7 @@ async function main() {
   md.push("## Yeni ürünler");
   for (const a of report.added) {
     md.push(
-      `- \`${a.id}\` ${a.model} s.${a.page}: **₺${a.fiyat_tl.toLocaleString("tr-TR")}** (${a.liste} ${a.currency}) — ${a.name} → ${a.dept}`,
+      `- \`${a.id}\` ${a.model} s.${a.page}: **${a.fiyat_tl == null ? "fiyat yok" : `₺${a.fiyat_tl.toLocaleString("tr-TR")}`}** (${a.liste ?? "—"} ${a.currency}) — ${a.name} → ${a.dept}`,
     );
   }
   if (report.locked_skip.length) {

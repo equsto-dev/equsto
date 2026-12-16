@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T14:07:17.686Z",
+  "at": "2026-12-16T14:25:33.019Z",
   "dry": false,
   "rates": {
     "eurTry": 55.0663,
@@ -9,2924 +9,1159 @@
     "fallback": false
   },
   "pricing": "liste × 0.55 + KDV %20",
-  "catalog_count": 135,
+  "catalog_count": 211,
   "updated": [
+    {
+      "id": "brema__cb-1265a",
+      "model": "CB-1265A",
+      "page": 83,
+      "liste": 5300,
+      "currency": "EUR",
+      "old_tl": 158663.2,
+      "new_tl": 192622,
+      "delta": 33958.79999999999
+    },
+    {
+      "id": "brema__G_510_A",
+      "model": "G-510A",
+      "page": 84,
+      "liste": 8750,
+      "currency": "EUR",
+      "old_tl": 305766,
+      "new_tl": 318008,
+      "delta": 12242
+    },
+    {
+      "id": "krom-mutfak-san-tic-a__bre-g510a",
+      "model": "G-510A",
+      "page": 84,
+      "liste": 8750,
+      "currency": "EUR",
+      "old_tl": 305766,
+      "new_tl": 318008,
+      "delta": 12242
+    },
+    {
+      "id": "brema__BIN_200",
+      "model": "BIN-200",
+      "page": 84,
+      "liste": 2580,
+      "currency": "EUR",
+      "old_tl": 82082,
+      "new_tl": 93767,
+      "delta": 11685
+    },
+    {
+      "id": "krom-mutfak-san-tic-a__bre-bin200",
+      "model": "BIN-200",
+      "page": 84,
+      "liste": 2580,
+      "currency": "EUR",
+      "old_tl": 82082,
+      "new_tl": 93767,
+      "delta": 11685
+    },
+    {
+      "id": "brema__BIN_350",
+      "model": "BIN-350",
+      "page": 84,
+      "liste": 3590,
+      "currency": "EUR",
+      "old_tl": 119497,
+      "new_tl": 130474,
+      "delta": 10977
+    },
+    {
+      "id": "krom-mutfak-san-tic-a__bre-bin350",
+      "model": "BIN-350",
+      "page": 84,
+      "liste": 3590,
+      "currency": "EUR",
+      "old_tl": 119497,
+      "new_tl": 130474,
+      "delta": 10977
+    }
+  ],
+  "added": [],
+  "unchanged": [
     {
       "id": "by-kitchen__silencer-00",
       "model": "SILENCER",
-      "page": 4,
-      "liste": 499,
-      "currency": "USD",
-      "old_tl": 16500,
-      "new_tl": 16914,
-      "delta": 414
+      "fiyat_tl": 16914
     },
     {
       "id": "by-kitchen__silencer-pro-gr",
       "model": "SILENCER.PRO",
-      "page": 4,
-      "liste": 778,
-      "currency": "USD",
-      "old_tl": 25726,
-      "new_tl": 26371,
-      "delta": 645
+      "fiyat_tl": 26371
     },
     {
       "id": "by-kitchen__silencer-pro-khz",
       "model": "SILENCER.PRO",
-      "page": 4,
-      "liste": 778,
-      "currency": "USD",
-      "old_tl": 25726,
-      "new_tl": 26371,
-      "delta": 645
+      "fiyat_tl": 26371
     },
     {
       "id": "by-kitchen__silencer-pro-wh",
       "model": "SILENCER.PRO",
-      "page": 4,
-      "liste": 778,
-      "currency": "USD",
-      "old_tl": 25726,
-      "new_tl": 26371,
-      "delta": 645
+      "fiyat_tl": 26371
     },
     {
       "id": "by-kitchen__vortex-00",
       "model": "VORTEX-S",
-      "page": 4,
-      "liste": 244,
-      "currency": "USD",
-      "old_tl": 8069,
-      "new_tl": 8270,
-      "delta": 201
+      "fiyat_tl": 8270
     },
     {
       "id": "by-kitchen__blm-22d",
       "model": "BLM-22D",
-      "page": 5,
-      "liste": 900,
-      "currency": "EUR",
-      "old_tl": 33468,
-      "new_tl": 32710,
-      "delta": -758
+      "fiyat_tl": 32710
     },
     {
       "id": "by-kitchen__dbk",
       "model": "DBK",
-      "page": 5,
-      "liste": 210,
-      "currency": "USD",
-      "old_tl": 6944,
-      "new_tl": 7118,
-      "delta": 174
+      "fiyat_tl": 7118
     },
     {
       "id": "by-kitchen__dbm-01",
       "model": "DBM-01",
-      "page": 5,
-      "liste": 260,
-      "currency": "USD",
-      "old_tl": 8597,
-      "new_tl": 8813,
-      "delta": 216
+      "fiyat_tl": 8813
     },
     {
       "id": "by-kitchen__dph-01",
       "model": "DPH-01",
-      "page": 6,
-      "liste": 999,
-      "currency": "USD",
-      "old_tl": 33034,
-      "new_tl": 33862,
-      "delta": 828
+      "fiyat_tl": 33862
     },
     {
       "id": "by-kitchen__dph-f",
       "model": "DPH-F",
-      "page": 6,
-      "liste": 180,
-      "currency": "USD",
-      "old_tl": 5952,
-      "new_tl": 6101,
-      "delta": 149
+      "fiyat_tl": 6101
     },
     {
       "id": "by-kitchen__dph-s",
       "model": "DPH-S",
-      "page": 6,
-      "liste": 520,
-      "currency": "USD",
-      "old_tl": 17195,
-      "new_tl": 17626,
-      "delta": 431
+      "fiyat_tl": 17626
     },
     {
       "id": "by-kitchen__dps-m01",
       "model": "DPS-M01",
-      "page": 6,
-      "liste": 240,
-      "currency": "USD",
-      "old_tl": 7936,
-      "new_tl": 8135,
-      "delta": 199
+      "fiyat_tl": 8135
     },
     {
       "id": "by-kitchen__dpm-b",
       "model": "DPM-B",
-      "page": 7,
-      "liste": 620,
-      "currency": "USD",
-      "old_tl": 20501,
-      "new_tl": 21016,
-      "delta": 515
+      "fiyat_tl": 21016
     },
     {
       "id": "by-kitchen__dkm-01",
       "model": "DKM-01",
-      "page": 8,
-      "liste": 300,
-      "currency": "USD",
-      "old_tl": 9920,
-      "new_tl": 10169,
-      "delta": 249
+      "fiyat_tl": 10169
     },
     {
       "id": "by-kitchen__dmps-01",
       "model": "DMPS-01",
-      "page": 8,
-      "liste": 134,
-      "currency": "USD",
-      "old_tl": 4430,
-      "new_tl": 4542,
-      "delta": 112
+      "fiyat_tl": 4542
     },
     {
       "id": "by-kitchen__dns-01",
       "model": "DNS-01",
-      "page": 8,
-      "liste": 360,
-      "currency": "USD",
-      "old_tl": 11904,
-      "new_tl": 12203,
-      "delta": 299
+      "fiyat_tl": 12203
     },
     {
       "id": "by-kitchen__dop-20",
       "model": "DOP-20",
-      "page": 9,
-      "liste": 1900,
-      "currency": "USD",
-      "old_tl": 62827,
-      "new_tl": 64403,
-      "delta": 1576
+      "fiyat_tl": 64403
     },
     {
       "id": "by-kitchen__dop-20m",
       "model": "DOP-20M",
-      "page": 9,
-      "liste": 2080,
-      "currency": "USD",
-      "old_tl": 68779,
-      "new_tl": 70504,
-      "delta": 1725
+      "fiyat_tl": 70504
     },
     {
       "id": "by-kitchen__dol-80",
       "model": "DOL-80",
-      "page": 10,
-      "liste": 2020,
-      "currency": "USD",
-      "old_tl": 66794,
-      "new_tl": 68470,
-      "delta": 1676
+      "fiyat_tl": 68470
     },
     {
       "id": "by-kitchen__dop-20mp",
       "model": "DOP-20MP",
-      "page": 10,
-      "liste": 2920,
-      "currency": "USD",
-      "old_tl": 96554,
-      "new_tl": 98976,
-      "delta": 2422
+      "fiyat_tl": 98976
     },
     {
       "id": "by-kitchen__ddm-16",
       "model": "DDM-16",
-      "page": 11,
-      "liste": 2900,
-      "currency": "USD",
-      "old_tl": 95893,
-      "new_tl": 98298,
-      "delta": 2405
+      "fiyat_tl": 98298
     },
     {
       "id": "by-kitchen__ddm-28",
       "model": "DDM-28",
-      "page": 11,
-      "liste": 5300,
-      "currency": "USD",
-      "old_tl": 175253,
-      "new_tl": 179648,
-      "delta": 4395
+      "fiyat_tl": 179648
     },
     {
       "id": "by-kitchen__dhc-6",
       "model": "DHC-6",
-      "page": 12,
-      "liste": 390,
-      "currency": "USD",
-      "old_tl": 12896,
-      "new_tl": 13219,
-      "delta": 323
+      "fiyat_tl": 13219
     },
     {
       "id": "by-kitchen__bot-b",
       "model": "BOT-B",
-      "page": 15,
-      "liste": 780,
-      "currency": "USD",
-      "old_tl": 25792,
-      "new_tl": 26438,
-      "delta": 646
+      "fiyat_tl": 26438
     },
     {
       "id": "by-kitchen__bot-s",
       "model": "BOT-S",
-      "page": 15,
-      "liste": 780,
-      "currency": "USD",
-      "old_tl": 25792,
-      "new_tl": 26438,
-      "delta": 646
+      "fiyat_tl": 26438
     },
     {
       "id": "by-kitchen__dsd-01",
       "model": "DSD-01",
-      "page": 19,
-      "liste": 390,
-      "currency": "USD",
-      "old_tl": 12902,
-      "new_tl": 13219,
-      "delta": 317
+      "fiyat_tl": 13219
     },
     {
       "id": "by-kitchen__fcm-01",
       "model": "FCM-01",
-      "page": 20,
-      "liste": 380,
-      "currency": "USD",
-      "old_tl": 12565,
-      "new_tl": 12881,
-      "delta": 316
+      "fiyat_tl": 12881
     },
     {
       "id": "by-kitchen__fcm-02",
       "model": "FCM-02",
-      "page": 20,
-      "liste": 410,
-      "currency": "USD",
-      "old_tl": 13558,
-      "new_tl": 13897,
-      "delta": 339
+      "fiyat_tl": 13897
     },
     {
       "id": "by-kitchen__fcm-02d",
       "model": "FCM-02D",
-      "page": 20,
-      "liste": 680,
-      "currency": "USD",
-      "old_tl": 22486,
-      "new_tl": 23050,
-      "delta": 564
+      "fiyat_tl": 23050
     },
     {
       "id": "by-kitchen__fcm-02k",
       "model": "FCM-02K",
-      "page": 21,
-      "liste": 990,
-      "currency": "USD",
-      "old_tl": 32736,
-      "new_tl": 33557,
-      "delta": 821
+      "fiyat_tl": 33557
     },
     {
       "id": "by-kitchen__fcm-cp",
       "model": "FCM-CP",
-      "page": 21,
-      "liste": 30,
-      "currency": "USD",
-      "old_tl": 992,
-      "new_tl": 1016,
-      "delta": 24
+      "fiyat_tl": 1016
     },
     {
       "id": "by-kitchen__fcm-k",
       "model": "FCM-K",
-      "page": 21,
-      "liste": 370,
-      "currency": "USD",
-      "old_tl": 12235,
-      "new_tl": 12541,
-      "delta": 306
+      "fiyat_tl": 12541
     },
     {
       "id": "by-kitchen__dtm-02",
       "model": "DTM-02",
-      "page": 22,
-      "liste": 525,
-      "currency": "EUR",
-      "old_tl": 19523,
-      "new_tl": 19080,
-      "delta": -443
+      "fiyat_tl": 19080
     },
     {
       "id": "by-kitchen__dtm-03",
       "model": "DTM-03",
-      "page": 22,
-      "liste": 625,
-      "currency": "EUR",
-      "old_tl": 23242,
-      "new_tl": 22715,
-      "delta": -527
+      "fiyat_tl": 22715
     },
     {
       "id": "by-kitchen__skm-01",
       "model": "SKM-01",
-      "page": 23,
-      "liste": 2900,
-      "currency": "USD",
-      "old_tl": 95893,
-      "new_tl": 98298,
-      "delta": 2405
+      "fiyat_tl": 98298
     },
     {
       "id": "by-kitchen__dic-36",
       "model": "DIC-36",
-      "page": 24,
-      "liste": 360,
-      "currency": "USD",
-      "old_tl": 11904,
-      "new_tl": 12203,
-      "delta": 299
+      "fiyat_tl": 12203
     },
     {
       "id": "by-kitchen__dic-36a",
       "model": "DIC-36A",
-      "page": 24,
-      "liste": 370,
-      "currency": "USD",
-      "old_tl": 12235,
-      "new_tl": 12541,
-      "delta": 306
+      "fiyat_tl": 12541
     },
     {
       "id": "by-kitchen__dic-50",
       "model": "DIC-50",
-      "page": 24,
-      "liste": 800,
-      "currency": "USD",
-      "old_tl": 26453,
-      "new_tl": 27116,
-      "delta": 663
+      "fiyat_tl": 27116
     },
     {
       "id": "by-kitchen__dmo-25",
       "model": "DMO-25",
-      "page": 25,
-      "liste": 790,
-      "currency": "USD",
-      "old_tl": 26123,
-      "new_tl": 26778,
-      "delta": 655
+      "fiyat_tl": 26778
     },
     {
       "id": "by-kitchen__dmo-30",
       "model": "DMO-30",
-      "page": 25,
-      "liste": 286,
-      "currency": "USD",
-      "old_tl": 9457,
-      "new_tl": 9695,
-      "delta": 238
+      "fiyat_tl": 9695
     },
     {
       "id": "by-kitchen__dhp-f",
       "model": "DHP-F",
-      "page": 26,
-      "liste": 9700,
-      "currency": "USD",
-      "old_tl": 320747,
-      "new_tl": 328790,
-      "delta": 8043
+      "fiyat_tl": 328790
     },
     {
       "id": "by-kitchen__dpf-120",
       "model": "DPF-120",
-      "page": 26,
-      "liste": 2190,
-      "currency": "USD",
-      "old_tl": 64150,
-      "new_tl": 74232,
-      "delta": 10082
+      "fiyat_tl": 74232
     },
     {
       "id": "by-kitchen__dpoj",
       "model": "DPOJ",
-      "page": 27,
-      "liste": 1320,
-      "currency": "USD",
-      "old_tl": 43648,
-      "new_tl": 44743,
-      "delta": 1095
+      "fiyat_tl": 44743
     },
     {
       "id": "by-kitchen__dpo-502",
       "model": "DPO-502",
-      "page": 28,
-      "liste": 1240,
-      "currency": "USD",
-      "old_tl": 41003,
-      "new_tl": 42031,
-      "delta": 1028
+      "fiyat_tl": 42031
     },
     {
       "id": "by-kitchen__dpo-503",
       "model": "DPO-503",
-      "page": 28,
-      "liste": 1800,
-      "currency": "USD",
-      "old_tl": 59520,
-      "new_tl": 61013,
-      "delta": 1493
+      "fiyat_tl": 61013
     },
     {
       "id": "by-kitchen__dttf-464",
       "model": "DTTF-464",
-      "page": 29,
-      "liste": 4950,
-      "currency": "USD",
-      "old_tl": 163680,
-      "new_tl": 167785,
-      "delta": 4105
+      "fiyat_tl": 167785
     },
     {
       "id": "by-kitchen__dttf-466",
       "model": "DTTF-466",
-      "page": 29,
-      "liste": 5950,
-      "currency": "USD",
-      "old_tl": 196747,
-      "new_tl": 201680,
-      "delta": 4933
+      "fiyat_tl": 201680
     },
     {
       "id": "by-kitchen__ddp-10",
       "model": "DDP-10",
-      "page": 30,
-      "liste": 8900,
-      "currency": "USD",
-      "old_tl": 294293,
-      "new_tl": 301674,
-      "delta": 7381
+      "fiyat_tl": 301674
     },
     {
       "id": "by-kitchen__dhr",
       "model": "DHR",
-      "page": 31,
-      "liste": 370,
-      "currency": "USD",
-      "old_tl": 12235,
-      "new_tl": 12541,
-      "delta": 306
+      "fiyat_tl": 12541
     },
     {
       "id": "by-kitchen__dasc-01",
       "model": "DASC-01",
-      "page": 34,
-      "liste": 300,
-      "currency": "USD",
-      "old_tl": 9920,
-      "new_tl": 10169,
-      "delta": 249
+      "fiyat_tl": 10169
     },
     {
       "id": "by-kitchen__dasc-02",
       "model": "DASC-02",
-      "page": 34,
-      "liste": 340,
-      "currency": "USD",
-      "old_tl": 11243,
-      "new_tl": 11525,
-      "delta": 282
+      "fiyat_tl": 11525
     },
     {
       "id": "by-kitchen__deb-25",
       "model": "DEB-25",
-      "page": 35,
-      "liste": 90,
-      "currency": "USD",
-      "old_tl": 2976,
-      "new_tl": 3050,
-      "delta": 74
+      "fiyat_tl": 3050
     },
     {
       "id": "by-kitchen__ib250ev",
       "model": "IB250EV",
-      "page": 35,
-      "liste": 370,
-      "currency": "USD",
-      "old_tl": 12235,
-      "new_tl": 12541,
-      "delta": 306
+      "fiyat_tl": 12541
     },
     {
       "id": "by-kitchen__ib350tve",
       "model": "IB350TVE",
-      "page": 36,
-      "liste": 490,
-      "currency": "USD",
-      "old_tl": 16202,
-      "new_tl": 16609,
-      "delta": 407
+      "fiyat_tl": 16609
     },
     {
       "id": "by-kitchen__ib500av",
       "model": "IB500AV",
-      "page": 36,
-      "liste": 590,
-      "currency": "USD",
-      "old_tl": 19510,
-      "new_tl": 19999,
-      "delta": 489
+      "fiyat_tl": 19999
     },
     {
       "id": "by-kitchen__dsh-10",
       "model": "DSH-10",
-      "page": 37,
-      "liste": 1210,
-      "currency": "USD",
-      "old_tl": 40010,
-      "new_tl": 41014,
-      "delta": 1004
+      "fiyat_tl": 41014
     },
     {
       "id": "by-kitchen__dsh-20",
       "model": "DSH-20",
-      "page": 37,
-      "liste": 1800,
-      "currency": "USD",
-      "old_tl": 59520,
-      "new_tl": 61013,
-      "delta": 1493
+      "fiyat_tl": 61013
     },
     {
       "id": "by-kitchen__dsh-30",
       "model": "DSH-30",
-      "page": 38,
-      "liste": 2390,
-      "currency": "USD",
-      "old_tl": 79030,
-      "new_tl": 81011,
-      "delta": 1981
+      "fiyat_tl": 81011
     },
     {
       "id": "by-kitchen__dsh-40",
       "model": "DSH-40",
-      "page": 38,
-      "liste": 2640,
-      "currency": "USD",
-      "old_tl": 87296,
-      "new_tl": 89485,
-      "delta": 2189
+      "fiyat_tl": 89485
     },
     {
       "id": "by-kitchen__dsh-60",
       "model": "DSH-60",
-      "page": 39,
-      "liste": 3490,
-      "currency": "USD",
-      "old_tl": 115403,
-      "new_tl": 118297,
-      "delta": 2894
+      "fiyat_tl": 118297
     },
     {
       "id": "by-kitchen__dsh-10l",
       "model": "DSH-10L",
-      "page": 40,
-      "liste": 2270,
-      "currency": "USD",
-      "old_tl": 75061,
-      "new_tl": 76944,
-      "delta": 1883
+      "fiyat_tl": 76944
     },
     {
       "id": "by-kitchen__dsh-20l",
       "model": "DSH-20L",
-      "page": 40,
-      "liste": 2570,
-      "currency": "USD",
-      "old_tl": 84982,
-      "new_tl": 87113,
-      "delta": 2131
+      "fiyat_tl": 87113
     },
     {
       "id": "by-kitchen__dsh-30l",
       "model": "DSH-30L",
-      "page": 41,
-      "liste": 3260,
-      "currency": "USD",
-      "old_tl": 107797,
-      "new_tl": 110501,
-      "delta": 2704
+      "fiyat_tl": 110501
     },
     {
       "id": "by-kitchen__dsh-40l",
       "model": "DSH-40L",
-      "page": 41,
-      "liste": 3920,
-      "currency": "USD",
-      "old_tl": 129622,
-      "new_tl": 132872,
-      "delta": 3250
+      "fiyat_tl": 132872
     },
     {
       "id": "by-kitchen__dm-10",
       "model": "DM-10",
-      "page": 42,
-      "liste": 1090,
-      "currency": "USD",
-      "old_tl": 36043,
-      "new_tl": 36947,
-      "delta": 904
+      "fiyat_tl": 36947
     },
     {
       "id": "by-kitchen__dsm-7",
       "model": "DSM-7",
-      "page": 42,
-      "liste": 1000,
-      "currency": "EUR",
-      "old_tl": 37187,
-      "new_tl": 36343,
-      "delta": -844
+      "fiyat_tl": 36343
     },
     {
       "id": "by-kitchen__dm-20",
       "model": "DM-20",
-      "page": 43,
-      "liste": 1340,
-      "currency": "USD",
-      "old_tl": 44309,
-      "new_tl": 45420,
-      "delta": 1111
+      "fiyat_tl": 45420
     },
     {
       "id": "by-kitchen__dm-30",
       "model": "DM-30",
-      "page": 43,
-      "liste": 1640,
-      "currency": "USD",
-      "old_tl": 54229,
-      "new_tl": 55589,
-      "delta": 1360
+      "fiyat_tl": 55589
     },
     {
       "id": "by-kitchen__ds1000",
       "model": "DS1000",
-      "page": 44,
-      "liste": 160,
-      "currency": "USD",
-      "old_tl": 5291,
-      "new_tl": 5423,
-      "delta": 132
+      "fiyat_tl": 5423
     },
     {
       "id": "by-kitchen__ds2000",
       "model": "DS2000",
-      "page": 44,
-      "liste": 150,
-      "currency": "USD",
-      "old_tl": 4960,
-      "new_tl": 5084,
-      "delta": 124
+      "fiyat_tl": 5084
     },
     {
       "id": "by-kitchen__fs100",
       "model": "FS100",
-      "page": 44,
-      "liste": 130,
-      "currency": "USD",
-      "old_tl": 4298,
-      "new_tl": 4406,
-      "delta": 108
+      "fiyat_tl": 4406
     },
     {
       "id": "by-kitchen__sa010",
       "model": "SA010",
-      "page": 44,
-      "liste": 120,
-      "currency": "USD",
-      "old_tl": 3968,
-      "new_tl": 4068,
-      "delta": 100
+      "fiyat_tl": 4068
     },
     {
       "id": "by-kitchen__vc-65ms",
       "model": "VC-65MS",
-      "page": 44,
-      "liste": 1260,
-      "currency": "USD",
-      "old_tl": 41664,
-      "new_tl": 42709,
-      "delta": 1045
+      "fiyat_tl": 42709
     },
     {
       "id": "by-kitchen__cvs101s",
       "model": "CVS101S",
-      "page": 45,
-      "liste": 820,
-      "currency": "USD",
-      "old_tl": 27115,
-      "new_tl": 27794,
-      "delta": 679
+      "fiyat_tl": 27794
     },
     {
       "id": "by-kitchen__dgd-220",
       "model": "DGD-220",
-      "page": 46,
-      "liste": 700,
-      "currency": "USD",
-      "old_tl": 23147,
-      "new_tl": 23728,
-      "delta": 581
+      "fiyat_tl": 23728
     },
     {
       "id": "by-kitchen__dgd-250",
       "model": "DGD-250",
-      "page": 46,
-      "liste": 780,
-      "currency": "USD",
-      "old_tl": 25792,
-      "new_tl": 26438,
-      "delta": 646
+      "fiyat_tl": 26438
     },
     {
       "id": "by-kitchen__dgd-300",
       "model": "DGD-300",
-      "page": 46,
-      "liste": 1100,
-      "currency": "USD",
-      "old_tl": 36373,
-      "new_tl": 37285,
-      "delta": 912
+      "fiyat_tl": 37285
     },
     {
       "id": "by-kitchen__dgd-250d",
       "model": "DGD-250D",
-      "page": 47,
-      "liste": 2000,
-      "currency": "USD",
-      "old_tl": 66133,
-      "new_tl": 67792,
-      "delta": 1659
+      "fiyat_tl": 67792
     },
     {
       "id": "by-kitchen__dgd-300d",
       "model": "DGD-300D",
-      "page": 47,
-      "liste": 2550,
-      "currency": "USD",
-      "old_tl": 84320,
-      "new_tl": 86435,
-      "delta": 2115
+      "fiyat_tl": 86435
     },
     {
       "id": "by-kitchen__dgd-320",
       "model": "DGD-320",
-      "page": 47,
-      "liste": 3660,
-      "currency": "USD",
-      "old_tl": 121024,
-      "new_tl": 124060,
-      "delta": 3036
+      "fiyat_tl": 124060
     },
     {
       "id": "by-kitchen__hcs-300b",
       "model": "HCS-300B",
-      "page": 48,
-      "liste": 6900,
-      "currency": "USD",
-      "old_tl": 228160,
-      "new_tl": 233882,
-      "delta": 5722
+      "fiyat_tl": 233882
     },
     {
       "id": "by-kitchen__ded-38",
       "model": "DED-38",
-      "page": 49,
-      "liste": 1320,
-      "currency": "USD",
-      "old_tl": 43668,
-      "new_tl": 44743,
-      "delta": 1075
+      "fiyat_tl": 44743
     },
     {
       "id": "by-kitchen__dgd-350",
       "model": "DGD-350",
-      "page": 49,
-      "liste": 6270,
-      "currency": "USD",
-      "old_tl": 207328,
-      "new_tl": 212527,
-      "delta": 5199
+      "fiyat_tl": 212527
     },
     {
       "id": "by-kitchen__dem-300",
       "model": "DEM-300",
-      "page": 50,
-      "liste": 4990,
-      "currency": "USD",
-      "old_tl": 165002,
-      "new_tl": 169141,
-      "delta": 4139
+      "fiyat_tl": 169141
     },
     {
       "id": "by-kitchen__dem-435",
       "model": "DEM-435",
-      "page": 50,
-      "liste": 8600,
-      "currency": "USD",
-      "old_tl": 284374,
-      "new_tl": 291505,
-      "delta": 7131
+      "fiyat_tl": 291505
     },
     {
       "id": "by-kitchen__dem-500",
       "model": "DEM-500",
-      "page": 50,
-      "liste": 8900,
-      "currency": "USD",
-      "old_tl": 294293,
-      "new_tl": 301674,
-      "delta": 7381
+      "fiyat_tl": 301674
     },
     {
       "id": "by-kitchen__ddkb",
       "model": "DDKB",
-      "page": 51,
-      "liste": 240,
-      "currency": "USD",
-      "old_tl": 7936,
-      "new_tl": 8135,
-      "delta": 199
+      "fiyat_tl": 8135
     },
     {
       "id": "by-kitchen__ddkb-s",
       "model": "DDKB-S",
-      "page": 51,
-      "liste": 550,
-      "currency": "USD",
-      "old_tl": 18187,
-      "new_tl": 18643,
-      "delta": 456
+      "fiyat_tl": 18643
     },
     {
       "id": "by-kitchen__dsa-03",
       "model": "DSA-03",
-      "page": 52,
-      "liste": 284,
-      "currency": "USD",
-      "old_tl": 9391,
-      "new_tl": 9626,
-      "delta": 235
+      "fiyat_tl": 9626
     },
     {
       "id": "by-kitchen__dbt-125",
       "model": "DBT-125",
-      "page": 53,
-      "liste": 1080,
-      "currency": "USD",
-      "old_tl": 35712,
-      "new_tl": 36607,
-      "delta": 895
+      "fiyat_tl": 36607
     },
     {
       "id": "by-kitchen__dbt-70",
       "model": "DBT-70",
-      "page": 53,
-      "liste": 650,
-      "currency": "USD",
-      "old_tl": 21493,
-      "new_tl": 22032,
-      "delta": 539
+      "fiyat_tl": 22032
     },
     {
       "id": "by-kitchen__dbt-95",
       "model": "DBT-95",
-      "page": 53,
-      "liste": 890,
-      "currency": "USD",
-      "old_tl": 29429,
-      "new_tl": 30167,
-      "delta": 738
+      "fiyat_tl": 30167
     },
     {
       "id": "by-kitchen__dbt-120",
       "model": "DBT-120",
-      "page": 54,
-      "liste": 1100,
-      "currency": "USD",
-      "old_tl": 36373,
-      "new_tl": 37285,
-      "delta": 912
+      "fiyat_tl": 37285
     },
     {
       "id": "by-kitchen__dbt-160",
       "model": "DBT-160",
-      "page": 54,
-      "liste": 1290,
-      "currency": "USD",
-      "old_tl": 42656,
-      "new_tl": 43726,
-      "delta": 1070
+      "fiyat_tl": 43726
     },
     {
       "id": "by-kitchen__dbt-202",
       "model": "DBT-202",
-      "page": 54,
-      "liste": 1980,
-      "currency": "USD",
-      "old_tl": 65472,
-      "new_tl": 67114,
-      "delta": 1642
+      "fiyat_tl": 67114
     },
     {
       "id": "by-kitchen__dst-04",
       "model": "DST-04",
-      "page": 56,
-      "liste": 1520,
-      "currency": "USD",
-      "old_tl": 50261,
-      "new_tl": 51522,
-      "delta": 1261
+      "fiyat_tl": 51522
     },
     {
       "id": "by-kitchen__dst-05",
       "model": "DST-05",
-      "page": 56,
-      "liste": 1810,
-      "currency": "USD",
-      "old_tl": 59851,
-      "new_tl": 61351,
-      "delta": 1500
+      "fiyat_tl": 61351
     },
     {
       "id": "by-kitchen__dst-06",
       "model": "DST-06",
-      "page": 56,
-      "liste": 1920,
-      "currency": "USD",
-      "old_tl": 63488,
-      "new_tl": 65081,
-      "delta": 1593
+      "fiyat_tl": 65081
     },
     {
       "id": "by-kitchen__dst-07",
       "model": "DST-07",
-      "page": 56,
-      "liste": 3400,
-      "currency": "USD",
-      "old_tl": 112427,
-      "new_tl": 115247,
-      "delta": 2820
+      "fiyat_tl": 115247
     },
     {
       "id": "by-kitchen__dst-10",
       "model": "DST-10",
-      "page": 57,
-      "liste": 1320,
-      "currency": "USD",
-      "old_tl": 43648,
-      "new_tl": 44743,
-      "delta": 1095
+      "fiyat_tl": 44743
     },
     {
       "id": "by-kitchen__dst-08",
       "model": "DST-08",
-      "page": 58,
-      "liste": 1620,
-      "currency": "USD",
-      "old_tl": 53568,
-      "new_tl": 54912,
-      "delta": 1344
+      "fiyat_tl": 54912
     },
     {
       "id": "by-kitchen__dst-09",
       "model": "DST-09",
-      "page": 58,
-      "liste": 1680,
-      "currency": "USD",
-      "old_tl": 55552,
-      "new_tl": 56945,
-      "delta": 1393
+      "fiyat_tl": 56945
     },
     {
       "id": "by-kitchen__dts-104l",
       "model": "DTS-104L",
-      "page": 59,
-      "liste": 1750,
-      "currency": "USD",
-      "old_tl": 57866,
-      "new_tl": 59318,
-      "delta": 1452
+      "fiyat_tl": 59318
     },
     {
       "id": "by-kitchen__dts-64l",
       "model": "DTS-64L",
-      "page": 59,
-      "liste": 1560,
-      "currency": "USD",
-      "old_tl": 51584,
-      "new_tl": 52878,
-      "delta": 1294
+      "fiyat_tl": 52878
     },
     {
       "id": "by-kitchen__dts-84l",
       "model": "DTS-84L",
-      "page": 59,
-      "liste": 1690,
-      "currency": "USD",
-      "old_tl": 55883,
-      "new_tl": 57284,
-      "delta": 1401
+      "fiyat_tl": 57284
     },
     {
       "id": "by-kitchen__dbd-01",
       "model": "DBD-01",
-      "page": 60,
-      "liste": 3500,
-      "currency": "USD",
-      "old_tl": 115733,
-      "new_tl": 118636,
-      "delta": 2903
+      "fiyat_tl": 118636
     },
     {
       "id": "by-kitchen__dst-58",
       "model": "DST-58",
-      "page": 61,
-      "liste": 1260,
-      "currency": "USD",
-      "old_tl": 41664,
-      "new_tl": 42709,
-      "delta": 1045
+      "fiyat_tl": 42709
     },
     {
       "id": "by-kitchen__dst-78",
       "model": "DST-78",
-      "page": 61,
-      "liste": 1280,
-      "currency": "USD",
-      "old_tl": 42325,
-      "new_tl": 43387,
-      "delta": 1062
+      "fiyat_tl": 43387
     },
     {
       "id": "by-kitchen__dst-98",
       "model": "DST-98",
-      "page": 61,
-      "liste": 1388,
-      "currency": "USD",
-      "old_tl": 45896,
-      "new_tl": 47047,
-      "delta": 1151
+      "fiyat_tl": 47047
     },
     {
       "id": "by-kitchen__dst-02",
       "model": "DST-02",
-      "page": 62,
-      "liste": 2220,
-      "currency": "USD",
-      "old_tl": 73408,
-      "new_tl": 75250,
-      "delta": 1842
+      "fiyat_tl": 75250
     },
     {
       "id": "by-kitchen__dst-235",
       "model": "DST-235",
-      "page": 62,
-      "liste": 2740,
-      "currency": "USD",
-      "old_tl": 90602,
-      "new_tl": 92875,
-      "delta": 2273
+      "fiyat_tl": 92875
     },
     {
       "id": "by-kitchen__dpddi-120",
       "model": "DPDDI-120",
-      "page": 63,
-      "liste": 3770,
-      "currency": "USD",
-      "old_tl": 124661,
-      "new_tl": 127788,
-      "delta": 3127
+      "fiyat_tl": 127788
     },
     {
       "id": "by-kitchen__dpddi-90",
       "model": "DPDDI-90",
-      "page": 63,
-      "liste": 3320,
-      "currency": "USD",
-      "old_tl": 109781,
-      "new_tl": 112535,
-      "delta": 2754
+      "fiyat_tl": 112535
     },
     {
       "id": "by-kitchen__dpd-120",
       "model": "DPD-120",
-      "page": 64,
-      "liste": 4300,
-      "currency": "USD",
-      "old_tl": 142187,
-      "new_tl": 145752,
-      "delta": 3565
+      "fiyat_tl": 145752
     },
     {
       "id": "by-kitchen__dpd-150",
       "model": "DPD-150",
-      "page": 64,
-      "liste": 4900,
-      "currency": "USD",
-      "old_tl": 162026,
-      "new_tl": 166090,
-      "delta": 4064
+      "fiyat_tl": 166090
     },
     {
       "id": "by-kitchen__dpd-90",
       "model": "DPD-90",
-      "page": 64,
-      "liste": 3800,
-      "currency": "USD",
-      "old_tl": 125653,
-      "new_tl": 128804,
-      "delta": 3151
+      "fiyat_tl": 128804
     },
     {
       "id": "by-kitchen__dpdk",
       "model": "DPDK",
-      "page": 65,
-      "liste": 5590,
-      "currency": "USD",
-      "old_tl": 184843,
-      "new_tl": 189479,
-      "delta": 4636
+      "fiyat_tl": 189479
     },
     {
       "id": "by-kitchen__sfj-90",
       "model": "SFJ-90",
-      "page": 65,
-      "liste": 3290,
-      "currency": "USD",
-      "old_tl": 108790,
-      "new_tl": 111517,
-      "delta": 2727
+      "fiyat_tl": 111517
     },
     {
       "id": "by-kitchen__dbb-150",
       "model": "DBB-150",
-      "page": 68,
-      "liste": 1090,
-      "currency": "USD",
-      "old_tl": 36043,
-      "new_tl": 36947,
-      "delta": 904
+      "fiyat_tl": 36947
     },
     {
       "id": "by-kitchen__dbb-250",
       "model": "DBB-250",
-      "page": 68,
-      "liste": 1320,
-      "currency": "USD",
-      "old_tl": 43648,
-      "new_tl": 44743,
-      "delta": 1095
+      "fiyat_tl": 44743
     },
     {
       "id": "by-kitchen__dbb-350",
       "model": "DBB-350",
-      "page": 68,
-      "liste": 1680,
-      "currency": "USD",
-      "old_tl": 55552,
-      "new_tl": 56945,
-      "delta": 1393
+      "fiyat_tl": 56945
     },
     {
       "id": "by-kitchen__dbb-150p",
       "model": "DBB-150P",
-      "page": 69,
-      "liste": 1180,
-      "currency": "USD",
-      "old_tl": 39019,
-      "new_tl": 39997,
-      "delta": 978
+      "fiyat_tl": 39997
     },
     {
       "id": "by-kitchen__dbb-250p",
       "model": "DBB-250P",
-      "page": 69,
-      "liste": 1550,
-      "currency": "USD",
-      "old_tl": 51253,
-      "new_tl": 52538,
-      "delta": 1285
+      "fiyat_tl": 52538
     },
     {
       "id": "by-kitchen__dbb-350p",
       "model": "DBB-350P",
-      "page": 69,
-      "liste": 1996,
-      "currency": "USD",
-      "old_tl": 66001,
-      "new_tl": 67656,
-      "delta": 1655
+      "fiyat_tl": 67656
     },
     {
       "id": "by-kitchen__dsc-800",
       "model": "DSC-800",
-      "page": 70,
-      "liste": 2680,
-      "currency": "USD",
-      "old_tl": 88619,
-      "new_tl": 90841,
-      "delta": 2222
+      "fiyat_tl": 90841
     },
     {
       "id": "by-kitchen__wc-22b",
       "model": "WC-22B",
-      "page": 71,
-      "liste": 1490,
-      "currency": "USD",
-      "old_tl": 49270,
-      "new_tl": 50504,
-      "delta": 1234
+      "fiyat_tl": 50504
     },
     {
       "id": "by-kitchen__wc34b",
       "model": "WC-34B",
-      "page": 71,
-      "liste": 1760,
-      "currency": "USD",
-      "old_tl": 58198,
-      "new_tl": 59657,
-      "delta": 1459
+      "fiyat_tl": 59657
     },
     {
       "id": "by-kitchen__pd-115",
       "model": "PD-115",
-      "page": 72,
-      "liste": 1410,
-      "currency": "USD",
-      "old_tl": 46624,
-      "new_tl": 47794,
-      "delta": 1170
+      "fiyat_tl": 47794
     },
     {
       "id": "by-kitchen__wc-73b",
       "model": "WC-73B",
-      "page": 72,
-      "liste": 1930,
-      "currency": "USD",
-      "old_tl": 63818,
-      "new_tl": 65419,
-      "delta": 1601
+      "fiyat_tl": 65419
     },
     {
       "id": "by-kitchen__by-yd300",
       "model": "BY.YD300",
-      "page": 78,
-      "liste": 713,
-      "currency": "EUR",
-      "old_tl": 26514,
-      "new_tl": 25913,
-      "delta": -601
+      "fiyat_tl": 25913
     },
     {
       "id": "by-kitchen__by-yd400",
       "model": "BY.YD400",
-      "page": 78,
-      "liste": 835,
-      "currency": "EUR",
-      "old_tl": 31051,
-      "new_tl": 30347,
-      "delta": -704
+      "fiyat_tl": 30347
     },
     {
       "id": "by-kitchen__by-yd500",
       "model": "BY.YD500",
-      "page": 79,
-      "liste": 972,
-      "currency": "EUR",
-      "old_tl": 36145,
-      "new_tl": 35326,
-      "delta": -819
+      "fiyat_tl": 35326
     },
     {
       "id": "by-kitchen__by-yd600",
       "model": "BY.YD600",
-      "page": 80,
-      "liste": 1154,
-      "currency": "EUR",
-      "old_tl": 42913,
-      "new_tl": 41941,
-      "delta": -972
+      "fiyat_tl": 41941
     },
     {
       "id": "by-kitchen__sphere-140",
       "model": "SPHERE-140",
-      "page": 82,
-      "liste": 1520,
-      "currency": "USD",
-      "old_tl": 50261,
-      "new_tl": 51522,
-      "delta": 1261
+      "fiyat_tl": 51522
     },
     {
       "id": "by-kitchen__ddb-02",
       "model": "DDB-02",
-      "page": 85,
-      "liste": 210,
-      "currency": "EUR",
-      "old_tl": 7810,
-      "new_tl": 7632,
-      "delta": -178
+      "fiyat_tl": 7632
     },
     {
       "id": "by-kitchen__dbm-1000d",
       "model": "DBM-1000D",
-      "page": 87,
-      "liste": 2790,
-      "currency": "EUR",
-      "old_tl": 103751,
-      "new_tl": 101399,
-      "delta": -2352
+      "fiyat_tl": 101399
     },
     {
       "id": "by-kitchen__dby-500d",
       "model": "DBY-500D",
-      "page": 87,
-      "liste": 1750,
-      "currency": "EUR",
-      "old_tl": 65076,
-      "new_tl": 63601,
-      "delta": -1475
-    }
-  ],
-  "added": [],
-  "unchanged": [],
-  "locked_skip": [],
-  "unmatched_site": [
-    {
-      "id": "by-kitchen__ib250-bld190-ewik",
-      "sku": "IB250.BLD190.EWIK",
-      "name": "By Kitchen IB250EV+BLD190-E+WIK-185E El Blender, 250 W",
-      "fiyat_tl": 9769.63,
-      "file": "hazirlik.json"
+      "fiyat_tl": 63601
     },
     {
-      "id": "by-kitchen__deb-25-eco",
-      "sku": "DEB.25.ECO",
-      "name": "By Kitchen DEB-25 El Blender, 185 mm, 1100 W",
-      "fiyat_tl": 2505.58,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__diamond-1",
+      "model": "DIAMOND-1",
+      "fiyat_tl": 108467
     },
     {
-      "id": "by-kitchen__dpm-k",
-      "sku": "DPM.K",
-      "name": "By Kitchen DPM-K Popcorn Mısır Patlatma Makinesi, 56x41x7 cm, Kırmızı",
-      "fiyat_tl": 19842.46,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__diamond-2",
+      "model": "DIAMOND-2",
+      "fiyat_tl": 193207
     },
     {
-      "id": "by-kitchen__vortex-pro-khz",
-      "sku": "VORTEX.PRO.KHZ",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Komple Hazne",
-      "fiyat_tl": 3722.57,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__diamond-3",
+      "model": "DIAMOND-3",
+      "fiyat_tl": 236255
     },
     {
-      "id": "by-kitchen__vortex-khz",
-      "sku": "VORTEX.KHZ",
-      "name": "By Kitchen Vortex Bar Blender Komple Hazne",
-      "fiyat_tl": 3722.57,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__diamond-4",
+      "model": "DIAMOND-4",
+      "fiyat_tl": 247102
     },
     {
-      "id": "by-kitchen__vortex-btk",
-      "sku": "VORTEX.BTK",
-      "name": "By Kitchen Vortex & Profesyonel Bar Blender Bıçak Takımı",
-      "fiyat_tl": 3083.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-bhz",
-      "sku": "VORTEX.PRO.BHZ",
-      "name": "By Kitchen Vortex Pro Profesyonel Bar Blender Hazne",
-      "fiyat_tl": 2090.66,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-mud",
-      "sku": "VORTEX.MUD",
-      "name": "By Kitchen Vortex Bar Blender Motor Üzeri Dişli",
-      "fiyat_tl": 1321.57,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-mud",
-      "sku": "VORTEX.PRO.MUD",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Motor Üzeri Dişli",
-      "fiyat_tl": 889.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__by-sw-01",
-      "sku": "BY.SW.01",
-      "name": "By Kitchen SW.01 Dik Tip Şarap Dolabı, Siyah",
-      "fiyat_tl": 36605.76,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ib350-bld250-wik",
-      "sku": "IB350.BLD250.WIK",
-      "name": "By Kitchen IB350TVE-BLD250-P-WIK-185 El Blender, 350 W",
-      "fiyat_tl": 12771.27,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ib500-bld5-w250",
-      "sku": "IB500.BLD5.W250",
-      "name": "By Kitchen IB500AV-BLD500-N-WIK250 El Blender, 500 W",
-      "fiyat_tl": 16994.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-34b1",
-      "sku": "WC.34B1",
-      "name": "By Kitchen WC-34B1 Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 52259.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ddkb-t",
-      "sku": "DDKB.T",
-      "name": "By Kitchen DDKB-T Tavuk Döner Kesme Bıçağı, 10 cm",
-      "fiyat_tl": 1824.23,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-22b1",
-      "sku": "WC.22B1",
-      "name": "By Kitchen WC-22B1 Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 43639.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dop-22",
-      "sku": "DOP.22",
-      "name": "By Kitchen DOP-22 Otomatik Portakal Sıkma Makinesi, 22 Adet/dk",
-      "fiyat_tl": 60807.54,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dph-sf",
-      "sku": "DPH.SF",
-      "name": "By Kitchen DPH-SF Set Üstü Fanuslu Pamuk Şeker Makinesi",
-      "fiyat_tl": 22402.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-05-02",
-      "sku": "DST.05.02",
-      "name": "By Kitchen DST-05-02 Soğuk Teşhir Dolabı, 125 L",
-      "fiyat_tl": 55698.91,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-ss",
-      "sku": "DPM.SS",
-      "name": "By Kitchen DPM-SS Set Üstü Popcorn Mısır Patlatma Makinesi",
-      "fiyat_tl": 18722.32,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-bhz",
-      "sku": "VORTEX.BHZ",
-      "name": "By Kitchen Vortex Bar Blender Hazne",
-      "fiyat_tl": 2555.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-kpk",
-      "sku": "VORTEX.KPK",
-      "name": "By Kitchen Vortex Bar Blender Hazne Kapak",
-      "fiyat_tl": 660.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-kpk",
-      "sku": "VORTEX.PRO.KPK",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Hazne Kapak",
-      "fiyat_tl": 629.97,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-180l",
-      "sku": "DST.180L",
-      "name": "By Kitchen DST-180L Pasta Teşhir Dolabı, 180 L",
-      "fiyat_tl": 73449.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-260l",
-      "sku": "DST.260L",
-      "name": "By Kitchen DST-260L Pasta Teşhir Dolabı, 260 L",
-      "fiyat_tl": 88751.01,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-06-02",
-      "sku": "DST.06.02",
-      "name": "By Kitchen DST-06-02 Soğuk Teşhir Dolabı, 160 L",
-      "fiyat_tl": 59065.33,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__dkd-01",
+      "model": "DKD-01",
+      "fiyat_tl": 16948
     },
     {
       "id": "by-kitchen__dpm-s",
-      "sku": "DPM.S",
-      "name": "By Kitchen DPM-S Popcorn Mısır Patlatma Makinesi, 56x41x7 cm, Siyah",
-      "fiyat_tl": 19842.46,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dop-s",
-      "sku": "DOP.S",
-      "name": "By Kitchen DOP-S Portakal Sıkma Makinesi Standı, 74x52x44 cm",
-      "fiyat_tl": 40408.77,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-630-edge",
-      "sku": "KIVI.630.EDGE",
-      "name": "By Kitchen Kivi 630 Edge Tek Kapılı Market Dolabı, 550 L",
-      "fiyat_tl": 95144.28,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-630",
-      "sku": "KIVI.P.630",
-      "name": "By Kitchen Kivi 630 Tek Kapılı Premium Market Dolabı, 550 L",
-      "fiyat_tl": 73433.75,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1270",
-      "sku": "KIVI.1270",
-      "name": "By Kitchen Kivi 1270 Çift Kapılı Market Dolabı, 1200 L",
-      "fiyat_tl": 142348.34,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-360",
-      "sku": "DST.360",
-      "name": "By Kitchen DST-360 Dik Tip Soğuk Teşhir Dolabı, 360 L",
-      "fiyat_tl": 183592.16,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ded-02",
-      "sku": "DED.02",
-      "name": "By Kitchen DED-02 Ekmek Dilimleme Makinesi, 20 mm",
-      "fiyat_tl": 51429.34,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1910",
-      "sku": "KIVI.1910",
-      "name": "By Kitchen Kivi 1910 4 Kapılı Market Dolabı, 1850 L",
-      "fiyat_tl": 257109.98,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1620-edge",
-      "sku": "KIVI.1620.EDGE",
-      "name": "By Kitchen Kivi 1620 Edge 3 Kapılı Market Dolabı, 1555 L",
-      "fiyat_tl": 223717.64,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1270-edge",
-      "sku": "KIVI.1270.EDGE",
-      "name": "By Kitchen Kivi 1270 Edge Çift Kapılı Market Dolabı, 1200 L",
-      "fiyat_tl": 176329.18,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpd-915",
-      "sku": "DPD.915",
-      "name": "By Kitchen DPD-915 Soğuk Pasta Teşhir Dolabı, 300 L",
-      "fiyat_tl": 100812.5,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ded-01",
-      "sku": "DED.01",
-      "name": "By Kitchen DED-01 Ekmek Dilimleme Makinesi, 16 mm",
-      "fiyat_tl": 47755.82,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dbd-02",
-      "sku": "DBD.02",
-      "name": "By Kitchen DBD-02 Çok Amaçlı Teşhir Dolabı, 175 L",
-      "fiyat_tl": 113540.09,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dsd-300",
-      "sku": "DSD.300",
-      "name": "By Kitchen DSD-300 Sebze Doğrama Makinesi",
-      "fiyat_tl": 47941.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dss-67-1",
-      "sku": "DSS.67.1",
-      "name": "By Kitchen DSS-67-I Set Üstü Soğuk Teşhir Dolabı",
-      "fiyat_tl": 57841.18,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-22w1",
-      "sku": "WC.22W1",
-      "name": "By Kitchen WC-22W1 Kayar Raflı Şarap Dolabı, Beyaz",
-      "fiyat_tl": 48646.03,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-34bk",
-      "sku": "WC.34BK",
-      "name": "By Kitchen WC.34BK Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 60807.54,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-disk",
-      "sku": "VORTEX.DISK",
-      "name": "By Kitchen Vortex Bar Blender Hazne Alt Disk",
-      "fiyat_tl": 687.24,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-a",
-      "sku": "DPM.A",
-      "name": "By Kitchen DPM-A Arabalı Popcorn Mısır Patlatma Makinesi, Siyah",
-      "fiyat_tl": 25571.17,
-      "file": "hazirlik.json"
+      "model": "DPM-S",
+      "fiyat_tl": 21016
     },
     {
       "id": "by-kitchen__dpm-ka",
-      "sku": "DPM.KA",
-      "name": "By Kitchen DPM-KA Arabalı Popcorn Mısır Patlatma Makinesi",
-      "fiyat_tl": 31363.89,
-      "file": "hazirlik.json"
+      "model": "DPM-KA",
+      "fiyat_tl": 33218
     },
     {
-      "id": "by-kitchen__vortex-wh",
-      "sku": "VORTEX.WH",
-      "name": "By Kitchen Vortex Bar Blender, 2 L, 1500 W, Beyaz",
-      "fiyat_tl": 7028.07,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__dpm-sa",
+      "model": "DPM-SA",
+      "fiyat_tl": 33218
     },
     {
-      "id": "by-kitchen__vortex-red",
-      "sku": "VORTEX.RED",
-      "name": "By Kitchen Vortex Bar Blender, 2 L, 1500 W, Kırmızı",
-      "fiyat_tl": 7028.07,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__dss-67-i",
+      "model": "DSS-67-I",
+      "fiyat_tl": 64063
     },
     {
-      "id": "by-kitchen__vortex-pro-wh",
-      "sku": "VORTEX.PRO.WH",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Beyaz",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
+      "id": "by-kitchen__dst-06-02",
+      "model": "DST-06-02",
+      "fiyat_tl": 65419
     },
     {
-      "id": "by-kitchen__vortex-pro-red",
-      "sku": "VORTEX.PRO.RED",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Kırmızı",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-215",
-      "sku": "DST.215",
-      "name": "By Kitchen DST 215 Pasta Teşhir Dolabı, Dik Tip",
-      "fiyat_tl": 76203.45,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro",
-      "sku": "VORTEX.PRO",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Siyah",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1620",
-      "sku": "KIVI.1620",
-      "name": "By Kitchen Kivi 1620 3 Kapılı Market Dolabı, 1555 L",
-      "fiyat_tl": 168577.31,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dss-67",
-      "sku": "DSS.67",
-      "name": "By Kitchen DSS-67 Set Üstü Soğuk Teşhir Dolabı",
-      "fiyat_tl": 57229.1,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1270",
-      "sku": "KIVI.P.1270",
-      "name": "By Kitchen Kivi 1270 Çift Kapılı Premium Market Dolabı, 1200 L",
-      "fiyat_tl": 139557.19,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-630",
-      "sku": "KIVI.630",
-      "name": "By Kitchen Kivi 630 Tek Kapılı Market Dolabı, 550 L",
-      "fiyat_tl": 74902.43,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-170",
-      "sku": "DST.170",
-      "name": "By Kitchen DST-170 Set Üstü Soğuk Teşhir Dolabı, 170 L",
-      "fiyat_tl": 91199.31,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-03",
-      "sku": "DST.03",
-      "name": "By Kitchen DST-03 Pasta Teşhir Dolabı, 500 L",
-      "fiyat_tl": 177502.01,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1620",
-      "sku": "KIVI.P.1620",
-      "name": "By Kitchen Kivi 1620 3 Kapılı Premium Market Dolabı, 1555 L",
-      "fiyat_tl": 165271.86,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1910",
-      "sku": "KIVI.P.1910",
-      "name": "By Kitchen Kivi 1910 4 Kapılı Premium Market Dolabı, 1850 L",
-      "fiyat_tl": 223166.61,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-15",
-      "sku": "DTM.15",
-      "name": "By Kitchen DTM-10 Elektrikli Çay Makinesi, 10 L",
-      "fiyat_tl": 10881.35,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-10",
-      "sku": "DTM.10",
-      "name": "By Kitchen DTM-03 3 Demlikli Çay Makinesi, 40 L, Elektrikli, Siyah",
-      "fiyat_tl": 8321.03,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-20",
-      "sku": "DTM.20",
-      "name": "Arzum AR3080-T Çay Sefası Çay Makinesi, Toprak",
-      "fiyat_tl": 11393.41,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__sa014",
-      "sku": "SA014",
-      "name": "Ürüne Dahil 5 Kesici Disk",
-      "fiyat_tl": 3968,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__bar-duo",
-      "sku": "BAR.DUO",
-      "name": "By Kitchen Barista Duo Ev Tipi Öğütücülü Espresso Kahve Makinesi",
-      "fiyat_tl": 30297.76,
-      "file": "kahve.json"
+      "id": "by-kitchen__ddkb-t",
+      "model": "DDKB-T",
+      "fiyat_tl": 1932
     },
     {
       "id": "by-kitchen__barista-one",
-      "sku": "BARISTA.ONE",
-      "name": "By Kitchen Barista One Espresso Kahve Makinesi",
-      "fiyat_tl": 47813.94,
-      "file": "kahve.json"
+      "model": "BARISTA-ONE",
+      "fiyat_tl": 56267
     },
     {
-      "id": "by-kitchen__dei",
-      "sku": "DEI",
-      "name": "By Kitchen DEI İğneli WDT Kahve Dağıtıcı",
-      "fiyat_tl": 1152.15,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bpc-syh",
-      "sku": "BPC.SYH",
-      "name": "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah",
-      "fiyat_tl": 3200.4,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm",
-      "sku": "BCM",
-      "name": "By Kitchen BCM Otomatik Espresso Kahve Makinesi",
-      "fiyat_tl": 70088.69,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm-pro",
-      "sku": "BCM.PRO",
-      "name": "By Kitchen BCM-PRO Tam Otomatik Espresso Kahve Makinesi",
-      "fiyat_tl": 102412.7,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm-prolux",
-      "sku": "BCM.PROLUX",
-      "name": "By Kitchen BCM-PROLUX Otomatik Kahve Makinesi",
-      "fiyat_tl": 108813.5,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__dpog-45",
-      "sku": "DPOG.45",
-      "name": "By Kitchen DPOG-45 Patisserie Fırın, 40x60 cm 5 Tepsi Kapasiteli, Elektrikli",
-      "fiyat_tl": 53690.87,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dpc-16",
-      "sku": "DPC.16",
-      "name": "By Kitchen DPÇ-16 Et Tavuk Pişirme Piliç Çevirme Makinesi",
-      "fiyat_tl": 35078.03,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-50w",
-      "sku": "DIC.50W",
-      "name": "By Kitchen DIC-50W İndüksiyon Pişirici Wok Ocak",
-      "fiyat_tl": 27331.39,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bhp16a",
-      "sku": "BHP16A",
-      "name": "By Kitchen BHP16A Hızlı Pişirme Fırını",
-      "fiyat_tl": 358444.45,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-36c",
-      "sku": "DIC.36C",
-      "name": "By Kitchen DIC-36C İndüksiyon Ocak",
-      "fiyat_tl": 12481.54,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bhp30a",
-      "sku": "BHP30A",
-      "name": "By Kitchen BHP30A Hızlı Pişirme Fırını",
-      "fiyat_tl": 422452.38,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bcc50a",
-      "sku": "BCC50A",
-      "name": "By Kitchen BCC50A Hızlı Pişirme Fırını, 44.6 L",
-      "fiyat_tl": 633678.57,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bcc30a",
-      "sku": "BCC30A",
-      "name": "By Kitchen BCC30A Hızlı Pişirme Fırını, 27.5 L",
-      "fiyat_tl": 510463.29,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dpf-120-ha",
-      "sku": "DPF.120.HA",
-      "name": "By Kitchen DPF-120 Bake Master Profesyonel Patisserie Fırın",
-      "fiyat_tl": 67208.33,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-35",
-      "sku": "DIC.35",
-      "name": "By Kitchen Wok İndüksiyon Ocak",
-      "fiyat_tl": 11218.24,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-3",
-      "sku": "DSD.1.3",
-      "name": "By Kitchen DŞD-1/3 GN 1/3 Chafing Dish, Elektrikli",
-      "fiyat_tl": 8641.51,
-      "file": "servis.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-2",
-      "sku": "DSD.1.2",
-      "name": "By Kitchen DŞD-1/2 GN 1/2 Chafing Dish, Elektrikli",
-      "fiyat_tl": 8353.44,
-      "file": "servis.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-1",
-      "sku": "DSD.1.1",
-      "name": "By Kitchen DŞD-1/1 GN 1/1 Chafing Dish, Elektrikli",
-      "fiyat_tl": 7777.3,
-      "file": "servis.json"
+      "id": "by-kitchen__barista-duo",
+      "model": "BARISTA-DUO",
+      "fiyat_tl": 33557
     },
     {
       "id": "by-kitchen__private-ice",
-      "sku": "PRIVATE.ICE",
-      "name": "By Kitchen Private Ice Buz Makinesi, 12 kg/gün Kapasiteli",
-      "fiyat_tl": 15842.1,
-      "file": "sogutma.json"
+      "model": "PRIVATE-ICE",
+      "fiyat_tl": 18643
     },
     {
-      "id": "by-kitchen__by-yd400p",
-      "sku": "BY.YD400P",
-      "name": "By Kitchen BY-YD400P Sandık Tip Paslanmaz Derin Dondurucu, 400 L",
-      "fiyat_tl": 26708.07,
-      "file": "sogutma.json"
+      "id": "by-kitchen__ard54-1",
+      "model": "ARD54-1",
+      "fiyat_tl": 80672
     },
     {
-      "id": "by-kitchen__by-yd600p",
-      "sku": "BY.YD600P",
-      "name": "By Kitchen BY-YD600P Sandık Tip Paslanmaz Derin Dondurucu, 600 L",
-      "fiyat_tl": 36762.87,
-      "file": "sogutma.json"
+      "id": "by-kitchen__ard94-1",
+      "model": "ARD94-1",
+      "fiyat_tl": 84740
     },
     {
-      "id": "by-kitchen__by-yd500p",
-      "sku": "BY.YD500P",
-      "name": "By Kitchen BY-YD500P Sandık Tip Paslanmaz Derin Dondurucu, 500 L",
-      "fiyat_tl": 30792.83,
-      "file": "sogutma.json"
+      "id": "by-kitchen__byk-pfe-4",
+      "model": "BYK.PFE-4",
+      "fiyat_tl": 67453
+    },
+    {
+      "id": "by-kitchen__dmt",
+      "model": "DMT",
+      "fiyat_tl": 881
+    },
+    {
+      "id": "by-kitchen__dei",
+      "model": "DEI",
+      "fiyat_tl": 1220
+    },
+    {
+      "id": "by-kitchen__dct",
+      "model": "DCT",
+      "fiyat_tl": 1356
+    },
+    {
+      "id": "by-kitchen__ddt",
+      "model": "DDT",
+      "fiyat_tl": 1016
+    },
+    {
+      "id": "by-kitchen__kpc",
+      "model": "KPC",
+      "fiyat_tl": 3390
+    },
+    {
+      "id": "by-kitchen__tgrt",
+      "model": "TGRT",
+      "fiyat_tl": 6440
+    },
+    {
+      "id": "by-kitchen__cunill-tron",
+      "model": "CUNILL-TRON",
+      "fiyat_tl": 23551
+    },
+    {
+      "id": "by-kitchen__cunill-space-tron",
+      "model": "CUNILL-SPACE-TRON",
+      "fiyat_tl": 28348
+    },
+    {
+      "id": "by-kitchen__es100-b",
+      "model": "ES100-B",
+      "fiyat_tl": 170453
+    },
+    {
+      "id": "by-kitchen__es100-s",
+      "model": "ES100-S",
+      "fiyat_tl": 170453
+    },
+    {
+      "id": "by-kitchen__es100-3-b",
+      "model": "ES100-3-B",
+      "fiyat_tl": 225331
+    },
+    {
+      "id": "by-kitchen__es100-3-s",
+      "model": "ES100-3-S",
+      "fiyat_tl": 225331
     },
     {
       "id": "by-kitchen__by-370k-s",
-      "sku": "BY.370K.S",
-      "name": "By Kitchen BY.370K-S Tek Kapılı Kanopili Şişe Soğutucu Dolap, 346 L, Siyah",
-      "fiyat_tl": 33664.18,
-      "file": "sogutma.json"
+      "model": "BY.370K-S",
+      "fiyat_tl": 31438
     },
     {
-      "id": "by-kitchen__dts-2n",
-      "sku": "DTS.2N",
-      "name": "By Kitchen DTS-2N 2 Kapılı Tezgah Tip Derin Dondurucu, 250 L",
-      "fiyat_tl": 98634.13,
-      "file": "sogutma.json"
+      "id": "by-kitchen__by-yd400-p",
+      "model": "BY.YD400-P",
+      "fiyat_tl": 34745
     },
     {
-      "id": "by-kitchen__dts-2",
-      "sku": "DTS.2",
-      "name": "By Kitchen DTS-2 2 Kapılı Tezgah Tipi Buzdolabı, 251 L",
-      "fiyat_tl": 72919.46,
-      "file": "sogutma.json"
+      "id": "by-kitchen__by-yd500-p",
+      "model": "BY.YD500-P",
+      "fiyat_tl": 38052
     },
     {
-      "id": "by-kitchen__dtg-3",
-      "sku": "DTG.3",
-      "name": "By Kitchen DTG-3 3 Kapılı Tezgah Tipi Buzdolabı, 500 L",
-      "fiyat_tl": 89817.68,
-      "file": "sogutma.json"
+      "id": "by-kitchen__by-yd600-p",
+      "model": "BY.YD600-P",
+      "fiyat_tl": 45248
     },
     {
-      "id": "by-kitchen__dts-3",
-      "sku": "DTS.3",
-      "name": "By Kitchen DTS-3 3 Kapılı Tezgah Tipi Buzdolabı, 390 L",
-      "fiyat_tl": 84491.06,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-150-60-01",
+      "model": "DVA.150.60.01",
+      "fiyat_tl": 86135
     },
     {
-      "id": "by-kitchen__dtg-2",
-      "sku": "DTG.2",
-      "name": "By Kitchen DTG-2 2 Kapılı Tezgah Tipi Buzdolabı, 300 L",
-      "fiyat_tl": 76592.99,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-200-60-01",
+      "model": "DVA.200.60.01",
+      "fiyat_tl": 99763
     },
     {
-      "id": "by-kitchen__ddt-67",
-      "sku": "DDT.67",
-      "name": "By Kitchen DDT-67 Set Üstü Dondurma Dolabı, 867x735x373 mm",
-      "fiyat_tl": 88751.01,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-255-60-01",
+      "model": "DVA.255.60.01",
+      "fiyat_tl": 127566
     },
     {
-      "id": "by-kitchen__dts-4",
-      "sku": "DTS.4",
-      "name": "By Kitchen DTS-4 4 Kapılı Tezgah Tip Buzdolabı, 551 L",
-      "fiyat_tl": 108001.62,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-150-70-01",
+      "model": "DVA.150.70.01",
+      "fiyat_tl": 90314
     },
     {
-      "id": "by-kitchen__dtg-3n",
-      "sku": "DTG.3N",
-      "name": "By Kitchen DTG-3N 3 Kapılı Tezgah Tip Derin Dondurucu, 500 L",
-      "fiyat_tl": 114613.96,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-200-70-01",
+      "model": "DVA.200.70.01",
+      "fiyat_tl": 106123
     },
     {
-      "id": "by-kitchen__dtg-2n",
-      "sku": "DTG.2N",
-      "name": "By Kitchen DTG-2N 2 Kapılı Tezgah Tip Derin Dondurucu, 300 L",
-      "fiyat_tl": 103593.39,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-255-70-01",
+      "model": "DVA.255.70.01",
+      "fiyat_tl": 133927
     },
     {
-      "id": "by-kitchen__ddg-1n",
-      "sku": "DDG.1N",
-      "name": "By Kitchen DDG-1N 2 Kapılı Dik Tip Derin Dondurucu, 700 L",
-      "fiyat_tl": 115348.67,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-70-80-01",
+      "model": "DVA.70.80.01",
+      "fiyat_tl": 101399
     },
     {
-      "id": "by-kitchen__dts-4n",
-      "sku": "DTS.4N",
-      "name": "By Kitchen DTS-4N 4 Kapılı Tezgah Tip Derin Dondurucu, 550 L",
-      "fiyat_tl": 125286.52,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-140-80-01",
+      "model": "DVA.140.80.01",
+      "fiyat_tl": 135380
     },
     {
-      "id": "by-kitchen__dtg-4n",
-      "sku": "DTG.4N",
-      "name": "By Kitchen DTG-4N 4 Kapılı Tezgah Tip Derin Dondurucu, 542 L",
-      "fiyat_tl": 146573.62,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-150-80-01-psy",
+      "model": "DVA.150.80.01.PSY",
+      "fiyat_tl": 124296
     },
     {
-      "id": "by-kitchen__dtg-4",
-      "sku": "DTG.4",
-      "name": "By Kitchen DTG-4 4 Kapılı Tezgah Tip Buzdolabı, 542 L",
-      "fiyat_tl": 113328.23,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-200-80-01-psy",
+      "model": "DVA.200.80.01.PSY",
+      "fiyat_tl": 152644
     },
     {
-      "id": "by-kitchen__ddg-2n",
-      "sku": "DDG.2N",
-      "name": "By Kitchen DDG-2N 4 Kapılı Dik Tip Derin Dondurucu, 1400 L",
-      "fiyat_tl": 157961.55,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-70-80-02",
+      "model": "DVA.70.80.02",
+      "fiyat_tl": 119934
     },
     {
-      "id": "by-kitchen__dts-3n",
-      "sku": "DTS.3N",
-      "name": "By Kitchen DTS-3N 3 Kapılı Tezgah Tip Derin Dondurucu, 400 L",
-      "fiyat_tl": 108581.65,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-140-80-02",
+      "model": "DVA.140.80.02",
+      "fiyat_tl": 161366
     },
     {
-      "id": "by-kitchen__ddg-1",
-      "sku": "DDG.1",
-      "name": "By Kitchen DDG-1 Tek Kapılı Dik Tip Buzdolabı, 700 L",
-      "fiyat_tl": 90368.7,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-150-60-02",
+      "model": "DVA.150.60.02",
+      "fiyat_tl": 104306
     },
     {
-      "id": "by-kitchen__ddg-2",
-      "sku": "DDG.2",
-      "name": "By Kitchen DDG-2 Tek Kapılı Dik Tip Buzdolabı, 1400 L",
-      "fiyat_tl": 120491.6,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-200-60-02",
+      "model": "DVA.200.60.02",
+      "fiyat_tl": 116482
     },
     {
-      "id": "by-kitchen__dsg-2",
-      "sku": "DSG.2",
-      "name": "By Kitchen DSG-2 2 Kapılı Pizza ve Salata Hazırlık Buzdolabı",
-      "fiyat_tl": 110573.09,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-255-60-02",
+      "model": "DVA.255.60.02",
+      "fiyat_tl": 140287
     },
     {
-      "id": "by-kitchen__dsg-3",
-      "sku": "DSG.3",
-      "name": "By Kitchen DSG-3 3 Kapılı Pizza ve Salata Hazırlık Buzdolabı",
-      "fiyat_tl": 135920.4,
-      "file": "sogutma.json"
+      "id": "by-kitchen__dva-150-70-02",
+      "model": "DVA.150.70.02",
+      "fiyat_tl": 106487
     },
     {
-      "id": "by-kitchen__dbm-1000",
-      "sku": "DBM.1000",
-      "name": "By Kitchen DBM-1000 Giyotin Tip Bulaşık Makinesi, 1000 Tabak Kapasiteli, Drenaj Pompalı",
-      "fiyat_tl": 104541.16,
-      "file": "yikama.json"
+      "id": "by-kitchen__dva-200-70-02",
+      "model": "DVA.200.70.02",
+      "fiyat_tl": 118481
     },
     {
-      "id": "by-kitchen__dby-500",
-      "sku": "DBY.500",
-      "name": "By Kitchen DBY-500 Set Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı",
-      "fiyat_tl": 64286.68,
-      "file": "yikama.json"
+      "id": "by-kitchen__dva-255-70-02",
+      "model": "DVA.255.70.02",
+      "fiyat_tl": 142468
     },
     {
-      "id": "by-kitchen__djr",
-      "sku": "DJR",
-      "name": "By Kitchen DJR Blender ve Hazne Yıkama Aparatı",
-      "fiyat_tl": 5760,
-      "file": "yikama.json"
+      "id": "by-kitchen__cb-184a-abs",
+      "model": "CB-184A-ABS",
+      "fiyat_tl": 61421
+    },
+    {
+      "id": "by-kitchen__cb-184a",
+      "model": "CB-184A",
+      "fiyat_tl": 65419
+    },
+    {
+      "id": "by-kitchen__cb-249a",
+      "model": "CB-249A",
+      "fiyat_tl": 76685
+    },
+    {
+      "id": "by-kitchen__cb-416a",
+      "model": "CB-416A",
+      "fiyat_tl": 92676
+    },
+    {
+      "id": "by-kitchen__cb-640a",
+      "model": "CB-640A",
+      "fiyat_tl": 133745
+    },
+    {
+      "id": "by-kitchen__cb-955a",
+      "model": "CB-955A",
+      "fiyat_tl": 148646
+    },
+    {
+      "id": "by-kitchen__cb-1565a",
+      "model": "CB-1565A",
+      "fiyat_tl": 199528
+    },
+    {
+      "id": "by-kitchen__cb-300a",
+      "model": "CB-300A",
+      "fiyat_tl": 307105
+    },
+    {
+      "id": "by-kitchen__gb-902a",
+      "model": "GB-902A",
+      "fiyat_tl": 165364
+    },
+    {
+      "id": "by-kitchen__gb-1540a",
+      "model": "GB-1540A",
+      "fiyat_tl": 199528
+    },
+    {
+      "id": "by-kitchen__db-330h",
+      "model": "DB-330H",
+      "fiyat_tl": 23
+    },
+    {
+      "id": "by-kitchen__db-330s",
+      "model": "DB-330S",
+      "fiyat_tl": 23
+    },
+    {
+      "id": "by-kitchen__db-375",
+      "model": "DB-375",
+      "fiyat_tl": 23
+    },
+    {
+      "id": "by-kitchen__db-500",
+      "model": "DB-500",
+      "fiyat_tl": 23
+    }
+  ],
+  "locked_skip": [],
+  "unmatched_site": [
+    {
+      "id": "by-kitchen__cb-1265a",
+      "sku": "CB.1265A",
+      "name": "Brema CB-1265A Küp Buz Makinesi",
+      "fiyat_tl": 192622,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__g-510a",
+      "sku": "G.510A",
+      "name": "Brema G-510A Kar Buz Makinesi",
+      "fiyat_tl": 318008,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__bin-200",
+      "sku": "BIN.200",
+      "name": "Brema BIN-200 Buz Makinesi Haznesi, 200 kg",
+      "fiyat_tl": 93767,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__bin-350",
+      "sku": "BIN.350",
+      "name": "Brema BIN-350 Buz Makinesi Haznesi, 350 kg",
+      "fiyat_tl": 130474,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
     }
   ],
   "removed": [
     {
-      "id": "by-kitchen__ib250-bld190-ewik",
-      "sku": "IB250.BLD190.EWIK",
-      "name": "By Kitchen IB250EV+BLD190-E+WIK-185E El Blender, 250 W",
-      "fiyat_tl": 9769.63,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__deb-25-eco",
-      "sku": "DEB.25.ECO",
-      "name": "By Kitchen DEB-25 El Blender, 185 mm, 1100 W",
-      "fiyat_tl": 2505.58,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-k",
-      "sku": "DPM.K",
-      "name": "By Kitchen DPM-K Popcorn Mısır Patlatma Makinesi, 56x41x7 cm, Kırmızı",
-      "fiyat_tl": 19842.46,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-khz",
-      "sku": "VORTEX.PRO.KHZ",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Komple Hazne",
-      "fiyat_tl": 3722.57,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-khz",
-      "sku": "VORTEX.KHZ",
-      "name": "By Kitchen Vortex Bar Blender Komple Hazne",
-      "fiyat_tl": 3722.57,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-btk",
-      "sku": "VORTEX.BTK",
-      "name": "By Kitchen Vortex & Profesyonel Bar Blender Bıçak Takımı",
-      "fiyat_tl": 3083.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-bhz",
-      "sku": "VORTEX.PRO.BHZ",
-      "name": "By Kitchen Vortex Pro Profesyonel Bar Blender Hazne",
-      "fiyat_tl": 2090.66,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-mud",
-      "sku": "VORTEX.MUD",
-      "name": "By Kitchen Vortex Bar Blender Motor Üzeri Dişli",
-      "fiyat_tl": 1321.57,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-mud",
-      "sku": "VORTEX.PRO.MUD",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Motor Üzeri Dişli",
-      "fiyat_tl": 889.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__by-sw-01",
-      "sku": "BY.SW.01",
-      "name": "By Kitchen SW.01 Dik Tip Şarap Dolabı, Siyah",
-      "fiyat_tl": 36605.76,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ib350-bld250-wik",
-      "sku": "IB350.BLD250.WIK",
-      "name": "By Kitchen IB350TVE-BLD250-P-WIK-185 El Blender, 350 W",
-      "fiyat_tl": 12771.27,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ib500-bld5-w250",
-      "sku": "IB500.BLD5.W250",
-      "name": "By Kitchen IB500AV-BLD500-N-WIK250 El Blender, 500 W",
-      "fiyat_tl": 16994.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-34b1",
-      "sku": "WC.34B1",
-      "name": "By Kitchen WC-34B1 Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 52259.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ddkb-t",
-      "sku": "DDKB.T",
-      "name": "By Kitchen DDKB-T Tavuk Döner Kesme Bıçağı, 10 cm",
-      "fiyat_tl": 1824.23,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-22b1",
-      "sku": "WC.22B1",
-      "name": "By Kitchen WC-22B1 Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 43639.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dop-22",
-      "sku": "DOP.22",
-      "name": "By Kitchen DOP-22 Otomatik Portakal Sıkma Makinesi, 22 Adet/dk",
-      "fiyat_tl": 60807.54,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dph-sf",
-      "sku": "DPH.SF",
-      "name": "By Kitchen DPH-SF Set Üstü Fanuslu Pamuk Şeker Makinesi",
-      "fiyat_tl": 22402.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-05-02",
-      "sku": "DST.05.02",
-      "name": "By Kitchen DST-05-02 Soğuk Teşhir Dolabı, 125 L",
-      "fiyat_tl": 55698.91,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-ss",
-      "sku": "DPM.SS",
-      "name": "By Kitchen DPM-SS Set Üstü Popcorn Mısır Patlatma Makinesi",
-      "fiyat_tl": 18722.32,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-bhz",
-      "sku": "VORTEX.BHZ",
-      "name": "By Kitchen Vortex Bar Blender Hazne",
-      "fiyat_tl": 2555.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-kpk",
-      "sku": "VORTEX.KPK",
-      "name": "By Kitchen Vortex Bar Blender Hazne Kapak",
-      "fiyat_tl": 660.78,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-kpk",
-      "sku": "VORTEX.PRO.KPK",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender Hazne Kapak",
-      "fiyat_tl": 629.97,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-180l",
-      "sku": "DST.180L",
-      "name": "By Kitchen DST-180L Pasta Teşhir Dolabı, 180 L",
-      "fiyat_tl": 73449.11,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-260l",
-      "sku": "DST.260L",
-      "name": "By Kitchen DST-260L Pasta Teşhir Dolabı, 260 L",
-      "fiyat_tl": 88751.01,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-06-02",
-      "sku": "DST.06.02",
-      "name": "By Kitchen DST-06-02 Soğuk Teşhir Dolabı, 160 L",
-      "fiyat_tl": 59065.33,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-s",
-      "sku": "DPM.S",
-      "name": "By Kitchen DPM-S Popcorn Mısır Patlatma Makinesi, 56x41x7 cm, Siyah",
-      "fiyat_tl": 19842.46,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dop-s",
-      "sku": "DOP.S",
-      "name": "By Kitchen DOP-S Portakal Sıkma Makinesi Standı, 74x52x44 cm",
-      "fiyat_tl": 40408.77,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-630-edge",
-      "sku": "KIVI.630.EDGE",
-      "name": "By Kitchen Kivi 630 Edge Tek Kapılı Market Dolabı, 550 L",
-      "fiyat_tl": 95144.28,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-630",
-      "sku": "KIVI.P.630",
-      "name": "By Kitchen Kivi 630 Tek Kapılı Premium Market Dolabı, 550 L",
-      "fiyat_tl": 73433.75,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1270",
-      "sku": "KIVI.1270",
-      "name": "By Kitchen Kivi 1270 Çift Kapılı Market Dolabı, 1200 L",
-      "fiyat_tl": 142348.34,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-360",
-      "sku": "DST.360",
-      "name": "By Kitchen DST-360 Dik Tip Soğuk Teşhir Dolabı, 360 L",
-      "fiyat_tl": 183592.16,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ded-02",
-      "sku": "DED.02",
-      "name": "By Kitchen DED-02 Ekmek Dilimleme Makinesi, 20 mm",
-      "fiyat_tl": 51429.34,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1910",
-      "sku": "KIVI.1910",
-      "name": "By Kitchen Kivi 1910 4 Kapılı Market Dolabı, 1850 L",
-      "fiyat_tl": 257109.98,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1620-edge",
-      "sku": "KIVI.1620.EDGE",
-      "name": "By Kitchen Kivi 1620 Edge 3 Kapılı Market Dolabı, 1555 L",
-      "fiyat_tl": 223717.64,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1270-edge",
-      "sku": "KIVI.1270.EDGE",
-      "name": "By Kitchen Kivi 1270 Edge Çift Kapılı Market Dolabı, 1200 L",
-      "fiyat_tl": 176329.18,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpd-915",
-      "sku": "DPD.915",
-      "name": "By Kitchen DPD-915 Soğuk Pasta Teşhir Dolabı, 300 L",
-      "fiyat_tl": 100812.5,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__ded-01",
-      "sku": "DED.01",
-      "name": "By Kitchen DED-01 Ekmek Dilimleme Makinesi, 16 mm",
-      "fiyat_tl": 47755.82,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dbd-02",
-      "sku": "DBD.02",
-      "name": "By Kitchen DBD-02 Çok Amaçlı Teşhir Dolabı, 175 L",
-      "fiyat_tl": 113540.09,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dsd-300",
-      "sku": "DSD.300",
-      "name": "By Kitchen DSD-300 Sebze Doğrama Makinesi",
-      "fiyat_tl": 47941.94,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dss-67-1",
-      "sku": "DSS.67.1",
-      "name": "By Kitchen DSS-67-I Set Üstü Soğuk Teşhir Dolabı",
-      "fiyat_tl": 57841.18,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-22w1",
-      "sku": "WC.22W1",
-      "name": "By Kitchen WC-22W1 Kayar Raflı Şarap Dolabı, Beyaz",
-      "fiyat_tl": 48646.03,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__wc-34bk",
-      "sku": "WC.34BK",
-      "name": "By Kitchen WC.34BK Kayar Raflı Şarap Dolabı, Siyah",
-      "fiyat_tl": 60807.54,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-disk",
-      "sku": "VORTEX.DISK",
-      "name": "By Kitchen Vortex Bar Blender Hazne Alt Disk",
-      "fiyat_tl": 687.24,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-a",
-      "sku": "DPM.A",
-      "name": "By Kitchen DPM-A Arabalı Popcorn Mısır Patlatma Makinesi, Siyah",
-      "fiyat_tl": 25571.17,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dpm-ka",
-      "sku": "DPM.KA",
-      "name": "By Kitchen DPM-KA Arabalı Popcorn Mısır Patlatma Makinesi",
-      "fiyat_tl": 31363.89,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-wh",
-      "sku": "VORTEX.WH",
-      "name": "By Kitchen Vortex Bar Blender, 2 L, 1500 W, Beyaz",
-      "fiyat_tl": 7028.07,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-red",
-      "sku": "VORTEX.RED",
-      "name": "By Kitchen Vortex Bar Blender, 2 L, 1500 W, Kırmızı",
-      "fiyat_tl": 7028.07,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-wh",
-      "sku": "VORTEX.PRO.WH",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Beyaz",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro-red",
-      "sku": "VORTEX.PRO.RED",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Kırmızı",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-215",
-      "sku": "DST.215",
-      "name": "By Kitchen DST 215 Pasta Teşhir Dolabı, Dik Tip",
-      "fiyat_tl": 76203.45,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__vortex-pro",
-      "sku": "VORTEX.PRO",
-      "name": "By Kitchen Vortex Profesyonel Bar Blender, 3 L, 2200 W, Siyah",
-      "fiyat_tl": 12161.51,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-1620",
-      "sku": "KIVI.1620",
-      "name": "By Kitchen Kivi 1620 3 Kapılı Market Dolabı, 1555 L",
-      "fiyat_tl": 168577.31,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dss-67",
-      "sku": "DSS.67",
-      "name": "By Kitchen DSS-67 Set Üstü Soğuk Teşhir Dolabı",
-      "fiyat_tl": 57229.1,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1270",
-      "sku": "KIVI.P.1270",
-      "name": "By Kitchen Kivi 1270 Çift Kapılı Premium Market Dolabı, 1200 L",
-      "fiyat_tl": 139557.19,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-630",
-      "sku": "KIVI.630",
-      "name": "By Kitchen Kivi 630 Tek Kapılı Market Dolabı, 550 L",
-      "fiyat_tl": 74902.43,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-170",
-      "sku": "DST.170",
-      "name": "By Kitchen DST-170 Set Üstü Soğuk Teşhir Dolabı, 170 L",
-      "fiyat_tl": 91199.31,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dst-03",
-      "sku": "DST.03",
-      "name": "By Kitchen DST-03 Pasta Teşhir Dolabı, 500 L",
-      "fiyat_tl": 177502.01,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1620",
-      "sku": "KIVI.P.1620",
-      "name": "By Kitchen Kivi 1620 3 Kapılı Premium Market Dolabı, 1555 L",
-      "fiyat_tl": 165271.86,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__kivi-p-1910",
-      "sku": "KIVI.P.1910",
-      "name": "By Kitchen Kivi 1910 4 Kapılı Premium Market Dolabı, 1850 L",
-      "fiyat_tl": 223166.61,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-15",
-      "sku": "DTM.15",
-      "name": "By Kitchen DTM-10 Elektrikli Çay Makinesi, 10 L",
-      "fiyat_tl": 10881.35,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-10",
-      "sku": "DTM.10",
-      "name": "By Kitchen DTM-03 3 Demlikli Çay Makinesi, 40 L, Elektrikli, Siyah",
-      "fiyat_tl": 8321.03,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__dtm-20",
-      "sku": "DTM.20",
-      "name": "Arzum AR3080-T Çay Sefası Çay Makinesi, Toprak",
-      "fiyat_tl": 11393.41,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__sa014",
-      "sku": "SA014",
-      "name": "Ürüne Dahil 5 Kesici Disk",
-      "fiyat_tl": 3968,
-      "file": "hazirlik.json"
-    },
-    {
-      "id": "by-kitchen__bar-duo",
-      "sku": "BAR.DUO",
-      "name": "By Kitchen Barista Duo Ev Tipi Öğütücülü Espresso Kahve Makinesi",
-      "fiyat_tl": 30297.76,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__barista-one",
-      "sku": "BARISTA.ONE",
-      "name": "By Kitchen Barista One Espresso Kahve Makinesi",
-      "fiyat_tl": 47813.94,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__dei",
-      "sku": "DEI",
-      "name": "By Kitchen DEI İğneli WDT Kahve Dağıtıcı",
-      "fiyat_tl": 1152.15,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bpc-syh",
-      "sku": "BPC.SYH",
-      "name": "By Kitchen BPC-SYH Kahve Posa Çekmecesi Knock Box, Siyah",
-      "fiyat_tl": 3200.4,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm",
-      "sku": "BCM",
-      "name": "By Kitchen BCM Otomatik Espresso Kahve Makinesi",
-      "fiyat_tl": 70088.69,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm-pro",
-      "sku": "BCM.PRO",
-      "name": "By Kitchen BCM-PRO Tam Otomatik Espresso Kahve Makinesi",
-      "fiyat_tl": 102412.7,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__bcm-prolux",
-      "sku": "BCM.PROLUX",
-      "name": "By Kitchen BCM-PROLUX Otomatik Kahve Makinesi",
-      "fiyat_tl": 108813.5,
-      "file": "kahve.json"
-    },
-    {
-      "id": "by-kitchen__dpog-45",
-      "sku": "DPOG.45",
-      "name": "By Kitchen DPOG-45 Patisserie Fırın, 40x60 cm 5 Tepsi Kapasiteli, Elektrikli",
-      "fiyat_tl": 53690.87,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dpc-16",
-      "sku": "DPC.16",
-      "name": "By Kitchen DPÇ-16 Et Tavuk Pişirme Piliç Çevirme Makinesi",
-      "fiyat_tl": 35078.03,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-50w",
-      "sku": "DIC.50W",
-      "name": "By Kitchen DIC-50W İndüksiyon Pişirici Wok Ocak",
-      "fiyat_tl": 27331.39,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bhp16a",
-      "sku": "BHP16A",
-      "name": "By Kitchen BHP16A Hızlı Pişirme Fırını",
-      "fiyat_tl": 358444.45,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-36c",
-      "sku": "DIC.36C",
-      "name": "By Kitchen DIC-36C İndüksiyon Ocak",
-      "fiyat_tl": 12481.54,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bhp30a",
-      "sku": "BHP30A",
-      "name": "By Kitchen BHP30A Hızlı Pişirme Fırını",
-      "fiyat_tl": 422452.38,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bcc50a",
-      "sku": "BCC50A",
-      "name": "By Kitchen BCC50A Hızlı Pişirme Fırını, 44.6 L",
-      "fiyat_tl": 633678.57,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__bcc30a",
-      "sku": "BCC30A",
-      "name": "By Kitchen BCC30A Hızlı Pişirme Fırını, 27.5 L",
-      "fiyat_tl": 510463.29,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dpf-120-ha",
-      "sku": "DPF.120.HA",
-      "name": "By Kitchen DPF-120 Bake Master Profesyonel Patisserie Fırın",
-      "fiyat_tl": 67208.33,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dic-35",
-      "sku": "DIC.35",
-      "name": "By Kitchen Wok İndüksiyon Ocak",
-      "fiyat_tl": 11218.24,
-      "file": "pisirme.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-3",
-      "sku": "DSD.1.3",
-      "name": "By Kitchen DŞD-1/3 GN 1/3 Chafing Dish, Elektrikli",
-      "fiyat_tl": 8641.51,
-      "file": "servis.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-2",
-      "sku": "DSD.1.2",
-      "name": "By Kitchen DŞD-1/2 GN 1/2 Chafing Dish, Elektrikli",
-      "fiyat_tl": 8353.44,
-      "file": "servis.json"
-    },
-    {
-      "id": "by-kitchen__dsd-1-1",
-      "sku": "DSD.1.1",
-      "name": "By Kitchen DŞD-1/1 GN 1/1 Chafing Dish, Elektrikli",
-      "fiyat_tl": 7777.3,
-      "file": "servis.json"
-    },
-    {
-      "id": "by-kitchen__private-ice",
-      "sku": "PRIVATE.ICE",
-      "name": "By Kitchen Private Ice Buz Makinesi, 12 kg/gün Kapasiteli",
-      "fiyat_tl": 15842.1,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__by-yd400p",
-      "sku": "BY.YD400P",
-      "name": "By Kitchen BY-YD400P Sandık Tip Paslanmaz Derin Dondurucu, 400 L",
-      "fiyat_tl": 26708.07,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__by-yd600p",
-      "sku": "BY.YD600P",
-      "name": "By Kitchen BY-YD600P Sandık Tip Paslanmaz Derin Dondurucu, 600 L",
-      "fiyat_tl": 36762.87,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__by-yd500p",
-      "sku": "BY.YD500P",
-      "name": "By Kitchen BY-YD500P Sandık Tip Paslanmaz Derin Dondurucu, 500 L",
-      "fiyat_tl": 30792.83,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__by-370k-s",
-      "sku": "BY.370K.S",
-      "name": "By Kitchen BY.370K-S Tek Kapılı Kanopili Şişe Soğutucu Dolap, 346 L, Siyah",
-      "fiyat_tl": 33664.18,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-2n",
-      "sku": "DTS.2N",
-      "name": "By Kitchen DTS-2N 2 Kapılı Tezgah Tip Derin Dondurucu, 250 L",
-      "fiyat_tl": 98634.13,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-2",
-      "sku": "DTS.2",
-      "name": "By Kitchen DTS-2 2 Kapılı Tezgah Tipi Buzdolabı, 251 L",
-      "fiyat_tl": 72919.46,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-3",
-      "sku": "DTG.3",
-      "name": "By Kitchen DTG-3 3 Kapılı Tezgah Tipi Buzdolabı, 500 L",
-      "fiyat_tl": 89817.68,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-3",
-      "sku": "DTS.3",
-      "name": "By Kitchen DTS-3 3 Kapılı Tezgah Tipi Buzdolabı, 390 L",
-      "fiyat_tl": 84491.06,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-2",
-      "sku": "DTG.2",
-      "name": "By Kitchen DTG-2 2 Kapılı Tezgah Tipi Buzdolabı, 300 L",
-      "fiyat_tl": 76592.99,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__ddt-67",
-      "sku": "DDT.67",
-      "name": "By Kitchen DDT-67 Set Üstü Dondurma Dolabı, 867x735x373 mm",
-      "fiyat_tl": 88751.01,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-4",
-      "sku": "DTS.4",
-      "name": "By Kitchen DTS-4 4 Kapılı Tezgah Tip Buzdolabı, 551 L",
-      "fiyat_tl": 108001.62,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-3n",
-      "sku": "DTG.3N",
-      "name": "By Kitchen DTG-3N 3 Kapılı Tezgah Tip Derin Dondurucu, 500 L",
-      "fiyat_tl": 114613.96,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-2n",
-      "sku": "DTG.2N",
-      "name": "By Kitchen DTG-2N 2 Kapılı Tezgah Tip Derin Dondurucu, 300 L",
-      "fiyat_tl": 103593.39,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__ddg-1n",
-      "sku": "DDG.1N",
-      "name": "By Kitchen DDG-1N 2 Kapılı Dik Tip Derin Dondurucu, 700 L",
-      "fiyat_tl": 115348.67,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-4n",
-      "sku": "DTS.4N",
-      "name": "By Kitchen DTS-4N 4 Kapılı Tezgah Tip Derin Dondurucu, 550 L",
-      "fiyat_tl": 125286.52,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-4n",
-      "sku": "DTG.4N",
-      "name": "By Kitchen DTG-4N 4 Kapılı Tezgah Tip Derin Dondurucu, 542 L",
-      "fiyat_tl": 146573.62,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dtg-4",
-      "sku": "DTG.4",
-      "name": "By Kitchen DTG-4 4 Kapılı Tezgah Tip Buzdolabı, 542 L",
-      "fiyat_tl": 113328.23,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__ddg-2n",
-      "sku": "DDG.2N",
-      "name": "By Kitchen DDG-2N 4 Kapılı Dik Tip Derin Dondurucu, 1400 L",
-      "fiyat_tl": 157961.55,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dts-3n",
-      "sku": "DTS.3N",
-      "name": "By Kitchen DTS-3N 3 Kapılı Tezgah Tip Derin Dondurucu, 400 L",
-      "fiyat_tl": 108581.65,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__ddg-1",
-      "sku": "DDG.1",
-      "name": "By Kitchen DDG-1 Tek Kapılı Dik Tip Buzdolabı, 700 L",
-      "fiyat_tl": 90368.7,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__ddg-2",
-      "sku": "DDG.2",
-      "name": "By Kitchen DDG-2 Tek Kapılı Dik Tip Buzdolabı, 1400 L",
-      "fiyat_tl": 120491.6,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dsg-2",
-      "sku": "DSG.2",
-      "name": "By Kitchen DSG-2 2 Kapılı Pizza ve Salata Hazırlık Buzdolabı",
-      "fiyat_tl": 110573.09,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dsg-3",
-      "sku": "DSG.3",
-      "name": "By Kitchen DSG-3 3 Kapılı Pizza ve Salata Hazırlık Buzdolabı",
-      "fiyat_tl": 135920.4,
-      "file": "sogutma.json"
-    },
-    {
-      "id": "by-kitchen__dbm-1000",
-      "sku": "DBM.1000",
-      "name": "By Kitchen DBM-1000 Giyotin Tip Bulaşık Makinesi, 1000 Tabak Kapasiteli, Drenaj Pompalı",
-      "fiyat_tl": 104541.16,
-      "file": "yikama.json"
-    },
-    {
-      "id": "by-kitchen__dby-500",
-      "sku": "DBY.500",
-      "name": "By Kitchen DBY-500 Set Altı Bulaşık Makinesi, 500 Tabak Kapasiteli, Drenaj Pompalı",
-      "fiyat_tl": 64286.68,
-      "file": "yikama.json"
-    },
-    {
-      "id": "by-kitchen__djr",
-      "sku": "DJR",
-      "name": "By Kitchen DJR Blender ve Hazne Yıkama Aparatı",
-      "fiyat_tl": 5760,
-      "file": "yikama.json"
+      "id": "by-kitchen__cb-1265a",
+      "sku": "CB.1265A",
+      "name": "Brema CB-1265A Küp Buz Makinesi",
+      "fiyat_tl": 192622,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__g-510a",
+      "sku": "G.510A",
+      "name": "Brema G-510A Kar Buz Makinesi",
+      "fiyat_tl": 318008,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__bin-200",
+      "sku": "BIN.200",
+      "name": "Brema BIN-200 Buz Makinesi Haznesi, 200 kg",
+      "fiyat_tl": 93767,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
+    },
+    {
+      "id": "by-kitchen__bin-350",
+      "sku": "BIN.350",
+      "name": "Brema BIN-350 Buz Makinesi Haznesi, 350 kg",
+      "fiyat_tl": 130474,
+      "file": "sogutma.json",
+      "reason": "aynı model mevcut kartta"
     }
   ],
   "suspicious": []

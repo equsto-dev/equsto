@@ -1,50 +1,17 @@
 # BYKITCHEN 2027 apply 
 
 - Kur USD: **51.3575** | EUR: **55.0663**
-- Formül: liste × **0.55** (%45 iskonto) + KDV %20
-- Katalog: **135** | Güncellenen: **137** | Yeni: **0** | Aynı: **0**
-- Kilitli atlanan: **0** | Katalogda yok, silinen: **110** (DHC-3 tutuldu) | Şüpheli atlanan: **0**
+- Formül: liste × **0.55** (%55 satış) + KDV %20
+- Katalog: **211** | Güncellenen: **7** | Yeni: **0** | Aynı: **202**
+- Kilitli atlanan: **0** | Katalogda yok, silinen: **4** (DHC-3 tutuldu) | Şüpheli atlanan: **0**
 
 ## Fiyatı değişen (ilk 40)
-- `by-kitchen__silencer-00` SILENCER s.4: ₺16.500 → **₺16.914** (Δ +414, liste 499 USD)
-- `by-kitchen__silencer-pro-gr` SILENCER.PRO s.4: ₺25.726 → **₺26.371** (Δ +645, liste 778 USD)
-- `by-kitchen__silencer-pro-khz` SILENCER.PRO s.4: ₺25.726 → **₺26.371** (Δ +645, liste 778 USD)
-- `by-kitchen__silencer-pro-wh` SILENCER.PRO s.4: ₺25.726 → **₺26.371** (Δ +645, liste 778 USD)
-- `by-kitchen__vortex-00` VORTEX-S s.4: ₺8.069 → **₺8.270** (Δ +201, liste 244 USD)
-- `by-kitchen__blm-22d` BLM-22D s.5: ₺33.468 → **₺32.710** (Δ -758, liste 900 EUR)
-- `by-kitchen__dbk` DBK s.5: ₺6.944 → **₺7.118** (Δ +174, liste 210 USD)
-- `by-kitchen__dbm-01` DBM-01 s.5: ₺8.597 → **₺8.813** (Δ +216, liste 260 USD)
-- `by-kitchen__dph-01` DPH-01 s.6: ₺33.034 → **₺33.862** (Δ +828, liste 999 USD)
-- `by-kitchen__dph-f` DPH-F s.6: ₺5.952 → **₺6.101** (Δ +149, liste 180 USD)
-- `by-kitchen__dph-s` DPH-S s.6: ₺17.195 → **₺17.626** (Δ +431, liste 520 USD)
-- `by-kitchen__dps-m01` DPS-M01 s.6: ₺7.936 → **₺8.135** (Δ +199, liste 240 USD)
-- `by-kitchen__dpm-b` DPM-B s.7: ₺20.501 → **₺21.016** (Δ +515, liste 620 USD)
-- `by-kitchen__dkm-01` DKM-01 s.8: ₺9.920 → **₺10.169** (Δ +249, liste 300 USD)
-- `by-kitchen__dmps-01` DMPS-01 s.8: ₺4.430 → **₺4.542** (Δ +112, liste 134 USD)
-- `by-kitchen__dns-01` DNS-01 s.8: ₺11.904 → **₺12.203** (Δ +299, liste 360 USD)
-- `by-kitchen__dop-20` DOP-20 s.9: ₺62.827 → **₺64.403** (Δ +1576, liste 1900 USD)
-- `by-kitchen__dop-20m` DOP-20M s.9: ₺68.779 → **₺70.504** (Δ +1725, liste 2080 USD)
-- `by-kitchen__dol-80` DOL-80 s.10: ₺66.794 → **₺68.470** (Δ +1676, liste 2020 USD)
-- `by-kitchen__dop-20mp` DOP-20MP s.10: ₺96.554 → **₺98.976** (Δ +2422, liste 2920 USD)
-- `by-kitchen__ddm-16` DDM-16 s.11: ₺95.893 → **₺98.298** (Δ +2405, liste 2900 USD)
-- `by-kitchen__ddm-28` DDM-28 s.11: ₺175.253 → **₺179.648** (Δ +4395, liste 5300 USD)
-- `by-kitchen__dhc-6` DHC-6 s.12: ₺12.896 → **₺13.219** (Δ +323, liste 390 USD)
-- `by-kitchen__bot-b` BOT-B s.15: ₺25.792 → **₺26.438** (Δ +646, liste 780 USD)
-- `by-kitchen__bot-s` BOT-S s.15: ₺25.792 → **₺26.438** (Δ +646, liste 780 USD)
-- `by-kitchen__dsd-01` DSD-01 s.19: ₺12.902 → **₺13.219** (Δ +317, liste 390 USD)
-- `by-kitchen__fcm-01` FCM-01 s.20: ₺12.565 → **₺12.881** (Δ +316, liste 380 USD)
-- `by-kitchen__fcm-02` FCM-02 s.20: ₺13.558 → **₺13.897** (Δ +339, liste 410 USD)
-- `by-kitchen__fcm-02d` FCM-02D s.20: ₺22.486 → **₺23.050** (Δ +564, liste 680 USD)
-- `by-kitchen__fcm-02k` FCM-02K s.21: ₺32.736 → **₺33.557** (Δ +821, liste 990 USD)
-- `by-kitchen__fcm-cp` FCM-CP s.21: ₺992 → **₺1.016** (Δ +24, liste 30 USD)
-- `by-kitchen__fcm-k` FCM-K s.21: ₺12.235 → **₺12.541** (Δ +306, liste 370 USD)
-- `by-kitchen__dtm-02` DTM-02 s.22: ₺19.523 → **₺19.080** (Δ -443, liste 525 EUR)
-- `by-kitchen__dtm-03` DTM-03 s.22: ₺23.242 → **₺22.715** (Δ -527, liste 625 EUR)
-- `by-kitchen__skm-01` SKM-01 s.23: ₺95.893 → **₺98.298** (Δ +2405, liste 2900 USD)
-- `by-kitchen__dic-36` DIC-36 s.24: ₺11.904 → **₺12.203** (Δ +299, liste 360 USD)
-- `by-kitchen__dic-36a` DIC-36A s.24: ₺12.235 → **₺12.541** (Δ +306, liste 370 USD)
-- `by-kitchen__dic-50` DIC-50 s.24: ₺26.453 → **₺27.116** (Δ +663, liste 800 USD)
-- `by-kitchen__dmo-25` DMO-25 s.25: ₺26.123 → **₺26.778** (Δ +655, liste 790 USD)
-- `by-kitchen__dmo-30` DMO-30 s.25: ₺9.457 → **₺9.695** (Δ +238, liste 286 USD)
+- `brema__cb-1265a` CB-1265A s.83: ₺158.663,2 → **₺192.622** (Δ +33958.79999999999, liste 5300 EUR)
+- `brema__G_510_A` G-510A s.84: ₺305.766 → **₺318.008** (Δ +12242, liste 8750 EUR)
+- `krom-mutfak-san-tic-a__bre-g510a` G-510A s.84: ₺305.766 → **₺318.008** (Δ +12242, liste 8750 EUR)
+- `brema__BIN_200` BIN-200 s.84: ₺82.082 → **₺93.767** (Δ +11685, liste 2580 EUR)
+- `krom-mutfak-san-tic-a__bre-bin200` BIN-200 s.84: ₺82.082 → **₺93.767** (Δ +11685, liste 2580 EUR)
+- `brema__BIN_350` BIN-350 s.84: ₺119.497 → **₺130.474** (Δ +10977, liste 3590 EUR)
+- `krom-mutfak-san-tic-a__bre-bin350` BIN-350 s.84: ₺119.497 → **₺130.474** (Δ +10977, liste 3590 EUR)
 
 ## Yeni ürünler
