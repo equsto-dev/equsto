@@ -141811,85 +141811,6 @@
   {
     "category": "linemiss-linemicro-serisi-firinlar",
     "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX 4*460*330 TEPSILI ANNA MODEL ELK. FIRIN",
-    "price": "₺39.317,00 KDV dahil",
-    "specs": "UNOX 4*460*330 TEPSILI ANNA MODEL ELK. FIRIN\nFiyat (KDV dahil): ₺39.317,00",
-    "aciklama": "UNOX 4*460*330 TEPSILI ANNA MODEL ELK. FIRIN\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 600 mm",
-      "Derinlik: 587 mm",
-      "Yükseklik: 472 mm",
-      "Güç: 3 kW",
-      "Barkod: 8696676470883",
-      "Katalog sayfası: 88"
-    ],
-    "olculer": {
-      "genislik_mm": 600,
-      "derinlik_mm": 587,
-      "yukseklik_mm": 472,
-      "guc_kw": 3
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XF023.00",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "linemiss-linemicro-serisi-firinlar",
-      "8696676470883",
-      "UNOX 4*460*330 TEPSILI ANNA MODEL ELK. FIRIN",
-      "600 mm",
-      "600×587×472 mm",
-      "3 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xf023-00.jpg"
-    ],
-    "sku": "9890.XF023.00",
-    "model": "9890.XF023.00",
-    "liste_fiyati": 1190,
-    "liste_fiyati_eur": 1190,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 620.94,
-    "alis_fiyati_eur": 620.94,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 595,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 595,
-    "iskontolu_fiyat": 595,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XF023.00",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 32764,
-    "fiyat_tl": 39317,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xf023-00",
-    "urun_kodu": "9890.XF023.00",
-    "barkod": "8696676470883",
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      88
-    ],
-    "olcu_etiket": "600×587×472 mm",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XF-023",
-    "pdf_sayfa": 21
-  },
-  {
-    "category": "linemiss-linemicro-serisi-firinlar",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "UNOX BAKERLUX SHOP.PRO 10 TEPSİ 40*60 ELEKTRİKLİ FIRIN  XEFT-10EU-ELRV",
     "price": "₺335.467,00 KDV dahil",
     "specs": "UNOX BAKERLUX SHOP.PRO 10 TEPSİ 40*60 ELEKTRİKLİ FIRIN  XEFT-10EU-ELRV\n\nAçıklama:\nELEKTRİK GÜCÜ 15,5 kW\n\nUNOX BAKERLUX SHOP.PRO 10 TEPSİ 40*60 ELEKTRİKLİ FIRIN  XEFT-10EU-ELRV\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR\n\nÜrün kodu: 9890.XEFT10.EU\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR\n\nTeknik Özellikler\nGenişlik: 800 mm\nDerinlik: 811 mm\nYükseklik: 952 mm\nGüç: 15.5 kW\nBarkod: 8696676242770\nKatalog sayfası: 90",
@@ -142203,240 +142124,6 @@
     "pdf_kod": "XEBC-10EU-GPRM",
     "pdf_sayfa": 34,
     "marka_urun_kodu": "XEBC-10EU-GPRM"
-  },
-  {
-    "category": "kombi-firin",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI ONE MODEL",
-    "price": "₺759.254,00 KDV dahil",
-    "specs": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI ONE MODEL\nFiyat (KDV dahil): ₺759.254,00",
-    "aciklama": "XEBL-16EU-E1RS XEFT-06-EU-ELRV\n\nUNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI ONE MODEL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 892 mm",
-      "Derinlik: 925 mm",
-      "Yükseklik: 1875 mm",
-      "Güç: 35.5 kW",
-      "Katalog sayfası: 90"
-    ],
-    "olculer": {
-      "genislik_mm": 892,
-      "derinlik_mm": 925,
-      "yukseklik_mm": 1875,
-      "guc_kw": 35.5
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XBC16.E1",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "kombi-firin",
-      "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI ONE MODEL",
-      "892 mm",
-      "892×925×1875 mm",
-      "35.5 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xbc16-e1.jpg"
-    ],
-    "sku": "9890.XBC16.E1",
-    "model": "9890.XBC16.E1",
-    "liste_fiyati": 22980,
-    "liste_fiyati_eur": 22980,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 12004.91,
-    "alis_fiyati_eur": 12004.91,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 11490,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 11490,
-    "iskontolu_fiyat": 11490,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XBC16.E1",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 632712,
-    "fiyat_tl": 759254,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xbc16-e1",
-    "urun_kodu": "9890.XBC16.E1",
-    "barkod": null,
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      90
-    ],
-    "olcu_etiket": "892×925×1875 mm",
-    "description": "Açıklama:\nXEBL-16EU-E1RS XEFT-06-EU-ELRV",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEBL-16EU-E1RS",
-    "pdf_sayfa": 36
-  },
-  {
-    "category": "kombi-firin",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI PLUS MODEL",
-    "price": "₺1.047.031,00 KDV dahil",
-    "specs": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI PLUS MODEL\nFiyat (KDV dahil): ₺1.047.031,00",
-    "aciklama": "Plus Electric FREKANS\n\nUNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI PLUS MODEL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 882 mm",
-      "Derinlik: 925 mm",
-      "Yükseklik: 1875 mm",
-      "Güç: 48 kW",
-      "Katalog sayfası: 90"
-    ],
-    "olculer": {
-      "genislik_mm": 882,
-      "derinlik_mm": 925,
-      "yukseklik_mm": 1875,
-      "guc_kw": 48
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XBC16.EP",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "kombi-firin",
-      "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN ELEKTRIKLI PLUS MODEL",
-      "882 mm",
-      "882×925×1875 mm",
-      "48 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xbc16-ep.jpg"
-    ],
-    "sku": "9890.XBC16.EP",
-    "model": "9890.XBC16.EP",
-    "liste_fiyati": 31690,
-    "liste_fiyati_eur": 31690,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 16558.5,
-    "alis_fiyati_eur": 16558.5,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 15845,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 15845,
-    "iskontolu_fiyat": 15845,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XBC16.EP",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 872526,
-    "fiyat_tl": 1047031,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xbc16-ep",
-    "urun_kodu": "9890.XBC16.EP",
-    "barkod": null,
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      90
-    ],
-    "olcu_etiket": "882×925×1875 mm",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEBL-16EU-YPRS",
-    "pdf_sayfa": 37
-  },
-  {
-    "category": "kombi-firin",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN GAZLI PLUS MODEL",
-    "price": "₺1.188.440,00 KDV dahil",
-    "specs": "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN GAZLI PLUS MODEL\nFiyat (KDV dahil): ₺1.188.440,00",
-    "aciklama": "XEBL-16EU-GPRS\n\nUNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN GAZLI PLUS MODEL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 892 mm",
-      "Derinlik: 925 mm",
-      "Yükseklik: 1875 mm",
-      "Güç: 48 kW",
-      "Barkod: 8696676456030",
-      "Katalog sayfası: 90"
-    ],
-    "olculer": {
-      "genislik_mm": 892,
-      "derinlik_mm": 925,
-      "yukseklik_mm": 1875,
-      "guc_kw": 48
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XBC16.GP",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "kombi-firin",
-      "8696676456030",
-      "UNOX BAKERTOP 16 TEPSI 600*400 KOMBI FIRIN GAZLI PLUS MODEL",
-      "892 mm",
-      "892×925×1875 mm",
-      "48 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xbc16-gp.jpg"
-    ],
-    "sku": "9890.XBC16.GP",
-    "model": "9890.XBC16.GP",
-    "liste_fiyati": 35970,
-    "liste_fiyati_eur": 35970,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 18793.9,
-    "alis_fiyati_eur": 18793.9,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 17985,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 17985,
-    "iskontolu_fiyat": 17985,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XBC16.GP",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 990367,
-    "fiyat_tl": 1188440,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xbc16-gp",
-    "urun_kodu": "9890.XBC16.GP",
-    "barkod": "8696676456030",
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      90
-    ],
-    "olcu_etiket": "892×925×1875 mm",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEBL-16EU-GPRS",
-    "pdf_sayfa": 37
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -143392,162 +143079,6 @@
   {
     "category": "kombi-firin",
     "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX CHEF TOP 20 GN 1/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL",
-    "price": "₺1.036.788,00 KDV dahil",
-    "specs": "UNOX CHEF TOP 20 GN 1/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL\nFiyat (KDV dahil): ₺1.036.788,00",
-    "aciklama": "Plus Electric FREKANS\n\nUNOX CHEF TOP 20 GN 1/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 892 mm",
-      "Derinlik: 925 mm",
-      "Yükseklik: 1875 mm",
-      "Güç: 48 kW",
-      "Barkod: 8696676445591",
-      "Katalog sayfası: 92"
-    ],
-    "olculer": {
-      "genislik_mm": 892,
-      "derinlik_mm": 925,
-      "yukseklik_mm": 1875,
-      "guc_kw": 48
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.X2011.EP",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "kombi-firin",
-      "8696676445591",
-      "UNOX CHEF TOP 20 GN 1/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL",
-      "892 mm",
-      "892×925×1875 mm",
-      "48 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-x2011-ep.jpg"
-    ],
-    "sku": "9890.X2011.EP",
-    "model": "9890.X2011.EP",
-    "liste_fiyati": 31380,
-    "liste_fiyati_eur": 31380,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 16392.92,
-    "alis_fiyati_eur": 16392.92,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 15690,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 15690,
-    "iskontolu_fiyat": 15690,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.X2011.EP",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 863990,
-    "fiyat_tl": 1036788,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-x2011-ep",
-    "urun_kodu": "9890.X2011.EP",
-    "barkod": "8696676445591",
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      92
-    ],
-    "olcu_etiket": "892×925×1875 mm",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEVL-2011-YPRS",
-    "pdf_sayfa": 56
-  },
-  {
-    "category": "kombi-firin",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL",
-    "price": "₺1.392.626,00 KDV dahil",
-    "specs": "UNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL\nFiyat (KDV dahil): ₺1.392.626,00",
-    "aciklama": "Plus Electric FREKANS\n\nUNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 892 mm",
-      "Derinlik: 1164 mm",
-      "Yükseklik: 1875 mm",
-      "Güç: 90 kW",
-      "Katalog sayfası: 92"
-    ],
-    "olculer": {
-      "genislik_mm": 892,
-      "derinlik_mm": 1164,
-      "yukseklik_mm": 1875,
-      "guc_kw": 90
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.X2021.EP",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "kombi-firin",
-      "UNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  ELEKTRIKLI  PLUS MODEL",
-      "892 mm",
-      "892×1164×1875 mm",
-      "90 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-x2021-ep.jpg"
-    ],
-    "sku": "9890.X2021.EP",
-    "model": "9890.X2021.EP",
-    "liste_fiyati": 42150,
-    "liste_fiyati_eur": 42150,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 22022.81,
-    "alis_fiyati_eur": 22022.81,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 21075,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 21075,
-    "iskontolu_fiyat": 21075,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.X2021.EP",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 1160522,
-    "fiyat_tl": 1392626,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-x2021-ep",
-    "urun_kodu": "9890.X2021.EP",
-    "barkod": null,
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      92
-    ],
-    "olcu_etiket": "892×1164×1875 mm",
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEVL-2021-YPRS",
-    "pdf_sayfa": 61
-  },
-  {
-    "category": "kombi-firin",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
     "name": "UNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  GAZLI PLUS MODEL",
     "price": "₺1.568.068,00 KDV dahil",
     "specs": "UNOX CHEF TOP 20 GN 2/1 KOMBI FIRIN  GAZLI PLUS MODEL\nFiyat (KDV dahil): ₺1.568.068,00",
@@ -144264,8 +143795,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xekpt1-0euc.jpg"
     ],
-    "sku": "9890.XEKPT1.0EUC",
-    "model": "9890.XEKPT1.0EUC",
+    "sku": "XEKPT-10EU-C",
+    "model": "XEKPT-10EU-C",
     "liste_fiyati": 2838.6,
     "liste_fiyati_eur": 2838.6,
     "liste_fiyati_tl": null,
@@ -144294,13 +143825,18 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xekpt1-0euc",
-    "urun_kodu": "9890.XEKPT1.0EUC",
+    "urun_kodu": "XEKPT-10EU-C",
     "barkod": "8696676456610",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
       88
     ],
-    "olcu_etiket": "800×792×886 mm"
+    "olcu_etiket": "800×792×886 mm",
+    "redirect_aliases": [
+      "9890.XEKPT1.0EUC"
+    ],
+    "marka_urun_kodu": "XEKPT-10EU-C",
+    "pdf_kod": "XEKPT-10EU-C"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -144338,8 +143874,8 @@
     "images": [
       "images/catalog/ozti/web/ozti-9890-xekpt-8euc.jpg"
     ],
-    "sku": "9890.XEKPT.8EUC",
-    "model": "9890.XEKPT.8EUC",
+    "sku": "XEKPT-08EU-C",
+    "model": "XEKPT-08EU-C",
     "liste_fiyati": 2602.05,
     "liste_fiyati_eur": 2602.05,
     "liste_fiyati_tl": null,
@@ -144368,137 +143904,18 @@
     "dept": "pisirme",
     "vitrin_arka_plan": false,
     "id": "oztiryakiler-endustriyel-mutfak__9890-xekpt-8euc",
-    "urun_kodu": "9890.XEKPT.8EUC",
+    "urun_kodu": "XEKPT-08EU-C",
     "barkod": "8696676456023",
     "pdf_eslesme": true,
     "pdf_sayfalar": [
       88
     ],
-    "olcu_etiket": "800×792×866 mm"
-  },
-  {
-    "category": "linemiss-linemicro-serisi-firinlar",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (12 TEPSI)",
-    "price": "₺115.309,00 KDV dahil",
-    "specs": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (12 TEPSI)\nFiyat (KDV dahil): ₺115.309,00",
-    "aciklama": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (12 TEPSI)\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Barkod: 8696676459093"
+    "olcu_etiket": "800×792×866 mm",
+    "redirect_aliases": [
+      "9890.XEKPT.8EUC"
     ],
-    "olculer": null,
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XBC12.EU",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "linemiss-linemicro-serisi-firinlar",
-      "8696676459093",
-      "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (12 TEPSI)"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xbc12-eu.jpg"
-    ],
-    "sku": "9890.XBC12.EU",
-    "model": "9890.XBC12.EU",
-    "liste_fiyati": 3490,
-    "liste_fiyati_eur": 3490,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 1821.44,
-    "alis_fiyati_eur": 1821.44,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 1745,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 1745,
-    "iskontolu_fiyat": 1745,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XBC12.EU",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 96091,
-    "fiyat_tl": 115309,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xbc12-eu",
-    "urun_kodu": "9890.XBC12.EU",
-    "barkod": "8696676459093",
-    "pdf_eslesme": false,
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEBPC-12EU-B",
-    "pdf_sayfa": 35
-  },
-  {
-    "category": "linemiss-linemicro-serisi-firinlar",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (8 TEPSI)",
-    "price": "₺110.022,00 KDV dahil",
-    "specs": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (8 TEPSI)\nFiyat (KDV dahil): ₺110.022,00",
-    "aciklama": "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (8 TEPSI)\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Barkod: 8696676449575"
-    ],
-    "olculer": null,
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XBC08.EU",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "linemiss-linemicro-serisi-firinlar",
-      "8696676449575",
-      "UNOX MAYALAMA DOLABI BAKERTOP MODELINE UYUMLU (8 TEPSI)"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xbc08-eu.jpg"
-    ],
-    "sku": "9890.XBC08.EU",
-    "model": "9890.XBC08.EU",
-    "liste_fiyati": 3330,
-    "liste_fiyati_eur": 3330,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 1738.64,
-    "alis_fiyati_eur": 1738.64,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 1665,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 1665,
-    "iskontolu_fiyat": 1665,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XBC08.EU",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 91685,
-    "fiyat_tl": 110022,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xbc08-eu",
-    "urun_kodu": "9890.XBC08.EU",
-    "barkod": "8696676449575",
-    "pdf_eslesme": false,
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XEBPC-08EU-B",
-    "pdf_sayfa": 35
+    "marka_urun_kodu": "XEKPT-08EU-C",
+    "pdf_kod": "XEKPT-08EU-C"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -144573,137 +143990,6 @@
       90
     ],
     "olcu_etiket": "800×811×682 mm"
-  },
-  {
-    "category": "linemiss-linemicro-serisi-firinlar",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX ROBERTA FIRIN 3 TEPSİ 342X242",
-    "price": "₺34.031,00 KDV dahil",
-    "specs": "UNOX ROBERTA FIRIN 3 TEPSİ 342X242\nFiyat (KDV dahil): ₺34.031,00",
-    "aciklama": "UNOX ROBERTA FIRIN 3 TEPSİ 342X242\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [],
-    "olculer": null,
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XF003.00",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "linemiss-linemicro-serisi-firinlar",
-      "UNOX ROBERTA FIRIN 3 TEPSİ 342X242"
-    ],
-    "images": [
-      "images/catalog/ozti/cafemarkt/ozti-9890-xf003-00.jpg"
-    ],
-    "sku": "9890.XF003.00",
-    "model": "9890.XF003.00",
-    "liste_fiyati": 1030,
-    "liste_fiyati_eur": 1030,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 538.15,
-    "alis_fiyati_eur": 538.15,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 515,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 515,
-    "iskontolu_fiyat": 515,
-    "equsto_kar_oran": 10,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 50,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "atalay-ithal-2023",
-    "stok_no": "9890.XF003.00",
-    "kur_eur_try": 55.0663,
-    "fiyat_tl_net": 28359,
-    "fiyat_tl": 34031,
-    "kdv_oran": 20,
-    "kaynak": "atalay-ithal-2023",
-    "kaynak_fiyat_listesi": "atalay-ithal-2023",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xf003-00",
-    "urun_kodu": "9890.XF003.00",
-    "barkod": null,
-    "pdf_eslesme": false,
-    "fiyat_bekleniyor": false,
-    "fiyat_kaynak": "atalay-ithal-2023",
-    "satis_oran": 0.5,
-    "pdf_kod": "XF-003",
-    "pdf_sayfa": 21
-  },
-  {
-    "category": "linemiss-linemicro-serisi-firinlar",
-    "brand": "Öztiryakiler Endüstriyel Mutfak",
-    "name": "UNOX ROSSELLA FIRIN LED KONTROL",
-    "price": "₺159.347,00 KDV dahil",
-    "specs": "UNOX ROSSELLA FIRIN LED KONTROL\n\nAçıklama:\nUNOX ROSSELLA FIRIN LED KONTROL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR\n\nÜrün kodu: 9890.XFT04.EU\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR\n\nTeknik Özellikler\nGenişlik: 800 mm\nDerinlik: 811 mm\nYükseklik: 500 mm\nGüç: 6.9 kW\nKatalog sayfası: 88",
-    "aciklama": "UNOX ROSSELLA FIRIN LED KONTROL\n\nKategori: LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-    "teknik_ozellikler": [
-      "Genişlik: 800 mm",
-      "Derinlik: 811 mm",
-      "Yükseklik: 500 mm",
-      "Güç: 6.9 kW",
-      "Katalog sayfası: 88"
-    ],
-    "olculer": {
-      "genislik_mm": 800,
-      "derinlik_mm": 811,
-      "yukseklik_mm": 500,
-      "guc_kw": 6.9
-    },
-    "keywords": [
-      "Öztiryakiler Endüstriyel Mutfak",
-      "Öztiryakiler",
-      "9890.XFT04.EU",
-      "LINEMISS / LINEMICRO SERİSİ FIRINLAR",
-      "linemiss-linemicro-serisi-firinlar",
-      "UNOX ROSSELLA FIRIN LED KONTROL",
-      "800 mm",
-      "800×811×500 mm",
-      "6.9 kW"
-    ],
-    "images": [
-      "images/catalog/ozti/web/ozti-9890-xft04-eu.jpg"
-    ],
-    "sku": "9890.XFT04.EU",
-    "model": "9890.XFT04.EU",
-    "liste_fiyati": 4868.9875,
-    "liste_fiyati_eur": 4868.9875,
-    "liste_fiyati_tl": null,
-    "alis_fiyati": 2044.97,
-    "alis_fiyati_eur": 2044.97,
-    "alis_fiyati_tl": null,
-    "satis_fiyati_eur": 2368.63,
-    "satis_fiyati_tl": null,
-    "satis_eur_indirimli": 2368.63,
-    "iskontolu_fiyat": 2368.63,
-    "equsto_kar_oran": 0.15827,
-    "bayi_iskonto": 0.58,
-    "odeme_carpani": 0.42,
-    "kalan_oran": 0.42,
-    "iskonto_yuzde": 58,
-    "iskonto_oran": 58,
-    "para_birimi": "EUR",
-    "fiyat_kaynagi": "ozti-fiyat-listesi-2025",
-    "stok_no": "9890.XFT04.EU",
-    "kur_eur_try": 56.0615,
-    "fiyat_tl_net": 132789,
-    "fiyat_tl": 159347,
-    "kdv_oran": 20,
-    "kaynak": "ozti-fiyat-listesi-2025",
-    "kaynak_fiyat_listesi": "ozti-fiyat-listesi-2025",
-    "dept": "pisirme",
-    "vitrin_arka_plan": false,
-    "id": "oztiryakiler-endustriyel-mutfak__9890-xft04-eu",
-    "urun_kodu": "9890.XFT04.EU",
-    "barkod": null,
-    "pdf_eslesme": true,
-    "pdf_sayfalar": [
-      88
-    ],
-    "olcu_etiket": "800×811×500 mm"
   },
   {
     "category": "linemiss-linemicro-serisi-firinlar",
@@ -234046,7 +233332,11 @@
       "derinlik_mm": 811,
       "yukseklik_mm": 500
     },
-    "olcu_etiket": "800×811×500 mm"
+    "olcu_etiket": "800×811×500 mm",
+    "redirect_aliases": [
+      "9890.XFT04.EU",
+      "oztiryakiler-endustriyel-mutfak__9890-xft04-eu"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -235562,7 +234852,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEBPC-12EU-B",
-    "pdf_sayfa": 35
+    "pdf_sayfa": 35,
+    "redirect_aliases": [
+      "9890.XBC12.EU",
+      "oztiryakiler-endustriyel-mutfak__9890-xbc12-eu"
+    ]
   },
   {
     "category": "mayalama-dolaplari",
@@ -236264,7 +235558,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEVL-2021-YPRS",
-    "pdf_sayfa": 61
+    "pdf_sayfa": 61,
+    "redirect_aliases": [
+      "9890.X2021.EP",
+      "oztiryakiler-endustriyel-mutfak__9890-x2021-ep"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -236809,7 +236107,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEBL-16EU-E1RS",
-    "pdf_sayfa": 36
+    "pdf_sayfa": 36,
+    "redirect_aliases": [
+      "9890.XBC16.E1",
+      "oztiryakiler-endustriyel-mutfak__9890-xbc16-e1"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -237048,7 +236350,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEBPC-08EU-B",
-    "pdf_sayfa": 35
+    "pdf_sayfa": 35,
+    "redirect_aliases": [
+      "9890.XBC08.EU",
+      "oztiryakiler-endustriyel-mutfak__9890-xbc08-eu"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -237128,7 +236434,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEVL-2011-YPRS",
-    "pdf_sayfa": 56
+    "pdf_sayfa": 56,
+    "redirect_aliases": [
+      "9890.X2011.EP",
+      "oztiryakiler-endustriyel-mutfak__9890-x2011-ep"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -237367,7 +236677,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEBL-16EU-YPRS",
-    "pdf_sayfa": 37
+    "pdf_sayfa": 37,
+    "redirect_aliases": [
+      "9890.XBC16.EP",
+      "oztiryakiler-endustriyel-mutfak__9890-xbc16-ep"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -237528,7 +236842,11 @@
     "iskonto_oran": 50,
     "equsto_kar_oran": 10,
     "pdf_kod": "XEBL-16EU-GPRS",
-    "pdf_sayfa": 37
+    "pdf_sayfa": 37,
+    "redirect_aliases": [
+      "9890.XBC16.GP",
+      "oztiryakiler-endustriyel-mutfak__9890-xbc16-gp"
+    ]
   },
   {
     "category": "kombi-firin",
@@ -252910,7 +252228,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "2 Bölmeli İndüksiyon Ocak",
     "sku": "IKO6030",
     "model": "IKO6030",
     "marka_urun_kodu": "IKO6030",
@@ -252922,10 +252240,10 @@
     "keywords": [
       "Gastrotech",
       "IKO6030",
-      "Gastrotech Ürün Adı"
+      "2 Bölmeli İndüksiyon Ocak"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "2 Bölmeli İndüksiyon Ocak",
+    "aciklama": "2 Bölmeli İndüksiyon Ocak",
     "urun_kategori": "pisirme",
     "price": "₺60.226,00 KDV dahil",
     "fiyat_tl": 60226,
@@ -252943,7 +252261,7 @@
     "gastrotech_page": 10,
     "gastrotech_model": "IKO6030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: IKO6030\nÖlçü: 900x630x280 mm",
+    "specs": "2 Bölmeli İndüksiyon Ocak\nÜrün kodu: IKO6030\nÖlçü: 900x630x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/iko6030.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/vital-iko6030-2-bolmeli-induksiyon-ocak-900x630x280-induksiyonlu-ocaklar-vital-3843-22-B.webp",
@@ -253010,7 +252328,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
     "sku": "EKF6030",
     "model": "EKF6030",
     "marka_urun_kodu": "EKF6030",
@@ -253022,10 +252340,10 @@
     "keywords": [
       "Gastrotech",
       "EKF6030",
-      "Gastrotech Ürün Adı"
+      "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
+    "aciklama": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺101.410,00 KDV dahil",
     "fiyat_tl": 101410,
@@ -253043,7 +252361,7 @@
     "gastrotech_page": 11,
     "gastrotech_model": "EKF6030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: EKF6030\nÖlçü: 900x630x850 mm",
+    "specs": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı\nÜrün kodu: EKF6030\nÖlçü: 900x630x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ekf6030.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/vital-ekf6030-elektrikli-kuzine-6-yuvarlak-pleyt-1-firin-900x630x850-600-seri-vital-3850-22-B.webp",
@@ -253110,7 +252428,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "4 Brülörlü Gazlı Kuzine Fırınlı",
     "sku": "GKF6030",
     "model": "GKF6030",
     "marka_urun_kodu": "GKF6030",
@@ -253122,10 +252440,10 @@
     "keywords": [
       "Gastrotech",
       "GKF6030",
-      "Gastrotech Ürün Adı"
+      "4 Brülörlü Gazlı Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "4 Brülörlü Gazlı Kuzine Fırınlı",
+    "aciklama": "4 Brülörlü Gazlı Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺126.798,00 KDV dahil",
     "fiyat_tl": 126798,
@@ -253143,7 +252461,7 @@
     "gastrotech_page": 11,
     "gastrotech_model": "GKF6030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: GKF6030\nÖlçü: 900x630x850 mm",
+    "specs": "4 Brülörlü Gazlı Kuzine Fırınlı\nÜrün kodu: GKF6030\nÖlçü: 900x630x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/gkf6030.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/vital-gkf6030-6-brulorlu-gazli-kuzine-firinli-900x630x850-kuzineler-vital-3851-22-B.webp",
@@ -253160,7 +252478,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "GPI6030.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC6030",
     "model": "CC6030",
     "marka_urun_kodu": "CC6030",
@@ -253172,10 +252490,10 @@
     "keywords": [
       "Gastrotech",
       "CC6030",
-      "Gastrotech Ürün Adı"
+      "GPI6030.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "GPI6030.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI6030.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺36.442,00 KDV dahil",
     "fiyat_tl": 36442,
@@ -253193,7 +252511,7 @@
     "gastrotech_page": 12,
     "gastrotech_model": "CC6030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: CC6030",
+    "specs": "GPI6030.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC6030",
     "gastrotech_image": "images/catalog/gastrotech/web/cc6030.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -253595,7 +252913,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC6010",
+    "name": "GPI6010.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC6010",
     "model": "CC6010",
     "marka_urun_kodu": "CC6010",
@@ -253607,10 +252925,10 @@
     "keywords": [
       "Gastrotech",
       "CC6010",
-      "Gastrotech CC6010"
+      "GPI6010.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC6010",
-    "aciklama": "Gastrotech CC6010",
+    "description": "GPI6010.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI6010.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺15.547,00 KDV dahil",
     "fiyat_tl": 15547,
@@ -253628,7 +252946,7 @@
     "gastrotech_page": 13,
     "gastrotech_model": "CC6010",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC6010\nÜrün kodu: CC6010",
+    "specs": "GPI6010.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC6010",
     "gastrotech_image": "images/catalog/gastrotech/web/cc6010.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -253638,7 +252956,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC6020",
+    "name": "GPI6020.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC6020",
     "model": "CC6020",
     "marka_urun_kodu": "CC6020",
@@ -253650,10 +252968,10 @@
     "keywords": [
       "Gastrotech",
       "CC6020",
-      "Gastrotech CC6020"
+      "GPI6020.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC6020",
-    "aciklama": "Gastrotech CC6020",
+    "description": "GPI6020.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI6020.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺28.526,00 KDV dahil",
     "fiyat_tl": 28526,
@@ -253671,7 +252989,7 @@
     "gastrotech_page": 13,
     "gastrotech_model": "CC6020",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC6020\nÜrün kodu: CC6020",
+    "specs": "GPI6020.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC6020",
     "gastrotech_image": "images/catalog/gastrotech/web/cc6020.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -255068,7 +254386,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Ara Tezgah Çekmeceli",
     "sku": "NTR6010E",
     "model": "NTR6010E",
     "marka_urun_kodu": "NTR6010E",
@@ -255080,10 +254398,10 @@
     "keywords": [
       "Gastrotech",
       "NTR6010E",
-      "Gastrotech Ürün Adı"
+      "Ara Tezgah Çekmeceli"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Ara Tezgah Çekmeceli",
+    "aciklama": "Ara Tezgah Çekmeceli",
     "urun_kategori": "pisirme",
     "price": "₺22.357,00 KDV dahil",
     "fiyat_tl": 22357,
@@ -255101,7 +254419,7 @@
     "gastrotech_page": 18,
     "gastrotech_model": "NTR6010E",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: NTR6010E\nÖlçü: 400x630x280 mm",
+    "specs": "Ara Tezgah Çekmeceli\nÜrün kodu: NTR6010E\nÖlçü: 400x630x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ntr6010e.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -255265,7 +254583,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Alt Stand Çekmeceli",
     "sku": "STD6010C",
     "model": "STD6010C",
     "marka_urun_kodu": "STD6010C",
@@ -255277,10 +254595,10 @@
     "keywords": [
       "Gastrotech",
       "STD6010C",
-      "Gastrotech Ürün Adı"
+      "Alt Stand Çekmeceli"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Alt Stand Çekmeceli",
+    "aciklama": "Alt Stand Çekmeceli",
     "urun_kategori": "pisirme",
     "price": "₺20.610,00 KDV dahil",
     "fiyat_tl": 20610,
@@ -255298,7 +254616,7 @@
     "gastrotech_page": 19,
     "gastrotech_model": "STD6010C",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: STD6010C\nÖlçü: 400x550x570 mm",
+    "specs": "Alt Stand Çekmeceli\nÜrün kodu: STD6010C\nÖlçü: 400x550x570 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/std6010c.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/vital-std6010c-cekmeceli-alt-stand-400x550x570-set-alti-dolaplar-vital-3857-22-B.webp",
@@ -256405,7 +255723,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Kare Pleytli Elektrikli Ocak",
     "sku": "EKO7030K",
     "model": "EKO7030K",
     "marka_urun_kodu": "EKO7030K",
@@ -256417,10 +255735,10 @@
     "keywords": [
       "Gastrotech",
       "EKO7030K",
-      "Gastrotech Ürün Adı"
+      "6 Kare Pleytli Elektrikli Ocak"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Kare Pleytli Elektrikli Ocak",
+    "aciklama": "6 Kare Pleytli Elektrikli Ocak",
     "urun_kategori": "pisirme",
     "price": "₺92.245,00 KDV dahil",
     "fiyat_tl": 92245,
@@ -256438,7 +255756,7 @@
     "gastrotech_page": 23,
     "gastrotech_model": "EKO7030K",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: EKO7030K\nÖlçü: 1200x730x280 mm",
+    "specs": "6 Kare Pleytli Elektrikli Ocak\nÜrün kodu: EKO7030K\nÖlçü: 1200x730x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/eko7030k.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/56683942-34b9-4d4e-8f0b-d9fd86cf6338/file/",
@@ -256655,7 +255973,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Bölmeli İndüksiyon Ocak",
     "sku": "IKO7030",
     "model": "IKO7030",
     "marka_urun_kodu": "IKO7030",
@@ -256667,10 +255985,10 @@
     "keywords": [
       "Gastrotech",
       "IKO7030",
-      "Gastrotech Ürün Adı"
+      "6 Bölmeli İndüksiyon Ocak"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Bölmeli İndüksiyon Ocak",
+    "aciklama": "6 Bölmeli İndüksiyon Ocak",
     "urun_kategori": "pisirme",
     "price": "₺148.656,00 KDV dahil",
     "fiyat_tl": 148656,
@@ -256688,7 +256006,7 @@
     "gastrotech_page": 24,
     "gastrotech_model": "IKO7030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: IKO7030\nÖlçü: 1200x730x280 mm",
+    "specs": "6 Bölmeli İndüksiyon Ocak\nÜrün kodu: IKO7030\nÖlçü: 1200x730x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/iko7030.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/dfcff207-a0d1-418b-9ad1-0e3ced113ba3/file/",
@@ -256999,7 +256317,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Brülörlü Gazlı Kuzine Fırınlı",
     "sku": "GKF7030M",
     "model": "GKF7030M",
     "marka_urun_kodu": "GKF7030M",
@@ -257011,10 +256329,10 @@
     "keywords": [
       "Gastrotech",
       "GKF7030M",
-      "Gastrotech Ürün Adı"
+      "6 Brülörlü Gazlı Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Brülörlü Gazlı Kuzine Fırınlı",
+    "aciklama": "6 Brülörlü Gazlı Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺147.372,00 KDV dahil",
     "fiyat_tl": 147372,
@@ -257032,7 +256350,7 @@
     "gastrotech_page": 26,
     "gastrotech_model": "GKF7030M",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: GKF7030M\nÖlçü: 1200x730x850 mm",
+    "specs": "6 Brülörlü Gazlı Kuzine Fırınlı\nÜrün kodu: GKF7030M\nÖlçü: 1200x730x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/gkf7030m.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/f2276ab3-2bf8-40a7-a0fa-0c9ebcc24f26/file/",
@@ -257285,7 +256603,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
     "sku": "EKF7030",
     "model": "EKF7030",
     "marka_urun_kodu": "EKF7030",
@@ -257297,10 +256615,10 @@
     "keywords": [
       "Gastrotech",
       "EKF7030",
-      "Gastrotech Ürün Adı"
+      "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
+    "aciklama": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺107.756,00 KDV dahil",
     "fiyat_tl": 107756,
@@ -257318,7 +256636,7 @@
     "gastrotech_page": 27,
     "gastrotech_model": "EKF7030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: EKF7030\nÖlçü: 1200x730x850 mm",
+    "specs": "6 Yuvarlak Pleytli Elektrikli Kuzine Fırınlı\nÜrün kodu: EKF7030\nÖlçü: 1200x730x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ekf7030.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/22535522-41a8-4445-a46f-e1bdbf0123f8/file/",
@@ -257485,7 +256803,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "GPI7030.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC7030",
     "model": "CC7030",
     "marka_urun_kodu": "CC7030",
@@ -257497,10 +256815,10 @@
     "keywords": [
       "Gastrotech",
       "CC7030",
-      "Gastrotech Ürün Adı"
+      "GPI7030.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "GPI7030.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI7030.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺41.220,00 KDV dahil",
     "fiyat_tl": 41220,
@@ -257518,7 +256836,7 @@
     "gastrotech_page": 28,
     "gastrotech_model": "CC7030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: CC7030",
+    "specs": "GPI7030.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC7030",
     "gastrotech_image": "images/catalog/gastrotech/web/cc7030.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -257928,7 +257246,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC7010",
+    "name": "GPI7010.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC7010",
     "model": "CC7010",
     "marka_urun_kodu": "CC7010",
@@ -257940,10 +257258,10 @@
     "keywords": [
       "Gastrotech",
       "CC7010",
-      "Gastrotech CC7010"
+      "GPI7010.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC7010",
-    "aciklama": "Gastrotech CC7010",
+    "description": "GPI7010.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI7010.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺17.116,00 KDV dahil",
     "fiyat_tl": 17116,
@@ -257961,7 +257279,7 @@
     "gastrotech_page": 29,
     "gastrotech_model": "CC7010",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC7010\nÜrün kodu: CC7010",
+    "specs": "GPI7010.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC7010",
     "gastrotech_image": "images/catalog/gastrotech/web/cc7010.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -257971,7 +257289,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC7020",
+    "name": "GPI7020.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC7020",
     "model": "CC7020",
     "marka_urun_kodu": "CC7020",
@@ -257983,10 +257301,10 @@
     "keywords": [
       "Gastrotech",
       "CC7020",
-      "Gastrotech CC7020"
+      "GPI7020.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC7020",
-    "aciklama": "Gastrotech CC7020",
+    "description": "GPI7020.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI7020.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺31.699,00 KDV dahil",
     "fiyat_tl": 31699,
@@ -258004,7 +257322,7 @@
     "gastrotech_page": 29,
     "gastrotech_model": "CC7020",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC7020\nÜrün kodu: CC7020",
+    "specs": "GPI7020.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC7020",
     "gastrotech_image": "images/catalog/gastrotech/web/cc7020.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -259606,7 +258924,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Evyeli Ara Tezgah",
     "sku": "NTR7010E",
     "model": "NTR7010E",
     "marka_urun_kodu": "NTR7010E",
@@ -259618,10 +258936,10 @@
     "keywords": [
       "Gastrotech",
       "NTR7010E",
-      "Gastrotech Ürün Adı"
+      "Evyeli Ara Tezgah"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Evyeli Ara Tezgah",
+    "aciklama": "Evyeli Ara Tezgah",
     "urun_kategori": "pisirme",
     "price": "₺26.065,00 KDV dahil",
     "fiyat_tl": 26065,
@@ -259639,7 +258957,7 @@
     "gastrotech_page": 36,
     "gastrotech_model": "NTR7010E",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: NTR7010E\nÖlçü: 400x730x280 mm",
+    "specs": "Evyeli Ara Tezgah\nÜrün kodu: NTR7010E\nÖlçü: 400x730x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ntr7010e.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/9825d7d4-2d9a-44b0-9a46-542386837620/file/",
@@ -260238,7 +259556,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Alt Stant Çekmeceli",
     "sku": "STD7030C",
     "model": "STD7030C",
     "marka_urun_kodu": "STD7030C",
@@ -260250,10 +259568,10 @@
     "keywords": [
       "Gastrotech",
       "STD7030C",
-      "Gastrotech Ürün Adı"
+      "Alt Stant Çekmeceli"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Alt Stant Çekmeceli",
+    "aciklama": "Alt Stant Çekmeceli",
     "urun_kategori": "pisirme",
     "price": "₺56.053,00 KDV dahil",
     "fiyat_tl": 56053,
@@ -260271,7 +259589,7 @@
     "gastrotech_page": 37,
     "gastrotech_model": "STD7030C",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: STD7030C\nÖlçü: 1200x600x570 mm",
+    "specs": "Alt Stant Çekmeceli\nÜrün kodu: STD7030C\nÖlçü: 1200x600x570 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/std7030c.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/599c44c3-3098-44d8-9378-bd365364c8e2/file/",
@@ -261682,7 +261000,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Brülörlü Gazlı Kuzine Fırınlı",
     "sku": "GKF9030M",
     "model": "GKF9030M",
     "marka_urun_kodu": "GKF9030M",
@@ -261694,10 +261012,10 @@
     "keywords": [
       "Gastrotech",
       "GKF9030M",
-      "Gastrotech Ürün Adı"
+      "6 Brülörlü Gazlı Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Brülörlü Gazlı Kuzine Fırınlı",
+    "aciklama": "6 Brülörlü Gazlı Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺167.734,00 KDV dahil",
     "fiyat_tl": 167734,
@@ -261715,7 +261033,7 @@
     "gastrotech_page": 46,
     "gastrotech_model": "GKF9030M",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: GKF9030M\nÖlçü: 1200x900x850 mm",
+    "specs": "6 Brülörlü Gazlı Kuzine Fırınlı\nÜrün kodu: GKF9030M\nÖlçü: 1200x900x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/gkf9030m.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/6a86efdf-e33d-4991-9e1e-919dbcfcb2ee/file/",
@@ -261976,7 +261294,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Kare Pleytli Elektrikli Kuzine Fırınlı",
     "sku": "EKF9030K",
     "model": "EKF9030K",
     "marka_urun_kodu": "EKF9030K",
@@ -261988,10 +261306,10 @@
     "keywords": [
       "Gastrotech",
       "EKF9030K",
-      "Gastrotech Ürün Adı"
+      "6 Kare Pleytli Elektrikli Kuzine Fırınlı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Kare Pleytli Elektrikli Kuzine Fırınlı",
+    "aciklama": "6 Kare Pleytli Elektrikli Kuzine Fırınlı",
     "urun_kategori": "pisirme",
     "price": "₺171.028,00 KDV dahil",
     "fiyat_tl": 171028,
@@ -262009,7 +261327,7 @@
     "gastrotech_page": 47,
     "gastrotech_model": "EKF9030K",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: EKF9030K\nÖlçü: 1200x900x850 mm",
+    "specs": "6 Kare Pleytli Elektrikli Kuzine Fırınlı\nÜrün kodu: EKF9030K\nÖlçü: 1200x900x850 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ekf9030k.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/470b8ed9-f6cd-4db8-9294-440bf0d77425/file/",
@@ -262126,7 +261444,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC9030 Krom Kaplama Farkı, GPI9030 Modelleri",
+    "name": "GPI9030.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC9030",
     "model": "CC9030",
     "marka_urun_kodu": "CC9030",
@@ -262569,7 +261887,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC9010",
+    "name": "GPI9010.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC9010",
     "model": "CC9010",
     "marka_urun_kodu": "CC9010",
@@ -262581,10 +261899,10 @@
     "keywords": [
       "Gastrotech",
       "CC9010",
-      "Gastrotech CC9010"
+      "GPI9010.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC9010",
-    "aciklama": "Gastrotech CC9010",
+    "description": "GPI9010.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI9010.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺20.388,00 KDV dahil",
     "fiyat_tl": 20388,
@@ -262602,7 +261920,7 @@
     "gastrotech_page": 49,
     "gastrotech_model": "CC9010",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC9010\nÜrün kodu: CC9010",
+    "specs": "GPI9010.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC9010",
     "gastrotech_image": "images/catalog/gastrotech/web/cc9010.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -262612,7 +261930,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech CC9020",
+    "name": "GPI9020.. Modelleri İçin Krom Kaplama Farkı",
     "sku": "CC9020",
     "model": "CC9020",
     "marka_urun_kodu": "CC9020",
@@ -262624,10 +261942,10 @@
     "keywords": [
       "Gastrotech",
       "CC9020",
-      "Gastrotech CC9020"
+      "GPI9020.. Modelleri İçin Krom Kaplama Farkı"
     ],
-    "description": "Gastrotech CC9020",
-    "aciklama": "Gastrotech CC9020",
+    "description": "GPI9020.. Modelleri İçin Krom Kaplama Farkı",
+    "aciklama": "GPI9020.. Modelleri İçin Krom Kaplama Farkı",
     "urun_kategori": "pisirme",
     "price": "₺38.483,00 KDV dahil",
     "fiyat_tl": 38483,
@@ -262645,7 +261963,7 @@
     "gastrotech_page": 49,
     "gastrotech_model": "CC9020",
     "fiyat_bekleniyor": false,
-    "specs": "Gastrotech CC9020\nÜrün kodu: CC9020",
+    "specs": "GPI9020.. Modelleri İçin Krom Kaplama Farkı\nÜrün kodu: CC9020",
     "gastrotech_image": "images/catalog/gastrotech/web/cc9020.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -264249,7 +263567,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Evyeli Ara Tezgah",
     "sku": "NTR9010E",
     "model": "NTR9010E",
     "marka_urun_kodu": "NTR9010E",
@@ -264261,10 +263579,10 @@
     "keywords": [
       "Gastrotech",
       "NTR9010E",
-      "Gastrotech Ürün Adı"
+      "Evyeli Ara Tezgah"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Evyeli Ara Tezgah",
+    "aciklama": "Evyeli Ara Tezgah",
     "urun_kategori": "pisirme",
     "price": "₺39.149,00 KDV dahil",
     "fiyat_tl": 39149,
@@ -264282,7 +263600,7 @@
     "gastrotech_page": 56,
     "gastrotech_model": "NTR9010E",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: NTR9010E\nÖlçü: 400x900x280 mm",
+    "specs": "Evyeli Ara Tezgah\nÜrün kodu: NTR9010E\nÖlçü: 400x900x280 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ntr9010e.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/9e1a0e56-a783-4288-8fbf-3b19d16bebe1/file/",
@@ -264881,7 +264199,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Alt Stant Çekmeceli",
     "sku": "STD9030C",
     "model": "STD9030C",
     "marka_urun_kodu": "STD9030C",
@@ -264893,10 +264211,10 @@
     "keywords": [
       "Gastrotech",
       "STD9030C",
-      "Gastrotech Ürün Adı"
+      "Alt Stant Çekmeceli"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Alt Stant Çekmeceli",
+    "aciklama": "Alt Stant Çekmeceli",
     "urun_kategori": "pisirme",
     "price": "₺77.780,00 KDV dahil",
     "fiyat_tl": 77780,
@@ -264914,7 +264232,7 @@
     "gastrotech_page": 57,
     "gastrotech_model": "STD9030C",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: STD9030C\nÖlçü: 1200x770x570 mm",
+    "specs": "Alt Stant Çekmeceli\nÜrün kodu: STD9030C\nÖlçü: 1200x770x570 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/std9030c.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/73bd3edb-4eb4-489b-ab0b-49c487613086/file/",
@@ -268043,7 +267361,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "6 Brülörlü Gazlı Ocak",
     "sku": "GKO8030",
     "model": "GKO8030",
     "marka_urun_kodu": "GKO8030",
@@ -268055,10 +267373,10 @@
     "keywords": [
       "Gastrotech",
       "GKO8030",
-      "Gastrotech Ürün Adı"
+      "6 Brülörlü Gazlı Ocak"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "6 Brülörlü Gazlı Ocak",
+    "aciklama": "6 Brülörlü Gazlı Ocak",
     "urun_kategori": "pisirme",
     "price": "₺92.581,00 KDV dahil",
     "fiyat_tl": 92581,
@@ -268076,7 +267394,7 @@
     "gastrotech_page": 73,
     "gastrotech_model": "GKO8030",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: GKO8030\nÖlçü: 915x810x405 mm",
+    "specs": "6 Brülörlü Gazlı Ocak\nÜrün kodu: GKO8030\nÖlçü: 915x810x405 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/gko8030.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -269530,7 +268848,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Set Üstü Gazlı Ocak",
     "sku": "GSO403-ECO",
     "model": "GSO403-ECO",
     "marka_urun_kodu": "GSO403-ECO",
@@ -269542,10 +268860,10 @@
     "keywords": [
       "Gastrotech",
       "GSO403-ECO",
-      "Gastrotech Ürün Adı"
+      "Set Üstü Gazlı Ocak"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Set Üstü Gazlı Ocak",
+    "aciklama": "Set Üstü Gazlı Ocak",
     "urun_kategori": "pisirme",
     "price": "₺31.748,00 KDV dahil",
     "fiyat_tl": 31748,
@@ -269563,7 +268881,7 @@
     "gastrotech_page": 76,
     "gastrotech_model": "GSO403-ECO",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: GSO403-ECO\nÖlçü: 1500x550x250 mm",
+    "specs": "Set Üstü Gazlı Ocak\nÜrün kodu: GSO403-ECO\nÖlçü: 1500x550x250 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/gso403-eco.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/b762156c-e46a-4d49-b519-c746ee93bce4/file/",
@@ -269678,7 +268996,7 @@
     "dept": "pisirme",
     "category": "pisirme",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Banket Arabası",
     "sku": "VBA-22",
     "model": "VBA-22",
     "marka_urun_kodu": "VBA-22",
@@ -269690,10 +269008,10 @@
     "keywords": [
       "Gastrotech",
       "VBA-22",
-      "Gastrotech Ürün Adı"
+      "Banket Arabası"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Banket Arabası",
+    "aciklama": "Banket Arabası",
     "urun_kategori": "pisirme",
     "price": "₺111.490,00 KDV dahil",
     "fiyat_tl": 111490,
@@ -269711,7 +269029,7 @@
     "gastrotech_page": 77,
     "gastrotech_model": "VBA-22",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: VBA-22\nÖlçü: 1300x800x1720 mm",
+    "specs": "Banket Arabası\nÜrün kodu: VBA-22\nÖlçü: 1300x800x1720 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/vba-22.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",

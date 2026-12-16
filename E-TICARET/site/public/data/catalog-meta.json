@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-16T19-55-58",
-  "rebuiltAt": "2026-12-16T19:55:58.567Z",
-  "ekipmanlar": 16942,
-  "withImage": 16722,
+  "version": "2026-12-16T21-27-32",
+  "rebuiltAt": "2026-12-16T21:27:32.546Z",
+  "ekipmanlar": 16932,
+  "withImage": 16716,
   "brands": 135,
   "deptCounts": {
     "araba": 92,
@@ -13,7 +13,7 @@
     "istif": 284,
     "kahve": 1010,
     "market-reyon": 767,
-    "pisirme": 4870,
+    "pisirme": 4860,
     "servis": 513,
     "set-ustu-mutfak": 1510,
     "sogutma": 2493,
@@ -25,5 +25,5 @@
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1283
+  "productsEnStale": 1273
 }

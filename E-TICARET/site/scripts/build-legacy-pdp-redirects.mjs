@@ -66,15 +66,23 @@ function collectLegacyAliases(row) {
     }
   }
 
-  const sku = String(row.sku || row.model || row.urun_kodu || row.stok_no || "").trim();
-  if (sku) {
+  const addSku = (sku) => {
+    const raw = String(sku || "").trim();
+    if (!raw) return;
+    add(raw);
     add(
-      foldTr(sku)
+      foldTr(raw)
         .replace(/\./g, "-")
         .replace(/[^a-z0-9+\-]+/g, "-")
         .replace(/-+/g, "-")
         .replace(/^-+|-+$/g, ""),
     );
+  };
+
+  addSku(row.sku || row.model || row.urun_kodu || row.stok_no || "");
+  const extras = row.redirect_aliases;
+  if (Array.isArray(extras)) {
+    for (const extra of extras) addSku(extra);
   }
 
   return { canon, aliases: [...out] };

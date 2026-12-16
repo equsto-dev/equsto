@@ -112072,7 +112072,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Sebze Yıkama Makinesi",
     "sku": "SYM3000",
     "model": "SYM3000",
     "marka_urun_kodu": "SYM3000",
@@ -112084,10 +112084,10 @@
     "keywords": [
       "Gastrotech",
       "SYM3000",
-      "Gastrotech Ürün Adı"
+      "Sebze Yıkama Makinesi"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Sebze Yıkama Makinesi",
+    "aciklama": "Sebze Yıkama Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺1.058.666,00 KDV dahil",
     "fiyat_tl": 1058666,
@@ -112105,7 +112105,7 @@
     "gastrotech_page": 177,
     "gastrotech_model": "SYM3000",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: SYM3000\nÖlçü: 3000x1300x1600 mm",
+    "specs": "Sebze Yıkama Makinesi\nÜrün kodu: SYM3000\nÖlçü: 3000x1300x1600 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/sym3000.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/3a15c4a4-6148-489f-b2d5-2d10d81322ec/file/",
@@ -112320,7 +112320,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Gıda Dilimleme Makinesi/Dikey",
     "sku": "MOD300V",
     "model": "MOD300V",
     "marka_urun_kodu": "MOD300V",
@@ -112332,10 +112332,10 @@
     "keywords": [
       "Gastrotech",
       "MOD300V",
-      "Gastrotech Ürün Adı"
+      "Gıda Dilimleme Makinesi/Dikey"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Gıda Dilimleme Makinesi/Dikey",
+    "aciklama": "Gıda Dilimleme Makinesi/Dikey",
     "urun_kategori": "hazirlik",
     "price": "₺76.663,00 KDV dahil",
     "fiyat_tl": 76663,
@@ -112353,7 +112353,7 @@
     "gastrotech_page": 179,
     "gastrotech_model": "MOD300V",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: MOD300V",
+    "specs": "Gıda Dilimleme Makinesi/Dikey\nÜrün kodu: MOD300V",
     "gastrotech_image": "images/catalog/gastrotech/web/mod300v.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/8f309bc4-6326-4359-b055-303f1276470e/file/",
@@ -112760,7 +112760,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Sebze ve Meyve Kurutucu",
     "sku": "SS-24H",
     "model": "SS-24H",
     "marka_urun_kodu": "SS-24H",
@@ -112772,10 +112772,10 @@
     "keywords": [
       "Gastrotech",
       "SS-24H",
-      "Gastrotech Ürün Adı"
+      "Sebze ve Meyve Kurutucu"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Sebze ve Meyve Kurutucu",
+    "aciklama": "Sebze ve Meyve Kurutucu",
     "urun_kategori": "hazirlik",
     "price": "₺71.315,00 KDV dahil",
     "fiyat_tl": 71315,
@@ -112793,7 +112793,7 @@
     "gastrotech_page": 181,
     "gastrotech_model": "SS-24H",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: SS-24H\nÖlçü: 470x570x880 mm",
+    "specs": "Sebze ve Meyve Kurutucu\nÜrün kodu: SS-24H\nÖlçü: 470x570x880 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/ss-24h.jpg",
     "gastrotech_image_source": "www.gustomarkt.com",
     "gastrotech_image_url": "https://www.gustomarkt.com/gtech-ss-24h-sebze-ve-meyve-kurutucu-24-tepsi-kapasiteli-sebze-kurutma-makineleri-gtech-144ss24h-16296-19-B.png",
@@ -112810,7 +112810,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Sebze ve Meyve Kurutucu",
     "sku": "DFD-20A",
     "model": "DFD-20A",
     "marka_urun_kodu": "DFD-20A",
@@ -112822,10 +112822,10 @@
     "keywords": [
       "Gastrotech",
       "DFD-20A",
-      "Gastrotech Ürün Adı"
+      "Sebze ve Meyve Kurutucu"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Sebze ve Meyve Kurutucu",
+    "aciklama": "Sebze ve Meyve Kurutucu",
     "urun_kategori": "hazirlik",
     "price": "₺488.684,00 KDV dahil",
     "fiyat_tl": 488684,
@@ -112843,7 +112843,7 @@
     "gastrotech_page": 183,
     "gastrotech_model": "DFD-20A",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: DFD-20A\nÖlçü: 275x750x20 mm",
+    "specs": "Sebze ve Meyve Kurutucu\nÜrün kodu: DFD-20A\nÖlçü: 275x750x20 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/dfd-20a.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/fc6e68f0-72d0-4d49-9979-90ff4db24db1/file/",
@@ -113032,7 +113032,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Set Üstü Mikser",
     "sku": "MXB7",
     "model": "MXB7",
     "marka_urun_kodu": "MXB7",
@@ -113044,10 +113044,10 @@
     "keywords": [
       "Gastrotech",
       "MXB7",
-      "Gastrotech Ürün Adı"
+      "Set Üstü Mikser"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Set Üstü Mikser",
+    "aciklama": "Set Üstü Mikser",
     "urun_kategori": "hazirlik",
     "price": "₺35.657,00 KDV dahil",
     "fiyat_tl": 35657,
@@ -113065,7 +113065,7 @@
     "gastrotech_page": 197,
     "gastrotech_model": "MXB7",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: MXB7\nÖlçü: 400x250x410 mm",
+    "specs": "Set Üstü Mikser\nÜrün kodu: MXB7\nÖlçü: 400x250x410 mm",
     "gastrotech_image": "images/catalog/gastrotech/web/mxb7.jpg",
     "gastrotech_image_source": "www.antmutfak.com",
     "gastrotech_image_url": "https://antendustriyel.tsoftstatic.com/gtech-mxb7-set-ustu-stand-mikser-7-l-stand-mikserler-gtech-2146-12-B.jpg",
@@ -113082,7 +113082,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "Gastrotech Ürün Adı",
+    "name": "Çırpıcı",
     "sku": "WIK185",
     "model": "WIK185",
     "marka_urun_kodu": "WIK185",
@@ -113094,10 +113094,10 @@
     "keywords": [
       "Gastrotech",
       "WIK185",
-      "Gastrotech Ürün Adı"
+      "Çırpıcı"
     ],
-    "description": "Gastrotech Ürün Adı",
-    "aciklama": "Gastrotech Ürün Adı",
+    "description": "Çırpıcı",
+    "aciklama": "Çırpıcı",
     "urun_kategori": "hazirlik",
     "price": "₺6.419,00 KDV dahil",
     "fiyat_tl": 6419,
@@ -113115,7 +113115,7 @@
     "gastrotech_page": 197,
     "gastrotech_model": "WIK185",
     "fiyat_bekleniyor": false,
-    "specs": "Ürün Adı\nÜrün kodu: WIK185",
+    "specs": "Çırpıcı\nÜrün kodu: WIK185",
     "gastrotech_image": "images/catalog/gastrotech/web/wik185.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
@@ -123617,8 +123617,10 @@
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dtm-6.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dtm-6.jpg",
     "specs": "Çay Makinesi, 6 L DTM-6\nÜrün kodu: DTM-6\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -123637,8 +123639,10 @@
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dtm-10.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dtm-10.jpg",
     "specs": "Çay Makinesi, 10 L DTM-10\nÜrün kodu: DTM-10\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -123657,8 +123661,10 @@
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dtm-20.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dtm-20.jpg",
     "specs": "Çay Makinesi, 20 L DTM-20\nÜrün kodu: DTM-20\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
@@ -123677,8 +123683,10 @@
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
+    "images": [
+      "images/catalog/bykitchen/dtm-30.jpg"
+    ],
+    "image": "images/catalog/bykitchen/dtm-30.jpg",
     "specs": "Çay Makinesi, 30 L DTM-30\nÜrün kodu: DTM-30\nKaynak: BYKITCHEN 2027 katalog s.22\nListe fiyatı katalogda yok.",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
