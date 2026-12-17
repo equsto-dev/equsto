@@ -64413,25 +64413,42 @@
     "equsto_kod": "EQ-BYKITCHEN.DDB.02",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Ön Yıkama Duş Bataryası",
+    "name": "Ön Yıkama Duş Bataryası DDB-02",
     "sku": "DDB.02",
     "model": "DDB.02",
     "marka_urun_kodu": "DDB.02",
-    "price": "₺7.632,00 KDV dahil",
-    "fiyat_tl": 7632,
+    "price": "₺6.938,00 KDV dahil",
+    "fiyat_tl": 6938,
     "images": [
       "images/catalog/bykitchen/ddb-02.jpg"
     ],
     "image": "images/catalog/bykitchen/ddb-02.jpg",
-    "specs": "Ön Yıkama Duş Bataryası\n\nÜrün kodu: DDB-02\nListe fiyatı (EUR): 210\n%45 iskonto → satış EUR: 115.5\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺6.360,00\nEqusto satış (KDV dahil): ₺7.632,00\nHavale / EFT: %2 indirim → ₺7.479,00\nKaynak: BYKITCHEN 2027 katalog s.85",
+    "specs": "Ön Yıkama Duş Bataryası DDB-02\n\nÖn Yıkama Duş Bataryası\nEl tabancası kendi etrafında dönen 360C dönebilir\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır\nBoru batarya duvar tespit sistemleri pirinç üzeri kaplamadır\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır\n4.8 kg\nTezgaha Monte Ara Musluklu\n\nÜrün kodu: DDB-02\nFiyat (KDV dahil): ₺6.938,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 210,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 85,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 7479,
-    "dept": "yikama"
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 6799,
+    "dept": "yikama",
+    "description": "Ön Yıkama Duş Bataryası\nEl tabancası kendi etrafında dönen 360C dönebilir\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır\nBoru batarya duvar tespit sistemleri pirinç üzeri kaplamadır\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır\n4.8 kg\nTezgaha Monte Ara Musluklu",
+    "keywords": [
+      "By Kitchen",
+      "DDB.02",
+      "Ön Yıkama Duş Bataryası DDB-02"
+    ],
+    "teknik_ozellikler": [
+      "Ön Yıkama Duş Bataryası",
+      "El tabancası kendi etrafında dönen 360C dönebilir",
+      "Ünite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır",
+      "Boru batarya duvar tespit sistemleri pirinç üzeri kaplamadır",
+      "El tabancası yüksek ısıya dayanıklı silikon contalıdır",
+      "4.8 kg",
+      "Tezgaha Monte Ara Musluklu"
+    ],
+    "fiyat_tl_net": 5782,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dby-500d",
@@ -64442,22 +64459,43 @@
     "sku": "DBY.500D",
     "model": "DBY.500D",
     "marka_urun_kodu": "DBY.500D",
-    "price": "₺63.601,00 KDV dahil",
-    "fiyat_tl": 63601,
+    "price": "₺57.820,00 KDV dahil",
+    "fiyat_tl": 57820,
     "images": [
       "images/catalog/bykitchen/dby-500d.jpg"
     ],
     "image": "images/catalog/bykitchen/dby-500d.jpg",
-    "specs": "Drenaj pompası (standart)\n60-90-120-180 saniye olmak üzere 4 farklı program\nPaslanmaz çelik gövde rezistans\nManyetik kapı güvenlik sensörü\nKapak kapandığında programın durduğu yerden başlama özelliği\nEkonomik su, deterjan ve enerji tüketimi\nYıkama suyu sıcaklığı 55-60°\nÇalışma esnasında maks güç: 3.55 kW",
+    "specs": "Tezgah Altı Bulaşık Makinesi DBY-500D\n\nTezgah Altı Bulaşık Makinesi\nDrenaj pompası (standart)\n60-90-120-180 saniye olmak üzere 4 farklı program\nPaslanmaz çelik gövde rezistans\nManyetik kapı güvenlik sensörü\nKapak kapandığında programın durduğu yerden başlama özelliği\nEkonomik su, deterjan ve enerji tüketimi\nYıkama suyu sıcaklığı 55-60°\nÇalışma esnasında maks güç: 3.55 kW\n50*50 cm çatal, kaşık, tabak ve bardak basketi verilir.\n2.4 inç renkli ekran\nYıkama ve durulama kontrolü\nSu geçirmez ön panel\n590*700*820mm 64 kg 3.6KW - 220, 50Hz\n500 tbk\n\nÜrün kodu: DBY-500D\nFiyat (KDV dahil): ₺57.820,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1750,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 87,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 62329,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 56664,
     "dept": "yikama",
-    "description": "Drenaj pompası (standart)"
+    "description": "Tezgah Altı Bulaşık Makinesi\nDrenaj pompası (standart)\n60-90-120-180 saniye olmak üzere 4 farklı program\nPaslanmaz çelik gövde rezistans\nManyetik kapı güvenlik sensörü\nKapak kapandığında programın durduğu yerden başlama özelliği\nEkonomik su, deterjan ve enerji tüketimi\nYıkama suyu sıcaklığı 55-60°\nÇalışma esnasında maks güç: 3.55 kW\n50*50 cm çatal, kaşık, tabak ve bardak basketi verilir.\n2.4 inç renkli ekran\nYıkama ve durulama kontrolü\nSu geçirmez ön panel\n590*700*820mm 64 kg 3.6KW - 220, 50Hz\n500 tbk",
+    "keywords": [
+      "By Kitchen",
+      "DBY.500D",
+      "Tezgah Altı Bulaşık Makinesi DBY-500D"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah Altı Bulaşık Makinesi",
+      "Drenaj pompası (standart)",
+      "60-90-120-180 saniye olmak üzere 4 farklı program",
+      "Paslanmaz çelik gövde rezistans",
+      "Manyetik kapı güvenlik sensörü",
+      "Kapak kapandığında programın durduğu yerden başlama özelliği",
+      "Ekonomik su, deterjan ve enerji tüketimi",
+      "Yıkama suyu sıcaklığı 55-60°",
+      "Çalışma esnasında maks güç: 3.55 kW",
+      "50*50 cm çatal, kaşık, tabak ve bardak basketi verilir.",
+      "2.4 inç renkli ekran",
+      "Yıkama ve durulama kontrolü"
+    ],
+    "fiyat_tl_net": 48183,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "kefkat__fagor__co-350",
@@ -65447,82 +65485,263 @@
     "equsto_kod": "EQ-BYKITCHEN.TGRT",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Bardak Durulama Ünitesi Rinser TGRT",
+    "name": "Ankastre Bardak Durulama Ünitesi (Rinser) TGRT",
     "sku": "TGRT",
     "model": "TGRT",
     "marka_urun_kodu": "TGRT",
-    "price": "₺6.440,00 KDV dahil",
-    "fiyat_tl": 6440,
-    "fiyat_havale_tl": 6311,
-    "images": [],
-    "image": "",
-    "specs": "Bardak Durulama Ünitesi Rinser TGRT\n\nÜrün kodu: TGRT\nListe fiyatı (USD): 190\n%55 satış fiyatı USD: 104.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺5.367,00\nEqusto satış (KDV dahil): ₺6.440,00\nHavale / EFT: %2 indirim → ₺6.311,00\nKaynak: BYKITCHEN 2027 katalog s.86",
+    "price": "₺5.855,00 KDV dahil",
+    "fiyat_tl": 5855,
+    "fiyat_havale_tl": 5738,
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-tgrt.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-tgrt.jpg",
+    "specs": "Ankastre Bardak Durulama Ünitesi (Rinser) TGRT\n\nBarista ekipmanları ve içecek hazırlama istasyonları için özel olarak tasarlanmış olan\nLavabo Tipi Sürahi Durulama Aparatı, sürahilerinizi hızlı ve hijyenik bir şekilde\ndurulamanıza olanak tanır. 25 mm delik mevcuttur.\nSadece birkaç saniyede etkili durulama sağlayan bu aparat, özellikle kahve dükkanları,\nkafeler ve barlar için ideal bir çözümdür. Lavabo içine entegre edilebilir kompakt\ntasarımı sayesinde yer tasarrufu sağlar ve kolay montaj imkanı sunar.\nAnkastre Bardak Duruluma Ünitesi\n(Rinser)\nProfesyonel mutfaklar, kahve dükkanları ve barlar için geliştirilmiş olan\nOrta Boy Bardak Durulama Ünitesi, hızlı, etkili ve hijyenik bardak\ntemizliği sağlar. SS201 taban yapısı ile sağlamlık sunarken, SS304 kapak\nyüzeyi ile gıdaya uygun ve paslanmaya karşı dirençli bir kullanım\ndeneyimi sunar.\nYüzeye monte edilebilir kompakt tasarımı sayesinde hem yerden tasarruf\nsağlar hem de kolay temizlik imkanı sunar. Günlük yoğun kullanım için\nideal olan bu model, hem estetik hem işlevsellik açısından profesyonel\nişletmelere değer katar.\nGömme Ölçüsü: 207*405 mm\nAvantajlar:\nOrta boy ölçüsüyle tezgah üstü kullanıma uygun\nDayanıklı gövde, hijyenik paslanmaz çelik yüzey\nKolay montaj ve temizlik\nŞık ve profesyonel görünüm\n425 × 230 × 30 mm\n\nÜrün kodu: TGRT\nFiyat (KDV dahil): ₺5.855,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 190,
     "bykitchen_currency": "USD",
     "bykitchen_page": 86,
-    "bykitchen_satis_oran": 0.55,
-    "dept": "yikama"
+    "bykitchen_satis_oran": 0.5,
+    "dept": "yikama",
+    "description": "Barista ekipmanları ve içecek hazırlama istasyonları için özel olarak tasarlanmış olan\nLavabo Tipi Sürahi Durulama Aparatı, sürahilerinizi hızlı ve hijyenik bir şekilde\ndurulamanıza olanak tanır. 25 mm delik mevcuttur.\nSadece birkaç saniyede etkili durulama sağlayan bu aparat, özellikle kahve dükkanları,\nkafeler ve barlar için ideal bir çözümdür. Lavabo içine entegre edilebilir kompakt\ntasarımı sayesinde yer tasarrufu sağlar ve kolay montaj imkanı sunar.\nAnkastre Bardak Duruluma Ünitesi\n(Rinser)\nProfesyonel mutfaklar, kahve dükkanları ve barlar için geliştirilmiş olan\nOrta Boy Bardak Durulama Ünitesi, hızlı, etkili ve hijyenik bardak\ntemizliği sağlar. SS201 taban yapısı ile sağlamlık sunarken, SS304 kapak\nyüzeyi ile gıdaya uygun ve paslanmaya karşı dirençli bir kullanım\ndeneyimi sunar.\nYüzeye monte edilebilir kompakt tasarımı sayesinde hem yerden tasarruf\nsağlar hem de kolay temizlik imkanı sunar. Günlük yoğun kullanım için\nideal olan bu model, hem estetik hem işlevsellik açısından profesyonel\nişletmelere değer katar.\nGömme Ölçüsü: 207*405 mm\nAvantajlar:\nOrta boy ölçüsüyle tezgah üstü kullanıma uygun\nDayanıklı gövde, hijyenik paslanmaz çelik yüzey\nKolay montaj ve temizlik\nŞık ve profesyonel görünüm\n425 × 230 × 30 mm",
+    "keywords": [
+      "By Kitchen",
+      "TGRT",
+      "Ankastre Bardak Durulama Ünitesi (Rinser) TGRT"
+    ],
+    "teknik_ozellikler": [
+      "Barista ekipmanları ve içecek hazırlama istasyonları için özel olarak tasarlanmış olan",
+      "Lavabo Tipi Sürahi Durulama Aparatı, sürahilerinizi hızlı ve hijyenik bir şekilde",
+      "durulamanıza olanak tanır. 25 mm delik mevcuttur.",
+      "Sadece birkaç saniyede etkili durulama sağlayan bu aparat, özellikle kahve dükkanları,",
+      "kafeler ve barlar için ideal bir çözümdür. Lavabo içine entegre edilebilir kompakt",
+      "tasarımı sayesinde yer tasarrufu sağlar ve kolay montaj imkanı sunar.",
+      "Ankastre Bardak Duruluma Ünitesi",
+      "(Rinser)",
+      "Profesyonel mutfaklar, kahve dükkanları ve barlar için geliştirilmiş olan",
+      "Orta Boy Bardak Durulama Ünitesi, hızlı, etkili ve hijyenik bardak",
+      "temizliği sağlar. SS201 taban yapısı ile sağlamlık sunarken, SS304 kapak",
+      "yüzeyi ile gıdaya uygun ve paslanmaya karşı dirençli bir kullanım"
+    ],
+    "fiyat_tl_net": 4879,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dhy-01",
     "equsto_kod": "EQ-BYKITCHEN.DHY.01",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Ön Yıkama Hortumu, 6 m DHY-01",
+    "name": "Geri Toplamalı Yer Hortumu 6 m DHY-01",
     "sku": "DHY.01",
     "model": "DHY.01",
     "marka_urun_kodu": "DHY.01",
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
-    "specs": "Ön Yıkama Hortumu, 6 m DHY-01\nÜrün kodu: DHY-01\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-dhy.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-dhy.jpg",
+    "specs": "Geri Toplamalı Yer Hortumu 6 m DHY-01\n\nGeri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre\n\nÜrün kodu: DHY-01\nFiyat: sorunuz",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_page": 85,
-    "dept": "yikama"
+    "dept": "yikama",
+    "description": "Geri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre",
+    "keywords": [
+      "By Kitchen",
+      "DHY.01",
+      "Geri Toplamalı Yer Hortumu 6 m DHY-01"
+    ],
+    "teknik_ozellikler": [
+      "Geri Toplamalı Yer Hortumu",
+      "10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı",
+      "özel üretim hortum G 1/2 tesisata direk bağlantı Duvara",
+      "monte edilebilen 180C dönebilen paslanmaz kasa",
+      "Ayarlanabilir hortum çıkış özelliği poliamid yataklı makara",
+      "göbeği",
+      "350*350*80mm",
+      "11,5 kg",
+      "6 metre"
+    ]
   },
   {
     "id": "by-kitchen__dhy-02",
     "equsto_kod": "EQ-BYKITCHEN.DHY.02",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Ön Yıkama Hortumu, 10 m DHY-02",
+    "name": "Geri Toplamalı Yer Hortumu 10 m DHY-02",
     "sku": "DHY.02",
     "model": "DHY.02",
     "marka_urun_kodu": "DHY.02",
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
-    "specs": "Ön Yıkama Hortumu, 10 m DHY-02\nÜrün kodu: DHY-02\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-dhy.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-dhy.jpg",
+    "specs": "Geri Toplamalı Yer Hortumu 10 m DHY-02\n\nGeri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre\n\nÜrün kodu: DHY-02\nFiyat: sorunuz",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_page": 85,
-    "dept": "yikama"
+    "dept": "yikama",
+    "description": "Geri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre",
+    "keywords": [
+      "By Kitchen",
+      "DHY.02",
+      "Geri Toplamalı Yer Hortumu 10 m DHY-02"
+    ],
+    "teknik_ozellikler": [
+      "Geri Toplamalı Yer Hortumu",
+      "10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı",
+      "özel üretim hortum G 1/2 tesisata direk bağlantı Duvara",
+      "monte edilebilen 180C dönebilen paslanmaz kasa",
+      "Ayarlanabilir hortum çıkış özelliği poliamid yataklı makara",
+      "göbeği",
+      "350*350*80mm",
+      "11,5 kg",
+      "6 metre"
+    ]
   },
   {
     "id": "by-kitchen__dhy-03",
     "equsto_kod": "EQ-BYKITCHEN.DHY.03",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Ön Yıkama Hortumu, 15 m DHY-03",
+    "name": "Geri Toplamalı Yer Hortumu 15 m DHY-03",
     "sku": "DHY.03",
     "model": "DHY.03",
     "marka_urun_kodu": "DHY.03",
     "price": "Fiyat sorunuz",
     "fiyat_tl": null,
     "fiyat_bekleniyor": true,
-    "images": [],
-    "image": "",
-    "specs": "Ön Yıkama Hortumu, 15 m DHY-03\nÜrün kodu: DHY-03\nKaynak: BYKITCHEN 2027 katalog s.85\nListe fiyatı katalogda yok.",
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-dhy.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-dhy.jpg",
+    "specs": "Geri Toplamalı Yer Hortumu 15 m DHY-03\n\nGeri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre\n\nÜrün kodu: DHY-03\nFiyat: sorunuz",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_page": 85,
-    "dept": "yikama"
+    "dept": "yikama",
+    "description": "Geri Toplamalı Yer Hortumu\n10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı\nözel üretim hortum G 1/2 tesisata direk bağlantı Duvara\nmonte edilebilen 180C dönebilen paslanmaz kasa\nAyarlanabilir hortum çıkış özelliği poliamid yataklı makara\ngöbeği\n350*350*80mm\n11,5 kg\n6 metre",
+    "keywords": [
+      "By Kitchen",
+      "DHY.03",
+      "Geri Toplamalı Yer Hortumu 15 m DHY-03"
+    ],
+    "teknik_ozellikler": [
+      "Geri Toplamalı Yer Hortumu",
+      "10 bar çalışma basıncı 30-50 bar çalışma basıncına dayanıklı",
+      "özel üretim hortum G 1/2 tesisata direk bağlantı Duvara",
+      "monte edilebilen 180C dönebilen paslanmaz kasa",
+      "Ayarlanabilir hortum çıkış özelliği poliamid yataklı makara",
+      "göbeği",
+      "350*350*80mm",
+      "11,5 kg",
+      "6 metre"
+    ]
+  },
+  {
+    "id": "by-kitchen__djr",
+    "equsto_kod": "EQ-BYKITCHEN.DJR",
+    "marka_kodu": "BYKITCHEN",
+    "brand": "By Kitchen",
+    "oem_brand": "By Kitchen",
+    "name": "Bardak ve Sürahi Yıkama Aparatı (Rinser) DJR",
+    "sku": "DJR",
+    "model": "DJR",
+    "marka_urun_kodu": "DJR",
+    "dept": "yikama",
+    "category": "yikama",
+    "urun_kategori": "Yıkama",
+    "urun_alt_kategori": "Yıkama",
+    "alt_kategori_1": "yikama",
+    "alt_kategori_2": "Yıkama",
+    "kategori_yolu": [
+      "Yıkama",
+      "yikama"
+    ],
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-djr.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-djr.jpg",
+    "description": "Bardak ve sürahi yıkama aparatı (rinser).\nEl tabancası kendi etrafında 360° dönebilir.\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır.\nBoru ve batarya duvar tespit sistemleri pirinç üzeri kaplamadır.\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır.",
+    "keywords": [
+      "By Kitchen",
+      "DJR",
+      "Bardak ve Sürahi Yıkama Aparatı (Rinser) DJR"
+    ],
+    "teknik_ozellikler": [
+      "Bardak ve sürahi yıkama aparatı (rinser).",
+      "El tabancası kendi etrafında 360° dönebilir.",
+      "Ünite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır.",
+      "Boru ve batarya duvar tespit sistemleri pirinç üzeri kaplamadır.",
+      "El tabancası yüksek ısıya dayanıklı silikon contalıdır."
+    ],
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_page": 86,
+    "bykitchen_liste": 160,
+    "bykitchen_currency": "USD",
+    "bykitchen_satis_oran": 0.5,
+    "specs": "Bardak ve Sürahi Yıkama Aparatı (Rinser) DJR\n\nBardak ve sürahi yıkama aparatı (rinser).\nEl tabancası kendi etrafında 360° dönebilir.\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır.\nBoru ve batarya duvar tespit sistemleri pirinç üzeri kaplamadır.\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır.\n\nÜrün kodu: DJR\nFiyat (KDV dahil): ₺4.931,00",
+    "price": "₺4.931,00 KDV dahil",
+    "fiyat_tl": 4931,
+    "fiyat_tl_net": 4109,
+    "fiyat_havale_tl": 4832,
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "by-kitchen__grt-i",
+    "equsto_kod": "EQ-BYKITCHEN.GRT.I",
+    "marka_kodu": "BYKITCHEN",
+    "brand": "By Kitchen",
+    "oem_brand": "By Kitchen",
+    "name": "Bardak Durulama Ünitesi (Rinser) GRT-I",
+    "sku": "GRT.I",
+    "model": "GRT.I",
+    "marka_urun_kodu": "GRT.I",
+    "dept": "yikama",
+    "category": "yikama",
+    "urun_kategori": "Yıkama",
+    "urun_alt_kategori": "Yıkama",
+    "alt_kategori_1": "yikama",
+    "alt_kategori_2": "Yıkama",
+    "kategori_yolu": [
+      "Yıkama",
+      "yikama"
+    ],
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-grt-i.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-grt-i.jpg",
+    "description": "El tabancası kendi etrafında dönen 360C dönebilir\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır\nBoru batarya duvar tespit sistemleri pirinç üzeri kaplamadır\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır\nBardak Durulama Ünitesi (Rinser)",
+    "keywords": [
+      "By Kitchen",
+      "GRT.I",
+      "Bardak Durulama Ünitesi (Rinser) GRT-I"
+    ],
+    "teknik_ozellikler": [
+      "El tabancası kendi etrafında dönen 360C dönebilir",
+      "Ünite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır",
+      "Boru batarya duvar tespit sistemleri pirinç üzeri kaplamadır",
+      "El tabancası yüksek ısıya dayanıklı silikon contalıdır",
+      "Bardak Durulama Ünitesi (Rinser)"
+    ],
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_page": 86,
+    "bykitchen_liste": 110,
+    "bykitchen_currency": "USD",
+    "bykitchen_satis_oran": 0.5,
+    "specs": "Bardak Durulama Ünitesi (Rinser) GRT-I\n\nEl tabancası kendi etrafında dönen 360C dönebilir\nÜnite hortumu 1/2 esnek paslanmaz örgülü olup PVC kaplamadır\nBoru batarya duvar tespit sistemleri pirinç üzeri kaplamadır\nEl tabancası yüksek ısıya dayanıklı silikon contalıdır\nBardak Durulama Ünitesi (Rinser)\n\nÜrün kodu: GRT-I\nFiyat (KDV dahil): ₺3.390,00",
+    "price": "₺3.390,00 KDV dahil",
+    "fiyat_tl": 3390,
+    "fiyat_tl_net": 2825,
+    "fiyat_havale_tl": 3322,
+    "fiyat_bekleniyor": false
   }
 ]

@@ -14,7 +14,7 @@ import { buildDeptBreadcrumbJsonLd } from "@/lib/seo/schemas";
  * PLP katalog JSON sürümü — public/eq-dept-plp.js CATALOG_V ile BİREBİR aynı olmalı.
  * (Eskiden preload ?v=ECOM_ASSET_V idi, script ise bosfor-45 istiyordu → dosya iki kez iniyordu.)
  */
-const PLP_CATALOG_JSON_V = "20261201-bosfor-45";
+const PLP_CATALOG_JSON_V = "20261217-bykitchen-50";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;

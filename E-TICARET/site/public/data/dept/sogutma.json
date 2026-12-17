@@ -114097,14 +114097,14 @@
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Şişe Soğutucu İki Kapı DBB-250",
-    "price": "₺44.743,00 KDV dahil",
-    "specs": "Şişe Soğutucu İki Kapı DBB-250\n\nÜrün kodu: DBB-250\nListe fiyatı (USD): 1320\n%45 iskonto → satış USD: 726\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺37.286,00\nEqusto satış (KDV dahil): ₺44.743,00\nHavale / EFT: %2 indirim → ₺43.848,00\nKaynak: BYKITCHEN 2027 katalog s.68",
+    "price": "₺40.675,00 KDV dahil",
+    "specs": "Şişe Soğutucu İki Kapı DBB-250\n\nŞişe Soğutucu İki Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n59 kg 0,19 kw- 220V, 50Hz\n208 lt\n900*500*870mm\n\nÜrün kodu: DBB-250\nFiyat (KDV dahil): ₺40.675,00",
     "images": [
       "images/catalog/cafemarkt/f90b9bd7385cd218.jpg"
     ],
     "sku": "DBB.250",
     "model": "DBB.250",
-    "fiyat_tl": 44743,
+    "fiyat_tl": 40675,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114122,42 +114122,50 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DBB.250"
+      "Şişe Soğutucu İki Kapı",
+      "İç LED Aydınlatma",
+      "Çift cam kilit mekanizmalı kapılar",
+      "Dijital göstergeli sıcaklık kontrolü",
+      "R600A soğutucu gaz",
+      "Doğrudan üflemeli soğutma sistemi",
+      "Krom kaplama iç raflar",
+      "59 kg 0,19 kw- 220V, 50Hz",
+      "208 lt",
+      "900*500*870mm"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DBB.250",
-      "116.DBB.250",
       "Şişe Soğutucu İki Kapı DBB-250"
     ],
-    "description": "Şişe Soğutucu İki Kapı DBB-250",
+    "description": "Şişe Soğutucu İki Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n59 kg 0,19 kw- 220V, 50Hz\n208 lt\n900*500*870mm",
     "image": "images/catalog/cafemarkt/f90b9bd7385cd218.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 1320,
     "bykitchen_currency": "USD",
     "bykitchen_page": 68,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "olculer": {
       "genislik_mm": 900,
       "derinlik_mm": 570,
       "yukseklik_mm": 895
     },
     "olcu_etiket": "900×570×895 mm",
-    "fiyat_havale_tl": 43848
+    "fiyat_havale_tl": 39862,
+    "fiyat_tl_net": 33896
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Şişe Soğutucu Üç Kapı DBB-350",
-    "price": "₺56.945,00 KDV dahil",
-    "specs": "Şişe Soğutucu Üç Kapı DBB-350\n\nÜrün kodu: DBB-350\nListe fiyatı (USD): 1680\n%45 iskonto → satış USD: 924\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺47.454,00\nEqusto satış (KDV dahil): ₺56.945,00\nHavale / EFT: %2 indirim → ₺55.806,00\nKaynak: BYKITCHEN 2027 katalog s.68",
+    "price": "₺51.768,00 KDV dahil",
+    "specs": "Şişe Soğutucu Üç Kapı DBB-350\n\nŞişe Soğutucu Üç Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n1350*500*870mm 80 kg 0,22 kw- 220V, 50Hz\n330 lt\n\nÜrün kodu: DBB-350\nFiyat (KDV dahil): ₺51.768,00",
     "images": [
       "images/catalog/cafemarkt/030c3cf8f70d47ad.jpg"
     ],
     "sku": "DBB.350",
     "model": "DBB.350",
-    "fiyat_tl": 56945,
+    "fiyat_tl": 51768,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114175,42 +114183,49 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DBB.350"
+      "Şişe Soğutucu Üç Kapı",
+      "İç LED Aydınlatma",
+      "Çift cam kilit mekanizmalı kapılar",
+      "Dijital göstergeli sıcaklık kontrolü",
+      "R600A soğutucu gaz",
+      "Doğrudan üflemeli soğutma sistemi",
+      "Krom kaplama iç raflar",
+      "1350*500*870mm 80 kg 0,22 kw- 220V, 50Hz",
+      "330 lt"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DBB.350",
-      "116.DBB.350",
       "Şişe Soğutucu Üç Kapı DBB-350"
     ],
-    "description": "Şişe Soğutucu Üç Kapı DBB-350",
+    "description": "Şişe Soğutucu Üç Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n1350*500*870mm 80 kg 0,22 kw- 220V, 50Hz\n330 lt",
     "image": "images/catalog/cafemarkt/030c3cf8f70d47ad.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 1680,
     "bykitchen_currency": "USD",
     "bykitchen_page": 68,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "olculer": {
       "genislik_mm": 1350,
       "derinlik_mm": 570,
       "yukseklik_mm": 895
     },
     "olcu_etiket": "1350×570×895 mm",
-    "fiyat_havale_tl": 55806
+    "fiyat_havale_tl": 50733,
+    "fiyat_tl_net": 43140
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Pasta Dolabı DPD-90",
-    "price": "₺128.804,00 KDV dahil",
-    "specs": "Pasta Dolabı DPD-90\n\nÜrün kodu: DPD-90\nListe fiyatı (USD): 3800\n%45 iskonto → satış USD: 2090\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺107.337,00\nEqusto satış (KDV dahil): ₺128.804,00\nHavale / EFT: %2 indirim → ₺126.228,00\nKaynak: BYKITCHEN 2027 katalog s.64",
+    "price": "₺117.095,00 KDV dahil",
+    "specs": "Pasta Dolabı DPD-90\n\nPasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n900*650*130mm\n0,2 kw- 220V, 50Hz\n160 kg\n390 Lt\n\nÜrün kodu: DPD-90\nFiyat (KDV dahil): ₺117.095,00",
     "images": [
-      "images/catalog/cafemarkt/403b35dc9b5a8fdb.jpg"
+      "images/catalog/bykitchen/katalog-2027-dpd-90.jpg"
     ],
     "sku": "DPD.90",
     "model": "DPD.90",
-    "fiyat_tl": 128804,
+    "fiyat_tl": 117095,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114228,30 +114243,39 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DPD.90"
+      "Pasta Dolabı",
+      "Led aydınlatma",
+      "Tüm camlar ısıcam, üst cam temperli",
+      "Camlar argon gazı basılarak izole edilmiştir",
+      "Otomatik buz çözme özelliği",
+      "Dijital sıcaklık kontrollü R404 soğutucu gaz",
+      "Çalışma aralığı 0°C-12°C",
+      "900*650*130mm",
+      "0,2 kw- 220V, 50Hz",
+      "160 kg",
+      "390 Lt"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DPD.90",
-      "116.DPD.90",
       "Pasta Dolabı DPD-90"
     ],
-    "description": "Pasta Dolabı DPD-90",
-    "image": "images/catalog/cafemarkt/403b35dc9b5a8fdb.jpg",
+    "description": "Pasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n900*650*130mm\n0,2 kw- 220V, 50Hz\n160 kg\n390 Lt",
+    "image": "images/catalog/bykitchen/katalog-2027-dpd-90.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 3800,
     "bykitchen_currency": "USD",
     "bykitchen_page": 64,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 126228
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 114753,
+    "fiyat_tl_net": 97579
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
-    "name": "Ice Ball Buz Makinesi Sphere-140",
-    "price": "₺51.522,00 KDV dahil",
-    "specs": "Ice Ball Buz Makinesi Sphere-140\n\nÜrün kodu: SPHERE-140\nListe fiyatı (USD): 1520\n%45 iskonto → satış USD: 836\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺42.935,00\nEqusto satış (KDV dahil): ₺51.522,00\nHavale / EFT: %2 indirim → ₺50.492,00\nKaynak: BYKITCHEN 2027 katalog s.82",
+    "name": "Ice Ball Buz Makinesi SPHERE-140",
+    "price": "₺46.838,00 KDV dahil",
+    "specs": "Ice Ball Buz Makinesi SPHERE-140\n\nBUZ MAKİNELERİ\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika\nSoğutma Sistemi\nBuz Küpü Ayarı: 3 kademeli ayarlanabilir\nSoğutucu Gaz: R290\nBuz Küpü Boyutu: 21 × 21 × 21 mm\n25-35kg/gün\n360*400*630mm\n220 / 50Hz , 250W\n8,6kg\nBuz Haznesi Kapasitesi: 45 kalıp\nBuz Boyutu: 21 x 21 x 21 mm (Küp Şekli)\nBuz Depolama Kapasitesi: 8.6 kg\nSoğutucu Gaz: R290 Çevre Dostu Kompresör\nÖzellikler:\nTicari kullanım için tasarlanan bu yüksek performanslı buz makinesi, verimli\nüretim ve depolama kapasitesiyle düzenli olarak küp şeklinde buz üretir. Çevre\ndostu R290 kompresörü sayesinde enerji tasarruflu çalışır. Otomatik temizleme\nsistemi ise hijyen ve bakım kolaylığı sağlar. Restoranlar, kafeler, barlar ve diğer\nprofesyonel işletmeler için idealdir.\n360*403*630mm\n240V - 50Hz 300W\n50 Kg / Gün\nIce Ball Buz Makinesi\nOtomatik Kendini Temizleme Özelliği\n64 gram buz ağırlığı\nHızlı Buz Üretimi\nHer Döngüde Üretilen Buz Miktarı: 4 adet küre buz\nSessiz ve Kullanıcı Dostu Tasarım\nGünlük Buz Kapasitesi: 160 adet\nBuz Sepeti Kapasitesi: 3 kg\nBuz Şekli: Küre (Sphere)\nSu Tankı Kapasitesi: 1,6 L\nBuz Yapım Süresi: 40 dakika / döngü\nKablo Uzunluğu: 1,8 m\n503*375*497mm\n240V - 50Hz 250W\n10 Kg / Gün\n3 Kg\n\nÜrün kodu: SPHERE-140\nFiyat (KDV dahil): ₺46.838,00",
     "images": [
       "images/catalog/cafemarkt/669f83abd291d272.jpg",
       "images/catalog/cafemarkt/by-kitchen-ice-ball-buz-makinesi-10-kg-gun-kapasiteli-kup-buz-makineleri-by-kitchen-85972-43-b.jpg",
@@ -114259,7 +114283,7 @@
     ],
     "sku": "SPHERE.140",
     "model": "SPHERE.140",
-    "fiyat_tl": 51522,
+    "fiyat_tl": 46838,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114277,36 +114301,46 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: SPHERE.140"
+      "BUZ MAKİNELERİ",
+      "Ekolojik Buz Makinesi",
+      "Gövde & Üst Panel: Siyah boyalı galvaniz sac",
+      "Zamanlayıcı (Timer) Fonksiyonu",
+      "Buz Haznesi: Alüminyum",
+      "Otomatik Temizleme Fonksiyonu",
+      "Yalıtım: Köpük izolasyon katmanı",
+      "Dijital Gösterge Ekranı",
+      "Buz Yapım Süresi: 8–15 dakika",
+      "Soğutma Sistemi",
+      "Buz Küpü Ayarı: 3 kademeli ayarlanabilir",
+      "Soğutucu Gaz: R290"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "SPHERE.140",
-      "116.SPHERE.140",
-      "Ice Ball Buz Makinesi Sphere-140"
+      "Ice Ball Buz Makinesi SPHERE-140"
     ],
-    "description": "Ice Ball Buz Makinesi Sphere-140",
+    "description": "BUZ MAKİNELERİ\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika\nSoğutma Sistemi\nBuz Küpü Ayarı: 3 kademeli ayarlanabilir\nSoğutucu Gaz: R290\nBuz Küpü Boyutu: 21 × 21 × 21 mm\n25-35kg/gün\n360*400*630mm\n220 / 50Hz , 250W\n8,6kg\nBuz Haznesi Kapasitesi: 45 kalıp\nBuz Boyutu: 21 x 21 x 21 mm (Küp Şekli)\nBuz Depolama Kapasitesi: 8.6 kg\nSoğutucu Gaz: R290 Çevre Dostu Kompresör\nÖzellikler:\nTicari kullanım için tasarlanan bu yüksek performanslı buz makinesi, verimli\nüretim ve depolama kapasitesiyle düzenli olarak küp şeklinde buz üretir. Çevre\ndostu R290 kompresörü sayesinde enerji tasarruflu çalışır. Otomatik temizleme\nsistemi ise hijyen ve bakım kolaylığı sağlar. Restoranlar, kafeler, barlar ve diğer\nprofesyonel işletmeler için idealdir.\n360*403*630mm\n240V - 50Hz 300W\n50 Kg / Gün\nIce Ball Buz Makinesi\nOtomatik Kendini Temizleme Özelliği\n64 gram buz ağırlığı\nHızlı Buz Üretimi\nHer Döngüde Üretilen Buz Miktarı: 4 adet küre buz\nSessiz ve Kullanıcı Dostu Tasarım\nGünlük Buz Kapasitesi: 160 adet\nBuz Sepeti Kapasitesi: 3 kg\nBuz Şekli: Küre (Sphere)\nSu Tankı Kapasitesi: 1,6 L\nBuz Yapım Süresi: 40 dakika / döngü\nKablo Uzunluğu: 1,8 m\n503*375*497mm\n240V - 50Hz 250W\n10 Kg / Gün\n3 Kg",
     "image": "images/catalog/cafemarkt/669f83abd291d272.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 1520,
     "bykitchen_currency": "USD",
     "bykitchen_page": 82,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 50492
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 45901,
+    "fiyat_tl_net": 39032
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Şişe Soğutucu Tek Kapı DBB-150",
-    "price": "₺36.947,00 KDV dahil",
-    "specs": "Şişe Soğutucu Tek Kapı DBB-150\n\nÜrün kodu: DBB-150\nListe fiyatı (USD): 1090\n%45 iskonto → satış USD: 599.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺30.789,00\nEqusto satış (KDV dahil): ₺36.947,00\nHavale / EFT: %2 indirim → ₺36.208,00\nKaynak: BYKITCHEN 2027 katalog s.68",
+    "price": "₺33.588,00 KDV dahil",
+    "specs": "Şişe Soğutucu Tek Kapı DBB-150\n\nBAR ALTI ŞİŞE SOĞUTUCULAR\nŞişe Soğutucu Tek Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n43 kg 0,16 kw- 220V, 50Hz\n138 lt\n600*500*870mm\n\nÜrün kodu: DBB-150\nFiyat (KDV dahil): ₺33.588,00",
     "images": [
       "images/catalog/cafemarkt/c088e652ffbc7727.jpg"
     ],
     "sku": "DBB.150",
     "model": "DBB.150",
-    "fiyat_tl": 36947,
+    "fiyat_tl": 33588,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114324,36 +114358,45 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DBB.150"
+      "BAR ALTI ŞİŞE SOĞUTUCULAR",
+      "Şişe Soğutucu Tek Kapı",
+      "İç LED Aydınlatma",
+      "Çift cam kilit mekanizmalı kapılar",
+      "Dijital göstergeli sıcaklık kontrolü",
+      "R600A soğutucu gaz",
+      "Doğrudan üflemeli soğutma sistemi",
+      "Krom kaplama iç raflar",
+      "43 kg 0,16 kw- 220V, 50Hz",
+      "138 lt",
+      "600*500*870mm"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DBB.150",
-      "116.DBB.150",
       "Şişe Soğutucu Tek Kapı DBB-150"
     ],
-    "description": "Şişe Soğutucu Tek Kapı DBB-150",
+    "description": "BAR ALTI ŞİŞE SOĞUTUCULAR\nŞişe Soğutucu Tek Kapı\nİç LED Aydınlatma\nÇift cam kilit mekanizmalı kapılar\nDijital göstergeli sıcaklık kontrolü\nR600A soğutucu gaz\nDoğrudan üflemeli soğutma sistemi\nKrom kaplama iç raflar\n43 kg 0,16 kw- 220V, 50Hz\n138 lt\n600*500*870mm",
     "image": "images/catalog/cafemarkt/c088e652ffbc7727.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 1090,
     "bykitchen_currency": "USD",
     "bykitchen_page": 68,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "olculer": {
       "genislik_mm": 600,
       "derinlik_mm": 500,
       "yukseklik_mm": 895
     },
     "olcu_etiket": "600×500×895 mm",
-    "fiyat_havale_tl": 36208
+    "fiyat_havale_tl": 32916,
+    "fiyat_tl_net": 27990
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Yatay Derin Dondurucu 600 Lt BY.YD600",
-    "price": "₺41.941,00 KDV dahil",
-    "specs": "Yatay Derin Dondurucu 600 Lt BY.YD600\n\nÜrün kodu: BY.YD600\nListe fiyatı (EUR): 1154\n%45 iskonto → satış EUR: 634.7\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺34.951,00\nEqusto satış (KDV dahil): ₺41.941,00\nHavale / EFT: %2 indirim → ₺41.102,00\nKaynak: BYKITCHEN 2027 katalog s.80",
+    "price": "₺38.128,00 KDV dahil",
+    "specs": "Yatay Derin Dondurucu 600 Lt BY.YD600\n\nYatay Derin Dondurucu 600 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1775x743x840\n220 ~ 240 / 50\n600 lt\n\nÜrün kodu: BY.YD600\nFiyat (KDV dahil): ₺38.128,00",
     "images": [
       "images/catalog/cafemarkt/1afec45bf9a002dc.jpg",
       "images/catalog/cafemarkt/by-kitchen-by-yd600-sandik-tip-derin-dondurucu-600-l-endustriyel-derin-dondurucular-by-kitchen-93257-45-b.jpg",
@@ -114361,7 +114404,7 @@
     ],
     "sku": "BY.YD600",
     "model": "BY.YD600",
-    "fiyat_tl": 41941,
+    "fiyat_tl": 38128,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114379,30 +114422,40 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: BY.YD600"
+      "Yatay Derin Dondurucu 600 Lt",
+      "C Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C",
+      "Hızlı Dondurma",
+      "Açılı LED Aydınlatma",
+      "2 Adet Tel Sepet",
+      "Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Beyaz Desenli Galvaniz Sac İç Gövde",
+      "1775x743x840"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "BY.YD600",
-      "116.BY.YD600",
       "Yatay Derin Dondurucu 600 Lt BY.YD600"
     ],
-    "description": "Yatay Derin Dondurucu 600 Lt BY.YD600",
+    "description": "Yatay Derin Dondurucu 600 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1775x743x840\n220 ~ 240 / 50\n600 lt",
     "image": "images/catalog/cafemarkt/1afec45bf9a002dc.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 1154,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 80,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 41102
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 37365,
+    "fiyat_tl_net": 31773
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Yatay Derin Dondurucu 300 Lt BY.YD300",
-    "price": "₺25.913,00 KDV dahil",
-    "specs": "Yatay Derin Dondurucu 300 Lt BY.YD300\n\nÜrün kodu: BY.YD300\nListe fiyatı (EUR): 713\n%45 iskonto → satış EUR: 392.15\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺21.594,00\nEqusto satış (KDV dahil): ₺25.913,00\nHavale / EFT: %2 indirim → ₺25.395,00\nKaynak: BYKITCHEN 2027 katalog s.78",
+    "price": "₺23.557,00 KDV dahil",
+    "specs": "Yatay Derin Dondurucu 300 Lt BY.YD300\n\nYatay Derin Dondurucu 300 Lt\nE Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1041x743x840\n220 ~ 240 / 50\n300 lt\n\nÜrün kodu: BY.YD300\nFiyat (KDV dahil): ₺23.557,00",
     "images": [
       "images/catalog/cafemarkt/1104c792b8065c4c.jpg",
       "images/catalog/cafemarkt/by-kitchen-by-yd300-sandik-tip-derin-dondurucu-300-l-endustriyel-derin-dondurucular-by-kitchen-93256-45-b.jpg",
@@ -114410,7 +114463,7 @@
     ],
     "sku": "BY.YD300",
     "model": "BY.YD300",
-    "fiyat_tl": 25913,
+    "fiyat_tl": 23557,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114428,30 +114481,40 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: BY.YD300"
+      "Yatay Derin Dondurucu 300 Lt",
+      "E Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C",
+      "Açılı LED Aydınlatma",
+      "1 Adet Tel Sepet",
+      "Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Beyaz Desenli Galvaniz Sac İç Gövde",
+      "1041x743x840",
+      "220 ~ 240 / 50"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "BY.YD300",
-      "116.BY.YD300",
       "Yatay Derin Dondurucu 300 Lt BY.YD300"
     ],
-    "description": "Yatay Derin Dondurucu 300 Lt BY.YD300",
+    "description": "Yatay Derin Dondurucu 300 Lt\nE Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1041x743x840\n220 ~ 240 / 50\n300 lt",
     "image": "images/catalog/cafemarkt/1104c792b8065c4c.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 713,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 78,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 25395
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 23086,
+    "fiyat_tl_net": 19631
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Yatay Derin Dondurucu 400 Lt BY.YD400",
-    "price": "₺30.347,00 KDV dahil",
-    "specs": "Yatay Derin Dondurucu 400 Lt BY.YD400\n\nÜrün kodu: BY.YD400\nListe fiyatı (EUR): 835\n%45 iskonto → satış EUR: 459.25\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺25.289,00\nEqusto satış (KDV dahil): ₺30.347,00\nHavale / EFT: %2 indirim → ₺29.740,00\nKaynak: BYKITCHEN 2027 katalog s.78",
+    "price": "₺27.588,00 KDV dahil",
+    "specs": "Yatay Derin Dondurucu 400 Lt BY.YD400\n\nYatay Derin Dondurucu 400 Lt\nE Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1316x743x840\n220 ~ 240 / 50\n400 lt\n\nÜrün kodu: BY.YD400\nFiyat (KDV dahil): ₺27.588,00",
     "images": [
       "images/catalog/cafemarkt/64c80667e9c12d7d.jpg",
       "images/catalog/cafemarkt/by-kitchen-by-yd400-sandik-tip-derin-dondurucu-400-l-endustriyel-derin-dondurucular-by-kitchen-93255-45-b.jpg",
@@ -114459,7 +114522,7 @@
     ],
     "sku": "BY.YD400",
     "model": "BY.YD400",
-    "fiyat_tl": 30347,
+    "fiyat_tl": 27588,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114477,30 +114540,40 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: BY.YD400"
+      "Yatay Derin Dondurucu 400 Lt",
+      "E Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C",
+      "Açılı LED Aydınlatma",
+      "1 Adet Tel Sepet",
+      "Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Beyaz Desenli Galvaniz Sac İç Gövde",
+      "1316x743x840",
+      "220 ~ 240 / 50"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "BY.YD400",
-      "116.BY.YD400",
       "Yatay Derin Dondurucu 400 Lt BY.YD400"
     ],
-    "description": "Yatay Derin Dondurucu 400 Lt BY.YD400",
+    "description": "Yatay Derin Dondurucu 400 Lt\nE Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1316x743x840\n220 ~ 240 / 50\n400 lt",
     "image": "images/catalog/cafemarkt/64c80667e9c12d7d.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 835,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 78,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 29740
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 27036,
+    "fiyat_tl_net": 22990
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Yatay Derin Dondurucu 500 Lt BY.YD500",
-    "price": "₺35.326,00 KDV dahil",
-    "specs": "Yatay Derin Dondurucu 500 Lt BY.YD500\n\nÜrün kodu: BY.YD500\nListe fiyatı (EUR): 972\n%45 iskonto → satış EUR: 534.6\nKur (EUR/TRY): 55.0663\nEqusto satış (KDV hariç): ₺29.438,00\nEqusto satış (KDV dahil): ₺35.326,00\nHavale / EFT: %2 indirim → ₺34.619,00\nKaynak: BYKITCHEN 2027 katalog s.79",
+    "price": "₺32.114,00 KDV dahil",
+    "specs": "Yatay Derin Dondurucu 500 Lt BY.YD500\n\nYatay Derin Dondurucu 500 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1492x743x840\n220 ~ 240 / 50\n500 lt\n\nÜrün kodu: BY.YD500\nFiyat (KDV dahil): ₺32.114,00",
     "images": [
       "images/catalog/cafemarkt/8806ec65de471fc1.jpg",
       "images/catalog/cafemarkt/by-kitchen-by-yd500-sandik-tip-derin-dondurucu-500-l-endustriyel-derin-dondurucular-by-kitchen-93254-45-b.jpg",
@@ -114508,7 +114581,7 @@
     ],
     "sku": "BY.YD500",
     "model": "BY.YD500",
-    "fiyat_tl": 35326,
+    "fiyat_tl": 32114,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114526,30 +114599,40 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: BY.YD500"
+      "Yatay Derin Dondurucu 500 Lt",
+      "C Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C",
+      "Hızlı Dondurma",
+      "Açılı LED Aydınlatma",
+      "2 Adet Tel Sepet",
+      "Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Beyaz Desenli Galvaniz Sac İç Gövde",
+      "1492x743x840"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "BY.YD500",
-      "116.BY.YD500",
       "Yatay Derin Dondurucu 500 Lt BY.YD500"
     ],
-    "description": "Yatay Derin Dondurucu 500 Lt BY.YD500",
+    "description": "Yatay Derin Dondurucu 500 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nBeyaz Desenli Galvaniz Sac İç Gövde\n1492x743x840\n220 ~ 240 / 50\n500 lt",
     "image": "images/catalog/cafemarkt/8806ec65de471fc1.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 972,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 79,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 34619
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 31472,
+    "fiyat_tl_net": 26762
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Dik Tip İki Kapılı Şişe Soğutucu DSC-800",
-    "price": "₺90.841,00 KDV dahil",
-    "specs": "Dik Tip İki Kapılı Şişe Soğutucu DSC-800\n\nÜrün kodu: DSC-800\nListe fiyatı (USD): 2680\n%45 iskonto → satış USD: 1474\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺75.701,00\nEqusto satış (KDV dahil): ₺90.841,00\nHavale / EFT: %2 indirim → ₺89.024,00\nKaynak: BYKITCHEN 2027 katalog s.70",
+    "price": "₺82.583,00 KDV dahil",
+    "specs": "Dik Tip İki Kapılı Şişe Soğutucu DSC-800\n\nDik Tip İki Kapılı Şişe Soğutucu\nFanlı soğutma sistemi\nMenteşeli kapı sistemi\nÇalışma sıcaklığı: 0 °C / +10 °C\nNet kapasite: 490 L\n4 adet hareketli tekerlek, 2 adedi frenli\nİç ve dış kaplama siyah renk\nGri renk kapı çerçevesi\nMavi LED aydınlatmalı kapaklar\nLed iç aydınlatmalar (Beyaz)\nSerigrafi baskılı logo\nİç ve dış kabin: Kaplamalı çelik\nKompresör: HUAYI / DONPER – 1 adet\nİç dikey LED aydınlatma: 2 adet\nRaf sayısı: 8 adet\nDijital sıcaklık kontrolü\nSoğutucu gaz: R290\nYüksekliği ayarlanabilir 8 adet raf\n220-240 V / 50 Hz\n800*580*1970\n0 °C / +10 °C\n490 L/ 115 kg\n600*600*2000mm\n0 - +10 °C\n352 L\n\nÜrün kodu: DSC-800\nFiyat (KDV dahil): ₺82.583,00",
     "images": [
       "images/catalog/cafemarkt/9a9c55cca8899363.jpg",
       "images/catalog/cafemarkt/by-kitchen-dsc-800-dik-tip-sise-sogutucu-dolap-2-kapili-490-l-siyah-dik-tip-sise-sogutucu-dolaplar-by-kitchen-92259-45-b.jpg",
@@ -114559,7 +114642,7 @@
     ],
     "sku": "DSC.800",
     "model": "DSC.800",
-    "fiyat_tl": 90841,
+    "fiyat_tl": 82583,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114577,36 +114660,46 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DSC.800"
+      "Dik Tip İki Kapılı Şişe Soğutucu",
+      "Fanlı soğutma sistemi",
+      "Menteşeli kapı sistemi",
+      "Çalışma sıcaklığı: 0 °C / +10 °C",
+      "Net kapasite: 490 L",
+      "4 adet hareketli tekerlek, 2 adedi frenli",
+      "İç ve dış kaplama siyah renk",
+      "Gri renk kapı çerçevesi",
+      "Mavi LED aydınlatmalı kapaklar",
+      "Led iç aydınlatmalar (Beyaz)",
+      "Serigrafi baskılı logo",
+      "İç ve dış kabin: Kaplamalı çelik"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DSC.800",
-      "116.DSC.800",
       "Dik Tip İki Kapılı Şişe Soğutucu DSC-800"
     ],
-    "description": "Dik Tip İki Kapılı Şişe Soğutucu DSC-800",
+    "description": "Dik Tip İki Kapılı Şişe Soğutucu\nFanlı soğutma sistemi\nMenteşeli kapı sistemi\nÇalışma sıcaklığı: 0 °C / +10 °C\nNet kapasite: 490 L\n4 adet hareketli tekerlek, 2 adedi frenli\nİç ve dış kaplama siyah renk\nGri renk kapı çerçevesi\nMavi LED aydınlatmalı kapaklar\nLed iç aydınlatmalar (Beyaz)\nSerigrafi baskılı logo\nİç ve dış kabin: Kaplamalı çelik\nKompresör: HUAYI / DONPER – 1 adet\nİç dikey LED aydınlatma: 2 adet\nRaf sayısı: 8 adet\nDijital sıcaklık kontrolü\nSoğutucu gaz: R290\nYüksekliği ayarlanabilir 8 adet raf\n220-240 V / 50 Hz\n800*580*1970\n0 °C / +10 °C\n490 L/ 115 kg\n600*600*2000mm\n0 - +10 °C\n352 L",
     "image": "images/catalog/cafemarkt/9a9c55cca8899363.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 2680,
     "bykitchen_currency": "USD",
     "bykitchen_page": 70,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 89024
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 80931,
+    "fiyat_tl_net": 68819
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Pasta Dolabı DPD-120",
-    "price": "₺145.752,00 KDV dahil",
-    "specs": "Pasta Dolabı DPD-120\n\nÜrün kodu: DPD-120\nListe fiyatı (USD): 4300\n%45 iskonto → satış USD: 2365\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺121.460,00\nEqusto satış (KDV dahil): ₺145.752,00\nHavale / EFT: %2 indirim → ₺142.837,00\nKaynak: BYKITCHEN 2027 katalog s.64",
+    "price": "₺132.503,00 KDV dahil",
+    "specs": "Pasta Dolabı DPD-120\n\nPasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n195 kg\n0,2 kw- 220V, 50Hz\n530 lt\n1200*650*130mm\n\nÜrün kodu: DPD-120\nFiyat (KDV dahil): ₺132.503,00",
     "images": [
-      "images/catalog/cafemarkt/acb3d9c91686a6ed.jpg"
+      "images/catalog/bykitchen/katalog-2027-dpd-120.jpg"
     ],
     "sku": "DPD.120",
     "model": "DPD.120",
-    "fiyat_tl": 145752,
+    "fiyat_tl": 132503,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114624,38 +114717,45 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DPD.120"
+      "Pasta Dolabı",
+      "Led aydınlatma",
+      "Tüm camlar ısıcam, üst cam temperli",
+      "Camlar argon gazı basılarak izole edilmiştir",
+      "Otomatik buz çözme özelliği",
+      "Dijital sıcaklık kontrollü R404 soğutucu gaz",
+      "Çalışma aralığı 0°C-12°C",
+      "195 kg",
+      "0,2 kw- 220V, 50Hz",
+      "530 lt",
+      "1200*650*130mm"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DPD.120",
-      "116.DPD.120",
       "Pasta Dolabı DPD-120"
     ],
-    "description": "Pasta Dolabı DPD-120",
-    "image": "images/catalog/cafemarkt/acb3d9c91686a6ed.jpg",
+    "description": "Pasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n195 kg\n0,2 kw- 220V, 50Hz\n530 lt\n1200*650*130mm",
+    "image": "images/catalog/bykitchen/katalog-2027-dpd-120.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 4300,
     "bykitchen_currency": "USD",
     "bykitchen_page": 64,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 142837
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 129853,
+    "fiyat_tl_net": 110419
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Buz Kırma Makinesi DBK",
-    "price": "₺7.118,00 KDV dahil",
-    "specs": "Buz Kırma Makinesi DBK\n\nÜrün kodu: DBK\nListe fiyatı (USD): 210\n%45 iskonto → satış USD: 115.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺5.932,00\nEqusto satış (KDV dahil): ₺7.118,00\nHavale / EFT: %2 indirim → ₺6.976,00\nKaynak: BYKITCHEN 2027 katalog s.5",
+    "price": "₺6.472,00 KDV dahil",
+    "specs": "Buz Kırma Makinesi DBK\n\nBuz Kırma Makinesi\nİçecek sunumlarınızda fark yaratmak artık çok kolay! By Kitchen Buz Kırma\nMakinesi, dakikalar içinde mükemmel kırılmış buzlar elde etmenizi sağlar.\nBarlar, kafeler, oteller ve restoranlar için vazgeçilmez bir yardımcı!\nHafif ve yumuşak buz elde etmek için yerleştirilmiş\nPaslanmaz çelik bıçak\nÇıkarılabilen buz kabı\n5,5 kg\n160*400*290mm\n0,3 kw- 220V, 50Hz\n65kg/gün\n\nÜrün kodu: DBK\nFiyat (KDV dahil): ₺6.472,00",
     "images": [
-      "images/catalog/cafemarkt/b663c683f9579503.jpg",
-      "images/catalog/cafemarkt/gtech-ic80-a-buz-kirma-makinesi-3-l-buz-kiricilar-gtech-49020-29-b.jpg",
-      "images/catalog/cafemarkt/buz-kirma-makinesi-buz-kiricilar-by-kitchen-67561-64-b.jpg"
+      "images/catalog/bykitchen/katalog-2027-dbk.jpg"
     ],
     "sku": "DBK",
     "model": "DBK",
-    "fiyat_tl": 7118,
+    "fiyat_tl": 6472,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114673,36 +114773,45 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DBK"
+      "Buz Kırma Makinesi",
+      "İçecek sunumlarınızda fark yaratmak artık çok kolay! By Kitchen Buz Kırma",
+      "Makinesi, dakikalar içinde mükemmel kırılmış buzlar elde etmenizi sağlar.",
+      "Barlar, kafeler, oteller ve restoranlar için vazgeçilmez bir yardımcı!",
+      "Hafif ve yumuşak buz elde etmek için yerleştirilmiş",
+      "Paslanmaz çelik bıçak",
+      "Çıkarılabilen buz kabı",
+      "5,5 kg",
+      "160*400*290mm",
+      "0,3 kw- 220V, 50Hz",
+      "65kg/gün"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DBK",
-      "116.DBK",
       "Buz Kırma Makinesi DBK"
     ],
-    "description": "Buz Kırma Makinesi DBK",
-    "image": "images/catalog/cafemarkt/b663c683f9579503.jpg",
+    "description": "Buz Kırma Makinesi\nİçecek sunumlarınızda fark yaratmak artık çok kolay! By Kitchen Buz Kırma\nMakinesi, dakikalar içinde mükemmel kırılmış buzlar elde etmenizi sağlar.\nBarlar, kafeler, oteller ve restoranlar için vazgeçilmez bir yardımcı!\nHafif ve yumuşak buz elde etmek için yerleştirilmiş\nPaslanmaz çelik bıçak\nÇıkarılabilen buz kabı\n5,5 kg\n160*400*290mm\n0,3 kw- 220V, 50Hz\n65kg/gün",
+    "image": "images/catalog/bykitchen/katalog-2027-dbk.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 210,
     "bykitchen_currency": "USD",
     "bykitchen_page": 5,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 6976
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 6343,
+    "fiyat_tl_net": 5393
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Süt Dolabı DSD-01",
-    "price": "₺13.219,00 KDV dahil",
-    "specs": "Süt Dolabı DSD-01\n\nÜrün kodu: DSD-01\nListe fiyatı (USD): 390\n%45 iskonto → satış USD: 214.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺11.016,00\nEqusto satış (KDV dahil): ₺13.219,00\nHavale / EFT: %2 indirim → ₺12.955,00\nKaynak: BYKITCHEN 2027 katalog s.19",
+    "price": "₺12.018,00 KDV dahil",
+    "specs": "Süt Dolabı DSD-01\n\nOTOMATİK KAHVE MAKİNESİ\nTam Otomatik Espresso\nKahve Makinesi\nTamamı dokunmatik dijital panel\nTek dokunuşla espresso, cappucino, latte yapabilme özelliği\nOtomatik yıkama özellikli demleme sistemi\nSu kaynağından otomatik su alabilme\n750 g kapasiteli geniş kahve çekirdeği haznesi\n2 lt kapasiteli geniş posa haznesi.\nGünlük 60-80 bardak kapasiteslidir.\nJP.CPC-A-6\n450x302x625mm\n750 g\nSüt Dolabı\nSüt Dolabı, termoelektrik soğutma teknolojisi ve 6 litrelik\nkapasitesiyle sütün ideal sıcaklıkta muhafaza edilmesine\nyardımcı olur. Kompakt tasarımı ve şık siyah gövdesiyle\nkahve servis alanları için pratik bir çözüm sunar.\nTermoelektrikli süt soğutucu\n3℃ (ortam sıcaklığı 25℃)\nSıcaklık kontrolü YOK\nSiyah gövde + raf yok, fişli\n6 lt\n7 kg\n220V 50W 50/60Hz\n\nÜrün kodu: DSD-01\nFiyat (KDV dahil): ₺12.018,00",
     "images": [
       "images/catalog/cafemarkt/d839eceff9e2be8c.jpg"
     ],
     "sku": "DSD.01",
     "model": "DSD.01",
-    "fiyat_tl": 13219,
+    "fiyat_tl": 12018,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114720,36 +114829,46 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DSD.01"
+      "OTOMATİK KAHVE MAKİNESİ",
+      "Tam Otomatik Espresso",
+      "Kahve Makinesi",
+      "Tamamı dokunmatik dijital panel",
+      "Tek dokunuşla espresso, cappucino, latte yapabilme özelliği",
+      "Otomatik yıkama özellikli demleme sistemi",
+      "Su kaynağından otomatik su alabilme",
+      "750 g kapasiteli geniş kahve çekirdeği haznesi",
+      "2 lt kapasiteli geniş posa haznesi.",
+      "Günlük 60-80 bardak kapasiteslidir.",
+      "JP.CPC-A-6",
+      "450x302x625mm"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DSD.01",
-      "116.DSD.01",
       "Süt Dolabı DSD-01"
     ],
-    "description": "Süt Dolabı DSD-01",
+    "description": "OTOMATİK KAHVE MAKİNESİ\nTam Otomatik Espresso\nKahve Makinesi\nTamamı dokunmatik dijital panel\nTek dokunuşla espresso, cappucino, latte yapabilme özelliği\nOtomatik yıkama özellikli demleme sistemi\nSu kaynağından otomatik su alabilme\n750 g kapasiteli geniş kahve çekirdeği haznesi\n2 lt kapasiteli geniş posa haznesi.\nGünlük 60-80 bardak kapasiteslidir.\nJP.CPC-A-6\n450x302x625mm\n750 g\nSüt Dolabı\nSüt Dolabı, termoelektrik soğutma teknolojisi ve 6 litrelik\nkapasitesiyle sütün ideal sıcaklıkta muhafaza edilmesine\nyardımcı olur. Kompakt tasarımı ve şık siyah gövdesiyle\nkahve servis alanları için pratik bir çözüm sunar.\nTermoelektrikli süt soğutucu\n3℃ (ortam sıcaklığı 25℃)\nSıcaklık kontrolü YOK\nSiyah gövde + raf yok, fişli\n6 lt\n7 kg\n220V 50W 50/60Hz",
     "image": "images/catalog/cafemarkt/d839eceff9e2be8c.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 390,
     "bykitchen_currency": "USD",
     "bykitchen_page": 19,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 12955
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 11778,
+    "fiyat_tl_net": 10015
   },
   {
     "category": "sogutma",
     "brand": "By Kitchen",
     "name": "Pasta Dolabı DPD-150",
-    "price": "₺166.090,00 KDV dahil",
-    "specs": "Pasta Dolabı DPD-150\n\nÜrün kodu: DPD-150\nListe fiyatı (USD): 4900\n%45 iskonto → satış USD: 2695\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺138.408,00\nEqusto satış (KDV dahil): ₺166.090,00\nHavale / EFT: %2 indirim → ₺162.768,00\nKaynak: BYKITCHEN 2027 katalog s.64",
+    "price": "₺150.991,00 KDV dahil",
+    "specs": "Pasta Dolabı DPD-150\n\nPasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n1500*650*130mm\n0,24 kw- 220V, 50Hz\n670 lt\n229 kg\n\nÜrün kodu: DPD-150\nFiyat (KDV dahil): ₺150.991,00",
     "images": [
-      "images/catalog/cafemarkt/51bcdd7400c7a6de.jpg"
+      "images/catalog/bykitchen/katalog-2027-dpd-150.jpg"
     ],
     "sku": "DPD.150",
     "model": "DPD.150",
-    "fiyat_tl": 166090,
+    "fiyat_tl": 150991,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -114767,23 +114886,32 @@
       "sogutma"
     ],
     "teknik_ozellikler": [
-      "Stok: DPD.150"
+      "Pasta Dolabı",
+      "Led aydınlatma",
+      "Tüm camlar ısıcam, üst cam temperli",
+      "Camlar argon gazı basılarak izole edilmiştir",
+      "Otomatik buz çözme özelliği",
+      "Dijital sıcaklık kontrollü R404 soğutucu gaz",
+      "Çalışma aralığı 0°C-12°C",
+      "1500*650*130mm",
+      "0,24 kw- 220V, 50Hz",
+      "670 lt",
+      "229 kg"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DPD.150",
-      "116.DPD.150",
       "Pasta Dolabı DPD-150"
     ],
-    "description": "Pasta Dolabı DPD-150",
-    "image": "images/catalog/cafemarkt/51bcdd7400c7a6de.jpg",
+    "description": "Pasta Dolabı\nLed aydınlatma\nTüm camlar ısıcam, üst cam temperli\nCamlar argon gazı basılarak izole edilmiştir\nOtomatik buz çözme özelliği\nDijital sıcaklık kontrollü R404 soğutucu gaz\nÇalışma aralığı 0°C-12°C\n1500*650*130mm\n0,24 kw- 220V, 50Hz\n670 lt\n229 kg",
+    "image": "images/catalog/bykitchen/katalog-2027-dpd-150.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 4900,
     "bykitchen_currency": "USD",
     "bykitchen_page": 64,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 162768
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 147971,
+    "fiyat_tl_net": 125826
   },
   {
     "category": "sogutma",
@@ -145125,25 +145253,47 @@
     "equsto_kod": "EQ-BYKITCHEN.SKM.01",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Soğuk içecek sunumları için özel olarak tasarlanan bu silindirik plastik şişe,",
+    "name": "Şişe Kapatma Makinesi SKM-01",
     "sku": "SKM.01",
     "model": "SKM.01",
     "marka_urun_kodu": "SKM.01",
-    "price": "₺98.298,00 KDV dahil",
-    "fiyat_tl": 98298,
+    "price": "₺89.362,00 KDV dahil",
+    "fiyat_tl": 89362,
     "images": [
       "images/catalog/bykitchen/skm-01.jpg"
     ],
     "image": "images/catalog/bykitchen/skm-01.jpg",
-    "specs": "Soğuk içecek sunumları için özel olarak tasarlanan bu silindirik plastik şişe,\n\nÜrün kodu: SKM-01\nListe fiyatı (USD): 2900\n%45 iskonto → satış USD: 1595\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺81.915,00\nEqusto satış (KDV dahil): ₺98.298,00\nHavale / EFT: %2 indirim → ₺96.332,00\nKaynak: BYKITCHEN 2027 katalog s.23",
+    "specs": "Şişe Kapatma Makinesi SKM-01\n\nPET kutular ve alüminyum kutular için hızlı, güvenilir ve hassas kapak yapıştırma\nçözümü sunar.\nKompakt yapısı ve kullanıcı dostu arayüzü sayesinde hem küçük işletmeler hem de\nendüstriyel ölçekli üretim tesisleri için idealdir.\nLCD ekranlı kontrol paneli sayesinde tüm işlemleri kolayca takip edebilir,\nayarlamaları hızlı bir şekilde yapabilirsiniz.\nYalnızca 2 saniyede kapak yapıştırma işlemini tamamlayan bu makine, zaman ve iş\ngücünden tasarruf sağlar.\nOtomatik sayaç özelliğiyle üretim verimliliğini takip etmek çok daha kolay hale\ngelir.\nYüksek kaliteli malzemelerle üretilmiş sağlam gövdesi, uzun ömürlü kullanım\nsunarken 45 mm ila 130 mm arasındaki farklı kapak çaplarıyla geniş bir uygulama\nalanı sunar.\nAvantajlar:\nHızlı ve etkili kapak yapıştırma (2 saniyede işlem)\nOtomatik sayım ile üretim takibi\nFarklı çap ve yükseklikteki kaplar için geniş uyumluluk\nKompakt ve taşınabilir tasarım\nEndüstriyel kullanıma uygun dayanıklı yapı\n220V-250W\n200 × 360 × 550 mm\n21 kg\n45 - 130 mm\n\nÜrün kodu: SKM-01\nFiyat (KDV dahil): ₺89.362,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2900,
     "bykitchen_currency": "USD",
     "bykitchen_page": 23,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 96332,
-    "dept": "sogutma"
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 87575,
+    "dept": "sogutma",
+    "description": "PET kutular ve alüminyum kutular için hızlı, güvenilir ve hassas kapak yapıştırma\nçözümü sunar.\nKompakt yapısı ve kullanıcı dostu arayüzü sayesinde hem küçük işletmeler hem de\nendüstriyel ölçekli üretim tesisleri için idealdir.\nLCD ekranlı kontrol paneli sayesinde tüm işlemleri kolayca takip edebilir,\nayarlamaları hızlı bir şekilde yapabilirsiniz.\nYalnızca 2 saniyede kapak yapıştırma işlemini tamamlayan bu makine, zaman ve iş\ngücünden tasarruf sağlar.\nOtomatik sayaç özelliğiyle üretim verimliliğini takip etmek çok daha kolay hale\ngelir.\nYüksek kaliteli malzemelerle üretilmiş sağlam gövdesi, uzun ömürlü kullanım\nsunarken 45 mm ila 130 mm arasındaki farklı kapak çaplarıyla geniş bir uygulama\nalanı sunar.\nAvantajlar:\nHızlı ve etkili kapak yapıştırma (2 saniyede işlem)\nOtomatik sayım ile üretim takibi\nFarklı çap ve yükseklikteki kaplar için geniş uyumluluk\nKompakt ve taşınabilir tasarım\nEndüstriyel kullanıma uygun dayanıklı yapı\n220V-250W\n200 × 360 × 550 mm\n21 kg\n45 - 130 mm",
+    "keywords": [
+      "By Kitchen",
+      "SKM.01",
+      "Şişe Kapatma Makinesi SKM-01"
+    ],
+    "teknik_ozellikler": [
+      "PET kutular ve alüminyum kutular için hızlı, güvenilir ve hassas kapak yapıştırma",
+      "çözümü sunar.",
+      "Kompakt yapısı ve kullanıcı dostu arayüzü sayesinde hem küçük işletmeler hem de",
+      "endüstriyel ölçekli üretim tesisleri için idealdir.",
+      "LCD ekranlı kontrol paneli sayesinde tüm işlemleri kolayca takip edebilir,",
+      "ayarlamaları hızlı bir şekilde yapabilirsiniz.",
+      "Yalnızca 2 saniyede kapak yapıştırma işlemini tamamlayan bu makine, zaman ve iş",
+      "gücünden tasarruf sağlar.",
+      "Otomatik sayaç özelliğiyle üretim verimliliğini takip etmek çok daha kolay hale",
+      "gelir.",
+      "Yüksek kaliteli malzemelerle üretilmiş sağlam gövdesi, uzun ömürlü kullanım",
+      "sunarken 45 mm ila 130 mm arasındaki farklı kapak çaplarıyla geniş bir uygulama"
+    ],
+    "fiyat_tl_net": 74468,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-125",
@@ -145154,22 +145304,42 @@
     "sku": "DBT.125",
     "model": "DBT.125",
     "marka_urun_kodu": "DBT.125",
-    "price": "₺36.607,00 KDV dahil",
-    "fiyat_tl": 36607,
+    "price": "₺33.280,00 KDV dahil",
+    "fiyat_tl": 33280,
     "images": [
       "images/catalog/bykitchen/dbt-125.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-125.jpg",
-    "specs": "Termostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı",
+    "specs": "Sıcak Teşhir Ünitesi DBT-125\n\nSıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n1210*500*650mm 58 kg 0,2 kw- 220V, 50Hz\n43 kg 0,2 kw- 220V, 50Hz\n3 raflı\n905*500*650mm\n\nÜrün kodu: DBT-125\nFiyat (KDV dahil): ₺33.280,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1080,
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 35875,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 32614,
     "dept": "sogutma",
-    "description": "Termostat kontrollü iç aydınlatma"
+    "description": "Sıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n1210*500*650mm 58 kg 0,2 kw- 220V, 50Hz\n43 kg 0,2 kw- 220V, 50Hz\n3 raflı\n905*500*650mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.125",
+      "Sıcak Teşhir Ünitesi DBT-125"
+    ],
+    "teknik_ozellikler": [
+      "Sıcak Teşhir Ünitesi",
+      "Termostat kontrollü iç aydınlatma",
+      "Nemlendirme özelliği",
+      "Gıdaların temas ettiği yüzeyler paslanmaz çeliktir",
+      "Hareketli iç raflar",
+      "Temperli camlar sayesinde daha fazla ısı muhafazası",
+      "30C-80C Çalışma aralığı",
+      "1210*500*650mm 58 kg 0,2 kw- 220V, 50Hz",
+      "43 kg 0,2 kw- 220V, 50Hz",
+      "3 raflı",
+      "905*500*650mm"
+    ],
+    "fiyat_tl_net": 27733,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-70",
@@ -145180,22 +145350,42 @@
     "sku": "DBT.70",
     "model": "DBT.70",
     "marka_urun_kodu": "DBT.70",
-    "price": "₺22.032,00 KDV dahil",
-    "fiyat_tl": 22032,
+    "price": "₺20.029,00 KDV dahil",
+    "fiyat_tl": 20029,
     "images": [
       "images/catalog/bykitchen/dbt-70.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-70.jpg",
-    "specs": "Termostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı",
+    "specs": "Sıcak Teşhir Ünitesi DBT-70\n\nSICAK TEŞHİRLER\nSıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n34 kg 0,2 kw- 220V, 50Hz\n3 raflı\n680*500*650mm\n\nÜrün kodu: DBT-70\nFiyat (KDV dahil): ₺20.029,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 650,
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 21591,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 19628,
     "dept": "sogutma",
-    "description": "Termostat kontrollü iç aydınlatma"
+    "description": "SICAK TEŞHİRLER\nSıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n34 kg 0,2 kw- 220V, 50Hz\n3 raflı\n680*500*650mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.70",
+      "Sıcak Teşhir Ünitesi DBT-70"
+    ],
+    "teknik_ozellikler": [
+      "SICAK TEŞHİRLER",
+      "Sıcak Teşhir Ünitesi",
+      "Termostat kontrollü iç aydınlatma",
+      "Nemlendirme özelliği",
+      "Gıdaların temas ettiği yüzeyler paslanmaz çeliktir",
+      "Hareketli iç raflar",
+      "Temperli camlar sayesinde daha fazla ısı muhafazası",
+      "30C-80C Çalışma aralığı",
+      "34 kg 0,2 kw- 220V, 50Hz",
+      "3 raflı",
+      "680*500*650mm"
+    ],
+    "fiyat_tl_net": 16691,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-95",
@@ -145206,22 +145396,43 @@
     "sku": "DBT.95",
     "model": "DBT.95",
     "marka_urun_kodu": "DBT.95",
-    "price": "₺30.167,00 KDV dahil",
-    "fiyat_tl": 30167,
+    "price": "₺27.425,00 KDV dahil",
+    "fiyat_tl": 27425,
     "images": [
       "images/catalog/bykitchen/dbt-95.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-95.jpg",
-    "specs": "Termostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı",
+    "specs": "Sıcak Teşhir Ünitesi DBT-95\n\nSıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n43 kg 0,2 kw- 220V, 50Hz\n905*500*650mm\n34 kg 0,2 kw- 220V, 50Hz\n3 raflı\n680*500*650mm\n\nÜrün kodu: DBT-95\nFiyat (KDV dahil): ₺27.425,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 890,
     "bykitchen_currency": "USD",
     "bykitchen_page": 53,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 29564,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 26877,
     "dept": "sogutma",
-    "description": "Termostat kontrollü iç aydınlatma"
+    "description": "Sıcak Teşhir Ünitesi\nTermostat kontrollü iç aydınlatma\nNemlendirme özelliği\nGıdaların temas ettiği yüzeyler paslanmaz çeliktir\nHareketli iç raflar\nTemperli camlar sayesinde daha fazla ısı muhafazası\n30C-80C Çalışma aralığı\n43 kg 0,2 kw- 220V, 50Hz\n905*500*650mm\n34 kg 0,2 kw- 220V, 50Hz\n3 raflı\n680*500*650mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.95",
+      "Sıcak Teşhir Ünitesi DBT-95"
+    ],
+    "teknik_ozellikler": [
+      "Sıcak Teşhir Ünitesi",
+      "Termostat kontrollü iç aydınlatma",
+      "Nemlendirme özelliği",
+      "Gıdaların temas ettiği yüzeyler paslanmaz çeliktir",
+      "Hareketli iç raflar",
+      "Temperli camlar sayesinde daha fazla ısı muhafazası",
+      "30C-80C Çalışma aralığı",
+      "43 kg 0,2 kw- 220V, 50Hz",
+      "905*500*650mm",
+      "34 kg 0,2 kw- 220V, 50Hz",
+      "3 raflı",
+      "680*500*650mm"
+    ],
+    "fiyat_tl_net": 22854,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-120",
@@ -145232,22 +145443,43 @@
     "sku": "DBT.120",
     "model": "DBT.120",
     "marka_urun_kodu": "DBT.120",
-    "price": "₺37.285,00 KDV dahil",
-    "fiyat_tl": 37285,
+    "price": "₺33.896,00 KDV dahil",
+    "fiyat_tl": 33896,
     "images": [
       "images/catalog/bykitchen/dbt-120.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-120.jpg",
-    "specs": "Sıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet",
+    "specs": "Sıcak Teşhir Ünitesi DBT-120\n\nSICAK TEŞHİRLER\nSıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n35 kg\n1,1 kw- 220V, 50Hz\n120 lt\n678*568*686mm\n\nÜrün kodu: DBT-120\nFiyat (KDV dahil): ₺33.896,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1100,
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 36539,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 33218,
     "dept": "sogutma",
-    "description": "Sıcaklık göstergesi"
+    "description": "SICAK TEŞHİRLER\nSıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n35 kg\n1,1 kw- 220V, 50Hz\n120 lt\n678*568*686mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.120",
+      "Sıcak Teşhir Ünitesi DBT-120"
+    ],
+    "teknik_ozellikler": [
+      "SICAK TEŞHİRLER",
+      "Sıcak Teşhir Ünitesi",
+      "Sıcaklık göstergesi",
+      "Kabin üstündeki LED ışıklar",
+      "Mekanik termostat",
+      "Ayarlanabilir yükseklik krom kaplama çerçeve",
+      "Ön kavisli cam",
+      "Arka sürgülü kapı",
+      "Ayarlanabilir krom raflar 3 adet",
+      "35 kg",
+      "1,1 kw- 220V, 50Hz",
+      "120 lt"
+    ],
+    "fiyat_tl_net": 28247,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-160",
@@ -145258,22 +145490,43 @@
     "sku": "DBT.160",
     "model": "DBT.160",
     "marka_urun_kodu": "DBT.160",
-    "price": "₺43.726,00 KDV dahil",
-    "fiyat_tl": 43726,
+    "price": "₺39.751,00 KDV dahil",
+    "fiyat_tl": 39751,
     "images": [
       "images/catalog/bykitchen/dbt-160.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-160.jpg",
-    "specs": "Sıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet",
+    "specs": "Sıcak Teşhir Ünitesi DBT-160\n\nSıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n43 kg\n1,5 kw- 220V, 50Hz\n160 lt\n856*568*686mm\n\nÜrün kodu: DBT-160\nFiyat (KDV dahil): ₺39.751,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1290,
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 42851,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 38956,
     "dept": "sogutma",
-    "description": "Sıcaklık göstergesi"
+    "description": "Sıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n43 kg\n1,5 kw- 220V, 50Hz\n160 lt\n856*568*686mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.160",
+      "Sıcak Teşhir Ünitesi DBT-160"
+    ],
+    "teknik_ozellikler": [
+      "Sıcak Teşhir Ünitesi",
+      "Sıcaklık göstergesi",
+      "Kabin üstündeki LED ışıklar",
+      "Mekanik termostat",
+      "Ayarlanabilir yükseklik krom kaplama çerçeve",
+      "Ön kavisli cam",
+      "Arka sürgülü kapı",
+      "Ayarlanabilir krom raflar 3 adet",
+      "43 kg",
+      "1,5 kw- 220V, 50Hz",
+      "160 lt",
+      "856*568*686mm"
+    ],
+    "fiyat_tl_net": 33126,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dbt-202",
@@ -145284,22 +145537,43 @@
     "sku": "DBT.202",
     "model": "DBT.202",
     "marka_urun_kodu": "DBT.202",
-    "price": "₺67.114,00 KDV dahil",
-    "fiyat_tl": 67114,
+    "price": "₺61.013,00 KDV dahil",
+    "fiyat_tl": 61013,
     "images": [
       "images/catalog/bykitchen/dbt-202.jpg"
     ],
     "image": "images/catalog/bykitchen/dbt-202.jpg",
-    "specs": "Sıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet",
+    "specs": "Sıcak Teşhir Ünitesi DBT-202\n\nSıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n1219*568*686mm\n1,8 kw- 220W, 50Hz\n43 kg\n1,5 kw- 220V, 50Hz\n160 lt\n856*568*686mm\n\nÜrün kodu: DBT-202\nFiyat (KDV dahil): ₺61.013,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1980,
     "bykitchen_currency": "USD",
     "bykitchen_page": 54,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 65772,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 59793,
     "dept": "sogutma",
-    "description": "Sıcaklık göstergesi"
+    "description": "Sıcak Teşhir Ünitesi\nSıcaklık göstergesi\nKabin üstündeki LED ışıklar\nMekanik termostat\nAyarlanabilir yükseklik krom kaplama çerçeve\nÖn kavisli cam\nArka sürgülü kapı\nAyarlanabilir krom raflar 3 adet\n1219*568*686mm\n1,8 kw- 220W, 50Hz\n43 kg\n1,5 kw- 220V, 50Hz\n160 lt\n856*568*686mm",
+    "keywords": [
+      "By Kitchen",
+      "DBT.202",
+      "Sıcak Teşhir Ünitesi DBT-202"
+    ],
+    "teknik_ozellikler": [
+      "Sıcak Teşhir Ünitesi",
+      "Sıcaklık göstergesi",
+      "Kabin üstündeki LED ışıklar",
+      "Mekanik termostat",
+      "Ayarlanabilir yükseklik krom kaplama çerçeve",
+      "Ön kavisli cam",
+      "Arka sürgülü kapı",
+      "Ayarlanabilir krom raflar 3 adet",
+      "1219*568*686mm",
+      "1,8 kw- 220W, 50Hz",
+      "43 kg",
+      "1,5 kw- 220V, 50Hz"
+    ],
+    "fiyat_tl_net": 50844,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dst-09",
@@ -145310,22 +145584,43 @@
     "sku": "DST.09",
     "model": "DST.09",
     "marka_urun_kodu": "DST.09",
-    "price": "₺56.945,00 KDV dahil",
-    "fiyat_tl": 56945,
+    "price": "₺51.768,00 KDV dahil",
+    "fiyat_tl": 51768,
     "images": [
       "images/catalog/bykitchen/dst-09.jpg"
     ],
     "image": "images/catalog/bykitchen/dst-09.jpg",
-    "specs": "Dijital sıcaklık kontrol cihazı ve ekran\nOtomatik buz çözme\nDoğrudan soğutma sistemi\nPaslanmaz çelik\nKatlanır komple cam koni\nAçma/kapama düğmesi\nAyarlanabilir ayaklar\nSoğutucu R600A",
+    "specs": "Set Üstü Soğuk Teşhir DST-09\n\nSet Üstü Soğuk Teşhir\nDijital sıcaklık kontrol cihazı ve ekran\nOtomatik buz çözme\nDoğrudan soğutma sistemi\nPaslanmaz çelik\nKatlanır komple cam koni\nAçma/kapama düğmesi\nAyarlanabilir ayaklar\nSoğutucu R600A\n685*874*419mm\n220V\n12°C\n128L\n\nÜrün kodu: DST-09\nFiyat (KDV dahil): ₺51.768,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1680,
     "bykitchen_currency": "USD",
     "bykitchen_page": 58,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 55806,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 50733,
     "dept": "sogutma",
-    "description": "Dijital sıcaklık kontrol cihazı ve ekran"
+    "description": "Set Üstü Soğuk Teşhir\nDijital sıcaklık kontrol cihazı ve ekran\nOtomatik buz çözme\nDoğrudan soğutma sistemi\nPaslanmaz çelik\nKatlanır komple cam koni\nAçma/kapama düğmesi\nAyarlanabilir ayaklar\nSoğutucu R600A\n685*874*419mm\n220V\n12°C\n128L",
+    "keywords": [
+      "By Kitchen",
+      "DST.09",
+      "Set Üstü Soğuk Teşhir DST-09"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Soğuk Teşhir",
+      "Dijital sıcaklık kontrol cihazı ve ekran",
+      "Otomatik buz çözme",
+      "Doğrudan soğutma sistemi",
+      "Paslanmaz çelik",
+      "Katlanır komple cam koni",
+      "Açma/kapama düğmesi",
+      "Ayarlanabilir ayaklar",
+      "Soğutucu R600A",
+      "685*874*419mm",
+      "220V",
+      "12°C"
+    ],
+    "fiyat_tl_net": 43140,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dts-104l",
@@ -145336,22 +145631,43 @@
     "sku": "DTS.104L",
     "model": "DTS.104L",
     "marka_urun_kodu": "DTS.104L",
-    "price": "₺59.318,00 KDV dahil",
-    "fiyat_tl": 59318,
+    "price": "₺53.926,00 KDV dahil",
+    "fiyat_tl": 53926,
     "images": [
       "images/catalog/bykitchen/dts-104l.jpg"
     ],
     "image": "images/catalog/bykitchen/dts-104l.jpg",
-    "specs": "Üstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/2 GN Plate\nÜst Rafta Soğutma Yoktur",
+    "specs": "Set Üstü Soğuk Teşhir DTS-104L\n\nSet Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/2 GN Plate\nÜst Rafta Soğutma Yoktur\n12°C\n1754*395*375mm\n104L\n1483*395*375mm\n220V\n84L\n\nÜrün kodu: DTS-104L\nFiyat (KDV dahil): ₺53.926,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1750,
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 58132,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 52847,
     "dept": "sogutma",
-    "description": "Üstte Parlak Dahili LED aydınlatma"
+    "description": "Set Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/2 GN Plate\nÜst Rafta Soğutma Yoktur\n12°C\n1754*395*375mm\n104L\n1483*395*375mm\n220V\n84L",
+    "keywords": [
+      "By Kitchen",
+      "DTS.104L",
+      "Set Üstü Soğuk Teşhir DTS-104L"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Soğuk Teşhir",
+      "Üstte Parlak Dahili LED aydınlatma",
+      "Dijital sıcaklık kontrol cihazı ve ekran",
+      "Ön Düz cam",
+      "Sürgülü kapılar",
+      "Doğrudan soğutma sistemi",
+      "Soğutucu R600A",
+      "5*1/2 GN Plate",
+      "Üst Rafta Soğutma Yoktur",
+      "12°C",
+      "1754*395*375mm",
+      "104L"
+    ],
+    "fiyat_tl_net": 44938,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dts-64l",
@@ -145362,22 +145678,43 @@
     "sku": "DTS.64L",
     "model": "DTS.64L",
     "marka_urun_kodu": "DTS.64L",
-    "price": "₺52.878,00 KDV dahil",
-    "fiyat_tl": 52878,
+    "price": "₺48.071,00 KDV dahil",
+    "fiyat_tl": 48071,
     "images": [
       "images/catalog/bykitchen/dts-64l.jpg"
     ],
     "image": "images/catalog/bykitchen/dts-64l.jpg",
-    "specs": "Üstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/3 GN Plate\nÇalışma aralığı 0°C-12°C",
+    "specs": "Set Üstü Soğuk Teşhir DTS-64L\n\nSet Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/3 GN Plate\nÇalışma aralığı 0°C-12°C\nÜst Rafta Soğutma Yoktur\n12°C\n64L\n220V\n1307*395*375mm\n\nÜrün kodu: DTS-64L\nFiyat (KDV dahil): ₺48.071,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1560,
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 51820,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 47110,
     "dept": "sogutma",
-    "description": "Üstte Parlak Dahili LED aydınlatma"
+    "description": "Set Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n5*1/3 GN Plate\nÇalışma aralığı 0°C-12°C\nÜst Rafta Soğutma Yoktur\n12°C\n64L\n220V\n1307*395*375mm",
+    "keywords": [
+      "By Kitchen",
+      "DTS.64L",
+      "Set Üstü Soğuk Teşhir DTS-64L"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Soğuk Teşhir",
+      "Üstte Parlak Dahili LED aydınlatma",
+      "Dijital sıcaklık kontrol cihazı ve ekran",
+      "Ön Düz cam",
+      "Sürgülü kapılar",
+      "Doğrudan soğutma sistemi",
+      "Soğutucu R600A",
+      "5*1/3 GN Plate",
+      "Çalışma aralığı 0°C-12°C",
+      "Üst Rafta Soğutma Yoktur",
+      "12°C",
+      "64L"
+    ],
+    "fiyat_tl_net": 40059,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dts-84l",
@@ -145388,22 +145725,43 @@
     "sku": "DTS.84L",
     "model": "DTS.84L",
     "marka_urun_kodu": "DTS.84L",
-    "price": "₺57.284,00 KDV dahil",
-    "fiyat_tl": 57284,
+    "price": "₺52.076,00 KDV dahil",
+    "fiyat_tl": 52076,
     "images": [
       "images/catalog/bykitchen/dts-84l.jpg"
     ],
     "image": "images/catalog/bykitchen/dts-84l.jpg",
-    "specs": "Üstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n6*1/3 GN Plate\nÜst Rafta Soğutma Yoktur",
+    "specs": "Set Üstü Soğuk Teşhir DTS-84L\n\nSet Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n6*1/3 GN Plate\nÜst Rafta Soğutma Yoktur\n12°C\n1483*395*375mm\n220V\n84L\n1307*395*375mm\n\nÜrün kodu: DTS-84L\nFiyat (KDV dahil): ₺52.076,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1690,
     "bykitchen_currency": "USD",
     "bykitchen_page": 59,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 56138,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 51034,
     "dept": "sogutma",
-    "description": "Üstte Parlak Dahili LED aydınlatma"
+    "description": "Set Üstü Soğuk Teşhir\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nÖn Düz cam\nSürgülü kapılar\nDoğrudan soğutma sistemi\nSoğutucu R600A\n6*1/3 GN Plate\nÜst Rafta Soğutma Yoktur\n12°C\n1483*395*375mm\n220V\n84L\n1307*395*375mm",
+    "keywords": [
+      "By Kitchen",
+      "DTS.84L",
+      "Set Üstü Soğuk Teşhir DTS-84L"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Soğuk Teşhir",
+      "Üstte Parlak Dahili LED aydınlatma",
+      "Dijital sıcaklık kontrol cihazı ve ekran",
+      "Ön Düz cam",
+      "Sürgülü kapılar",
+      "Doğrudan soğutma sistemi",
+      "Soğutucu R600A",
+      "6*1/3 GN Plate",
+      "Üst Rafta Soğutma Yoktur",
+      "12°C",
+      "1483*395*375mm",
+      "220V"
+    ],
+    "fiyat_tl_net": 43397,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dst-58",
@@ -145414,22 +145772,43 @@
     "sku": "DST.58",
     "model": "DST.58",
     "marka_urun_kodu": "DST.58",
-    "price": "₺42.709,00 KDV dahil",
-    "fiyat_tl": 42709,
+    "price": "₺38.826,00 KDV dahil",
+    "fiyat_tl": 38826,
     "images": [
       "images/catalog/bykitchen/dst-58.jpg"
     ],
     "image": "images/catalog/bykitchen/dst-58.jpg",
-    "specs": "Ayarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli",
+    "specs": "Dik Tip Set Üstü Soğuk Teşhir DST-58\n\nDİK TİP SOĞUK TEŞHİRLER\nDik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n32,5 kg\n0,18 kw- 220V, 50Hz\n58 Lt\n452*406*816mm\n\nÜrün kodu: DST-58\nFiyat (KDV dahil): ₺38.826,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1260,
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 41855,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 38049,
     "dept": "sogutma",
-    "description": "Ayarlanabilir krom laflar"
+    "description": "DİK TİP SOĞUK TEŞHİRLER\nDik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n32,5 kg\n0,18 kw- 220V, 50Hz\n58 Lt\n452*406*816mm",
+    "keywords": [
+      "By Kitchen",
+      "DST.58",
+      "Dik Tip Set Üstü Soğuk Teşhir DST-58"
+    ],
+    "teknik_ozellikler": [
+      "DİK TİP SOĞUK TEŞHİRLER",
+      "Dik Tip Set Üstü Soğuk Teşhir",
+      "Ayarlanabilir krom laflar",
+      "Temperli ön ve yan camlar",
+      "İç LED aydınlatma",
+      "Dijital sıcaklık kontrolü",
+      "R134A soğutucu gaz",
+      "4 Kat dayanıklı pvc kaplama",
+      "Çalışma aralığı 0°C-12°C",
+      "Hava perdeli",
+      "32,5 kg",
+      "0,18 kw- 220V, 50Hz"
+    ],
+    "fiyat_tl_net": 32355,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dst-78",
@@ -145440,22 +145819,43 @@
     "sku": "DST.78",
     "model": "DST.78",
     "marka_urun_kodu": "DST.78",
-    "price": "₺43.387,00 KDV dahil",
-    "fiyat_tl": 43387,
+    "price": "₺39.443,00 KDV dahil",
+    "fiyat_tl": 39443,
     "images": [
       "images/catalog/bykitchen/dst-78.jpg"
     ],
     "image": "images/catalog/bykitchen/dst-78.jpg",
-    "specs": "Ayarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli",
+    "specs": "Dik Tip Set Üstü Soğuk Teşhir DST-78\n\nDik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n36 kg\n78 Lt\n452*406*966mm\n32,5 kg\n0,18 kw- 220V, 50Hz\n452*406*816mm\n\nÜrün kodu: DST-78\nFiyat (KDV dahil): ₺39.443,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1280,
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 42519,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 38654,
     "dept": "sogutma",
-    "description": "Ayarlanabilir krom laflar"
+    "description": "Dik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n36 kg\n78 Lt\n452*406*966mm\n32,5 kg\n0,18 kw- 220V, 50Hz\n452*406*816mm",
+    "keywords": [
+      "By Kitchen",
+      "DST.78",
+      "Dik Tip Set Üstü Soğuk Teşhir DST-78"
+    ],
+    "teknik_ozellikler": [
+      "Dik Tip Set Üstü Soğuk Teşhir",
+      "Ayarlanabilir krom laflar",
+      "Temperli ön ve yan camlar",
+      "İç LED aydınlatma",
+      "Dijital sıcaklık kontrolü",
+      "R134A soğutucu gaz",
+      "4 Kat dayanıklı pvc kaplama",
+      "Çalışma aralığı 0°C-12°C",
+      "Hava perdeli",
+      "36 kg",
+      "78 Lt",
+      "452*406*966mm"
+    ],
+    "fiyat_tl_net": 32869,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dst-98",
@@ -145466,22 +145866,43 @@
     "sku": "DST.98",
     "model": "DST.98",
     "marka_urun_kodu": "DST.98",
-    "price": "₺47.047,00 KDV dahil",
-    "fiyat_tl": 47047,
+    "price": "₺42.770,00 KDV dahil",
+    "fiyat_tl": 42770,
     "images": [
       "images/catalog/bykitchen/dst-98.jpg"
     ],
     "image": "images/catalog/bykitchen/dst-98.jpg",
-    "specs": "Ayarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç tavan LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli",
+    "specs": "Dik Tip Set Üstü Soğuk Teşhir DST-98\n\nDik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç tavan LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n452*406*1116mm 38,5 kg\n0,23 kw- 220V, 50Hz\n98 Lt\n452*406*966mm\n\nÜrün kodu: DST-98\nFiyat (KDV dahil): ₺42.770,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1388,
     "bykitchen_currency": "USD",
     "bykitchen_page": 61,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 46106,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 41915,
     "dept": "sogutma",
-    "description": "Ayarlanabilir krom laflar"
+    "description": "Dik Tip Set Üstü Soğuk Teşhir\nAyarlanabilir krom laflar\nTemperli ön ve yan camlar\nİç tavan LED aydınlatma\nDijital sıcaklık kontrolü\nR134A soğutucu gaz\n4 Kat dayanıklı pvc kaplama\nÇalışma aralığı 0°C-12°C\nHava perdeli\n452*406*1116mm 38,5 kg\n0,23 kw- 220V, 50Hz\n98 Lt\n452*406*966mm",
+    "keywords": [
+      "By Kitchen",
+      "DST.98",
+      "Dik Tip Set Üstü Soğuk Teşhir DST-98"
+    ],
+    "teknik_ozellikler": [
+      "Dik Tip Set Üstü Soğuk Teşhir",
+      "Ayarlanabilir krom laflar",
+      "Temperli ön ve yan camlar",
+      "İç tavan LED aydınlatma",
+      "Dijital sıcaklık kontrolü",
+      "R134A soğutucu gaz",
+      "4 Kat dayanıklı pvc kaplama",
+      "Çalışma aralığı 0°C-12°C",
+      "Hava perdeli",
+      "452*406*1116mm 38,5 kg",
+      "0,23 kw- 220V, 50Hz",
+      "98 Lt"
+    ],
+    "fiyat_tl_net": 35642,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__pd-115",
@@ -145492,22 +145913,43 @@
     "sku": "PD.115",
     "model": "PD.115",
     "marka_urun_kodu": "PD.115",
-    "price": "₺47.794,00 KDV dahil",
-    "fiyat_tl": 47794,
+    "price": "₺43.448,00 KDV dahil",
+    "fiyat_tl": 43448,
     "images": [
       "images/catalog/bykitchen/pd-115.jpg"
     ],
     "image": "images/catalog/bykitchen/pd-115.jpg",
-    "specs": "Soğutma yöntemi: Elektrikli soğutma\nHacim: 32 L (150–200 adet)\nSıcaklık: 16–22°C\nNem: %65–75\nRenk: Siyah\nAydınlatma: Sarı LED şerit ışık\nRaflar: 1+2 raf\nGüç girişi: 65 W",
+    "specs": "Termoelektrik Puro Dolabı PD-115\n\nTermoelektrik Puro Dolabı\nSoğutma yöntemi: Elektrikli soğutma\nHacim: 32 L (150–200 adet)\nSıcaklık: 16–22°C\nNem: %65–75\nRenk: Siyah\nAydınlatma: Sarı LED şerit ışık\nRaflar: 1+2 raf\nGüç girişi: 65 W\nNet Ağırlık / Brüt Ağırlık: 11,4 kg / 13,5 kg\n220–240 V / 50–60 Hz\n32 L\n345*505*435mm 13,5 kg\n18°C\n220V/50Hz\n1280*570*500mm\n\nÜrün kodu: PD-115\nFiyat (KDV dahil): ₺43.448,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1410,
     "bykitchen_currency": "USD",
     "bykitchen_page": 72,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 46838,
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 42579,
     "dept": "sogutma",
-    "description": "Soğutma yöntemi: Elektrikli soğutma"
+    "description": "Termoelektrik Puro Dolabı\nSoğutma yöntemi: Elektrikli soğutma\nHacim: 32 L (150–200 adet)\nSıcaklık: 16–22°C\nNem: %65–75\nRenk: Siyah\nAydınlatma: Sarı LED şerit ışık\nRaflar: 1+2 raf\nGüç girişi: 65 W\nNet Ağırlık / Brüt Ağırlık: 11,4 kg / 13,5 kg\n220–240 V / 50–60 Hz\n32 L\n345*505*435mm 13,5 kg\n18°C\n220V/50Hz\n1280*570*500mm",
+    "keywords": [
+      "By Kitchen",
+      "PD.115",
+      "Termoelektrik Puro Dolabı PD-115"
+    ],
+    "teknik_ozellikler": [
+      "Termoelektrik Puro Dolabı",
+      "Soğutma yöntemi: Elektrikli soğutma",
+      "Hacim: 32 L (150–200 adet)",
+      "Sıcaklık: 16–22°C",
+      "Nem: %65–75",
+      "Renk: Siyah",
+      "Aydınlatma: Sarı LED şerit ışık",
+      "Raflar: 1+2 raf",
+      "Güç girişi: 65 W",
+      "Net Ağırlık / Brüt Ağırlık: 11,4 kg / 13,5 kg",
+      "220–240 V / 50–60 Hz",
+      "32 L"
+    ],
+    "fiyat_tl_net": 36207,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "gastrotech__cgl3",
@@ -155079,22 +155521,43 @@
     "sku": "DSS.67.I",
     "model": "DSS.67.I",
     "marka_urun_kodu": "DSS.67.I",
-    "price": "₺64.063,00 KDV dahil",
-    "fiyat_tl": 64063,
-    "fiyat_havale_tl": 62782,
+    "price": "₺58.240,00 KDV dahil",
+    "fiyat_tl": 58240,
+    "fiyat_havale_tl": 57075,
     "images": [
       "images/catalog/bykitchen/dss-67-i.jpg"
     ],
     "image": "images/catalog/bykitchen/dss-67-i.jpg",
-    "specs": "Bombe temperli cam kapak\nOtomatik buz çözme özelliği\nStatik soğutma\nDijital sıcaklık kontrolü\nAyarlanabilir ayaklar\nR134A soğutucu gaz\nÇalışma aralığı 0°C-12°C",
+    "specs": "Set Üstü Soğuk Teşhir DSS-67-I\n\nSet Üstü Soğuk Teşhir\nBombe temperli cam kapak\nOtomatik buz çözme özelliği\nStatik soğutma\nDijital sıcaklık kontrolü\nAyarlanabilir ayaklar\nR134A soğutucu gaz\nÇalışma aralığı 0°C-12°C\n0,11 kw- 220V, 50Hz 8*1/6GN\n25 kg\n1035*477*328mm\n4*1/3GN\n\nÜrün kodu: DSS-67-I\nFiyat (KDV dahil): ₺58.240,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1890,
     "bykitchen_currency": "USD",
     "bykitchen_page": 58,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Bombe temperli cam kapak"
+    "description": "Set Üstü Soğuk Teşhir\nBombe temperli cam kapak\nOtomatik buz çözme özelliği\nStatik soğutma\nDijital sıcaklık kontrolü\nAyarlanabilir ayaklar\nR134A soğutucu gaz\nÇalışma aralığı 0°C-12°C\n0,11 kw- 220V, 50Hz 8*1/6GN\n25 kg\n1035*477*328mm\n4*1/3GN",
+    "keywords": [
+      "By Kitchen",
+      "DSS.67.I",
+      "Set Üstü Soğuk Teşhir DSS-67-I"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Soğuk Teşhir",
+      "Bombe temperli cam kapak",
+      "Otomatik buz çözme özelliği",
+      "Statik soğutma",
+      "Dijital sıcaklık kontrolü",
+      "Ayarlanabilir ayaklar",
+      "R134A soğutucu gaz",
+      "Çalışma aralığı 0°C-12°C",
+      "0,11 kw- 220V, 50Hz 8*1/6GN",
+      "25 kg",
+      "1035*477*328mm",
+      "4*1/3GN"
+    ],
+    "fiyat_tl_net": 48533,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dst-06-02",
@@ -155105,45 +155568,86 @@
     "sku": "DST.06.02",
     "model": "DST.06.02",
     "marka_urun_kodu": "DST.06.02",
-    "price": "₺65.419,00 KDV dahil",
-    "fiyat_tl": 65419,
-    "fiyat_havale_tl": 64111,
+    "price": "₺59.472,00 KDV dahil",
+    "fiyat_tl": 59472,
+    "fiyat_havale_tl": 58283,
     "images": [
       "images/catalog/bykitchen/dst-06-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dst-06-02.jpg",
-    "specs": "Üstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nAyarlanabilir krom kaplama raflar\n4 tarafı çift cam\nOtomatik buz çözme\nÖn ve arka sürgülü kapılar\nBakım gerektirmeyen kondenser\nHavalandırmalı soğutma sistemi",
+    "specs": "Teşhir Dolabı DST-06-02\n\nTeşhir Dolabı\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nAyarlanabilir krom kaplama raflar\n4 tarafı çift cam\nOtomatik buz çözme\nÖn ve arka sürgülü kapılar\nBakım gerektirmeyen kondenser\nHavalandırmalı soğutma sistemi\nPaslanmaz çelik\nSoğutucu R600A\n12°C\n220V\n160L\n880*568*685mm\n680×575×335mm\n110W\n\nÜrün kodu: DST-06-02\nFiyat (KDV dahil): ₺59.472,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1930,
     "bykitchen_currency": "USD",
     "bykitchen_page": 57,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Üstte Parlak Dahili LED aydınlatma"
+    "description": "Teşhir Dolabı\nÜstte Parlak Dahili LED aydınlatma\nDijital sıcaklık kontrol cihazı ve ekran\nAyarlanabilir krom kaplama raflar\n4 tarafı çift cam\nOtomatik buz çözme\nÖn ve arka sürgülü kapılar\nBakım gerektirmeyen kondenser\nHavalandırmalı soğutma sistemi\nPaslanmaz çelik\nSoğutucu R600A\n12°C\n220V\n160L\n880*568*685mm\n680×575×335mm\n110W",
+    "keywords": [
+      "By Kitchen",
+      "DST.06.02",
+      "Teşhir Dolabı DST-06-02"
+    ],
+    "teknik_ozellikler": [
+      "Teşhir Dolabı",
+      "Üstte Parlak Dahili LED aydınlatma",
+      "Dijital sıcaklık kontrol cihazı ve ekran",
+      "Ayarlanabilir krom kaplama raflar",
+      "4 tarafı çift cam",
+      "Otomatik buz çözme",
+      "Ön ve arka sürgülü kapılar",
+      "Bakım gerektirmeyen kondenser",
+      "Havalandırmalı soğutma sistemi",
+      "Paslanmaz çelik",
+      "Soğutucu R600A",
+      "12°C"
+    ],
+    "fiyat_tl_net": 49560,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__private-ice",
     "equsto_kod": "EQ-BYKITCHEN.PRIVATE.ICE",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Private Ice Buz Makinesi, 12 kg/gün",
+    "name": "Private Ice Buz Makinesi PRIVATE ICE",
     "sku": "PRIVATE.ICE",
     "model": "PRIVATE.ICE",
     "marka_urun_kodu": "PRIVATE.ICE",
-    "price": "₺18.643,00 KDV dahil",
-    "fiyat_tl": 18643,
-    "fiyat_havale_tl": 18270,
-    "images": [],
-    "image": "",
-    "specs": "Private Ice Buz Makinesi, 12 kg/gün\n\nÜrün kodu: PRIVATE-ICE\nListe fiyatı (USD): 550\n%55 satış fiyatı USD: 302.5\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺15.536,00\nEqusto satış (KDV dahil): ₺18.643,00\nHavale / EFT: %2 indirim → ₺18.270,00\nKaynak: BYKITCHEN 2027 katalog s.81",
+    "price": "₺16.948,00 KDV dahil",
+    "fiyat_tl": 16948,
+    "fiyat_havale_tl": 16609,
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-private-ice.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-private-ice.jpg",
+    "specs": "Private Ice Buz Makinesi PRIVATE ICE\n\nEv, ofis veya küçük işletmeler için tasarlanmış Private Ice buz makinesi, hızlı ve pratik buz üretimi sağlar. Kompakt boyutları sayesinde mutfak tezgahında veya dar alanlarda kullanılabilir.\nHızlı buz üretimi: ilk buzlar 6-8 dakika içinde hazırlanır.\nYüksek kapasite: günde 12 kg'a kadar buz üretimi.\nİki farklı mermi şeklinde buz seçeneği: küçük ve büyük.\n1,3 litrelik su tankı ve 0,5 kg (63 adet) buz depolama kapasitesi.\nKompakt ve hafif: 6,36 kg, 225 × 294 × 285 mm.\nEnerji tüketimi: 100 W.\nPaslanmaz çelik gövde.\n\nÜrün kodu: PRIVATE ICE\nFiyat (KDV dahil): ₺16.948,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 550,
     "bykitchen_currency": "USD",
     "bykitchen_page": 81,
-    "bykitchen_satis_oran": 0.55,
-    "dept": "sogutma"
+    "bykitchen_satis_oran": 0.5,
+    "dept": "sogutma",
+    "description": "Ev, ofis veya küçük işletmeler için tasarlanmış Private Ice buz makinesi, hızlı ve pratik buz üretimi sağlar. Kompakt boyutları sayesinde mutfak tezgahında veya dar alanlarda kullanılabilir.\nHızlı buz üretimi: ilk buzlar 6-8 dakika içinde hazırlanır.\nYüksek kapasite: günde 12 kg'a kadar buz üretimi.\nİki farklı mermi şeklinde buz seçeneği: küçük ve büyük.\n1,3 litrelik su tankı ve 0,5 kg (63 adet) buz depolama kapasitesi.\nKompakt ve hafif: 6,36 kg, 225 × 294 × 285 mm.\nEnerji tüketimi: 100 W.\nPaslanmaz çelik gövde.",
+    "keywords": [
+      "By Kitchen",
+      "PRIVATE.ICE",
+      "Private Ice Buz Makinesi PRIVATE ICE"
+    ],
+    "teknik_ozellikler": [
+      "Ev, ofis veya küçük işletmeler için tasarlanmış Private Ice buz makinesi, hızlı ve pratik buz üretimi sağlar. Kompakt boyutları sayesinde mutfak tezgahında veya dar alanlarda kullanılabilir.",
+      "Hızlı buz üretimi: ilk buzlar 6-8 dakika içinde hazırlanır.",
+      "Yüksek kapasite: günde 12 kg'a kadar buz üretimi.",
+      "İki farklı mermi şeklinde buz seçeneği: küçük ve büyük.",
+      "1,3 litrelik su tankı ve 0,5 kg (63 adet) buz depolama kapasitesi.",
+      "Kompakt ve hafif: 6,36 kg, 225 × 294 × 285 mm.",
+      "Enerji tüketimi: 100 W.",
+      "Paslanmaz çelik gövde."
+    ],
+    "fiyat_tl_net": 14123,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__by-370k-s",
@@ -155154,22 +155658,43 @@
     "sku": "BY.370K.S",
     "model": "BY.370K.S",
     "marka_urun_kodu": "BY.370K.S",
-    "price": "₺31.438,00 KDV dahil",
-    "fiyat_tl": 31438,
-    "fiyat_havale_tl": 30809,
+    "price": "₺28.579,00 KDV dahil",
+    "fiyat_tl": 28579,
+    "fiyat_havale_tl": 28007,
     "images": [
       "images/catalog/bykitchen/by-370k-s.jpg"
     ],
     "image": "images/catalog/bykitchen/by-370k-s.jpg",
-    "specs": "500 ml şişe yükleme kapasitesi: 80 adet\nİzolasyon kalınlığı: 50\nİklim sınıfı: B/C\nMekanik termostat\nLed aydınlatma\nIP24 su geçirmezlik\nKanopilli\nSoğutucu Gaz R600a",
+    "specs": "Tek Kapılı Kanopilli Şişe Soğutucu BY.370K-S\n\nTek Kapılı Kanopilli Şişe Soğutucu\n5 Raflı\n500 ml şişe yükleme kapasitesi: 80 adet\nİzolasyon kalınlığı: 50\nİklim sınıfı: B/C\nMekanik termostat\nLed aydınlatma\nIP24 su geçirmezlik\nKanopilli\nSoğutucu Gaz R600a\nD Enerji Sınıfı\n220 V- 50 Hz\n600*600*2000mm\n0 - +10 °C\n352 L\n\nÜrün kodu: BY.370K-S\nFiyat (KDV dahil): ₺28.579,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 865,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 70,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "500 ml şişe yükleme kapasitesi: 80 adet"
+    "description": "Tek Kapılı Kanopilli Şişe Soğutucu\n5 Raflı\n500 ml şişe yükleme kapasitesi: 80 adet\nİzolasyon kalınlığı: 50\nİklim sınıfı: B/C\nMekanik termostat\nLed aydınlatma\nIP24 su geçirmezlik\nKanopilli\nSoğutucu Gaz R600a\nD Enerji Sınıfı\n220 V- 50 Hz\n600*600*2000mm\n0 - +10 °C\n352 L",
+    "keywords": [
+      "By Kitchen",
+      "BY.370K.S",
+      "Tek Kapılı Kanopilli Şişe Soğutucu BY.370K-S"
+    ],
+    "teknik_ozellikler": [
+      "Tek Kapılı Kanopilli Şişe Soğutucu",
+      "5 Raflı",
+      "500 ml şişe yükleme kapasitesi: 80 adet",
+      "İzolasyon kalınlığı: 50",
+      "İklim sınıfı: B/C",
+      "Mekanik termostat",
+      "Led aydınlatma",
+      "IP24 su geçirmezlik",
+      "Kanopilli",
+      "Soğutucu Gaz R600a",
+      "D Enerji Sınıfı",
+      "220 V- 50 Hz"
+    ],
+    "fiyat_tl_net": 23816,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__by-yd400-p",
@@ -155180,22 +155705,43 @@
     "sku": "BY.YD400.P",
     "model": "BY.YD400.P",
     "marka_urun_kodu": "BY.YD400.P",
-    "price": "₺34.745,00 KDV dahil",
-    "fiyat_tl": 34745,
-    "fiyat_havale_tl": 34050,
+    "price": "₺31.586,00 KDV dahil",
+    "fiyat_tl": 31586,
+    "fiyat_havale_tl": 30954,
     "images": [
       "images/catalog/bykitchen/by-yd400-p.jpg"
     ],
     "image": "images/catalog/bykitchen/by-yd400-p.jpg",
-    "specs": "E Enerji Sınıfı- R600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı-Inox Sac İç Gövde",
+    "specs": "Yatay Derin Dondurucu 400 Lt Paslanmaz BY.YD400-P\n\nYatay Derin Dondurucu 400 Lt\nE Enerji Sınıfı- R600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı-Inox Sac İç Gövde\n220 ~ 240 / 50\n1316x743x840\n400 lt\n\nÜrün kodu: BY.YD400-P\nFiyat (KDV dahil): ₺31.586,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 956,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 78,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "E Enerji Sınıfı- R600a Soğutucu Gaz"
+    "description": "Yatay Derin Dondurucu 400 Lt\nE Enerji Sınıfı- R600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C\nAçılı LED Aydınlatma\n1 Adet Tel Sepet\nMekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı-Inox Sac İç Gövde\n220 ~ 240 / 50\n1316x743x840\n400 lt",
+    "keywords": [
+      "By Kitchen",
+      "BY.YD400.P",
+      "Yatay Derin Dondurucu 400 Lt Paslanmaz BY.YD400-P"
+    ],
+    "teknik_ozellikler": [
+      "Yatay Derin Dondurucu 400 Lt",
+      "E Enerji Sınıfı- R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C",
+      "Açılı LED Aydınlatma",
+      "1 Adet Tel Sepet",
+      "Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Inox Kapı-Inox Sac İç Gövde",
+      "220 ~ 240 / 50",
+      "1316x743x840",
+      "400 lt"
+    ],
+    "fiyat_tl_net": 26322,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__by-yd500-p",
@@ -155206,22 +155752,43 @@
     "sku": "BY.YD500.P",
     "model": "BY.YD500.P",
     "marka_urun_kodu": "BY.YD500.P",
-    "price": "₺38.052,00 KDV dahil",
-    "fiyat_tl": 38052,
-    "fiyat_havale_tl": 37291,
+    "price": "₺34.592,00 KDV dahil",
+    "fiyat_tl": 34592,
+    "fiyat_havale_tl": 33900,
     "images": [
       "images/catalog/bykitchen/by-yd500-p.jpg"
     ],
     "image": "images/catalog/bykitchen/by-yd500-p.jpg",
-    "specs": "C Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak",
+    "specs": "Yatay Derin Dondurucu 500 Lt Paslanmaz BY.YD500-P\n\nYatay Derin Dondurucu 500 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı – Inox Sac İç Gövde\n220 ~ 240 / 50\n1492x743x840\n500 lt\n\nÜrün kodu: BY.YD500-P\nFiyat (KDV dahil): ₺34.592,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1047,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 79,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "C Enerji Sınıfı"
+    "description": "Yatay Derin Dondurucu 500 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı – Inox Sac İç Gövde\n220 ~ 240 / 50\n1492x743x840\n500 lt",
+    "keywords": [
+      "By Kitchen",
+      "BY.YD500.P",
+      "Yatay Derin Dondurucu 500 Lt Paslanmaz BY.YD500-P"
+    ],
+    "teknik_ozellikler": [
+      "Yatay Derin Dondurucu 500 Lt",
+      "C Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-",
+      "Hızlı Dondurma",
+      "Açılı LED Aydınlatma",
+      "2 Adet Tel Sepet Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Inox Kapı – Inox Sac İç Gövde",
+      "220 ~ 240 / 50",
+      "1492x743x840"
+    ],
+    "fiyat_tl_net": 28827,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__by-yd600-p",
@@ -155232,22 +155799,43 @@
     "sku": "BY.YD600.P",
     "model": "BY.YD600.P",
     "marka_urun_kodu": "BY.YD600.P",
-    "price": "₺45.248,00 KDV dahil",
-    "fiyat_tl": 45248,
-    "fiyat_havale_tl": 44343,
+    "price": "₺41.135,00 KDV dahil",
+    "fiyat_tl": 41135,
+    "fiyat_havale_tl": 40312,
     "images": [
       "images/catalog/bykitchen/by-yd600-p.jpg"
     ],
     "image": "images/catalog/bykitchen/by-yd600-p.jpg",
-    "specs": "C Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak",
+    "specs": "Yatay Derin Dondurucu 600 Lt Paslanmaz BY.YD600-P\n\nYatay Derin Dondurucu 600 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı – Inox Sac İç Gövde\n1492x743x840\n220 ~ 240 / 50\n600 lt\n\nÜrün kodu: BY.YD600-P\nFiyat (KDV dahil): ₺41.135,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1245,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 80,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "C Enerji Sınıfı"
+    "description": "Yatay Derin Dondurucu 600 Lt\nC Enerji Sınıfı\nR600a Soğutucu Gaz\nÜç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-\nHızlı Dondurma\nAçılı LED Aydınlatma\n2 Adet Tel Sepet Mekanik Termostat\nTabanda Tahliye Sistemi ve Buz Kazıyıcı\nKilitli Ergonomik Tutamak\nInox Kapı – Inox Sac İç Gövde\n1492x743x840\n220 ~ 240 / 50\n600 lt",
+    "keywords": [
+      "By Kitchen",
+      "BY.YD600.P",
+      "Yatay Derin Dondurucu 600 Lt Paslanmaz BY.YD600-P"
+    ],
+    "teknik_ozellikler": [
+      "Yatay Derin Dondurucu 600 Lt",
+      "C Enerji Sınıfı",
+      "R600a Soğutucu Gaz",
+      "Üç Modlu Soğutma: Soğutucu / Dondurucu / 0 °C-",
+      "Hızlı Dondurma",
+      "Açılı LED Aydınlatma",
+      "2 Adet Tel Sepet Mekanik Termostat",
+      "Tabanda Tahliye Sistemi ve Buz Kazıyıcı",
+      "Kilitli Ergonomik Tutamak",
+      "Inox Kapı – Inox Sac İç Gövde",
+      "1492x743x840",
+      "220 ~ 240 / 50"
+    ],
+    "fiyat_tl_net": 34279,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-150-60-01",
@@ -155258,22 +155846,43 @@
     "sku": "DVA.150.60.01",
     "model": "DVA.150.60.01",
     "marka_urun_kodu": "DVA.150.60.01",
-    "price": "₺86.135,00 KDV dahil",
-    "fiyat_tl": 86135,
-    "fiyat_havale_tl": 84412,
+    "price": "₺78.305,00 KDV dahil",
+    "fiyat_tl": 78305,
+    "fiyat_havale_tl": 76739,
     "images": [
       "images/catalog/bykitchen/dva-150-60-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-150-60-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.150.60.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1500×600×850/900 mm.\nAğırlık: 106 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 250 litre.\n\nÜrün kodu: DVA.150.60.01\nFiyat (KDV dahil): ₺78.305,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2370,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1500×600×850/900 mm.\nAğırlık: 106 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 250 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.150.60.01",
+      "Tezgah Tipi Buzdolapları DVA.150.60.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 1500×600×850/900 mm.",
+      "Ağırlık: 106 kg.",
+      "Güç: 0,14 kW, 220 V, 50 Hz.",
+      "Hacim: 250 litre."
+    ],
+    "fiyat_tl_net": 65254,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-200-60-01",
@@ -155284,22 +155893,43 @@
     "sku": "DVA.200.60.01",
     "model": "DVA.200.60.01",
     "marka_urun_kodu": "DVA.200.60.01",
-    "price": "₺99.763,00 KDV dahil",
-    "fiyat_tl": 99763,
-    "fiyat_havale_tl": 97768,
+    "price": "₺90.694,00 KDV dahil",
+    "fiyat_tl": 90694,
+    "fiyat_havale_tl": 88880,
     "images": [
       "images/catalog/bykitchen/dva-200-60-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-200-60-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.200.60.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2000×600×850/900 mm.\nAğırlık: 135 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 400 litre.\n\nÜrün kodu: DVA.200.60.01\nFiyat (KDV dahil): ₺90.694,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2745,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2000×600×850/900 mm.\nAğırlık: 135 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 400 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.200.60.01",
+      "Tezgah Tipi Buzdolapları DVA.200.60.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 2000×600×850/900 mm.",
+      "Ağırlık: 135 kg.",
+      "Güç: 0,16 kW, 220 V, 50 Hz.",
+      "Hacim: 400 litre."
+    ],
+    "fiyat_tl_net": 75578,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-255-60-01",
@@ -155310,22 +155940,43 @@
     "sku": "DVA.255.60.01",
     "model": "DVA.255.60.01",
     "marka_urun_kodu": "DVA.255.60.01",
-    "price": "₺127.566,00 KDV dahil",
-    "fiyat_tl": 127566,
-    "fiyat_havale_tl": 125015,
+    "price": "₺115.969,00 KDV dahil",
+    "fiyat_tl": 115969,
+    "fiyat_havale_tl": 113650,
     "images": [
       "images/catalog/bykitchen/dva-255-60-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-255-60-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.255.60.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2550×600×850/900 mm.\nAğırlık: 176 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 550 litre.\n\nÜrün kodu: DVA.255.60.01\nFiyat (KDV dahil): ₺115.969,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3510,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2550×600×850/900 mm.\nAğırlık: 176 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 550 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.255.60.01",
+      "Tezgah Tipi Buzdolapları DVA.255.60.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 2550×600×850/900 mm.",
+      "Ağırlık: 176 kg.",
+      "Güç: 0,20 kW, 220 V, 50 Hz.",
+      "Hacim: 550 litre."
+    ],
+    "fiyat_tl_net": 96641,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-150-70-01",
@@ -155336,22 +155987,43 @@
     "sku": "DVA.150.70.01",
     "model": "DVA.150.70.01",
     "marka_urun_kodu": "DVA.150.70.01",
-    "price": "₺90.314,00 KDV dahil",
-    "fiyat_tl": 90314,
-    "fiyat_havale_tl": 88508,
+    "price": "₺82.104,00 KDV dahil",
+    "fiyat_tl": 82104,
+    "fiyat_havale_tl": 80462,
     "images": [
       "images/catalog/bykitchen/dva-150-70-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-150-70-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.150.70.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1500×700×850/900 mm.\nAğırlık: 115 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 300 litre.\n\nÜrün kodu: DVA.150.70.01\nFiyat (KDV dahil): ₺82.104,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2485,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1500×700×850/900 mm.\nAğırlık: 115 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 300 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.150.70.01",
+      "Tezgah Tipi Buzdolapları DVA.150.70.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 1500×700×850/900 mm.",
+      "Ağırlık: 115 kg.",
+      "Güç: 0,14 kW, 220 V, 50 Hz.",
+      "Hacim: 300 litre."
+    ],
+    "fiyat_tl_net": 68420,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-200-70-01",
@@ -155362,22 +156034,43 @@
     "sku": "DVA.200.70.01",
     "model": "DVA.200.70.01",
     "marka_urun_kodu": "DVA.200.70.01",
-    "price": "₺106.123,00 KDV dahil",
-    "fiyat_tl": 106123,
-    "fiyat_havale_tl": 104001,
+    "price": "₺96.476,00 KDV dahil",
+    "fiyat_tl": 96476,
+    "fiyat_havale_tl": 94546,
     "images": [
       "images/catalog/bykitchen/dva-200-70-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-200-70-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.200.70.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2000×700×850/900 mm.\nAğırlık: 142 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 500 litre.\n\nÜrün kodu: DVA.200.70.01\nFiyat (KDV dahil): ₺96.476,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2920,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2000×700×850/900 mm.\nAğırlık: 142 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 500 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.200.70.01",
+      "Tezgah Tipi Buzdolapları DVA.200.70.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 2000×700×850/900 mm.",
+      "Ağırlık: 142 kg.",
+      "Güç: 0,16 kW, 220 V, 50 Hz.",
+      "Hacim: 500 litre."
+    ],
+    "fiyat_tl_net": 80397,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-255-70-01",
@@ -155388,22 +156081,43 @@
     "sku": "DVA.255.70.01",
     "model": "DVA.255.70.01",
     "marka_urun_kodu": "DVA.255.70.01",
-    "price": "₺133.927,00 KDV dahil",
-    "fiyat_tl": 133927,
-    "fiyat_havale_tl": 131248,
+    "price": "₺121.752,00 KDV dahil",
+    "fiyat_tl": 121752,
+    "fiyat_havale_tl": 119317,
     "images": [
       "images/catalog/bykitchen/dva-255-70-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-255-70-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Tezgah Tipi Buzdolapları DVA.255.70.01\n\nTezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2550×700×850/900 mm.\nAğırlık: 186 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 542 litre.\n\nÜrün kodu: DVA.255.70.01\nFiyat (KDV dahil): ₺121.752,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3685,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 73,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 2550×700×850/900 mm.\nAğırlık: 186 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 542 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.255.70.01",
+      "Tezgah Tipi Buzdolapları DVA.255.70.01"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 2550×700×850/900 mm.",
+      "Ağırlık: 186 kg.",
+      "Güç: 0,20 kW, 220 V, 50 Hz.",
+      "Hacim: 542 litre."
+    ],
+    "fiyat_tl_net": 101460,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-70-80-01",
@@ -155414,22 +156128,43 @@
     "sku": "DVA.70.80.01",
     "model": "DVA.70.80.01",
     "marka_urun_kodu": "DVA.70.80.01",
-    "price": "₺101.399,00 KDV dahil",
-    "fiyat_tl": 101399,
-    "fiyat_havale_tl": 99371,
+    "price": "₺92.180,00 KDV dahil",
+    "fiyat_tl": 92180,
+    "fiyat_havale_tl": 90336,
     "images": [
       "images/catalog/bykitchen/dva-70-80-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-70-80-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Dik Tip Buzdolapları DVA.70.80.01\n\nDik tip buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 700×800×2050 mm.\nAğırlık: 135 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 700 litre.\n\nÜrün kodu: DVA.70.80.01\nFiyat (KDV dahil): ₺92.180,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2790,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 74,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Dik tip buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 700×800×2050 mm.\nAğırlık: 135 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 700 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.70.80.01",
+      "Dik Tip Buzdolapları DVA.70.80.01"
+    ],
+    "teknik_ozellikler": [
+      "Dik tip buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 700×800×2050 mm.",
+      "Ağırlık: 135 kg.",
+      "Güç: 0,14 kW, 220 V, 50 Hz.",
+      "Hacim: 700 litre."
+    ],
+    "fiyat_tl_net": 76817,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-140-80-01",
@@ -155440,22 +156175,43 @@
     "sku": "DVA.140.80.01",
     "model": "DVA.140.80.01",
     "marka_urun_kodu": "DVA.140.80.01",
-    "price": "₺135.380,00 KDV dahil",
-    "fiyat_tl": 135380,
-    "fiyat_havale_tl": 132672,
+    "price": "₺123.073,00 KDV dahil",
+    "fiyat_tl": 123073,
+    "fiyat_havale_tl": 120612,
     "images": [
       "images/catalog/bykitchen/dva-140-80-01.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-140-80-01.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz",
+    "specs": "Dik Tip Buzdolapları DVA.140.80.01\n\nDik tip buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1400×800×2050 mm.\nAğırlık: 220 kg.\nGüç: 0,26 kW, 220 V, 50 Hz.\nHacim: 1400 litre.\n\nÜrün kodu: DVA.140.80.01\nFiyat (KDV dahil): ₺123.073,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3725,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 74,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Dik tip buzdolabı.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÖlçü: 1400×800×2050 mm.\nAğırlık: 220 kg.\nGüç: 0,26 kW, 220 V, 50 Hz.\nHacim: 1400 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.140.80.01",
+      "Dik Tip Buzdolapları DVA.140.80.01"
+    ],
+    "teknik_ozellikler": [
+      "Dik tip buzdolabı.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Ölçü: 1400×800×2050 mm.",
+      "Ağırlık: 220 kg.",
+      "Güç: 0,26 kW, 220 V, 50 Hz.",
+      "Hacim: 1400 litre."
+    ],
+    "fiyat_tl_net": 102561,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-70-80-02",
@@ -155466,22 +156222,43 @@
     "sku": "DVA.70.80.02",
     "model": "DVA.70.80.02",
     "marka_urun_kodu": "DVA.70.80.02",
-    "price": "₺119.934,00 KDV dahil",
-    "fiyat_tl": 119934,
-    "fiyat_havale_tl": 117535,
+    "price": "₺109.031,00 KDV dahil",
+    "fiyat_tl": 109031,
+    "fiyat_havale_tl": 106850,
     "images": [
       "images/catalog/bykitchen/dva-70-80-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-70-80-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45° de sabit 45° altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18° ~ -20C",
+    "specs": "Dik Tip Derin Dondurucu DVA.70.80.02\n\nDik tip derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 700×800×2050 mm.\nAğırlık: 151 kg.\nGüç: 0,69 kW, 220 V, 50 Hz.\nHacim: 700 litre.\n\nÜrün kodu: DVA.70.80.02\nFiyat (KDV dahil): ₺109.031,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3300,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 76,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Dik tip derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 700×800×2050 mm.\nAğırlık: 151 kg.\nGüç: 0,69 kW, 220 V, 50 Hz.\nHacim: 700 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.70.80.02",
+      "Dik Tip Derin Dondurucu DVA.70.80.02"
+    ],
+    "teknik_ozellikler": [
+      "Dik tip derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 700×800×2050 mm.",
+      "Ağırlık: 151 kg.",
+      "Güç: 0,69 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 90859,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-140-80-02",
@@ -155492,22 +156269,43 @@
     "sku": "DVA.140.80.02",
     "model": "DVA.140.80.02",
     "marka_urun_kodu": "DVA.140.80.02",
-    "price": "₺161.366,00 KDV dahil",
-    "fiyat_tl": 161366,
-    "fiyat_havale_tl": 158139,
+    "price": "₺146.696,00 KDV dahil",
+    "fiyat_tl": 146696,
+    "fiyat_havale_tl": 143762,
     "images": [
       "images/catalog/bykitchen/dva-140-80-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-140-80-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Dik Tip Derin Dondurucu DVA.140.80.02\n\nDik tip derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1400×800×2050 mm.\nAğırlık: 245 kg.\nGüç: 1,20 kW, 220 V, 50 Hz.\nHacim: 1400 litre.\n\nÜrün kodu: DVA.140.80.02\nFiyat (KDV dahil): ₺146.696,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 4440,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 76,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Dik tip derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1400×800×2050 mm.\nAğırlık: 245 kg.\nGüç: 1,20 kW, 220 V, 50 Hz.\nHacim: 1400 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.140.80.02",
+      "Dik Tip Derin Dondurucu DVA.140.80.02"
+    ],
+    "teknik_ozellikler": [
+      "Dik tip derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 1400×800×2050 mm.",
+      "Ağırlık: 245 kg.",
+      "Güç: 1,20 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 122247,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-150-60-02",
@@ -155518,22 +156316,43 @@
     "sku": "DVA.150.60.02",
     "model": "DVA.150.60.02",
     "marka_urun_kodu": "DVA.150.60.02",
-    "price": "₺104.306,00 KDV dahil",
-    "fiyat_tl": 104306,
-    "fiyat_havale_tl": 102220,
+    "price": "₺94.824,00 KDV dahil",
+    "fiyat_tl": 94824,
+    "fiyat_havale_tl": 92928,
     "images": [
       "images/catalog/bykitchen/dva-150-60-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-150-60-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.150.60.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1500×600×850/900 mm.\nAğırlık: 118 kg.\nGüç: 0,59 kW, 220 V, 50 Hz.\nHacim: 250 litre.\n\nÜrün kodu: DVA.150.60.02\nFiyat (KDV dahil): ₺94.824,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2870,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1500×600×850/900 mm.\nAğırlık: 118 kg.\nGüç: 0,59 kW, 220 V, 50 Hz.\nHacim: 250 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.150.60.02",
+      "Tezgah Tipi Derin Dondurucular DVA.150.60.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 1500×600×850/900 mm.",
+      "Ağırlık: 118 kg.",
+      "Güç: 0,59 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 79020,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-200-60-02",
@@ -155544,22 +156363,43 @@
     "sku": "DVA.200.60.02",
     "model": "DVA.200.60.02",
     "marka_urun_kodu": "DVA.200.60.02",
-    "price": "₺116.482,00 KDV dahil",
-    "fiyat_tl": 116482,
-    "fiyat_havale_tl": 114152,
+    "price": "₺105.893,00 KDV dahil",
+    "fiyat_tl": 105893,
+    "fiyat_havale_tl": 103775,
     "images": [
       "images/catalog/bykitchen/dva-200-60-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-200-60-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.200.60.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2000×600×850/900 mm.\nAğırlık: 147 kg.\nGüç: 0,70 kW, 220 V, 50 Hz.\nHacim: 400 litre.\n\nÜrün kodu: DVA.200.60.02\nFiyat (KDV dahil): ₺105.893,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3205,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2000×600×850/900 mm.\nAğırlık: 147 kg.\nGüç: 0,70 kW, 220 V, 50 Hz.\nHacim: 400 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.200.60.02",
+      "Tezgah Tipi Derin Dondurucular DVA.200.60.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 2000×600×850/900 mm.",
+      "Ağırlık: 147 kg.",
+      "Güç: 0,70 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 88244,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-255-60-02",
@@ -155570,22 +156410,43 @@
     "sku": "DVA.255.60.02",
     "model": "DVA.255.60.02",
     "marka_urun_kodu": "DVA.255.60.02",
-    "price": "₺140.287,00 KDV dahil",
-    "fiyat_tl": 140287,
-    "fiyat_havale_tl": 137481,
+    "price": "₺127.534,00 KDV dahil",
+    "fiyat_tl": 127534,
+    "fiyat_havale_tl": 124983,
     "images": [
       "images/catalog/bykitchen/dva-255-60-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-255-60-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.255.60.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2550×600×850/900 mm.\nAğırlık: 190 kg.\nGüç: 0,98 kW, 220 V, 50 Hz.\nHacim: 550 litre.\n\nÜrün kodu: DVA.255.60.02\nFiyat (KDV dahil): ₺127.534,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3860,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2550×600×850/900 mm.\nAğırlık: 190 kg.\nGüç: 0,98 kW, 220 V, 50 Hz.\nHacim: 550 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.255.60.02",
+      "Tezgah Tipi Derin Dondurucular DVA.255.60.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 2550×600×850/900 mm.",
+      "Ağırlık: 190 kg.",
+      "Güç: 0,98 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 106278,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-150-70-02",
@@ -155596,22 +156457,43 @@
     "sku": "DVA.150.70.02",
     "model": "DVA.150.70.02",
     "marka_urun_kodu": "DVA.150.70.02",
-    "price": "₺106.487,00 KDV dahil",
-    "fiyat_tl": 106487,
-    "fiyat_havale_tl": 104357,
+    "price": "₺96.806,00 KDV dahil",
+    "fiyat_tl": 96806,
+    "fiyat_havale_tl": 94870,
     "images": [
       "images/catalog/bykitchen/dva-150-70-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-150-70-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.150.70.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1500×700×850/900 mm.\nAğırlık: 115 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 300 litre.\n\nÜrün kodu: DVA.150.70.02\nFiyat (KDV dahil): ₺96.806,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2930,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 1500×700×850/900 mm.\nAğırlık: 115 kg.\nGüç: 0,14 kW, 220 V, 50 Hz.\nHacim: 300 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.150.70.02",
+      "Tezgah Tipi Derin Dondurucular DVA.150.70.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 1500×700×850/900 mm.",
+      "Ağırlık: 115 kg.",
+      "Güç: 0,14 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 80672,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-200-70-02",
@@ -155622,22 +156504,43 @@
     "sku": "DVA.200.70.02",
     "model": "DVA.200.70.02",
     "marka_urun_kodu": "DVA.200.70.02",
-    "price": "₺118.481,00 KDV dahil",
-    "fiyat_tl": 118481,
-    "fiyat_havale_tl": 116111,
+    "price": "₺107.710,00 KDV dahil",
+    "fiyat_tl": 107710,
+    "fiyat_havale_tl": 105556,
     "images": [
       "images/catalog/bykitchen/dva-200-70-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-200-70-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.200.70.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2000×700×850/900 mm.\nAğırlık: 142 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 500 litre.\n\nÜrün kodu: DVA.200.70.02\nFiyat (KDV dahil): ₺107.710,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3260,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2000×700×850/900 mm.\nAğırlık: 142 kg.\nGüç: 0,16 kW, 220 V, 50 Hz.\nHacim: 500 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.200.70.02",
+      "Tezgah Tipi Derin Dondurucular DVA.200.70.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 2000×700×850/900 mm.",
+      "Ağırlık: 142 kg.",
+      "Güç: 0,16 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 89758,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__dva-255-70-02",
@@ -155648,22 +156551,43 @@
     "sku": "DVA.255.70.02",
     "model": "DVA.255.70.02",
     "marka_urun_kodu": "DVA.255.70.02",
-    "price": "₺142.468,00 KDV dahil",
-    "fiyat_tl": 142468,
-    "fiyat_havale_tl": 139619,
+    "price": "₺129.516,00 KDV dahil",
+    "fiyat_tl": 129516,
+    "fiyat_havale_tl": 126926,
     "images": [
       "images/catalog/bykitchen/dva-255-70-02.jpg"
     ],
     "image": "images/catalog/bykitchen/dva-255-70-02.jpg",
-    "specs": "Paslanmaz çelik gövde\nAlüminyum panelli bakır borular evoparatör\n45C de sabit 45C altında kendiliğinden kapanan kapılar\nAyarlanabilir ,paslanmaz çelik raf yuvaları, plastik raflar\nDefrost esnasında otomatik su buharlaştırma ve fanlı soğutma\nOzon dostu R-134A soğutucu gaz\nÇalışma Aralığı -18C ~ -20C",
+    "specs": "Tezgah Tipi Derin Dondurucular DVA.255.70.02\n\nTezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2550×700×850/900 mm.\nAğırlık: 186 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 542 litre.\n\nÜrün kodu: DVA.255.70.02\nFiyat (KDV dahil): ₺129.516,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3920,
     "bykitchen_currency": "EUR",
     "bykitchen_page": 77,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Paslanmaz çelik gövde"
+    "description": "Tezgah tipi derin dondurucu.\nPaslanmaz çelik gövde.\nAlüminyum panelli bakır borulu evaporatör.\n45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.\nAyarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.\nDefrost sırasında otomatik su buharlaştırma ve fanlı soğutma.\nOzon dostu R-134A soğutucu gaz.\n48 mm poliüretan izolasyon.\nÇalışma aralığı: -18°C ~ -20°C.\nÖlçü: 2550×700×850/900 mm.\nAğırlık: 186 kg.\nGüç: 0,20 kW, 220 V, 50 Hz.\nHacim: 542 litre.",
+    "keywords": [
+      "By Kitchen",
+      "DVA.255.70.02",
+      "Tezgah Tipi Derin Dondurucular DVA.255.70.02"
+    ],
+    "teknik_ozellikler": [
+      "Tezgah tipi derin dondurucu.",
+      "Paslanmaz çelik gövde.",
+      "Alüminyum panelli bakır borulu evaporatör.",
+      "45 derecede sabit, 45 derecenin altında kendiliğinden kapanan kapılar.",
+      "Ayarlanabilir paslanmaz çelik raf yuvaları ve plastik raflar.",
+      "Defrost sırasında otomatik su buharlaştırma ve fanlı soğutma.",
+      "Ozon dostu R-134A soğutucu gaz.",
+      "48 mm poliüretan izolasyon.",
+      "Çalışma aralığı: -18°C ~ -20°C.",
+      "Ölçü: 2550×700×850/900 mm.",
+      "Ağırlık: 186 kg.",
+      "Güç: 0,20 kW, 220 V, 50 Hz."
+    ],
+    "fiyat_tl_net": 107930,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__diamond-1",
@@ -155674,22 +156598,43 @@
     "sku": "DIAMOND.1",
     "model": "DIAMOND.1",
     "marka_urun_kodu": "DIAMOND.1",
-    "price": "₺108.467,00 KDV dahil",
-    "fiyat_tl": 108467,
-    "fiyat_havale_tl": 106298,
+    "price": "₺98.606,00 KDV dahil",
+    "fiyat_tl": 98606,
+    "fiyat_havale_tl": 96634,
     "images": [
       "images/catalog/bykitchen/diamond-1.jpg"
     ],
     "image": "images/catalog/bykitchen/diamond-1.jpg",
-    "specs": "Modern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için",
+    "specs": "Pasta Dolabı DIAMOND-1\n\nPasta Dolabı\nModern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\n800*800*1200mm\n220V/50HZ\n190 L\n\nÜrün kodu: DIAMOND-1\nFiyat (KDV dahil): ₺98.606,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 3200,
     "bykitchen_currency": "USD",
     "bykitchen_page": 66,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Modern ve şık siyah gövde tasarımı."
+    "description": "Pasta Dolabı\nModern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\n800*800*1200mm\n220V/50HZ\n190 L",
+    "keywords": [
+      "By Kitchen",
+      "DIAMOND.1",
+      "Pasta Dolabı DIAMOND-1"
+    ],
+    "teknik_ozellikler": [
+      "Pasta Dolabı",
+      "Modern ve şık siyah gövde tasarımı.",
+      "45 derece birleşimli ısı camlar",
+      "Geniş cam yüzeylerle yüksek ürün görünürlüğü.",
+      "Üstten, önden ve yanlardan ürünlerin kolayca sergilenmesini",
+      "sağlayan tasarım.",
+      "Soğutmalı teşhir sistemi.",
+      "Geniş ve kullanışlı iç sergileme alanı.",
+      "Tatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için",
+      "ideal.",
+      "Profesyonel ve ticari kullanıma uygun tasarım.",
+      "R290 soğutucu gaz."
+    ],
+    "fiyat_tl_net": 82172,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__diamond-2",
@@ -155700,22 +156645,43 @@
     "sku": "DIAMOND.2",
     "model": "DIAMOND.2",
     "marka_urun_kodu": "DIAMOND.2",
-    "price": "₺193.207,00 KDV dahil",
-    "fiyat_tl": 193207,
-    "fiyat_havale_tl": 189343,
+    "price": "₺175.643,00 KDV dahil",
+    "fiyat_tl": 175643,
+    "fiyat_havale_tl": 172130,
     "images": [
       "images/catalog/bykitchen/diamond-2.jpg"
     ],
     "image": "images/catalog/bykitchen/diamond-2.jpg",
-    "specs": "Geniş cam yüzeylerle yüksek ürün görünürlüğü.\nÇift çekmeceli ergonomik ve fonksiyonel tasarım.\nİtalyan Compex marka yüksek kaliteli çekmece rayları.\nTam otomatik buharlaştırma sistemi ile pratik ve hijyenik\nkullanım.\nRezistanslı cam sistemi sayesinde buğulanmanın önlenmesi ve\nürünlerin net şekilde sergilenmesi.\nModern ve şık tasarımıyla profesyonel pasta teşhirine uygun yapı.",
+    "specs": "Pasta Dolabı DIAMOND-2\n\nPasta Dolabı\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÇift çekmeceli ergonomik ve fonksiyonel tasarım.\nİtalyan Compex marka yüksek kaliteli çekmece rayları.\nTam otomatik buharlaştırma sistemi ile pratik ve hijyenik\nkullanım.\nRezistanslı cam sistemi sayesinde buğulanmanın önlenmesi ve\nürünlerin net şekilde sergilenmesi.\nModern ve şık tasarımıyla profesyonel pasta teşhirine uygun yapı.\n45 derece birleşimli ısı camlar\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n220V/50HZ 600 W\n900*700*1200mm\n210 L\n\nÜrün kodu: DIAMOND-2\nFiyat (KDV dahil): ₺175.643,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 5700,
     "bykitchen_currency": "USD",
     "bykitchen_page": 66,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Geniş cam yüzeylerle yüksek ürün görünürlüğü."
+    "description": "Pasta Dolabı\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÇift çekmeceli ergonomik ve fonksiyonel tasarım.\nİtalyan Compex marka yüksek kaliteli çekmece rayları.\nTam otomatik buharlaştırma sistemi ile pratik ve hijyenik\nkullanım.\nRezistanslı cam sistemi sayesinde buğulanmanın önlenmesi ve\nürünlerin net şekilde sergilenmesi.\nModern ve şık tasarımıyla profesyonel pasta teşhirine uygun yapı.\n45 derece birleşimli ısı camlar\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n220V/50HZ 600 W\n900*700*1200mm\n210 L",
+    "keywords": [
+      "By Kitchen",
+      "DIAMOND.2",
+      "Pasta Dolabı DIAMOND-2"
+    ],
+    "teknik_ozellikler": [
+      "Pasta Dolabı",
+      "Geniş cam yüzeylerle yüksek ürün görünürlüğü.",
+      "Çift çekmeceli ergonomik ve fonksiyonel tasarım.",
+      "İtalyan Compex marka yüksek kaliteli çekmece rayları.",
+      "Tam otomatik buharlaştırma sistemi ile pratik ve hijyenik",
+      "kullanım.",
+      "Rezistanslı cam sistemi sayesinde buğulanmanın önlenmesi ve",
+      "ürünlerin net şekilde sergilenmesi.",
+      "Modern ve şık tasarımıyla profesyonel pasta teşhirine uygun yapı.",
+      "45 derece birleşimli ısı camlar",
+      "Üstten, önden ve yanlardan ürünlerin kolayca sergilenmesini",
+      "sağlayan tasarım."
+    ],
+    "fiyat_tl_net": 146369,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__diamond-3",
@@ -155726,22 +156692,43 @@
     "sku": "DIAMOND.3",
     "model": "DIAMOND.3",
     "marka_urun_kodu": "DIAMOND.3",
-    "price": "₺236.255,00 KDV dahil",
-    "fiyat_tl": 236255,
-    "fiyat_havale_tl": 231530,
+    "price": "₺214.777,00 KDV dahil",
+    "fiyat_tl": 214777,
+    "fiyat_havale_tl": 210481,
     "images": [
       "images/catalog/bykitchen/diamond-3.jpg"
     ],
     "image": "images/catalog/bykitchen/diamond-3.jpg",
-    "specs": "Modern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini sağlayan\ntasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için ideal.",
+    "specs": "Pasta Dolabı DIAMOND-3\n\nPasta Dolabı\nModern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini sağlayan\ntasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için ideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n1200x800x1230mm\n630W\n285 L\n\nÜrün kodu: DIAMOND-3\nFiyat (KDV dahil): ₺214.777,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 6970,
     "bykitchen_currency": "USD",
     "bykitchen_page": 67,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Modern ve şık siyah gövde tasarımı."
+    "description": "Pasta Dolabı\nModern ve şık siyah gövde tasarımı.\n45 derece birleşimli ısı camlar\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini sağlayan\ntasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için ideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n1200x800x1230mm\n630W\n285 L",
+    "keywords": [
+      "By Kitchen",
+      "DIAMOND.3",
+      "Pasta Dolabı DIAMOND-3"
+    ],
+    "teknik_ozellikler": [
+      "Pasta Dolabı",
+      "Modern ve şık siyah gövde tasarımı.",
+      "45 derece birleşimli ısı camlar",
+      "Geniş cam yüzeylerle yüksek ürün görünürlüğü.",
+      "Üstten, önden ve yanlardan ürünlerin kolayca sergilenmesini sağlayan",
+      "tasarım.",
+      "Soğutmalı teşhir sistemi.",
+      "Geniş ve kullanışlı iç sergileme alanı.",
+      "Tatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için ideal.",
+      "Profesyonel ve ticari kullanıma uygun tasarım.",
+      "R290 soğutucu gaz.",
+      "Çalışma Sıcaklığı: +2°C / +8°C"
+    ],
+    "fiyat_tl_net": 178981,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__diamond-4",
@@ -155752,22 +156739,43 @@
     "sku": "DIAMOND.4",
     "model": "DIAMOND.4",
     "marka_urun_kodu": "DIAMOND.4",
-    "price": "₺247.102,00 KDV dahil",
-    "fiyat_tl": 247102,
-    "fiyat_havale_tl": 242160,
+    "price": "₺224.638,00 KDV dahil",
+    "fiyat_tl": 224638,
+    "fiyat_havale_tl": 220145,
     "images": [
       "images/catalog/bykitchen/diamond-4.jpg"
     ],
     "image": "images/catalog/bykitchen/diamond-4.jpg",
-    "specs": "Geniş cam yüzeylerle yüksek ürün görünürlüğü.\n45 derece birleşimli ısı camlar\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nProfesyonel ve ticari kullanıma uygun tasarım.",
+    "specs": "Pasta Dolabı DIAMOND-4\n\nPasta Dolabı\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\n45 derece birleşimli ısı camlar\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n630 W\n1500x800x1230mm\n520 L\n\nÜrün kodu: DIAMOND-4\nFiyat (KDV dahil): ₺224.638,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 7290,
     "bykitchen_currency": "USD",
     "bykitchen_page": 67,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "Geniş cam yüzeylerle yüksek ürün görünürlüğü."
+    "description": "Pasta Dolabı\nGeniş cam yüzeylerle yüksek ürün görünürlüğü.\n45 derece birleşimli ısı camlar\nÜstten, önden ve yanlardan ürünlerin kolayca sergilenmesini\nsağlayan tasarım.\nSoğutmalı teşhir sistemi.\nGeniş ve kullanışlı iç sergileme alanı.\nTatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için\nideal.\nProfesyonel ve ticari kullanıma uygun tasarım.\nR290 soğutucu gaz.\nÇalışma Sıcaklığı: +2°C / +8°C\n630 W\n1500x800x1230mm\n520 L",
+    "keywords": [
+      "By Kitchen",
+      "DIAMOND.4",
+      "Pasta Dolabı DIAMOND-4"
+    ],
+    "teknik_ozellikler": [
+      "Pasta Dolabı",
+      "Geniş cam yüzeylerle yüksek ürün görünürlüğü.",
+      "45 derece birleşimli ısı camlar",
+      "Üstten, önden ve yanlardan ürünlerin kolayca sergilenmesini",
+      "sağlayan tasarım.",
+      "Soğutmalı teşhir sistemi.",
+      "Geniş ve kullanışlı iç sergileme alanı.",
+      "Tatlı, pasta ve soğuk muhafaza gerektiren ürünlerin teşhiri için",
+      "ideal.",
+      "Profesyonel ve ticari kullanıma uygun tasarım.",
+      "R290 soğutucu gaz.",
+      "Çalışma Sıcaklığı: +2°C / +8°C"
+    ],
+    "fiyat_tl_net": 187198,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__ard54-1",
@@ -155778,22 +156786,43 @@
     "sku": "ARD54.1",
     "model": "ARD54.1",
     "marka_urun_kodu": "ARD54.1",
-    "price": "₺80.672,00 KDV dahil",
-    "fiyat_tl": 80672,
-    "fiyat_havale_tl": 79059,
+    "price": "₺73.338,00 KDV dahil",
+    "fiyat_tl": 73338,
+    "fiyat_havale_tl": 71871,
     "images": [
       "images/catalog/bykitchen/ard54-1.jpg"
     ],
     "image": "images/catalog/bykitchen/ard54-1.jpg",
-    "specs": "LED aydınlatma sistemi.\nElektronik termostat ile hassas sıcaklık kontrolü.\nTek katmanlı, ısıtmalı ve katlanabilir cam kapak.\nGıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.\nAyarlanabilir ayaklar.\nFarklı ölçülerde GN küvet kullanımına uygun tasarım.\nSoğutucu Gaz: R290\nFarklı ölçülerde GN küvet seçenekleri.",
+    "specs": "Set Üstü Dondurma Dolabı ARD54-1\n\nSet Üstü Dondurma Dolabı\nLED aydınlatma sistemi.\nElektronik termostat ile hassas sıcaklık kontrolü.\nTek katmanlı, ısıtmalı ve katlanabilir cam kapak.\nGıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.\nAyarlanabilir ayaklar.\nFarklı ölçülerde GN küvet kullanımına uygun tasarım.\nSoğutucu Gaz: R290\nOpsiyonel Özellikler\nFarklı ölçülerde GN küvet seçenekleri.\n-18°C\n690*772*390mm\n-22°C\n74 kg\n170W\n\nÜrün kodu: ARD54-1\nFiyat (KDV dahil): ₺73.338,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2380,
     "bykitchen_currency": "USD",
     "bykitchen_page": 11,
-    "bykitchen_satis_oran": 0.55,
+    "bykitchen_satis_oran": 0.5,
     "dept": "sogutma",
-    "description": "LED aydınlatma sistemi."
+    "description": "Set Üstü Dondurma Dolabı\nLED aydınlatma sistemi.\nElektronik termostat ile hassas sıcaklık kontrolü.\nTek katmanlı, ısıtmalı ve katlanabilir cam kapak.\nGıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.\nAyarlanabilir ayaklar.\nFarklı ölçülerde GN küvet kullanımına uygun tasarım.\nSoğutucu Gaz: R290\nOpsiyonel Özellikler\nFarklı ölçülerde GN küvet seçenekleri.\n-18°C\n690*772*390mm\n-22°C\n74 kg\n170W",
+    "keywords": [
+      "By Kitchen",
+      "ARD54.1",
+      "Set Üstü Dondurma Dolabı ARD54-1"
+    ],
+    "teknik_ozellikler": [
+      "Set Üstü Dondurma Dolabı",
+      "LED aydınlatma sistemi.",
+      "Elektronik termostat ile hassas sıcaklık kontrolü.",
+      "Tek katmanlı, ısıtmalı ve katlanabilir cam kapak.",
+      "Gıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.",
+      "Ayarlanabilir ayaklar.",
+      "Farklı ölçülerde GN küvet kullanımına uygun tasarım.",
+      "Soğutucu Gaz: R290",
+      "Opsiyonel Özellikler",
+      "Farklı ölçülerde GN küvet seçenekleri.",
+      "-18°C",
+      "690*772*390mm"
+    ],
+    "fiyat_tl_net": 61115,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "by-kitchen__ard94-1",
@@ -155804,19 +156833,43 @@
     "sku": "ARD94.1",
     "model": "ARD94.1",
     "marka_urun_kodu": "ARD94.1",
-    "price": "₺84.740,00 KDV dahil",
-    "fiyat_tl": 84740,
-    "fiyat_havale_tl": 83045,
-    "images": [],
-    "image": "",
-    "specs": "Set Üstü Dondurma Dolabı ARD94-1\n\nÜrün kodu: ARD94-1\nListe fiyatı (USD): 2500\n%55 satış fiyatı USD: 1375\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺70.617,00\nEqusto satış (KDV dahil): ₺84.740,00\nHavale / EFT: %2 indirim → ₺83.045,00\nKaynak: BYKITCHEN 2027 katalog s.11",
+    "price": "₺77.036,00 KDV dahil",
+    "fiyat_tl": 77036,
+    "fiyat_havale_tl": 75495,
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-ard94-1.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-ard94-1.jpg",
+    "specs": "Set Üstü Dondurma Dolabı ARD94-1\n\nSet üstü dondurma dolabı.\nLED aydınlatma sistemi.\nElektronik termostat ile hassas sıcaklık kontrolü.\nTek katmanlı, ısıtmalı ve katlanabilir cam kapak.\nGıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.\nAyarlanabilir ayaklar.\nFarklı ölçülerde GN küvet kullanımına uygun tasarım.\nSoğutucu gaz: R290.\nKüvet kapasitesi: 1 × 1/6 GN-65, 4 × 1/9 GN-65, 3 × 1/3 GN-100.\nÇalışma aralığı: -18°C / -22°C.\nÖlçü: 690×937×410 mm.\nAğırlık: 84 kg.\nGüç: 175 W.\n\nÜrün kodu: ARD94-1\nFiyat (KDV dahil): ₺77.036,00",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 2500,
     "bykitchen_currency": "USD",
     "bykitchen_page": 11,
-    "bykitchen_satis_oran": 0.55,
-    "dept": "sogutma"
+    "bykitchen_satis_oran": 0.5,
+    "dept": "sogutma",
+    "description": "Set üstü dondurma dolabı.\nLED aydınlatma sistemi.\nElektronik termostat ile hassas sıcaklık kontrolü.\nTek katmanlı, ısıtmalı ve katlanabilir cam kapak.\nGıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.\nAyarlanabilir ayaklar.\nFarklı ölçülerde GN küvet kullanımına uygun tasarım.\nSoğutucu gaz: R290.\nKüvet kapasitesi: 1 × 1/6 GN-65, 4 × 1/9 GN-65, 3 × 1/3 GN-100.\nÇalışma aralığı: -18°C / -22°C.\nÖlçü: 690×937×410 mm.\nAğırlık: 84 kg.\nGüç: 175 W.",
+    "keywords": [
+      "By Kitchen",
+      "ARD94.1",
+      "Set Üstü Dondurma Dolabı ARD94-1"
+    ],
+    "teknik_ozellikler": [
+      "Set üstü dondurma dolabı.",
+      "LED aydınlatma sistemi.",
+      "Elektronik termostat ile hassas sıcaklık kontrolü.",
+      "Tek katmanlı, ısıtmalı ve katlanabilir cam kapak.",
+      "Gıdaların nemini koruyarak kurumasını önleyen doğrudan soğutma sistemi.",
+      "Ayarlanabilir ayaklar.",
+      "Farklı ölçülerde GN küvet kullanımına uygun tasarım.",
+      "Soğutucu gaz: R290.",
+      "Küvet kapasitesi: 1 × 1/6 GN-65, 4 × 1/9 GN-65, 3 × 1/3 GN-100.",
+      "Çalışma aralığı: -18°C / -22°C.",
+      "Ölçü: 690×937×410 mm.",
+      "Ağırlık: 84 kg."
+    ],
+    "fiyat_tl_net": 64197,
+    "fiyat_bekleniyor": false
   },
   {
     "id": "sayl__vx2n",
@@ -156686,5 +157739,169 @@
     "kaynak_fiyat_listesi": "atalay-2026-ithal",
     "kaynak": "atalay-2026-ithal-pdf",
     "pdf_page": 146
+  },
+  {
+    "id": "by-kitchen__eko-25",
+    "equsto_kod": "EQ-BYKITCHEN.EKO.25",
+    "marka_kodu": "BYKITCHEN",
+    "brand": "By Kitchen",
+    "oem_brand": "By Kitchen",
+    "name": "Ekolojik Buz Makinesi 25-35 kg/gün EKO-25",
+    "sku": "EKO.25",
+    "model": "EKO.25",
+    "marka_urun_kodu": "EKO.25",
+    "dept": "sogutma",
+    "category": "sogutma",
+    "urun_kategori": "Soğutma",
+    "urun_alt_kategori": "Soğutma",
+    "alt_kategori_1": "sogutma",
+    "alt_kategori_2": "Soğutma",
+    "kategori_yolu": [
+      "Soğutma",
+      "sogutma"
+    ],
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-eko-25.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-eko-25.jpg",
+    "description": "Ekolojik buz makinesi, 25-35 kg/gün.\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika",
+    "keywords": [
+      "By Kitchen",
+      "EKO.25",
+      "Ekolojik Buz Makinesi 25-35 kg/gün EKO-25"
+    ],
+    "teknik_ozellikler": [
+      "Ekolojik buz makinesi, 25-35 kg/gün.",
+      "Ekolojik Buz Makinesi",
+      "Gövde & Üst Panel: Siyah boyalı galvaniz sac",
+      "Zamanlayıcı (Timer) Fonksiyonu",
+      "Buz Haznesi: Alüminyum",
+      "Otomatik Temizleme Fonksiyonu",
+      "Yalıtım: Köpük izolasyon katmanı",
+      "Dijital Gösterge Ekranı",
+      "Buz Yapım Süresi: 8–15 dakika"
+    ],
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_page": 82,
+    "bykitchen_liste": 890,
+    "bykitchen_currency": "USD",
+    "bykitchen_satis_oran": 0.5,
+    "specs": "Ekolojik Buz Makinesi 25-35 kg/gün EKO-25\n\nEkolojik buz makinesi, 25-35 kg/gün.\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika\n\nÜrün kodu: EKO-25\nFiyat (KDV dahil): ₺27.425,00",
+    "price": "₺27.425,00 KDV dahil",
+    "fiyat_tl": 27425,
+    "fiyat_tl_net": 22854,
+    "fiyat_havale_tl": 26877,
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "by-kitchen__eko-50",
+    "equsto_kod": "EQ-BYKITCHEN.EKO.50",
+    "marka_kodu": "BYKITCHEN",
+    "brand": "By Kitchen",
+    "oem_brand": "By Kitchen",
+    "name": "Ekolojik Buz Makinesi 50 kg/gün EKO-50",
+    "sku": "EKO.50",
+    "model": "EKO.50",
+    "marka_urun_kodu": "EKO.50",
+    "dept": "sogutma",
+    "category": "sogutma",
+    "urun_kategori": "Soğutma",
+    "urun_alt_kategori": "Soğutma",
+    "alt_kategori_1": "sogutma",
+    "alt_kategori_2": "Soğutma",
+    "kategori_yolu": [
+      "Soğutma",
+      "sogutma"
+    ],
+    "images": [
+      "images/catalog/bykitchen/katalog-2027-eko-50.jpg"
+    ],
+    "image": "images/catalog/bykitchen/katalog-2027-eko-50.jpg",
+    "description": "Ekolojik buz makinesi, 50 kg/gün.\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika",
+    "keywords": [
+      "By Kitchen",
+      "EKO.50",
+      "Ekolojik Buz Makinesi 50 kg/gün EKO-50"
+    ],
+    "teknik_ozellikler": [
+      "Ekolojik buz makinesi, 50 kg/gün.",
+      "Ekolojik Buz Makinesi",
+      "Gövde & Üst Panel: Siyah boyalı galvaniz sac",
+      "Zamanlayıcı (Timer) Fonksiyonu",
+      "Buz Haznesi: Alüminyum",
+      "Otomatik Temizleme Fonksiyonu",
+      "Yalıtım: Köpük izolasyon katmanı",
+      "Dijital Gösterge Ekranı",
+      "Buz Yapım Süresi: 8–15 dakika"
+    ],
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_page": 82,
+    "bykitchen_liste": 1160,
+    "bykitchen_currency": "USD",
+    "bykitchen_satis_oran": 0.5,
+    "specs": "Ekolojik Buz Makinesi 50 kg/gün EKO-50\n\nEkolojik buz makinesi, 50 kg/gün.\nEkolojik Buz Makinesi\nGövde & Üst Panel: Siyah boyalı galvaniz sac\nZamanlayıcı (Timer) Fonksiyonu\nBuz Haznesi: Alüminyum\nOtomatik Temizleme Fonksiyonu\nYalıtım: Köpük izolasyon katmanı\nDijital Gösterge Ekranı\nBuz Yapım Süresi: 8–15 dakika\n\nÜrün kodu: EKO-50\nFiyat (KDV dahil): ₺35.744,00",
+    "price": "₺35.744,00 KDV dahil",
+    "fiyat_tl": 35744,
+    "fiyat_tl_net": 29787,
+    "fiyat_havale_tl": 35029,
+    "fiyat_bekleniyor": false
+  },
+  {
+    "id": "brema__cb-184a-abs",
+    "equsto_kod": "EQ-BREMA.CB.184A.ABS",
+    "marka_kodu": "BREMA",
+    "brand": "Brema",
+    "oem_brand": "Brema",
+    "name": "Brema CB-184A ABS Küp Buz Makinesi",
+    "sku": "CB.184A.ABS",
+    "model": "CB.184A.ABS",
+    "marka_urun_kodu": "CB.184A.ABS",
+    "dept": "sogutma",
+    "category": "sogutma",
+    "urun_kategori": "Soğutma",
+    "urun_alt_kategori": "Soğutma",
+    "alt_kategori_1": "sogutma",
+    "alt_kategori_2": "Soğutma",
+    "kategori_yolu": [
+      "Soğutma",
+      "sogutma"
+    ],
+    "images": [
+      "images/catalog/brema/cb-184a-abs.jpg"
+    ],
+    "image": "images/catalog/brema/cb-184a-abs.jpg",
+    "description": "Brema Buz Makinaları\nPaslanmaz çelik gövde\nKayar kapak alüminyum panelli bakır borulu evaporatör\nTüketim sistemine uyumlu rejim sistemi ile enerji tasarrufu\nAbs model plastik gövdeye sahiptir.İsteğe göre 380v üretilir\n355*404*590mm\n27,5 kg\n0,32kW - 220, 50Hz\n21kg/gün\n4 kg\nABS",
+    "keywords": [
+      "Brema",
+      "CB.184A.ABS",
+      "Brema CB-184A ABS Küp Buz Makinesi"
+    ],
+    "teknik_ozellikler": [
+      "Brema Buz Makinaları",
+      "Paslanmaz çelik gövde",
+      "Kayar kapak alüminyum panelli bakır borulu evaporatör",
+      "Tüketim sistemine uyumlu rejim sistemi ile enerji tasarrufu",
+      "Abs model plastik gövdeye sahiptir.İsteğe göre 380v üretilir",
+      "355*404*590mm",
+      "27,5 kg",
+      "0,32kW - 220, 50Hz",
+      "21kg/gün",
+      "4 kg",
+      "ABS"
+    ],
+    "fiyat_kaynak": "bykitchen-2027-catalog",
+    "kaynak_fiyat_listesi": "BYKITCHEN 2027",
+    "bykitchen_page": 83,
+    "bykitchen_liste": 1690,
+    "bykitchen_currency": "EUR",
+    "bykitchen_satis_oran": 0.5,
+    "specs": "Brema CB-184A ABS Küp Buz Makinesi\n\nBrema Buz Makinaları\nPaslanmaz çelik gövde\nKayar kapak alüminyum panelli bakır borulu evaporatör\nTüketim sistemine uyumlu rejim sistemi ile enerji tasarrufu\nAbs model plastik gövdeye sahiptir.İsteğe göre 380v üretilir\n355*404*590mm\n27,5 kg\n0,32kW - 220, 50Hz\n21kg/gün\n4 kg\nABS\n\nÜrün kodu: CB-184A ABS\nFiyat (KDV dahil): ₺55.837,00",
+    "price": "₺55.837,00 KDV dahil",
+    "fiyat_tl": 55837,
+    "fiyat_tl_net": 46531,
+    "fiyat_havale_tl": 54720,
+    "fiyat_bekleniyor": false
   }
 ]
