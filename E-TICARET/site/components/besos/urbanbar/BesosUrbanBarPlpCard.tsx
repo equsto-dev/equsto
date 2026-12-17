@@ -90,9 +90,12 @@ export default function BesosUrbanBarPlpCard({ product, locale = "tr", cartReady
   }
 
   function onDefaultError(e: SyntheticEvent<HTMLImageElement>) {
-    const fallbacks = (product.imageUrls || []).filter((u) => u && u !== defaultUrl);
-    const next = fallbacks[0] || product.imageUrl;
-    if (!next || next === defaultUrl) return;
+    const current = e.currentTarget.getAttribute("src") || defaultUrl;
+    const fallbacks = [...(product.imageUrls || []), product.imageUrl || ""].filter(
+      (u) => u && u !== current && u !== defaultUrl,
+    );
+    const next = fallbacks.find((u) => u !== current);
+    if (!next) return;
     setDefaultOverride(next);
     e.currentTarget.src = next;
   }

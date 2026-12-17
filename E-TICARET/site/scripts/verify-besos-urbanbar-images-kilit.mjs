@@ -10,8 +10,8 @@ const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const COMMIT_REF = "399d3de6";
 const SAMPLE_HANDLE = "alto-cocktail-17cl-copy";
 const SAMPLE_URLS = [
-  "https://cdn.shopify.com/s/files/1/0467/5066/2816/files/UB6979.jpg?v=1741890217",
-  "https://cdn.shopify.com/s/files/1/0467/5066/2816/files/UB6979_904b25a7-7605-43cc-9609-45f8c06f7379.png?v=1741890217",
+  "https://cdn.shopify.com/s/files/1/0467/5066/2816/files/UB6979.jpg?v=1791816329",
+  "https://cdn.shopify.com/s/files/1/0467/5066/2816/files/UB6979_904b25a7-7605-43cc-9609-45f8c06f7379.png?v=1791383870",
 ];
 let err = 0;
 

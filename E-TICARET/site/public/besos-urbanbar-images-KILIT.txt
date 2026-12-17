@@ -10,8 +10,10 @@ URL'lerini kullanmalı; kırık yerel yollar galeriye eklenmemeli.
 ── Referans ürün (doğrulama) ─────────────────────────────────────────────
   /besos/bardaklar/alto-cocktail-17cl-copy · UB6979
   imageUrls (yalnızca Shopify):
-    • UB6979.jpg
-    • UB6979_904b25a7-7605-43cc-9609-45f8c06f7379.png
+    • UB6979.jpg?v=1791816329
+    • UB6979_904b25a7-7605-43cc-9609-45f8c06f7379.png?v=1791383870
+  2026-12-17: Shopify dosya adları yenilendi; katalog URL'leri
+  scripts/refresh-urbanbar-images.mjs ile güncellenir. Yerel yol yasağı aynı.
 
 ── Kök neden (tekrar etme) ───────────────────────────────────────────────
   build-urbanbar-besos-catalog.mjs web.images + row.images birleştiriyordu;

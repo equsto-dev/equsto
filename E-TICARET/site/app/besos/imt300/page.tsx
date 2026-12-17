@@ -52,7 +52,7 @@ export default function Imt300Page() {
         {`(function(){try{document.body.classList.add("besos-sub","eq-imt-page");}catch(e){}})();`}
       </Script>
       {/* eslint-disable-next-line @next/next/no-css-tags */}
-      <link rel="stylesheet" href={`/eq-imt300.css?v=${v}`} />
+      <link rel="stylesheet" href={`/eq-imt300.css?v=${v}-molds`} />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
       <link rel="stylesheet" href={`/eq-youtube-embed.css?v=${v}`} />
       <Imt300BodyClass />
