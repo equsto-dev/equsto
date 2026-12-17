@@ -112934,7 +112934,7 @@
     "dept": "hazirlik",
     "category": "hazirlik",
     "brand": "Gastrotech",
-    "name": "22 Ad x",
+    "name": "Otomatik Hamur Bölme Yuvarlama Makinesi",
     "sku": "SPA-A22",
     "model": "SPA-A22",
     "marka_urun_kodu": "SPA-A22",
@@ -112944,12 +112944,11 @@
     ],
     "image": "images/catalog/gastrotech/web/spa-a22.jpg",
     "keywords": [
-      "22 Ad x",
-      "SPA-A22",
-      "22 Ad x"
+      "Otomatik Hamur Bölme Yuvarlama Makinesi",
+      "SPA-A22"
     ],
-    "description": "22 Ad x",
-    "aciklama": "22 Ad x",
+    "description": "Otomatik Hamur Bölme Yuvarlama Makinesi",
+    "aciklama": "Otomatik Hamur Bölme Yuvarlama Makinesi",
     "urun_kategori": "hazirlik",
     "price": "₺927.091,00 KDV dahil",
     "fiyat_tl": 927091,
@@ -112967,7 +112966,7 @@
     "gastrotech_page": 185,
     "gastrotech_model": "SPA-A22",
     "fiyat_bekleniyor": false,
-    "specs": "22 Ad x\nÜrün kodu: SPA-A22",
+    "specs": "Otomatik Hamur Bölme Yuvarlama Makinesi\nÜrün kodu: SPA-A22",
     "gastrotech_image": "images/catalog/gastrotech/web/spa-a22.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
