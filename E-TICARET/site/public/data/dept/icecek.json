@@ -10829,14 +10829,14 @@
     "category": "icecek",
     "brand": "By Kitchen",
     "name": "Kollu Narenciye Sıkacağı DMPS-01",
-    "price": "₺4.542,00 KDV dahil",
-    "specs": "Kollu Narenciye Sıkacağı DMPS-01\n\nÜrün kodu: DMPS-01\nListe fiyatı (USD): 134\n%45 iskonto → satış USD: 73.7\nKur (USD/TRY): 51.3575\nEqusto satış (KDV hariç): ₺3.785,00\nEqusto satış (KDV dahil): ₺4.542,00\nHavale / EFT: %2 indirim → ₺4.451,00\nKaynak: BYKITCHEN 2027 katalog s.8",
+    "price": "₺4.129,00 KDV dahil",
+    "specs": "Kollu Narenciye Sıkacağı DMPS-01\n\nKollu Narenciye Sıkacağı\n30 saniyede 1 portakal sıkıyor\nAyaklar portatif çıkarılabilir\nPortakal, limon diğer narenciyeleri sıkabilir\nTamamen gıdaya uygun olan manuel meyve presleri\nErgonomik çevirme kolu\nÖzel açılı kremyer dişli sayesinde kolay sıkım sağlar\nSüzgeç kısmında bulunan basamaklar sayesinde meyvenin parçalanması\nengellenir.\nBöylece daha kolay ve tam bir sıkım elde edilir.\n220*170*390mm\n6,3kg\n\nÜrün kodu: DMPS-01\nFiyat (KDV dahil): ₺4.129,00",
     "images": [
       "images/catalog/cafemarkt/e3169deb1f4bb156.jpg"
     ],
     "sku": "DMPS.01",
     "model": "DMPS.01",
-    "fiyat_tl": 4542,
+    "fiyat_tl": 4129,
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "oem_brand": "By Kitchen",
@@ -10854,23 +10854,33 @@
       "icecek"
     ],
     "teknik_ozellikler": [
-      "Stok: DMPS.01"
+      "Kollu Narenciye Sıkacağı",
+      "30 saniyede 1 portakal sıkıyor",
+      "Ayaklar portatif çıkarılabilir",
+      "Portakal, limon diğer narenciyeleri sıkabilir",
+      "Tamamen gıdaya uygun olan manuel meyve presleri",
+      "Ergonomik çevirme kolu",
+      "Özel açılı kremyer dişli sayesinde kolay sıkım sağlar",
+      "Süzgeç kısmında bulunan basamaklar sayesinde meyvenin parçalanması",
+      "engellenir.",
+      "Böylece daha kolay ve tam bir sıkım elde edilir.",
+      "220*170*390mm",
+      "6,3kg"
     ],
     "keywords": [
       "By Kitchen",
-      "By Kitchen",
       "DMPS.01",
-      "116.DMPS.01",
       "Kollu Narenciye Sıkacağı DMPS-01"
     ],
-    "description": "Kollu Narenciye Sıkacağı DMPS-01",
+    "description": "Kollu Narenciye Sıkacağı\n30 saniyede 1 portakal sıkıyor\nAyaklar portatif çıkarılabilir\nPortakal, limon diğer narenciyeleri sıkabilir\nTamamen gıdaya uygun olan manuel meyve presleri\nErgonomik çevirme kolu\nÖzel açılı kremyer dişli sayesinde kolay sıkım sağlar\nSüzgeç kısmında bulunan basamaklar sayesinde meyvenin parçalanması\nengellenir.\nBöylece daha kolay ve tam bir sıkım elde edilir.\n220*170*390mm\n6,3kg",
     "image": "images/catalog/cafemarkt/e3169deb1f4bb156.jpg",
     "fiyat_bekleniyor": false,
     "bykitchen_liste": 134,
     "bykitchen_currency": "USD",
     "bykitchen_page": 8,
-    "bykitchen_satis_oran": 0.55,
-    "fiyat_havale_tl": 4451
+    "bykitchen_satis_oran": 0.5,
+    "fiyat_havale_tl": 4046,
+    "fiyat_tl_net": 3441
   },
   {
     "category": "icecek",
