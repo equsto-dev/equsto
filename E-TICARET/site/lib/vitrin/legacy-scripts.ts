@@ -28,7 +28,7 @@ body.eq-home #eq-home-cafemarkt-mount[aria-busy="true"]{min-height:calc(1110px +
 export const HOME_BODY_CLASS = "eq-shop eq-home eq-home-mutbex eq-home-decor";
 
 export const HOME_EXTRA_STYLES = [
-  `/eq-home-equsto.css?v=${v}&m=20260918-seo-paths`,
+  `/eq-home-equsto.css?v=${v}&m=20261217-yeni-strip`,
   `/eq-home-decor.css?v=${v}&m=20261202-slider-cls-fix`,
   `/eq-home-cafemarkt.css?v=${v}`,
   /* eq-home-reserve.css: HOME_CRITICAL_CSS içine taşındı (render-blocking istek azaltıldı) */
@@ -44,9 +44,9 @@ export const HOME_SCRIPTS = [
   `/eq-dept-tips.js?v=${v}&m=20260924-kahve-filtre`,
   `/pfos-rule-engine.js`,
   `/eq-product-compare.js`,
-  `/eq-vitrin-config.js?v=${v}&m=20261217-home-yeni2`,
-  `/eq-shop-catalog-bootstrap.js?v=${ecomV}&m=20261217-home-yeni2`,
-  `/eq-home-mutbex.js?v=${ecomV}&m=20261217-home-yeni2`,
+  `/eq-vitrin-config.js?v=${v}&m=20261217-home-strip`,
+  `/eq-shop-catalog-bootstrap.js?v=${ecomV}&m=20261217-home-strip`,
+  `/eq-home-mutbex.js?v=${ecomV}&m=20261217-home-strip`,
   `/eq-product-card-tint.js?v=${v}`,
   `/eq-analytics.js`,
 ];

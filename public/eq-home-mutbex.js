@@ -1029,31 +1029,82 @@
       ? '<img src="' +
         esc(src) +
         '" alt="" loading="lazy" decoding="async" onerror="typeof __eqImgFail===\'function\'&&__eqImgFail(this)">'
-      : '<span style="font-size:10px;color:var(--eq-text-subtle);">Görsel</span>';
+      : '<span class="eq-mx-yeni-strip__ph" aria-hidden="true">◆</span>';
     var href = productHrefRail(u);
-    var name = (u.n || '').substring(0, 70) + ((u.n || '').length > 70 ? '…' : '');
+    var brand = String(u.b || '').replace(/\s+Endüstriyel.*$/i, '').trim();
+    var name = (u.n || '').substring(0, 52) + ((u.n || '').length > 52 ? '…' : '');
     return (
-      '<a class="eq-rail-card" href="' +
+      '<a class="eq-mx-yeni-strip__card" href="' +
       esc(attrPath(href)) +
       '">' +
-      '<div class="eq-rail-card-img">' +
+      '<div class="eq-mx-yeni-strip__visual">' +
       img +
       '</div>' +
-      '<div class="eq-rail-card-info">' +
-      '<div class="eq-rail-card-brand">' +
-      esc(u.b || '') +
-      '</div>' +
-      '<div class="eq-rail-card-name">' +
-      esc(name) +
-      '</div>' +
-      '<div class="eq-rail-card-price">' +
-      esc(u.p || '') +
-      '</div>' +
-      '<span class="eq-cm-rail-cta">' +
-      esc(__homeT('home.rail_cta', 'Ürünü incele')) +
+      '<div class="eq-mx-yeni-strip__meta">' +
+      '<span class="eq-mx-yeni-strip__brand">' +
+      esc(brand) +
       '</span>' +
+      '<span class="eq-mx-yeni-strip__name">' +
+      esc(name) +
+      '</span>' +
+      (u.p
+        ? '<span class="eq-mx-yeni-strip__price">' + esc(u.p) + '</span>'
+        : '') +
       '</div></a>'
     );
+  }
+
+  function bindYeniStripNav() {
+    var wrap = document.querySelector('.eq-mx-yeni-strip');
+    var track = document.getElementById('eq-rail-yeni');
+    if (!wrap || !track) return;
+    bindPopCatsDrag(track);
+    var prev = wrap.querySelector('.eq-mx-yeni-strip__nav--prev');
+    var next = wrap.querySelector('.eq-mx-yeni-strip__nav--next');
+    var step = Math.max(200, Math.floor(track.clientWidth * 0.82));
+    if (prev) {
+      prev.onclick = function () {
+        track.scrollBy({ left: -step, behavior: 'smooth' });
+      };
+    }
+    if (next) {
+      next.onclick = function () {
+        track.scrollBy({ left: step, behavior: 'smooth' });
+      };
+    }
+    var dotsEl = document.getElementById('eq-rail-yeni-dots');
+    if (!dotsEl) return;
+    var cards = track.querySelectorAll('.eq-mx-yeni-strip__card');
+    if (cards.length <= 4) {
+      dotsEl.innerHTML = '';
+      dotsEl.hidden = true;
+      return;
+    }
+    var perPage = 4;
+    var pages = Math.max(1, Math.ceil(cards.length / perPage));
+    var dotsHtml = '';
+    for (var d = 0; d < pages; d++) {
+      dotsHtml +=
+        '<button type="button" class="eq-mx-yeni-strip__dot' +
+        (d === 0 ? ' is-active' : '') +
+        '" data-page="' +
+        d +
+        '" aria-label="Sayfa ' +
+        (d + 1) +
+        '"></button>';
+    }
+    dotsEl.innerHTML = dotsHtml;
+    dotsEl.hidden = false;
+    dotsEl.querySelectorAll('.eq-mx-yeni-strip__dot').forEach(function (btn) {
+      btn.onclick = function () {
+        var page = Number(btn.getAttribute('data-page')) || 0;
+        var card = cards[Math.min(page * perPage, cards.length - 1)];
+        if (card) card.scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+        dotsEl.querySelectorAll('.eq-mx-yeni-strip__dot').forEach(function (b) {
+          b.classList.toggle('is-active', b === btn);
+        });
+      };
+    });
   }
 
   function loadRailPoolFromDepts(deptIds) {
@@ -1170,6 +1221,14 @@
           section.hidden = false;
           section.style.display = '';
         }
+        bindYeniStripNav();
+        el.querySelectorAll('.eq-mx-yeni-strip__card').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            if (el.__eqPopCatDidDrag) {
+              e.preventDefault();
+            }
+          });
+        });
         if (typeof global.eqFixDataImagesInDom === 'function') {
           global.eqFixDataImagesInDom(el);
         }
