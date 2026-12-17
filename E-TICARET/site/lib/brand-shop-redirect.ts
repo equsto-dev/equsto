@@ -126,6 +126,32 @@ export function brandSlugFromName(brandName: string): string {
   return brandSlugify(n);
 }
 
+/**
+ * Eski PDP breadcrumb slug'ları (`i̇noksan`, `öztiryakiler-endüstriyel-mutfak`)
+ * kanonik marka vitrinine iner.
+ */
+export function canonicalBrandHubSlug(rawSlug: string): string {
+  let decoded = String(rawSlug || "").trim();
+  try {
+    decoded = decodeURIComponent(decoded);
+  } catch {
+    /* ham slug */
+  }
+  decoded = decoded
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .normalize("NFC")
+    .replace(/^\/+|\/+$/g, "");
+  if (!decoded) return "";
+  const folded = brandSlugify(decoded.replace(/-/g, " "));
+  if (!folded) return "";
+  if (BRAND_SLUG_ALIAS[folded]) return folded;
+  for (const slug of Object.keys(BRAND_SLUG_ALIAS)) {
+    if (folded === slug || folded.startsWith(`${slug}-`)) return slug;
+  }
+  return folded;
+}
+
 /** @param langPrefix "" veya "/en" */
 export function resolveBrandRedirectPath(brandRaw: string, langPrefix = ""): string | null {
   const b = normBrand(brandRaw);

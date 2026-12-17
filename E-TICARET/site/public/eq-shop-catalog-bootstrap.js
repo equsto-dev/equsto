@@ -69,6 +69,29 @@
     }
   }
 
+  function cleanCatalogLine(line) {
+    var text = String(line || "").replace(/\s+/g, " ").trim();
+    if (!text) return "";
+    if (text.charAt(0) === ":") text = text.slice(1).trim();
+    if (!text || /^:?\s*(yok|-|n\/a|null)?$/i.test(text)) return "";
+    return text;
+  }
+
+  function cleanCatalogRow(row) {
+    if (!row || typeof row !== "object") return row;
+    if (typeof row.specs === "string") {
+      row.specs = row.specs
+        .split(/\r?\n/)
+        .map(cleanCatalogLine)
+        .filter(Boolean)
+        .join("\n");
+    }
+    if (Array.isArray(row.teknik_ozellikler)) {
+      row.teknik_ozellikler = row.teknik_ozellikler.map(cleanCatalogLine).filter(Boolean);
+    }
+    return row;
+  }
+
   function fetchDeptJson(dept) {
     dept = String(dept || "").trim();
     if (!dept) return Promise.reject(new Error("dept yok"));
@@ -88,6 +111,7 @@
         if (!Array.isArray(data)) {
           throw new Error("dept " + dept + " geçersiz");
         }
+        data.forEach(cleanCatalogRow);
         __deptMem[dept] = data;
         return data;
       })
