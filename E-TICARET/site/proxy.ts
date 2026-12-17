@@ -7,7 +7,10 @@ import {
   resolveLegacySiteRedirect,
   resolveLoginNextShopRedirect,
 } from "@/lib/shop/legacy-pdp-redirect";
-import { resolveBrandRedirectPath } from "./lib/brand-shop-redirect";
+import {
+  canonicalBrandHubSlug,
+  resolveBrandRedirectPath,
+} from "./lib/brand-shop-redirect";
 
 /** Eski ?b= / ?slug= marka sorguları → /shop/marka/{slug} veya departman ?marka= */
 function legacyMarkaRedirect(request: NextRequest): NextResponse | null {
@@ -45,6 +48,26 @@ function legacyMarkaRedirect(request: NextRequest): NextResponse | null {
     if (!dest.searchParams.has(key)) dest.searchParams.set(key, value);
   });
 
+  return NextResponse.redirect(dest, 308);
+}
+
+/** Türkçe harfli veya uzun marka slug'ı → kanonik /shop/marka/{slug} */
+function canonicalMarkaSlugRedirect(request: NextRequest): NextResponse | null {
+  const { pathname } = request.nextUrl;
+  const m = pathname.match(/^(\/en)?\/shop\/marka\/([^/]+)\/?$/i);
+  if (!m) return null;
+  const raw = m[2];
+  const canonical = canonicalBrandHubSlug(raw);
+  if (!canonical) return null;
+  let current = raw;
+  try {
+    current = decodeURIComponent(raw);
+  } catch {
+    /* ham slug */
+  }
+  if (current === canonical) return null;
+  const dest = request.nextUrl.clone();
+  dest.pathname = `${m[1] || ""}/shop/marka/${canonical}`;
   return NextResponse.redirect(dest, 308);
 }
 
@@ -197,6 +220,9 @@ export function proxy(request: NextRequest) {
 
   const markaRedir = legacyMarkaRedirect(request);
   if (markaRedir) return markaRedir;
+
+  const markaSlugRedir = canonicalMarkaSlugRedirect(request);
+  if (markaSlugRedir) return markaSlugRedir;
 
   const icecekRedir = legacySogutmaIcecekProductRedirect(request);
   if (icecekRedir) return icecekRedir;

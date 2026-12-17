@@ -12,17 +12,16 @@ import { loadEkipmanlarJson } from "@/lib/catalog-json";
 import { dataRel, readJsonFile } from "@/lib/legacy-data";
 import {
   absoluteAssetUrl,
-  cleanDescription,
   feedTitle,
   getSiteOrigin,
   isQuoteOnlyProduct,
   resolveMerchantPriceTry,
 } from "@/lib/google-merchant-feed";
+import { brandSlugFromName } from "@/lib/brand-shop-redirect";
 import {
   collectGmcPhotoRels,
   expandOfferImageUrlList,
 } from "@/lib/gmc-additional-images";
-import { extractTechnicalDetails } from "@/lib/feed-product-details";
 import { sortYikamaCatalogRows } from "@/lib/shop/yikama-plp-order";
 import { resolveShopDept } from "./category-dept";
 import { brandHubFacet } from "./brand-hub";
@@ -167,11 +166,34 @@ export async function findProductForPdp(
 }
 
 /** Client boot — tek ürün satırı (FOUC önleme, anında E-PDP render). */
+function cleanSeedLine(raw: unknown): string {
+  let text = decodeHtmlEntities(String(raw || ""))
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!text) return "";
+  if (text.startsWith(":")) text = text.slice(1).trim();
+  if (!text || /^:?\s*(yok|-|n\/a|null)?$/i.test(text)) return "";
+  if (/^fiyat\b/i.test(text) || /\bkdv dahil\b/i.test(text)) return "";
+  return text;
+}
+
 export function rowToPdpClientSeed(row: CatalogRow, dept: ShopDeptSlug): CatalogRow {
   const out = decodeCatalogRowText({ ...row });
   if (!out.dept) out.dept = dept;
   if (typeof out.sku === "string") out.sku = publicCatalogCode(out.sku);
   if (typeof out.equsto_kod === "string") out.equsto_kod = publicCatalogCode(out.equsto_kod);
+  if (typeof out.specs === "string") {
+    out.specs = out.specs
+      .split(/\r?\n/)
+      .map((line) => cleanSeedLine(line))
+      .filter(Boolean)
+      .join("\n");
+  }
+  const teknik = Array.isArray(out.teknik_ozellikler)
+    ? out.teknik_ozellikler.map((line) => cleanSeedLine(line)).filter(Boolean)
+    : [];
+  out.teknik_ozellikler = teknik.length ? teknik : catalogSpecLines(out);
   return out;
 }
 
@@ -188,11 +210,10 @@ export function rowToPdpSsr(
   let rawName = decodeHtmlEntities(String(row.name || "Ürün")).trim();
   const brand = decodeHtmlEntities(String(row.brand || "")).trim();
   
-  const productDetails = extractTechnicalDetails(row);
-  const description = decodeHtmlEntities(cleanDescription(row, productDetails, 1800));
   const canonical = `${origin}${prefix}/shop/${dept}/${encodeURIComponent(slug)}`;
   const priceTry = resolveMerchantPriceTry(row);
   const specs = catalogSpecLines(row);
+  const description = catalogPdpDescription(row, rawName, brand, specs);
   const faq = catalogFaq(row, priceTry, prefix === "/en");
   const img = productImagePath(row);
   const isEn = prefix === "/en";
@@ -222,7 +243,13 @@ export function rowToPdpSsr(
   }
   // Brand
   if (brand) {
-    breadcrumbs.push({ name: brand, href: `${prefix}/shop/marka/${brand.toLowerCase().replace(/ /g, '-')}` });
+    const brandSlug = brandSlugFromName(brand);
+    breadcrumbs.push({
+      name: brand,
+      href: brandSlug
+        ? `${prefix}/shop/marka/${brandSlug}`
+        : `${prefix}/shop/marka/${slugifyTr(brand)}`,
+    });
   }
 
   return {
@@ -248,18 +275,132 @@ export function rowToPdpSsr(
   };
 }
 
-function catalogSpecLines(row: CatalogRow): string[] {
-  const raw = Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler : [];
+function normalizeCatalogText(value: unknown): string {
+  return decodeHtmlEntities(String(value || ""))
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\u00a0/g, " ")
+    .replace(/[ \t]+/g, " ")
+    .trim();
+}
+
+function isJunkCatalogLine(text: string, name: string, brand: string): boolean {
+  const low = text.toLocaleLowerCase("tr-TR");
+  if (!text || /^:?\s*(yok|-|n\/a|null)?$/i.test(text)) return true;
+  if (/^fiyat\b/.test(low) || /\bkdv dahil\b/.test(low)) return true;
+  if (name && low === name.toLocaleLowerCase("tr-TR")) return true;
+  if (brand && low === brand.toLocaleLowerCase("tr-TR")) return true;
+  return false;
+}
+
+/** Etiketsiz `: 13.6 kg` satırında yalnız katalogdaki değeri bırakır. */
+function cleanCatalogSpecLine(raw: unknown, name: string, brand: string): string {
+  let text = normalizeCatalogText(raw).replace(/\s+/g, " ").trim();
+  if (!text) return "";
+  if (text.startsWith(":")) text = text.slice(1).trim();
+  if (!text || isJunkCatalogLine(text, name, brand)) return "";
+  if (text.length > 220) return "";
+  return text;
+}
+
+function pushSpecLine(out: string[], seen: Set<string>, line: string): void {
+  if (!line || seen.has(line) || out.length >= 24) return;
+  seen.add(line);
+  out.push(line);
+}
+
+function specLinesFromText(raw: unknown, name: string, brand: string): string[] {
+  const text = normalizeCatalogText(raw);
+  if (!text) return [];
   const out: string[] = [];
   const seen = new Set<string>();
-  for (const line of raw) {
-    const text = decodeHtmlEntities(String(line || "")).replace(/\s+/g, " ").trim();
-    if (!text || seen.has(text)) continue;
-    seen.add(text);
-    out.push(text);
-    if (out.length >= 24) break;
+  for (const part of text.split(/\r?\n|•/)) {
+    const line = cleanCatalogSpecLine(part, name, brand);
+    if (!line) continue;
+    const labeled = line.includes(":") && !line.startsWith(":");
+    const shortFact = line.length <= 48;
+    if (!labeled && !shortFact) continue;
+    pushSpecLine(out, seen, line);
   }
   return out;
+}
+
+function olcuSpecLines(row: CatalogRow): string[] {
+  const olculer = row.olculer;
+  if (!olculer || typeof olculer !== "object") return [];
+  const rec = olculer as Record<string, unknown>;
+  const num = (key: string): number => {
+    const n = Number(String(rec[key] ?? "").replace(",", "."));
+    return Number.isFinite(n) ? n : 0;
+  };
+  const dims = ["uzunluk_mm", "genislik_mm", "derinlik_mm", "yukseklik_mm"]
+    .map(num)
+    .filter((n) => n > 0);
+  // Şenox bazı satırlarda cm değerini _mm alanında tutar; 300 altını mm diye yazma.
+  if (!dims.length || Math.max(...dims) < 300) return [];
+  const out: string[] = [];
+  const add = (key: string, label: string, unit: string) => {
+    const n = num(key);
+    if (n >= (unit === "mm" ? 40 : 0.01)) out.push(`${label}: ${String(n).replace(".", ",")} ${unit}`);
+  };
+  add("uzunluk_mm", "Uzunluk", "mm");
+  add("genislik_mm", "Genişlik", "mm");
+  add("derinlik_mm", "Derinlik", "mm");
+  add("yukseklik_mm", "Yükseklik", "mm");
+  add("kapasite_lt", "Kapasite", "L");
+  add("guc_kw", "Güç", "kW");
+  return out;
+}
+
+function catalogSpecLines(row: CatalogRow): string[] {
+  const name = normalizeCatalogText(row.name);
+  const brand = normalizeCatalogText(row.brand);
+  const out: string[] = [];
+  const seen = new Set<string>();
+  const teknik = Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler : [];
+  for (const line of teknik) {
+    pushSpecLine(out, seen, cleanCatalogSpecLine(line, name, brand));
+    if (out.length >= 24) return out;
+  }
+  if (!out.length) {
+    for (const source of [row.specs, row.aciklama, row.description]) {
+      for (const line of specLinesFromText(source, name, brand)) {
+        pushSpecLine(out, seen, line);
+        if (out.length >= 24) break;
+      }
+      if (out.length) break;
+    }
+  }
+  const blob = out.join(" ").toLocaleLowerCase("tr-TR");
+  for (const line of olcuSpecLines(row)) {
+    const value = line.split(":")[1]?.trim().split(" ")[0] || "";
+    if (value && blob.includes(value.toLocaleLowerCase("tr-TR"))) continue;
+    pushSpecLine(out, seen, line);
+  }
+  return out;
+}
+
+function catalogPdpDescription(
+  row: CatalogRow,
+  name: string,
+  brand: string,
+  specs: string[],
+): string {
+  const sources = [
+    row.ozti_web_description,
+    row.inoksan_shop_description,
+    row.description,
+    row.aciklama,
+    row.specs,
+  ];
+  for (const source of sources) {
+    const text = normalizeCatalogText(source).replace(/\s+/g, " ").trim();
+    if (text.length < 40) continue;
+    if (isJunkCatalogLine(text, name, brand)) continue;
+    if (/^:\s*/.test(text) || /\s:\s/.test(text)) continue;
+    return text.slice(0, 1800);
+  }
+  const bits = [name, brand, ...specs].filter(Boolean);
+  return bits.join(". ").slice(0, 1800);
 }
 
 function catalogFaq(row: CatalogRow, priceTry: number, isEn: boolean): PdpFaqItem[] {
@@ -609,8 +750,10 @@ export async function getBrandCrawlLinks(
       const rowDept = resolveShopDept(row);
       if (!rowDept || !isShopDeptSlug(rowDept)) continue;
       const brandKey = brandSlugKey(String(row.brand || ""));
+      const canonKey = brandSlugKey(brandSlugFromName(String(row.brand || "")));
       const matches =
         brandKey === want ||
+        canonKey === want ||
         brandKey === facet ||
         (facet.length >= 4 && brandKey.startsWith(`${facet}-`));
       if (!matches) continue;

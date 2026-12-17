@@ -18,7 +18,7 @@ body.eq-marka-hub #eq-filter-col{display:none!important;}
 export default function MarkaHubScripts() {
   const v = SHOP_ASSET_V;
   const ecomV = ECOM_ASSET_V;
-  const markaV = `${v}&m=20261217-bykitchen-brand`;
+  const markaV = `${v}&m=20261217-catalog-ssr`;
   return (
     <>
       <style id="eq-marka-hub-page-css">{MARKA_HUB_CSS}</style>
