@@ -129,6 +129,8 @@ export function urbanBarToPdpSsr(
     image: productHeroImage(product, origin),
     sku: product.code || slug,
     priceTry: priceTry > 0 ? priceTry : undefined,
+    specs: [],
+    faq: [],
   };
 }
 

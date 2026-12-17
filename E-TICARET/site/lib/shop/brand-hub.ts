@@ -192,6 +192,13 @@ export const BRAND_HUB_META: Record<string, BrandHubMeta> = {
     facet: "Electrolux",
     sameAs: ["https://www.electroluxprofessional.com/tr/"],
   },
+  "by-kitchen": {
+    displayName: "By Kitchen",
+    description:
+      "By Kitchen hazırlık ekipmanları Equsto vitrininde. DM-10, DM-20 ve DM-30 planet mikserler; kazan hacmi, un kapasitesi, hız kademesi ve güncel fiyat ürün sayfasında.",
+    facet: "By Kitchen",
+    sameAs: ["https://bykitchen.com.tr"],
+  },
   senox: {
     displayName: "Şenox",
     description:

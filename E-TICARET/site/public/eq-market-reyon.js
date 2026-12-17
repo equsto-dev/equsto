@@ -4,7 +4,7 @@
 ;(function () {
   "use strict";
 
-  var CATALOG_V = "20261217-bykitchen-50";
+  var CATALOG_V = "20261217-dm10-cite";
 
   window.EqMarketReyon = {
     loadCatalog: function () {

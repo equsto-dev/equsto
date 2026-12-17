@@ -6,7 +6,7 @@
 ;(function () {
   "use strict";
 
-  var CATALOG_V = "20261217-bykitchen-50";
+  var CATALOG_V = "20261217-dm10-cite";
   var __fullMem = null;
   var __fullInflight = null;
   var __deptMem = Object.create(null);

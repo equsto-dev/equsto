@@ -25,8 +25,9 @@ import {
 import { extractTechnicalDetails } from "@/lib/feed-product-details";
 import { sortYikamaCatalogRows } from "@/lib/shop/yikama-plp-order";
 import { resolveShopDept } from "./category-dept";
+import { brandHubFacet } from "./brand-hub";
 import { isBarDesignShopProduct } from "@/lib/shop/bar-design-exclusive";
-import { SHOP_DEPTS, isShopDeptSlug, type ShopDeptSlug } from "@/lib/shop/depts";
+import { SHOP_DEPTS, SHOP_DEPT_SLUGS, isShopDeptSlug, type ShopDeptSlug } from "@/lib/shop/depts";
 import { decodeCatalogRowText, decodeHtmlEntities } from "@/lib/text/decode-html-entities";
 import type { Metadata } from "next";
 
@@ -67,6 +68,8 @@ function productImagePath(row: CatalogRow): string {
   return resolveCatalogImageFromRow(row);
 }
 
+export type PdpFaqItem = { q: string; a: string };
+
 export type PdpSsrPayload = {
   name: string;
   brand: string;
@@ -80,6 +83,8 @@ export type PdpSsrPayload = {
   mpn?: string;
   gtin?: string;
   priceTry?: number;
+  specs: string[];
+  faq: PdpFaqItem[];
   breadcrumbs: { name: string; href?: string }[];
 };
 
@@ -184,9 +189,11 @@ export function rowToPdpSsr(
   const brand = decodeHtmlEntities(String(row.brand || "")).trim();
   
   const productDetails = extractTechnicalDetails(row);
-  const description = decodeHtmlEntities(cleanDescription(row, productDetails, 320));
+  const description = decodeHtmlEntities(cleanDescription(row, productDetails, 1800));
   const canonical = `${origin}${prefix}/shop/${dept}/${encodeURIComponent(slug)}`;
   const priceTry = resolveMerchantPriceTry(row);
+  const specs = catalogSpecLines(row);
+  const faq = catalogFaq(row, priceTry, prefix === "/en");
   const img = productImagePath(row);
   const isEn = prefix === "/en";
 
@@ -235,18 +242,68 @@ export function rowToPdpSsr(
     sku,
     mpn,
     gtin,
+    specs,
+    faq,
     breadcrumbs,
   };
 }
 
-function shortBrandLabel(brand: string): string {
+function catalogSpecLines(row: CatalogRow): string[] {
+  const raw = Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler : [];
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const line of raw) {
+    const text = decodeHtmlEntities(String(line || "")).replace(/\s+/g, " ").trim();
+    if (!text || seen.has(text)) continue;
+    seen.add(text);
+    out.push(text);
+    if (out.length >= 24) break;
+  }
+  return out;
+}
+
+function catalogFaq(row: CatalogRow, priceTry: number, isEn: boolean): PdpFaqItem[] {
+  const raw = Array.isArray(row.faq) ? row.faq : [];
+  const out: PdpFaqItem[] = [];
+  for (const item of raw) {
+    if (!item || typeof item !== "object") continue;
+    const rec = item as Record<string, unknown>;
+    const q = decodeHtmlEntities(String(rec.q || "")).trim();
+    const a = decodeHtmlEntities(String(rec.a || "")).trim();
+    if (!q || !a) continue;
+    out.push({ q, a });
+    if (out.length >= 6) break;
+  }
+  const code = publicCatalogCode(String(row.model || row.sku || "")).trim();
+  if (!isEn && out.length && priceTry > 0 && code) {
+    const price = priceTry.toLocaleString("tr-TR", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    });
+    out.push({
+      q: `${code} fiyatı ne kadar?`,
+      a: `Equsto satış fiyatı KDV dahil ₺${price}. Fiyat katalog güncellemesiyle değişebilir; güncel tutar bu ürün sayfasındadır.`,
+    });
+  }
+  return out;
+}
+
+/** Başlıkta kullanılacak marka. "By Kitchen" gibi kısa ilk kelimede markanın tamamı kalır. */
+export function productBrandTitleLabel(brand: string): string {
   const b = brand.trim();
   if (!b) return "";
-  // "Atalay Endüstriyel Mutfak Ekipmanları" → "Atalay"
-  // "By Kitchen" ilk kelimesi başlıkta "By …" diye kalır; ekleme.
   const first = b.split(/\s+/)[0] || b;
-  if (first.length <= 2) return "";
+  if (first.length <= 2) return b.length <= 32 ? b : "";
+  // "Atalay Endüstriyel Mutfak Ekipmanları" → "Atalay"
   return first;
+}
+
+export function productDisplayName(name: string, brand: string): string {
+  const n = name.trim();
+  const label = productBrandTitleLabel(brand);
+  if (!label) return n;
+  if (n.toLocaleLowerCase("tr-TR").includes(label.toLocaleLowerCase("tr-TR"))) return n;
+  return `${label} ${n}`.trim();
 }
 
 export function buildProductMetadata(
@@ -257,14 +314,7 @@ export function buildProductMetadata(
   const indexable = opts?.indexable !== false && !isEn;
 
   // Unique titles: short brand + name; SKU always kept after truncation
-  let core = ssr.name.replace(/\.$/, "").trim();
-  const brandShort = shortBrandLabel(ssr.brand);
-  if (
-    brandShort &&
-    !core.toLocaleLowerCase("tr-TR").includes(brandShort.toLocaleLowerCase("tr-TR"))
-  ) {
-    core = `${brandShort} ${core}`;
-  }
+  let core = productDisplayName(ssr.name.replace(/\.$/, "").trim(), ssr.brand);
   const code = (ssr.sku || ssr.mpn || "").trim();
   const suffix = " | Equsto";
   // Reserve room for SKU even when it currently sits inside the long name
@@ -354,15 +404,27 @@ export function buildProductJsonLd(ssr: PdpSsrPayload, originalRow?: Record<stri
 
   const breadcrumbs = buildBreadcrumbsFromKategoriYolu(originalRow, ssr, origin);
 
+  const additionalProperty = (ssr.specs || [])
+    .map((line) => {
+      const idx = line.indexOf(":");
+      if (idx <= 0 || idx > 48) return null;
+      const name = line.slice(0, idx).trim();
+      const value = line.slice(idx + 1).trim();
+      if (!name || !value) return null;
+      return { "@type": "PropertyValue", name, value };
+    })
+    .filter(Boolean);
+
   const productGraph: Record<string, unknown> = {
     "@type": "Product",
-    name: ssr.name,
+    name: productDisplayName(ssr.name, ssr.brand),
     description: ssr.description,
     image: imageUrls,
     sku: ssr.sku || ssr.slug,
     ...(ssr.mpn ? { mpn: ssr.mpn } : {}),
     ...(ssr.gtin ? { gtin: ssr.gtin } : {}),
     brand: { "@type": "Brand", name: ssr.brand || "Equsto" },
+    ...(additionalProperty.length ? { additionalProperty } : {}),
   };
 
   if (priceValue) {
@@ -376,15 +438,29 @@ export function buildProductJsonLd(ssr: PdpSsrPayload, originalRow?: Record<stri
     };
   }
 
+  const graph: Record<string, unknown>[] = [
+    productGraph,
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: breadcrumbs,
+    },
+  ];
+
+  if ((ssr.faq || []).length && !ssr.canonical.includes("/en/")) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${ssr.canonical}#faq`,
+      mainEntity: ssr.faq.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    });
+  }
+
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      productGraph,
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: breadcrumbs,
-      },
-    ],
+    "@graph": graph,
   };
 }
 
@@ -505,6 +581,47 @@ export async function getDeptCrawlLinks(
     });
   }
 
+  return out;
+}
+
+function brandSlugKey(value: string): string {
+  return slugifyTr(value);
+}
+
+/** Marka hub — JS grid yüklenmeden ürün URL'leri. */
+export async function getBrandCrawlLinks(
+  brandSlug: string,
+  limit = 180,
+  langPrefix: "" | "/en" = "",
+): Promise<{ href: string; label: string }[]> {
+  const want = brandSlugKey(brandSlug);
+  if (!want) return [];
+  const facet = brandSlugKey(brandHubFacet(brandSlug));
+  const out: { href: string; label: string }[] = [];
+  const seen = new Set<string>();
+
+  for (const dept of SHOP_DEPT_SLUGS) {
+    if (out.length >= limit) break;
+    const rows = await loadDeptCatalogRows(dept);
+    for (const row of rows) {
+      if (out.length >= limit) break;
+      if (!row || !isIndexableProductRow(row)) continue;
+      const rowDept = resolveShopDept(row);
+      if (!rowDept || !isShopDeptSlug(rowDept)) continue;
+      const brandKey = brandSlugKey(String(row.brand || ""));
+      const matches =
+        brandKey === want ||
+        brandKey === facet ||
+        (facet.length >= 4 && brandKey.startsWith(`${facet}-`));
+      if (!matches) continue;
+      const slug = catalogUrlSlug(row);
+      const href = `${langPrefix}/shop/${rowDept}/${encodeURIComponent(slug)}`;
+      if (!slug || seen.has(href)) continue;
+      seen.add(href);
+      const name = String(row.name || "").trim();
+      out.push({ href, label: feedTitle(row) || name });
+    }
+  }
   return out;
 }
 
