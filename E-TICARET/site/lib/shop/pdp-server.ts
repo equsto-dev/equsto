@@ -351,6 +351,127 @@ function olcuSpecLines(row: CatalogRow): string[] {
   return out;
 }
 
+const CATALOG_DIMENSION_LABEL =
+  /^(ölçü|olcu|ebat|ebatlar|ebatları|ebatlari|ölçüler|olculer|ölçüleri|olculeri|ürün ölçüleri|urun olculeri|ürün ölçüsü|urun olcusu|dış ölçü|dış ölçüler|dis olcu|dis olculer)(?:\s|\(|$)/i;
+const CATALOG_POWER_LABEL = /(?:^|[\s/(-])(güç|guc|gücü|gucu)(?:$|[\s/(:)])/i;
+const CATALOG_CAPACITY_LABEL = /kapasite|hacim|kazan/i;
+const CATALOG_TEXT_SOURCES = ["specs", "aciklama", "description", "ozti_web_description", "inoksan_shop_description"] as const;
+
+function catalogLabelOf(line: string): string {
+  const idx = line.indexOf(":");
+  if (idx <= 0 || idx > 48) return "";
+  return line.slice(0, idx).trim();
+}
+
+function catalogHasDimensionFact(row: CatalogRow, specs: string[]): boolean {
+  return Boolean(catalogPageDimension(row, specs));
+}
+
+function catalogHasPowerFact(specs: string[]): boolean {
+  return specs.some((line) => CATALOG_POWER_LABEL.test(catalogLabelOf(line)));
+}
+
+function catalogHasCapacityFact(specs: string[]): boolean {
+  return specs.some((line) => CATALOG_CAPACITY_LABEL.test(catalogLabelOf(line)));
+}
+
+/** Teknik listede olmayan ölçü, kapasite ve güç satırını katalog metninden alır. */
+function appendMissingCatalogFacts(row: CatalogRow, out: string[], seen: Set<string>, name: string, brand: string): void {
+  if (catalogHasDimensionFact(row, out) && catalogHasCapacityFact(out) && catalogHasPowerFact(out)) return;
+  for (const key of CATALOG_TEXT_SOURCES) {
+    for (const line of specLinesFromText(row[key], name, brand)) {
+      const label = catalogLabelOf(line);
+      if (!label) continue;
+      const dimension = CATALOG_DIMENSION_LABEL.test(label);
+      const capacity = CATALOG_CAPACITY_LABEL.test(label);
+      const power = CATALOG_POWER_LABEL.test(label);
+      if (!dimension && !capacity && !power) continue;
+      if (dimension && catalogHasDimensionFact(row, out)) continue;
+      if (capacity && catalogHasCapacityFact(out)) continue;
+      if (power && catalogHasPowerFact(out)) continue;
+      const pageDimension = normalizeCatalogText(row.olcu_etiket);
+      if (dimension && pageDimension && !dimensionNumbersMatch(line, pageDimension)) continue;
+      pushSpecLine(out, seen, line);
+      if (out.length >= 24) return;
+    }
+  }
+}
+
+const CATALOG_DIM_TRIPLE =
+  /(\d+(?:[.,]\d+)?)\s*[x×*]\s*(\d+(?:[.,]\d+)?)\s*[x×*]\s*(\d+(?:[.,]\d+)?)\s*(mm|cm)\b/i;
+const CATALOG_DIM_REJECT = /buz|küp|kup|iç ölçü|ic olcu|plaka|paket|ambalaj|basket|sepet|tepsi|disk|filtre|\braf\b/;
+
+function catalogDimTriple(text: string): { key: string; label: string } | null {
+  const match = text.match(CATALOG_DIM_TRIPLE);
+  if (!match) return null;
+  const unit = match[4].toLocaleLowerCase("tr-TR");
+  return {
+    key: [match[1], match[2], match[3], unit].map((part) => part.replace(",", ".")).join("x"),
+    label: `${match[1]} × ${match[2]} × ${match[3]} ${unit}`,
+  };
+}
+
+/** Uzun katalog paragrafındaki Kapasite ve Güç etiketlerini, satır olarak yoksa alır. */
+function appendInlineCatalogFacts(row: CatalogRow, out: string[], seen: Set<string>): void {
+  const sources = [
+    Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler.join("\n") : "",
+    ...CATALOG_TEXT_SOURCES.map((key) => String(row[key] || "")),
+  ];
+  const patterns: { missing: () => boolean; re: RegExp; label: string }[] = [
+    { missing: () => !catalogHasCapacityFact(out), re: /(?:^|[\s•])(kapasite)\s*:\s*([^\n•]{1,32})/i, label: "Kapasite" },
+    { missing: () => !catalogHasPowerFact(out), re: /(?:^|[\s•])(güç|guc)\s*:\s*([^\n•]{1,32})/i, label: "Güç" },
+  ];
+  for (const pattern of patterns) {
+    if (!pattern.missing()) continue;
+    for (const source of sources) {
+      const text = normalizeCatalogText(source);
+      const match = text.match(pattern.re);
+      if (!match) continue;
+      const value = match[2]
+        .replace(/\s+/g, " ")
+        .split(/\s+(?=\p{L}{3,}[^:]{0,24}:)/u)[0]
+        .trim();
+      if (!value || value.length > 24 || /^(yok|-)$/i.test(value)) continue;
+      pushSpecLine(out, seen, `${pattern.label}: ${value}`);
+      break;
+    }
+  }
+}
+
+/** Tek bir dış ölçü kalıbı varsa alır. Buz, iç ölçü, plaka, paket ve çelişen ölçüler alınmaz. */
+function catalogEmbeddedDimension(row: CatalogRow): string {
+  const sources = [
+    Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler.join("\n") : "",
+    ...CATALOG_TEXT_SOURCES.map((key) => row[key]),
+  ];
+  const found = new Map<string, string>();
+  const blocked = new Set<string>();
+  for (const source of sources) {
+    const text = String(source || "");
+    if (!text) continue;
+    for (const rawLine of text.split(/\r?\n|•/)) {
+      const line = normalizeCatalogText(rawLine);
+      if (!line) continue;
+      const low = line.toLocaleLowerCase("tr-TR");
+      const labeled = low.match(/ürün ölçü(?:sü|leri)?\s*:\s*(.{0,48})/i);
+      const triple = catalogDimTriple(labeled ? labeled[1] : line);
+      if (!triple) continue;
+      if (!labeled && CATALOG_DIM_REJECT.test(low)) {
+        blocked.add(triple.key);
+        continue;
+      }
+      if (labeled && CATALOG_DIM_REJECT.test(triple.label.toLocaleLowerCase("tr-TR"))) {
+        blocked.add(triple.key);
+        continue;
+      }
+      if (!found.has(triple.key)) found.set(triple.key, triple.label);
+    }
+  }
+  for (const key of blocked) found.delete(key);
+  if (found.size !== 1) return "";
+  return [...found.values()][0] || "";
+}
+
 function catalogSpecLines(row: CatalogRow): string[] {
   const name = normalizeCatalogText(row.name);
   const brand = normalizeCatalogText(row.brand);
@@ -380,13 +501,19 @@ function catalogSpecLines(row: CatalogRow): string[] {
       if (out.length) break;
     }
   }
+  appendMissingCatalogFacts(row, out, seen, name, brand);
+  appendInlineCatalogFacts(row, out, seen);
   const blob = out.join(" ").toLocaleLowerCase("tr-TR");
-  const hasDimensionLine = out.some((line) => /^(ölçü|olcu|ebat|ölçüler|olculer)(?:\s|\(|:|$)/i.test(line));
+  const hasDimensionLine = out.some((line) => CATALOG_DIMENSION_LABEL.test(catalogLabelOf(line) || line));
   for (const line of olcuSpecLines(row)) {
     if (hasDimensionLine && /^(uzunluk|genişlik|derinlik|yükseklik):/i.test(line)) continue;
     const value = line.split(":")[1]?.trim().split(" ")[0] || "";
     if (value && blob.includes(value.toLocaleLowerCase("tr-TR"))) continue;
     pushSpecLine(out, seen, line);
+  }
+  if (!catalogHasDimensionFact(row, out)) {
+    const embedded = catalogEmbeddedDimension(row);
+    if (embedded) pushSpecLine(out, seen, `Ölçü: ${embedded}`);
   }
   return out;
 }
@@ -424,7 +551,7 @@ function specValue(specs: string[], labelRe: RegExp): string {
 }
 
 function catalogDimensionAnswer(specs: string[]): string {
-  const direct = specValue(specs, /^(ölçü|olcu|ebat|ölçüler|olculer|dış ölçü)(?:\s|\(|$)/i);
+  const direct = specValue(specs, CATALOG_DIMENSION_LABEL);
   if (direct) return direct;
   const parts: string[] = [];
   const add = (label: string, re: RegExp) => {
@@ -471,7 +598,7 @@ function catalogAnswerLead(
   if (dimension) bits.push(`Ölçü: ${dimension}`);
   const capacity = catalogLabeledFact(specs, /kapasite|hacim|kazan/i);
   if (capacity) bits.push(capacity);
-  const power = catalogLabeledFact(specs, /^(güç|guc|elektrik gücü|elektrik gucu)(?:\s|\(|$)/i);
+  const power = catalogLabeledFact(specs, CATALOG_POWER_LABEL);
   if (power) bits.push(power);
   if (priceTry > 0) bits.push(`Equsto satış fiyatı KDV dahil ₺${catalogPriceText(priceTry)}`);
   if (bits.length < 2 && !specs.length && !code) return "";
@@ -547,7 +674,7 @@ function catalogFaq(
     if (capacity) {
       out.push({ q: `${subject} kapasitesi nedir?`, a: `${capacity}.` });
     }
-    const power = catalogLabeledFact(specs, /^(güç|guc|elektrik gücü|elektrik gucu)(?:\s|\(|$)/i);
+    const power = catalogLabeledFact(specs, CATALOG_POWER_LABEL);
     if (power) {
       out.push({ q: `${subject} gücü nedir?`, a: `${power}.` });
     }
