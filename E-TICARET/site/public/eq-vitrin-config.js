@@ -209,10 +209,12 @@
   }
 
   function loadOnce() {
-    // /data/homepage-vitrin.json yayında yok (404) — ağ isteği yapmadan varsayılan yapılandırma.
-    return Promise.reject(new Error('no-static-config'))
+    return fetchJson(DEFAULT_JSON)
+      .catch(function () {
+        return { version: '1.0', layout: {} };
+      })
       .then(function (fileCfg) {
-        var cfg = fileCfg;
+        var cfg = fileCfg && typeof fileCfg === 'object' ? fileCfg : { version: '1.0', layout: {} };
         state.source = 'file';
         var base = apiBase();
         if (!base) {
@@ -386,9 +388,11 @@
     }
     var newRail = document.querySelector('.eq-home-cm-mutbex > .eq-mx-o-6');
     if (newRail) {
-      var showNew = L.showHomeNewRail !== false;
-      newRail.hidden = !showNew;
-      newRail.style.display = showNew ? '' : 'none';
+      /* Ürün kartları eq-home-mutbex fillHomeNewRail ile gelince açılır; boş gri kutu göstermeyelim. */
+      if (L.showHomeNewRail === false) {
+        newRail.hidden = true;
+        newRail.style.display = 'none';
+      }
     }
     var twinCta = document.querySelector('.eq-home-cm-mutbex > .eq-cm-twin-wrap.eq-mx-o-8');
     if (twinCta) {

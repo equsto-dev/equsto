@@ -44,8 +44,9 @@ export const HOME_SCRIPTS = [
   `/eq-dept-tips.js?v=${v}&m=20260924-kahve-filtre`,
   `/pfos-rule-engine.js`,
   `/eq-product-compare.js`,
-  `/eq-vitrin-config.js?v=${v}`,
-  `/eq-home-mutbex.js?v=${ecomV}&m=20261111-quote-wa-cta`,
+  `/eq-vitrin-config.js?v=${v}&m=20261217-home-yeni`,
+  `/eq-shop-catalog-bootstrap.js?v=${ecomV}&m=20261217-home-yeni`,
+  `/eq-home-mutbex.js?v=${ecomV}&m=20261217-home-yeni`,
   `/eq-product-card-tint.js?v=${v}`,
   `/eq-analytics.js`,
 ];
