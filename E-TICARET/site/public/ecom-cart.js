@@ -3293,8 +3293,8 @@
       }).then(function (r) {
         return r.json().then(function (j) { return { ok: r.ok, j: j }; });
       }).then(function (res) {
-        if (btn) { btn.disabled = false; btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.order', 'Sipariş talebi'); }
         if (!res.ok || !(res.j && res.j.success)) {
+          if (btn) { btn.disabled = false; btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.order', 'Sipariş talebi'); }
           var msg = (res.j && (res.j.error || res.j.message)) || ('HTTP hata');
           toast(__cartT('cart.order_failed', 'Sipariş gönderilemedi: ') + msg);
           return;
@@ -3309,10 +3309,17 @@
             });
           }
         } catch (_) {}
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = __cartT('cart.order_received', 'Sipariş alındı') + (no ? ' (' + no + ')' : '');
+          delete btn.dataset.eqHavaleAck;
+        }
         toast(__cartT('cart.order_received', 'Sipariş alındı') + (no ? ' (' + no + ')' : ''));
-        clearCheckoutRequestId();
-        clearAll();
-        dismissCartUi();
+        /* istek_id sepet temizlenene kadar kalsın; ikinci tık aynı siparişi döner */
+        return Promise.resolve(clearAll()).then(function (cleared) {
+          if (cleared) clearCheckoutRequestId();
+          dismissCartUi();
+        });
       }).catch(function (e) {
         if (btn) { btn.disabled = false; btn.textContent = document.getElementById('equsto-checkout-place') ? placeButtonLabel() : __cartT('cart.order', 'Sipariş talebi'); }
         var em = e && e.message ? e.message : String(e);

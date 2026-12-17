@@ -13,6 +13,7 @@ import {
   isSiparisDurum,
   siparisToAdmin,
 } from "@/lib/siparis";
+import { createOrReuseHavaleSiparis } from "@/lib/odeme/havale-siparis";
 import { checkRateLimit, clientIpFromRequest } from "@/lib/rate-limit";
 import { withKalemUrunLinks } from "@/lib/isletme/resolve-urun-href";
 import { sameSiteBrowserError } from "@/lib/same-site";
@@ -105,6 +106,16 @@ export async function POST(req: NextRequest, ctx: Ctx) {
   try {
     const { assertWebCheckout } = await import("@/lib/odeme/checkout-guard");
     body = assertWebCheckout(body);
+    const kaynak = String(body.kaynak || "");
+    const webHavale = kaynak.startsWith("web-sepet") && body.odeme_yontemi !== "kart";
+    if (webHavale) {
+      const { siparis, reused } = await createOrReuseHavaleSiparis(body);
+      const kupon = String(body.kupon_kod ?? "").trim();
+      if (kupon && !reused) {
+        await incrementKuponUsage(kupon).catch(() => {});
+      }
+      return adminOk({ data: siparis, reused }, reused ? 200 : 201);
+    }
     const row = await createSiparis(body);
     const kupon = String(body.kupon_kod ?? "").trim();
     if (kupon) {
