@@ -213,8 +213,8 @@ export function rowToPdpSsr(
   const canonical = `${origin}${prefix}/shop/${dept}/${encodeURIComponent(slug)}`;
   const priceTry = resolveMerchantPriceTry(row);
   const specs = catalogSpecLines(row);
-  const description = catalogPdpDescription(row, rawName, brand, specs);
-  const faq = catalogFaq(row, priceTry, prefix === "/en");
+  const description = catalogPdpDescription(row, rawName, brand, specs, priceTry, prefix === "/en");
+  const faq = catalogFaq(row, priceTry, prefix === "/en", specs);
   const img = productImagePath(row);
   const isEn = prefix === "/en";
 
@@ -357,10 +357,20 @@ function catalogSpecLines(row: CatalogRow): string[] {
   const out: string[] = [];
   const seen = new Set<string>();
   const teknik = Array.isArray(row.teknik_ozellikler) ? row.teknik_ozellikler : [];
+  const pageDimension = normalizeCatalogText(row.olcu_etiket);
   for (const line of teknik) {
-    pushSpecLine(out, seen, cleanCatalogSpecLine(line, name, brand));
+    const cleaned = cleanCatalogSpecLine(line, name, brand);
+    if (
+      pageDimension &&
+      /^(ölçü|olcu|ebat)(?:\s|\(|:|$)/i.test(cleaned) &&
+      !dimensionNumbersMatch(cleaned, pageDimension)
+    ) {
+      continue;
+    }
+    pushSpecLine(out, seen, cleaned);
     if (out.length >= 24) return out;
   }
+  if (pageDimension) pushSpecLine(out, seen, `Ölçü: ${pageDimension}`);
   if (!out.length) {
     for (const source of [row.specs, row.aciklama, row.description]) {
       for (const line of specLinesFromText(source, name, brand)) {
@@ -371,7 +381,9 @@ function catalogSpecLines(row: CatalogRow): string[] {
     }
   }
   const blob = out.join(" ").toLocaleLowerCase("tr-TR");
+  const hasDimensionLine = out.some((line) => /^(ölçü|olcu|ebat|ölçüler|olculer)(?:\s|\(|:|$)/i.test(line));
   for (const line of olcuSpecLines(row)) {
+    if (hasDimensionLine && /^(uzunluk|genişlik|derinlik|yükseklik):/i.test(line)) continue;
     const value = line.split(":")[1]?.trim().split(" ")[0] || "";
     if (value && blob.includes(value.toLocaleLowerCase("tr-TR"))) continue;
     pushSpecLine(out, seen, line);
@@ -379,11 +391,100 @@ function catalogSpecLines(row: CatalogRow): string[] {
   return out;
 }
 
+function dimensionNumbersMatch(line: string, label: string): boolean {
+  const nums = (text: string) =>
+    (text.match(/\d+(?:[.,]\d+)?/g) || []).map((n) => n.replace(",", "."));
+  const want = nums(label);
+  const got = nums(line);
+  return want.length > 0 && want.every((n) => got.includes(n));
+}
+
+function catalogPageDimension(row: CatalogRow, specs: string[]): string {
+  const label = normalizeCatalogText(row.olcu_etiket);
+  if (label) return label;
+  return catalogDimensionAnswer(specs);
+}
+
+function catalogPriceText(priceTry: number): string {
+  return priceTry.toLocaleString("tr-TR", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+}
+
+function specValue(specs: string[], labelRe: RegExp): string {
+  for (const line of specs) {
+    const idx = line.indexOf(":");
+    if (idx <= 0 || idx > 48) continue;
+    const label = line.slice(0, idx).trim();
+    const value = line.slice(idx + 1).trim();
+    if (value && labelRe.test(label)) return value;
+  }
+  return "";
+}
+
+function catalogDimensionAnswer(specs: string[]): string {
+  const direct = specValue(specs, /^(ölçü|olcu|ebat|ölçüler|olculer|dış ölçü)(?:\s|\(|$)/i);
+  if (direct) return direct;
+  const parts: string[] = [];
+  const add = (label: string, re: RegExp) => {
+    const value = specValue(specs, re);
+    if (value) parts.push(`${label} ${value}`);
+  };
+  add("uzunluk", /^uzunluk(?:\s|\(|$)/i);
+  add("genişlik", /^(genişlik|genislik)(?:\s|\(|$)/i);
+  add("derinlik", /^derinlik(?:\s|\(|$)/i);
+  add("yükseklik", /^(yükseklik|yukseklik)(?:\s|\(|$)/i);
+  return parts.join(", ");
+}
+
+function catalogLabeledFact(specs: string[], labelRe: RegExp): string {
+  for (const line of specs) {
+    const idx = line.indexOf(":");
+    if (idx <= 0 || idx > 48) continue;
+    const label = line.slice(0, idx).trim();
+    const value = line.slice(idx + 1).trim();
+    if (value && labelRe.test(label)) return `${label}: ${value}`;
+  }
+  return "";
+}
+
+function catalogSubjectCode(row: CatalogRow): string {
+  const sku = publicCatalogCode(String(row.sku || "")).trim();
+  if (sku) return sku;
+  return publicCatalogCode(String(row.model || "")).trim();
+}
+
+function catalogAnswerLead(
+  row: CatalogRow,
+  name: string,
+  brand: string,
+  specs: string[],
+  priceTry: number,
+): string {
+  const code = catalogSubjectCode(row);
+  const bits = [productDisplayName(name, brand)];
+  if (code && !bits[0].toLocaleLowerCase("tr-TR").includes(code.toLocaleLowerCase("tr-TR"))) {
+    bits.push(`Model ${code}`);
+  }
+  const dimension = catalogPageDimension(row, specs);
+  if (dimension) bits.push(`Ölçü: ${dimension}`);
+  const capacity = catalogLabeledFact(specs, /kapasite|hacim|kazan/i);
+  if (capacity) bits.push(capacity);
+  const power = catalogLabeledFact(specs, /^(güç|guc|elektrik gücü|elektrik gucu)(?:\s|\(|$)/i);
+  if (power) bits.push(power);
+  if (priceTry > 0) bits.push(`Equsto satış fiyatı KDV dahil ₺${catalogPriceText(priceTry)}`);
+  if (bits.length < 2 && !specs.length && !code) return "";
+  return `${bits.join(". ")}.`.slice(0, 420);
+}
+
 function catalogPdpDescription(
   row: CatalogRow,
   name: string,
   brand: string,
   specs: string[],
+  priceTry: number,
+  isEn: boolean,
 ): string {
   const sources = [
     row.ozti_web_description,
@@ -392,18 +493,29 @@ function catalogPdpDescription(
     row.aciklama,
     row.specs,
   ];
+  let body = "";
   for (const source of sources) {
     const text = normalizeCatalogText(source).replace(/\s+/g, " ").trim();
     if (text.length < 40) continue;
     if (isJunkCatalogLine(text, name, brand)) continue;
     if (/^:\s*/.test(text) || /\s:\s/.test(text)) continue;
-    return text.slice(0, 1800);
+    body = text.slice(0, 1800);
+    break;
   }
-  const bits = [name, brand, ...specs].filter(Boolean);
-  return bits.join(". ").slice(0, 1800);
+  if (!body) body = [name, brand, ...specs].filter(Boolean).join(". ").slice(0, 1800);
+  if (isEn) return body;
+  const lead = catalogAnswerLead(row, name, brand, specs, priceTry);
+  if (!lead) return body;
+  if (body.toLocaleLowerCase("tr-TR").startsWith(lead.toLocaleLowerCase("tr-TR"))) return body;
+  return `${lead} ${body}`.slice(0, 1800);
 }
 
-function catalogFaq(row: CatalogRow, priceTry: number, isEn: boolean): PdpFaqItem[] {
+function catalogFaq(
+  row: CatalogRow,
+  priceTry: number,
+  isEn: boolean,
+  specs: string[],
+): PdpFaqItem[] {
   const raw = Array.isArray(row.faq) ? row.faq : [];
   const out: PdpFaqItem[] = [];
   for (const item of raw) {
@@ -415,18 +527,39 @@ function catalogFaq(row: CatalogRow, priceTry: number, isEn: boolean): PdpFaqIte
     out.push({ q, a });
     if (out.length >= 6) break;
   }
-  const code = publicCatalogCode(String(row.model || row.sku || "")).trim();
-  if (!isEn && out.length && priceTry > 0 && code) {
-    const price = priceTry.toLocaleString("tr-TR", {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2,
-    });
-    out.push({
-      q: `${code} fiyatı ne kadar?`,
-      a: `Equsto satış fiyatı KDV dahil ₺${price}. Fiyat katalog güncellemesiyle değişebilir; güncel tutar bu ürün sayfasındadır.`,
+  const code = catalogSubjectCode(row);
+  const name = decodeHtmlEntities(String(row.name || "")).trim();
+  const brand = decodeHtmlEntities(String(row.brand || "")).trim();
+  const subject = code || productDisplayName(name, brand);
+  if (!isEn && !out.length && subject) {
+    const lead = catalogAnswerLead(row, name, brand, specs, 0);
+    if (lead) {
+      out.push({
+        q: `${productDisplayName(name, brand)} nedir?`,
+        a: lead,
+      });
+    }
+    const dimension = catalogPageDimension(row, specs);
+    if (dimension) {
+      out.push({ q: `${subject} ölçüleri nedir?`, a: `Katalog ölçüsü: ${dimension}.` });
+    }
+    const capacity = catalogLabeledFact(specs, /kapasite|hacim|kazan/i);
+    if (capacity) {
+      out.push({ q: `${subject} kapasitesi nedir?`, a: `${capacity}.` });
+    }
+    const power = catalogLabeledFact(specs, /^(güç|guc|elektrik gücü|elektrik gucu)(?:\s|\(|$)/i);
+    if (power) {
+      out.push({ q: `${subject} gücü nedir?`, a: `${power}.` });
+    }
+  }
+  const limited = out.slice(0, 5);
+  if (!isEn && priceTry > 0 && subject && (limited.length || brand || code)) {
+    limited.push({
+      q: `${subject} fiyatı ne kadar?`,
+      a: `Equsto satış fiyatı KDV dahil ₺${catalogPriceText(priceTry)}. Fiyat katalog güncellemesiyle değişebilir; güncel tutar bu ürün sayfasındadır.`,
     });
   }
-  return out;
+  return limited;
 }
 
 /** Başlıkta kullanılacak marka. "By Kitchen" gibi kısa ilk kelimede markanın tamamı kalır. */
