@@ -7,6 +7,8 @@ type ProductSsr = {
   image?: string;
   priceTry?: number;
   priceLabel?: string;
+  specs?: string[];
+  faq?: { q: string; a: string }[];
   breadcrumbs?: { name: string; href?: string }[];
 };
 
@@ -60,18 +62,29 @@ const SKELETON_HTML =
 function mainHtml(ssr: ProductSsr | null | undefined): string {
   let article = "";
   if (ssr) {
-    const brandFirst = ssr.brand.trim().split(/\s+/)[0] || "";
+    const brand = ssr.brand.trim();
     const title =
-      ssr.brand &&
-      brandFirst.length > 2 &&
-      !ssr.name.toLowerCase().includes(ssr.brand.toLowerCase())
-        ? `${ssr.brand} ${ssr.name}`
+      brand && !ssr.name.toLocaleLowerCase("tr-TR").includes(brand.toLocaleLowerCase("tr-TR"))
+        ? `${brand} ${ssr.name}`
         : ssr.name;
+    const specs = (ssr.specs || []).filter(Boolean);
+    const faq = (ssr.faq || []).filter((item) => item?.q && item?.a);
     article =
       '<article class="eq-product-seo-only">' +
       `<h1>${escHtml(title)}</h1>` +
-      (ssr.brand ? `<p>${escHtml(ssr.brand)}</p>` : "") +
+      (brand ? `<p>${escHtml(brand)}</p>` : "") +
       `<p>${escHtml(ssr.description)}</p>` +
+      (specs.length
+        ? "<h2>Teknik özellikler</h2><ul>" +
+          specs.map((line) => `<li>${escHtml(line)}</li>`).join("") +
+          "</ul>"
+        : "") +
+      (faq.length
+        ? "<h2>Sık sorulan sorular</h2>" +
+          faq
+            .map((item) => `<h3>${escHtml(item.q)}</h3><p>${escHtml(item.a)}</p>`)
+            .join("")
+        : "") +
       (ssr.priceLabel ? `<p>${escHtml(ssr.priceLabel)}</p>` : "") +
       (ssr.priceTry
         ? `<p>₺${escHtml(ssr.priceTry.toLocaleString("tr-TR", { minimumFractionDigits: 2 }))} TL</p>`

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BrandPlpCrawlLinks from "@/components/shop/BrandPlpCrawlLinks";
 import BrandHubJsonLd from "@/components/seo/BrandHubJsonLd";
 import MarkaHubScripts from "@/components/vitrin/MarkaHubScripts";
 import VitrinShell from "@/components/vitrin/VitrinShell";
@@ -18,6 +19,7 @@ body.eq-marka-plp-shop .eq-cat-hero h1{font-size:20px;}
 body.eq-marka-plp-shop .eq-filter-sec--marka-facets{padding:0;border-bottom:none;}
 body.eq-marka-plp-shop #eq-marka-plp-facets .eq-cm-facet{border-bottom:1px solid var(--eq-border-soft);}
 body.eq-marka-plp-shop #eq-marka-plp-facets .eq-cm-selected{margin:0 0 8px;}
+.eq-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 @media (max-width:768px){
   body.eq-marka-plp .body{flex-direction:column;}
   body.eq-marka-plp .eq-filter-col.eq-refine-amazon{
@@ -164,6 +166,7 @@ export async function MarkaSlugPageInner({
           </div>
         </div>
       </VitrinShell>
+      <BrandPlpCrawlLinks slug={slug} lang={lang} />
       <MarkaHubScripts />
     </>
   );

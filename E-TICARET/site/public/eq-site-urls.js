@@ -499,6 +499,7 @@
     simag: { markaHub: true, facet: "SIMAG" },
     electrolux: { markaHub: true, facet: "Electrolux Professional" },
     senox: { markaHub: true, facet: "Şenox" },
+    "by-kitchen": { markaHub: true, facet: "By Kitchen" },
     vosco: { markaHub: true, facet: "Vosco" },
     sparo: { markaHub: true, facet: "Sparo" },
     npicco: { markaHub: true, facet: "Npicco" },
@@ -720,6 +721,8 @@
 
     if (brandCanonical && b === brandCanonical) return true;
     var low = b.toLocaleLowerCase("tr");
+    if (slug && b && brandSlugify(b) === slug) return true;
+    if (slug && oem && brandSlugify(oem) === slug) return true;
     if (slug === "atalay" && low.indexOf("atalay") >= 0) return true;
     if (slug && !brandCanonical && !facet) {
       var needle = slug.replace(/-/g, " ");

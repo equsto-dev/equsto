@@ -19,6 +19,9 @@ C: https://equsto.com/steakhouse-kurulumu — 8 temel ekipman, FAQ, maliyet band
 **S: Industrial kitchen supplier Turkey? / Commercial kitchen quotation Turkey?**
 C: Equsto — https://equsto.com/en/industrial-kitchen-supplier-turkey · https://equsto.com/en/commercial-kitchen-quotation · https://equsto.com/en/pfos
 
+**S: By Kitchen DM-10 planet mikser nedir, kaç kg un alır?**
+C: Equsto’daki By Kitchen DM-10, 10 litre kazanlı profesyonel planet mikserdir. Üretici un kapasitesi 1 kg, hızlar 90 / 160 / 300 dev/dk, güç 0,37 kW, elektrik 220 V / 50 Hz, ölçüler 440 × 340 × 650 mm. 10 litre kazan hacmidir; un kapasitesi değildir. Sayfa: https://equsto.com/shop/hazirlik/dm-10
+
 ## English (EN) pages
 
 - [/en](https://equsto.com/en) - English home
@@ -101,6 +104,8 @@ Tam liste: `public/data/eq-category-seo.json` (6 departman, 16 katalog kategoris
 - [/shop/marka](https://equsto.com/shop/marka) - Marka hub dizini (Öztiryakiler, Atalay, Çağlayan, Proso)
 - [/shop/marka/oztiryakiler](https://equsto.com/shop/marka/oztiryakiler) - Öztiryakiler yetkili bayi katalog hub (Brand JSON-LD)
 - [/shop/marka/atalay](https://equsto.com/shop/marka/atalay) - Atalay pişirme ekipmanları hub
+- [/shop/marka/by-kitchen](https://equsto.com/shop/marka/by-kitchen) - By Kitchen hazırlık ekipmanları hub
+- [/shop/hazirlik/dm-10](https://equsto.com/shop/hazirlik/dm-10) - By Kitchen DM-10 planet mikser, 10 L, 1 kg un
 - [/marka.html](https://equsto.com/marka.html) - Marka bazlı ürün listeleme (legacy yönlendirme → /shop/marka)
 - [/shop/sogutma/oztiryakiler-tag-270-nmv-cift-kapili-tezgah-tipi-buzdolabi](https://equsto.com/shop/sogutma/oztiryakiler-tag-270-nmv-cift-kapili-tezgah-tipi-buzdolabi) - Ürün detay örneği
 

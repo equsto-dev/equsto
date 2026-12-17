@@ -114445,10 +114445,10 @@
     "equsto_kod": "EQ-BYKITCHEN.DM.10",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Planet Mikser DM-10",
-    "sku": "DM.10",
-    "model": "DM.10",
-    "marka_urun_kodu": "DM.10",
+    "name": "DM-10 Planet Mikser, 10 L",
+    "sku": "DM-10",
+    "model": "DM-10",
+    "marka_urun_kodu": "DM-10",
     "price": "₺36.700,00 KDV dahil",
     "fiyat_tl": 36700,
     "fiyat_kilit": true,
@@ -114456,7 +114456,7 @@
       "images/catalog/bykitchen/dm-10.jpg"
     ],
     "image": "images/catalog/bykitchen/dm-10.jpg",
-    "specs": "Planet Mikser DM-10\n\nPlanet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 2 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza ekmek ve makarna hamuru)\n0,37 kw- 220V, 50Hz\n440 × 340 × 650 mm 60\n10 lt\n\nÜrün kodu: DM-10\nFiyat (KDV dahil): ₺36.700,00",
+    "specs": "DM-10 Planet Mikser, 10 L\n\nBy Kitchen DM-10, 10 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 10 litredir. Üretici un kapasitesi 1 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 90 / 160 / 300 dev/dk'dır.\nMotor gücü 0,37 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 440 × 340 × 650 mm'dir. Ağırlık 60 kg'dır.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 2 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-10 kaç kg un alır? Üretici bilgisine göre 1 kg un. 10 litre, kazanın hacmidir.\nDM-10 hangi hızlarda çalışır? 90 / 160 / 300 dev/dk.\nDM-10 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.\n\nÜrün kodu: DM-10\nFiyat (KDV dahil): ₺36.700,00 KDV dahil",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1090,
@@ -114465,45 +114465,74 @@
     "bykitchen_satis_oran": 0.5,
     "fiyat_havale_tl": 35966,
     "dept": "hazirlik",
-    "description": "Planet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 2 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza ekmek ve makarna hamuru)\n0,37 kw- 220V, 50Hz\n440 × 340 × 650 mm 60\n10 lt",
+    "description": "By Kitchen DM-10, 10 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 10 litredir. Üretici un kapasitesi 1 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 90 / 160 / 300 dev/dk'dır.\nMotor gücü 0,37 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 440 × 340 × 650 mm'dir. Ağırlık 60 kg'dır.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 2 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-10 kaç kg un alır? Üretici bilgisine göre 1 kg un. 10 litre, kazanın hacmidir.\nDM-10 hangi hızlarda çalışır? 90 / 160 / 300 dev/dk.\nDM-10 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.",
     "keywords": [
       "By Kitchen",
+      "DM-10",
       "DM.10",
-      "Planet Mikser DM-10"
+      "Planet Mikser DM-10",
+      "By Kitchen DM-10",
+      "10 litre planet mikser"
     ],
     "teknik_ozellikler": [
-      "Planet Mikser",
-      "Üç kademe hız ayarı vardır.",
-      "Üç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit",
-      "muhafazası ile donatılmıştır.",
-      "Makine ile birlikte 3 adet karıştırıcı kol mevcuttur.",
-      "Krema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.",
-      "Makine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.",
-      "Maksimum 2 Kg kapasiteli hamur yoğurulabilir.",
-      "Sert hamur için uygun değildir ( Pizza ekmek ve makarna hamuru)",
-      "0,37 kw- 220V, 50Hz",
-      "440 × 340 × 650 mm 60",
-      "10 lt"
+      "Marka: By Kitchen",
+      "Model: DM-10",
+      "Ürün tipi: Planet mikser",
+      "Kazan hacmi: 10 L",
+      "Un kapasitesi: 1 kg",
+      "Hamur kapasitesi: en fazla 2 kg",
+      "Hız kademesi: 3",
+      "Çalışma hızları: 90 / 160 / 300 dev/dk",
+      "Güç: 0,37 kW",
+      "Elektrik: 220 V / 50 Hz",
+      "Ölçüler: 440 × 340 × 650 mm",
+      "Ağırlık: 60 kg",
+      "Aparatlar: Hamur kancası, düz karıştırıcı, tel çırpıcı",
+      "Donanım: Kase kaldırma kolu, acil durdurma düğmesi, ara kilit muhafazası",
+      "Kullanım notu: Pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir"
     ],
     "fiyat_tl_net": 27990,
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "faq": [
+      {
+        "q": "By Kitchen DM-10 planet mikser nedir?",
+        "a": "By Kitchen DM-10, 10 litre kazanlı ve 1 kg un kapasiteli profesyonel planet mikserdir. Equsto hazırlık kataloğunda satılır."
+      },
+      {
+        "q": "DM-10 kaç kg un alır?",
+        "a": "Üretici bilgisine göre un kapasitesi 1 kg'dır. 10 litre değeri kazanın hacmidir; un kapasitesiyle aynı değildir."
+      },
+      {
+        "q": "DM-10 hangi hızlarda çalışır?",
+        "a": "Üç kademesi vardır: 90 / 160 / 300 dev/dk."
+      },
+      {
+        "q": "DM-10 sert hamur için uygun mu?",
+        "a": "Katalog notuna göre pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir. Krema, kek hamuru, yumurta ve tereyağı hazırlığı için kullanılır."
+      }
+    ],
+    "olculer": {
+      "genislik_mm": 440,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 650
+    }
   },
   {
     "id": "by-kitchen__dm-20",
     "equsto_kod": "EQ-BYKITCHEN.DM.20",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Planet Mikser DM-20",
-    "sku": "DM.20",
-    "model": "DM.20",
-    "marka_urun_kodu": "DM.20",
+    "name": "DM-20 Planet Mikser, 20 L",
+    "sku": "DM-20",
+    "model": "DM-20",
+    "marka_urun_kodu": "DM-20",
     "price": "₺41.292,00 KDV dahil",
     "fiyat_tl": 41292,
     "images": [
       "images/catalog/bykitchen/dm-20.jpg"
     ],
     "image": "images/catalog/bykitchen/dm-20.jpg",
-    "specs": "Planet Mikser DM-20\n\nPlanet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 3 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)\n1,1 kw- 220V, 50Hz\n540 × 430 × 770 mm\n20 lt\n\nÜrün kodu: DM-20\nFiyat (KDV dahil): ₺41.292,00",
+    "specs": "DM-20 Planet Mikser, 20 L\n\nBy Kitchen DM-20, 20 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 20 litredir. Üretici un kapasitesi 3 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 105 / 180 / 425 dev/dk'dır.\nMotor gücü 1,1 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 540 × 430 × 770 mm'dir.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 3 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-20 kaç kg un alır? Üretici bilgisine göre 3 kg un. 20 litre, kazanın hacmidir.\nDM-20 hangi hızlarda çalışır? 105 / 180 / 425 dev/dk.\nDM-20 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.\n\nÜrün kodu: DM-20\nFiyat (KDV dahil): ₺41.292,00 KDV dahil",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1340,
@@ -114512,45 +114541,73 @@
     "bykitchen_satis_oran": 0.5,
     "fiyat_havale_tl": 40466,
     "dept": "hazirlik",
-    "description": "Planet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit\nmuhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.\nMaksimum 3 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)\n1,1 kw- 220V, 50Hz\n540 × 430 × 770 mm\n20 lt",
+    "description": "By Kitchen DM-20, 20 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 20 litredir. Üretici un kapasitesi 3 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 105 / 180 / 425 dev/dk'dır.\nMotor gücü 1,1 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 540 × 430 × 770 mm'dir.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 3 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-20 kaç kg un alır? Üretici bilgisine göre 3 kg un. 20 litre, kazanın hacmidir.\nDM-20 hangi hızlarda çalışır? 105 / 180 / 425 dev/dk.\nDM-20 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.",
     "keywords": [
       "By Kitchen",
+      "DM-20",
       "DM.20",
-      "Planet Mikser DM-20"
+      "Planet Mikser DM-20",
+      "By Kitchen DM-20",
+      "20 litre planet mikser"
     ],
     "teknik_ozellikler": [
-      "Planet Mikser",
-      "Üç kademe hız ayarı vardır.",
-      "Üç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara kilit",
-      "muhafazası ile donatılmıştır.",
-      "Makine ile birlikte 3 adet karıştırıcı kol mevcuttur.",
-      "Krema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için idealdir.",
-      "Makine gıda hijyen standartlarına uygun, birinci sınıf malzemeden üretilmiştir.",
-      "Maksimum 3 Kg kapasiteli hamur yoğurulabilir.",
-      "Sert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)",
-      "1,1 kw- 220V, 50Hz",
-      "540 × 430 × 770 mm",
-      "20 lt"
+      "Marka: By Kitchen",
+      "Model: DM-20",
+      "Ürün tipi: Planet mikser",
+      "Kazan hacmi: 20 L",
+      "Un kapasitesi: 3 kg",
+      "Hamur kapasitesi: en fazla 3 kg",
+      "Hız kademesi: 3",
+      "Çalışma hızları: 105 / 180 / 425 dev/dk",
+      "Güç: 1,1 kW",
+      "Elektrik: 220 V / 50 Hz",
+      "Ölçüler: 540 × 430 × 770 mm",
+      "Aparatlar: Hamur kancası, düz karıştırıcı, tel çırpıcı",
+      "Donanım: Kase kaldırma kolu, acil durdurma düğmesi, ara kilit muhafazası",
+      "Kullanım notu: Pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir"
     ],
     "fiyat_tl_net": 34410,
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "faq": [
+      {
+        "q": "By Kitchen DM-20 planet mikser nedir?",
+        "a": "By Kitchen DM-20, 20 litre kazanlı ve 3 kg un kapasiteli profesyonel planet mikserdir. Equsto hazırlık kataloğunda satılır."
+      },
+      {
+        "q": "DM-20 kaç kg un alır?",
+        "a": "Üretici bilgisine göre un kapasitesi 3 kg'dır. 20 litre değeri kazanın hacmidir; un kapasitesiyle aynı değildir."
+      },
+      {
+        "q": "DM-20 hangi hızlarda çalışır?",
+        "a": "Üç kademesi vardır: 105 / 180 / 425 dev/dk."
+      },
+      {
+        "q": "DM-20 sert hamur için uygun mu?",
+        "a": "Katalog notuna göre pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir. Krema, kek hamuru, yumurta ve tereyağı hazırlığı için kullanılır."
+      }
+    ],
+    "olculer": {
+      "genislik_mm": 540,
+      "derinlik_mm": 430,
+      "yukseklik_mm": 770
+    }
   },
   {
     "id": "by-kitchen__dm-30",
     "equsto_kod": "EQ-BYKITCHEN.DM.30",
     "marka_kodu": "BYKITCHEN",
     "brand": "By Kitchen",
-    "name": "Planet Mikser DM-30",
-    "sku": "DM.30",
-    "model": "DM.30",
-    "marka_urun_kodu": "DM.30",
+    "name": "DM-30 Planet Mikser, 30 L",
+    "sku": "DM-30",
+    "model": "DM-30",
+    "marka_urun_kodu": "DM-30",
     "price": "₺50.536,00 KDV dahil",
     "fiyat_tl": 50536,
     "images": [
       "images/catalog/bykitchen/dm-30.jpg"
     ],
     "image": "images/catalog/bykitchen/dm-30.jpg",
-    "specs": "Planet Mikser DM-30\n\nPlanet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara\nkilit muhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için\nidealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden\nüretilmiştir.\nMaksimum 4 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)\n1,5 kw- 220V, 50Hz\n540 × 500 × 810mm\n30 lt\n\nÜrün kodu: DM-30\nFiyat (KDV dahil): ₺50.536,00",
+    "specs": "DM-30 Planet Mikser, 30 L\n\nBy Kitchen DM-30, 30 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 30 litredir. Üretici un kapasitesi 5 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 125 / 204 / 483 dev/dk'dır.\nMotor gücü 1,5 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 540 × 500 × 810 mm'dir.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 4 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-30 kaç kg un alır? Üretici bilgisine göre 5 kg un. 30 litre, kazanın hacmidir.\nDM-30 hangi hızlarda çalışır? 125 / 204 / 483 dev/dk.\nDM-30 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.\n\nÜrün kodu: DM-30\nFiyat (KDV dahil): ₺50.536,00 KDV dahil",
     "fiyat_kaynak": "bykitchen-2027-catalog",
     "kaynak_fiyat_listesi": "BYKITCHEN 2027",
     "bykitchen_liste": 1640,
@@ -114559,28 +114616,56 @@
     "bykitchen_satis_oran": 0.5,
     "fiyat_havale_tl": 49525,
     "dept": "hazirlik",
-    "description": "Planet Mikser\nÜç kademe hız ayarı vardır.\nÜç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara\nkilit muhafazası ile donatılmıştır.\nMakine ile birlikte 3 adet karıştırıcı kol mevcuttur.\nKrema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için\nidealdir.\nMakine gıda hijyen standartlarına uygun, birinci sınıf malzemeden\nüretilmiştir.\nMaksimum 4 Kg kapasiteli hamur yoğurulabilir.\nSert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)\n1,5 kw- 220V, 50Hz\n540 × 500 × 810mm\n30 lt",
+    "description": "By Kitchen DM-30, 30 litre kazanlı profesyonel planet mikserdir.\nKazan hacmi 30 litredir. Üretici un kapasitesi 5 kg'dır. Kazan hacmi ile un kapasitesi aynı değildir.\nÜç kademeli çalışma hızı 125 / 204 / 483 dev/dk'dır.\nMotor gücü 1,5 kW, elektrik bağlantısı 220 V / 50 Hz'dir.\nDış ölçüler 540 × 500 × 810 mm'dir.\nÜrünle birlikte hamur kancası, düz karıştırıcı ve tel çırpıcı gelir.\nKase kaldırma kolu, acil durdurma düğmesi ve ara kilit muhafazası vardır.\nKrema, kek hamuru, yumurta ve tereyağı hazırlığında kullanılır.\nKatalog notu: en fazla 4 kg hamur yoğurulabilir. Pizza, ekmek ve makarna gibi sert hamurlar için uygun değildir.\nDM-30 kaç kg un alır? Üretici bilgisine göre 5 kg un. 30 litre, kazanın hacmidir.\nDM-30 hangi hızlarda çalışır? 125 / 204 / 483 dev/dk.\nDM-30 sert hamur yoğurur mu? Katalog notuna göre pizza, ekmek ve makarna hamuru için uygun değildir.",
     "keywords": [
       "By Kitchen",
+      "DM-30",
       "DM.30",
-      "Planet Mikser DM-30"
+      "Planet Mikser DM-30",
+      "By Kitchen DM-30",
+      "30 litre planet mikser"
     ],
     "teknik_ozellikler": [
-      "Planet Mikser",
-      "Üç kademe hız ayarı vardır.",
-      "Üç kademeli dönüş hızı, acil durum düğmesi, kase kaldırma kolu ve ara",
-      "kilit muhafazası ile donatılmıştır.",
-      "Makine ile birlikte 3 adet karıştırıcı kol mevcuttur.",
-      "Krema çırpma, kek hamuru, yumurta ve tereyağı çırpma işlemleri için",
-      "idealdir.",
-      "Makine gıda hijyen standartlarına uygun, birinci sınıf malzemeden",
-      "üretilmiştir.",
-      "Maksimum 4 Kg kapasiteli hamur yoğurulabilir.",
-      "Sert hamur için uygun değildir ( Pizza, ekmek ve makarna hamuru)",
-      "1,5 kw- 220V, 50Hz"
+      "Marka: By Kitchen",
+      "Model: DM-30",
+      "Ürün tipi: Planet mikser",
+      "Kazan hacmi: 30 L",
+      "Un kapasitesi: 5 kg",
+      "Hamur kapasitesi: en fazla 4 kg",
+      "Hız kademesi: 3",
+      "Çalışma hızları: 125 / 204 / 483 dev/dk",
+      "Güç: 1,5 kW",
+      "Elektrik: 220 V / 50 Hz",
+      "Ölçüler: 540 × 500 × 810 mm",
+      "Aparatlar: Hamur kancası, düz karıştırıcı, tel çırpıcı",
+      "Donanım: Kase kaldırma kolu, acil durdurma düğmesi, ara kilit muhafazası",
+      "Kullanım notu: Pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir"
     ],
     "fiyat_tl_net": 42113,
-    "fiyat_bekleniyor": false
+    "fiyat_bekleniyor": false,
+    "faq": [
+      {
+        "q": "By Kitchen DM-30 planet mikser nedir?",
+        "a": "By Kitchen DM-30, 30 litre kazanlı ve 5 kg un kapasiteli profesyonel planet mikserdir. Equsto hazırlık kataloğunda satılır."
+      },
+      {
+        "q": "DM-30 kaç kg un alır?",
+        "a": "Üretici bilgisine göre un kapasitesi 5 kg'dır. 30 litre değeri kazanın hacmidir; un kapasitesiyle aynı değildir."
+      },
+      {
+        "q": "DM-30 hangi hızlarda çalışır?",
+        "a": "Üç kademesi vardır: 125 / 204 / 483 dev/dk."
+      },
+      {
+        "q": "DM-30 sert hamur için uygun mu?",
+        "a": "Katalog notuna göre pizza, ekmek ve makarna hamuru gibi sert hamurlar için uygun değildir. Krema, kek hamuru, yumurta ve tereyağı hazırlığı için kullanılır."
+      }
+    ],
+    "olculer": {
+      "genislik_mm": 540,
+      "derinlik_mm": 500,
+      "yukseklik_mm": 810
+    }
   },
   {
     "id": "by-kitchen__ds1000",
