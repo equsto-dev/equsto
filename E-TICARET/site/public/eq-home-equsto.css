@@ -2414,3 +2414,162 @@ body.eq-home .eq-rail-tab.is-active { color: var(--home-navy, #001e50); }
 body.eq-home .eq-home-band-title small,
 body.eq-home.eq-home-mutbex .eq-home-cm .eq-home-band-title small { color: #85601f; }
 body.eq-shop.eq-home .right-col section.hero.eq-home-hero-ads .hero-card .hero-tag { color: #666; }
+
+/* Yeni eklenen ekipmanlar — Popüler Kategoriler tarzı kare şerit */
+.eq-mx-yeni-strip-wrap .eq-home-band-inner,
+.eq-mx-yeni-strip-inner {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 8px 12px 20px;
+}
+.eq-mx-yeni-strip-head {
+  margin-bottom: 12px;
+}
+.eq-mx-yeni-strip {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+.eq-mx-yeni-strip__track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  flex: 1;
+  padding: 4px 2px 10px;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.eq-mx-yeni-strip__track::-webkit-scrollbar {
+  display: none;
+}
+.eq-mx-yeni-strip__track.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+}
+.eq-mx-yeni-strip__track.is-dragging .eq-mx-yeni-strip__card {
+  pointer-events: none;
+}
+.eq-mx-yeni-strip__card {
+  flex: 0 0 min(200px, 42vw);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 30, 80, 0.08);
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 30, 80, 0.06);
+  transition: box-shadow 0.22s ease, transform 0.22s ease, border-color 0.22s ease;
+}
+.eq-mx-yeni-strip__card:hover {
+  box-shadow: 0 12px 28px rgba(0, 30, 80, 0.14);
+  transform: translateY(-3px);
+  border-color: rgba(0, 30, 80, 0.12);
+}
+.eq-mx-yeni-strip__visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(145deg, #e8eef5 0%, #f4f7fb 55%, #dce4ef 100%);
+}
+.eq-mx-yeni-strip__visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  padding: 10px;
+  transition: transform 0.35s ease;
+}
+.eq-mx-yeni-strip__card:hover .eq-mx-yeni-strip__visual img {
+  transform: scale(1.05);
+}
+.eq-mx-yeni-strip__ph {
+  font-size: 28px;
+  color: rgba(0, 30, 80, 0.25);
+}
+.eq-mx-yeni-strip__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px 12px;
+  background: #fff;
+  min-height: 78px;
+}
+.eq-mx-yeni-strip__brand {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #85601f;
+}
+.eq-mx-yeni-strip__name {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--mx-navy, #001e50);
+  letter-spacing: -0.01em;
+}
+.eq-mx-yeni-strip__price {
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #334155;
+}
+.eq-mx-yeni-strip__nav {
+  flex: 0 0 auto;
+  align-self: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--mx-line, #e5e7eb);
+  background: #fff;
+  color: var(--mx-navy, #001e50);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 50%;
+  z-index: 2;
+}
+.eq-mx-yeni-strip__nav--prev {
+  margin-right: 6px;
+}
+.eq-mx-yeni-strip__nav--next {
+  margin-left: 6px;
+}
+.eq-mx-yeni-strip__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.eq-mx-yeni-strip__dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c5cdd8;
+  cursor: pointer;
+}
+.eq-mx-yeni-strip__dot.is-active {
+  width: 18px;
+  border-radius: 999px;
+  background: var(--mx-navy, #001e50);
+}
+@media (max-width: 640px) {
+  .eq-mx-yeni-strip__nav {
+    display: none;
+  }
+  .eq-mx-yeni-strip__card {
+    flex-basis: min(158px, 68vw);
+  }
+}

@@ -276,9 +276,13 @@
         "oztiryakiler-endustriyel-mutfak__79e3-06ntv-00",
         "atalay-endustriyel-mutfak-ekipmanlari__asfe-1273std",
         "csa-inox__cs-dbn-700-ak",
-        "senox__senox-ggm-m-20"
+        "senox__senox-ggm-m-20",
+        "oztiryakiler-endustriyel-mutfak__79e3-12ntv-00",
+        "atalay-endustriyel-mutfak-ekipmanlari__asfg-1273d",
+        "csa-inox__cs-dbnk-700-ak",
+        "senox__senox-sls-02"
       ],
-      "limit": 4
+      "limit": 8
     }
   },
   "productBadges": {
