@@ -95,7 +95,7 @@ if [[ -f .env.production ]]; then
       if command -v aws >/dev/null 2>&1; then
         aws cloudfront create-invalidation \
           --distribution-id "$CLOUDFRONT_DISTRIBUTION_ID" \
-          --paths "/images/pfos/*" "/images/catalog/cafemarkt/*" "/images/catalog/sparo/*" "/images/catalog/bykitchen/*" \
+          --paths "/images/pfos/*" "/images/catalog/cafemarkt/*" "/images/catalog/sparo/*" "/images/catalog/bykitchen/*" "/images/catalog/gastrotech/*" \
           --region "$region" || echo "[hetzner-deploy] CloudFront invalidation failed (non-fatal)"
         return 0
       fi
@@ -107,7 +107,7 @@ if [[ -f .env.production ]]; then
           public.ecr.aws/aws-cli/aws-cli:latest \
           cloudfront create-invalidation \
             --distribution-id "$CLOUDFRONT_DISTRIBUTION_ID" \
-            --paths "/images/pfos/*" "/images/catalog/cafemarkt/*" "/images/catalog/sparo/*" "/images/catalog/bykitchen/*" \
+            --paths "/images/pfos/*" "/images/catalog/cafemarkt/*" "/images/catalog/sparo/*" "/images/catalog/bykitchen/*" "/images/catalog/gastrotech/*" \
             --region "$region" || echo "[hetzner-deploy] CloudFront invalidation failed (non-fatal)"
       fi
     }

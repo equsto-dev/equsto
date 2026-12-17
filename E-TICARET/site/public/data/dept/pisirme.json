@@ -267223,9 +267223,9 @@
     "marka_urun_kodu": "EYO400",
     "equsto_kod": "EQ-GASTROTE.EYO400",
     "images": [
-      "images/catalog/gastrotech/web/eyo400.jpg"
+      "images/catalog/gastrotech/web/eyo400-cooktop.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/eyo400.jpg",
+    "image": "images/catalog/gastrotech/web/eyo400-cooktop.jpg",
     "keywords": [
       "Gastrotech",
       "EYO400",
@@ -267251,7 +267251,7 @@
     "gastrotech_model": "EYO400",
     "fiyat_bekleniyor": false,
     "specs": "Elektrikli Yer Ocağı\nÜrün kodu: EYO400\nÖlçü: 600x800x500 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/eyo400.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/eyo400-cooktop.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/4774ce01-c155-4f7e-9f72-465e06049291/file/",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -269443,9 +269443,9 @@
     "marka_urun_kodu": "VYO68B-ECO",
     "equsto_kod": "EQ-GASTROTE.VYO68BECO",
     "images": [
-      "images/catalog/gastrotech/web/vyo68b-eco.jpg"
+      "images/catalog/gastrotech/web/vyo68b-eco-cooktop.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vyo68b-eco.jpg",
+    "image": "images/catalog/gastrotech/web/vyo68b-eco-cooktop.jpg",
     "keywords": [
       "Gastrotech",
       "VYO68B-ECO",
@@ -269471,7 +269471,7 @@
     "gastrotech_model": "VYO68B-ECO",
     "fiyat_bekleniyor": false,
     "specs": "Gazlı Yer Ocağı - 2 Yanışlı\nÜrün kodu: VYO68B-ECO\nÖlçü: 600x800x500 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vyo68b-eco.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vyo68b-eco-cooktop.jpg",
     "gastrotech_image_source": "official",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/ec0523af-e968-4ca1-a3e2-992b963ca78c/file/",
     "fiyat_kaynak": "gastrotech-2025-2027",

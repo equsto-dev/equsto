@@ -63504,9 +63504,9 @@
     "marka_urun_kodu": "VBY1000-P",
     "equsto_kod": "EQ-GASTROTE.VBY1000P",
     "images": [
-      "images/catalog/gastrotech/web/vby1000-p.jpg"
+      "images/catalog/gastrotech/web/vby1000.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby1000-p.jpg",
+    "image": "images/catalog/gastrotech/web/vby1000.jpg",
     "keywords": [
       "Gastrotech",
       "VBY1000-P",
@@ -63532,7 +63532,7 @@
     "gastrotech_model": "VBY1000-P",
     "fiyat_bekleniyor": false,
     "specs": "Giyotin Tip Bulaşık Makinesi Manuel Kontrollü\nÜrün kodu: VBY1000-P\nÖlçü: 695X810X1456 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby1000-p.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby1000.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63603,9 +63603,9 @@
     "marka_urun_kodu": "VBY500C-P",
     "equsto_kod": "EQ-GASTROTE.VBY500CP",
     "images": [
-      "images/catalog/gastrotech/web/vby500c-p.jpg"
+      "images/catalog/gastrotech/web/vby500c.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby500c-p.jpg",
+    "image": "images/catalog/gastrotech/web/vby500c.jpg",
     "keywords": [
       "Altı Bulaşık Makinesi Manuel Kontrollü",
       "VBY500C-P",
@@ -63631,7 +63631,7 @@
     "gastrotech_model": "VBY500C-P",
     "fiyat_bekleniyor": false,
     "specs": "Altı Bulaşık Makinesi Manuel Kontrollü\nÜrün kodu: VBY500C-P\nÖlçü: 595x670x820 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby500c-p.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby500c.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63802,9 +63802,9 @@
     "marka_urun_kodu": "VGY400-DP",
     "equsto_kod": "EQ-GASTROTE.VGY400DP",
     "images": [
-      "images/catalog/gastrotech/web/vgy400-dp.jpg"
+      "images/catalog/gastrotech/web/vgy400.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vgy400-dp.jpg",
+    "image": "images/catalog/gastrotech/web/vgy400.jpg",
     "keywords": [
       "Altı Bardak Yıkama Makinesi, Drenaj",
       "VGY400-DP",
@@ -63830,7 +63830,7 @@
     "gastrotech_model": "VGY400-DP",
     "fiyat_bekleniyor": false,
     "specs": "Altı Bardak Yıkama Makinesi, Drenaj\nÜrün kodu: VGY400-DP\nÖlçü: 470x560x710 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vgy400-dp.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vgy400.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63851,9 +63851,9 @@
     "marka_urun_kodu": "VBY1500L",
     "equsto_kod": "EQ-GASTROTE.VBY1500L",
     "images": [
-      "images/catalog/gastrotech/web/vby1500l.jpg"
+      "images/catalog/gastrotech/web/vby1500l-conveyor.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby1500l.jpg",
+    "image": "images/catalog/gastrotech/web/vby1500l-conveyor.jpg",
     "keywords": [
       "Bulaşık Makinesi, Kurutma Tünelli",
       "VBY1500L",
@@ -63879,7 +63879,7 @@
     "gastrotech_model": "VBY1500L",
     "fiyat_bekleniyor": false,
     "specs": "Bulaşık Makinesi, Kurutma Tünelli 1.500 2010x800x1900\nÜrün kodu: VBY1500L\nÖlçü: 2010x800x1900 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby1500l.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby1500l-conveyor.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63900,9 +63900,9 @@
     "marka_urun_kodu": "VBY1500R",
     "equsto_kod": "EQ-GASTROTE.VBY1500R",
     "images": [
-      "images/catalog/gastrotech/web/vby1500r.jpg"
+      "images/catalog/gastrotech/web/vby1500r-conveyor.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby1500r.jpg",
+    "image": "images/catalog/gastrotech/web/vby1500r-conveyor.jpg",
     "keywords": [
       "Bulaşık Makinesi, Kurutma Tünelli",
       "VBY1500R",
@@ -63928,7 +63928,7 @@
     "gastrotech_model": "VBY1500R",
     "fiyat_bekleniyor": false,
     "specs": "Bulaşık Makinesi, Kurutma Tünelli 1.500 2010x800x1900\nÜrün kodu: VBY1500R\nÖlçü: 2010x800x1900 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby1500r.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby1500r-conveyor.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63949,9 +63949,9 @@
     "marka_urun_kodu": "VBY2000L",
     "equsto_kod": "EQ-GASTROTE.VBY2000L",
     "images": [
-      "images/catalog/gastrotech/web/vby2000l.jpg"
+      "images/catalog/gastrotech/web/vby2000l-conveyor.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby2000l.jpg",
+    "image": "images/catalog/gastrotech/web/vby2000l-conveyor.jpg",
     "keywords": [
       "Gastrotech",
       "VBY2000L",
@@ -63977,7 +63977,7 @@
     "gastrotech_model": "VBY2000L",
     "fiyat_bekleniyor": false,
     "specs": "Bulaşık Makinesi, Kurutma Tünelli 2.000\nÜrün kodu: VBY2000L\nÖlçü: 2620x800x1900 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby2000l.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby2000l-conveyor.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -63998,9 +63998,9 @@
     "marka_urun_kodu": "VBY2000R",
     "equsto_kod": "EQ-GASTROTE.VBY2000R",
     "images": [
-      "images/catalog/gastrotech/web/vby2000r.jpg"
+      "images/catalog/gastrotech/web/vby2000r-conveyor.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/vby2000r.jpg",
+    "image": "images/catalog/gastrotech/web/vby2000r-conveyor.jpg",
     "keywords": [
       "Gastrotech",
       "VBY2000R",
@@ -64026,7 +64026,7 @@
     "gastrotech_model": "VBY2000R",
     "fiyat_bekleniyor": false,
     "specs": "Bulaşık Makinesi, Kurutma Tünelli 2.000\nÜrün kodu: VBY2000R\nÖlçü: 2620x800x1900 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/vby2000r.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/vby2000r-conveyor.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -67352,62 +67352,6 @@
   {
     "category": "yikama",
     "brand": "Karacasan",
-    "name": "Karacasan Bulaşık Makinesi, 720x830x1480 mm",
-    "images": [
-      "images/catalog/csa/pdf/csa-pdf-s130-788-248.jpeg"
-    ],
-    "sku": "KRCS.BYM.1000",
-    "model": "KRCS.BYM.1000",
-    "oem_brand": "Karacasan",
-    "dept": "yikama",
-    "id": "karacasan__krcs-bym-1000",
-    "equsto_kod": "EQ-KARACASAN.KRCS.BYM.1000",
-    "marka_kodu": "KARACASAN",
-    "marka_urun_kodu": "KRCS.BYM.1000",
-    "urun_kategori": "Yıkama",
-    "urun_alt_kategori": "Yıkama",
-    "alt_kategori_1": "yikama",
-    "alt_kategori_2": "Yıkama",
-    "kategori_yolu": [
-      "Yıkama",
-      "yikama"
-    ],
-    "teknik_ozellikler": [
-      "Ürün kodu: KRCS.BYM.1000",
-      "Ölçü: 720x830x1480 mm"
-    ],
-    "keywords": [
-      "Karacasan",
-      "KRCS.BYM.1000",
-      "Karacasan Bulaşık Makinesi, 720x830x1480 mm"
-    ],
-    "image": "images/catalog/csa/pdf/csa-pdf-s130-788-248.jpeg",
-    "olculer": {
-      "genislik_mm": 720,
-      "derinlik_mm": 830,
-      "yukseklik_mm": 1480
-    },
-    "olcu_etiket": "720×830×1480 mm",
-    "liste_fiyati_eur": 3852,
-    "satis_fiyati_eur": 1779.62,
-    "satis_eur_indirimli": 1779.62,
-    "iskonto_oran": 58,
-    "equsto_kar_oran": 10,
-    "kur_eur_try": 55.3261,
-    "kdv_oran": 20,
-    "fiyat_tl_net": 98459,
-    "fiyat_tl": 118151,
-    "price": "₺118.151,00 KDV dahil",
-    "para_birimi": "EUR",
-    "fiyat_kaynak": "csa-katalog-2025",
-    "kaynak_fiyat_listesi": "csa-katalog-2025",
-    "fiyat_bekleniyor": false,
-    "specs": "Karacasan Bulaşık Makinesi, 720x830x1480 mm\n\nÜrün kodu: KRCS.BYM.1000\n\nÖlçü: 720x830x1480 mm",
-    "url_slug": "karacasan-bulasik-makinesi-720x830x1480-mm"
-  },
-  {
-    "category": "yikama",
-    "brand": "Karacasan",
     "name": "Karacasan Bulaşık Makinesi, 600x650x810 mm",
     "images": [
       "images/catalog/csa/pdf/csa-pdf-s130-1017-249.jpeg"
@@ -67460,62 +67404,6 @@
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Bulaşık Makinesi, 600x650x810 mm\n\nÜrün kodu: KRCS.BYM.500\n\nÖlçü: 600x650x810 mm",
     "url_slug": "karacasan-bulasik-makinesi-600x650x810-mm"
-  },
-  {
-    "category": "yikama",
-    "brand": "Karacasan",
-    "name": "Karacasan Bulaşık Makinesi, 1900x837x2000 mm",
-    "images": [
-      "images/catalog/csa/pdf/csa-pdf-s130-1019-415.jpeg"
-    ],
-    "sku": "KRCS.KKEMP.2000",
-    "model": "KRCS.KKEMP.2000",
-    "oem_brand": "Karacasan",
-    "dept": "yikama",
-    "id": "karacasan__krcs-kkemp-2000",
-    "equsto_kod": "EQ-KARACASAN.KRCS.KKEMP.2000",
-    "marka_kodu": "KARACASAN",
-    "marka_urun_kodu": "KRCS.KKEMP.2000",
-    "urun_kategori": "Yıkama",
-    "urun_alt_kategori": "Yıkama",
-    "alt_kategori_1": "yikama",
-    "alt_kategori_2": "Yıkama",
-    "kategori_yolu": [
-      "Yıkama",
-      "yikama"
-    ],
-    "teknik_ozellikler": [
-      "Ürün kodu: KRCS.KKEMP.2000",
-      "Ölçü: 1900x837x2000 mm"
-    ],
-    "keywords": [
-      "Karacasan",
-      "KRCS.KKEMP.2000",
-      "Karacasan Bulaşık Makinesi, 1900x837x2000 mm"
-    ],
-    "image": "images/catalog/csa/pdf/csa-pdf-s130-1019-415.jpeg",
-    "olculer": {
-      "genislik_mm": 1900,
-      "derinlik_mm": 837,
-      "yukseklik_mm": 2000
-    },
-    "olcu_etiket": "1900×837×2000 mm",
-    "liste_fiyati_eur": 16500,
-    "satis_fiyati_eur": 7623,
-    "satis_eur_indirimli": 7623,
-    "iskonto_oran": 58,
-    "equsto_kar_oran": 10,
-    "kur_eur_try": 55.3261,
-    "kdv_oran": 20,
-    "fiyat_tl_net": 421751,
-    "fiyat_tl": 506101,
-    "price": "₺506.101,00 KDV dahil",
-    "para_birimi": "EUR",
-    "fiyat_kaynak": "csa-katalog-2025",
-    "kaynak_fiyat_listesi": "csa-katalog-2025",
-    "fiyat_bekleniyor": false,
-    "specs": "Karacasan Bulaşık Makinesi, 1900x837x2000 mm\n\nÜrün kodu: KRCS.KKEMP.2000\n\nÖlçü: 1900x837x2000 mm",
-    "url_slug": "karacasan-bulasik-makinesi-1900x837x2000-mm"
   },
   {
     "id": "by-kitchen__tgrt",

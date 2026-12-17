@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-17T10-51-47",
-  "rebuiltAt": "2026-12-17T10:51:47.751Z",
-  "ekipmanlar": 16947,
-  "withImage": 16762,
+  "version": "2026-12-17T17-26-12",
+  "rebuiltAt": "2026-12-17T17:26:12.434Z",
+  "ekipmanlar": 16945,
+  "withImage": 16760,
   "brands": 135,
   "deptCounts": {
     "araba": 92,
@@ -19,11 +19,11 @@
     "sogutma": 2496,
     "tasima": 173,
     "tezgah": 566,
-    "yikama": 918
+    "yikama": 916
   },
   "inoksanComDescriptions": 947,
   "inoksanShopDescriptions": 0,
   "inoksanMissing": 0,
   "productsEnCount": 15659,
-  "productsEnStale": 1288
+  "productsEnStale": 1286
 }
