@@ -3150,9 +3150,15 @@
     "specs": "SICAK SERV.ÜNİTESİ ELEKTRİKLİ  120*70\n\nAçıklama:\nSICAK SERV.ÜNİTESİ ELEKTRİKLİ  120*70\n\nKategori: SERVİS ÜNİTELERİ\n\nÜrün kodu: 7912.12070.00\nKategori: SERVİS ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676055646",
     "aciklama": "SICAK SERV.ÜNİTESİ ELEKTRİKLİ  120*70\n\nKategori: SERVİS ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676055646"
+      "Barkod: 8696676055646",
+      "Ölçü: 1200×700×850 mm",
+      "Kapasite: 3 GN 1/1-200"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1200,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -3181,8 +3187,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.12070.00",
@@ -3197,7 +3203,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7912-12070-00",
     "urun_kodu": "7912.12070.00",
     "barkod": "8696676055646",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1200×700×850 mm"
   },
   {
     "category": "servis-uniteleri",
@@ -3209,7 +3216,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676055851",
-      "Katalog sayfası: 299"
+      "Katalog sayfası: 299",
+      "Kapasite: 4 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3246,8 +3254,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15070.00",
@@ -3278,7 +3286,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676056070",
-      "Katalog sayfası: 299"
+      "Katalog sayfası: 299",
+      "Kapasite: 5 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3315,8 +3324,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.19070.00",
@@ -3384,8 +3393,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7911.12070.80",
@@ -3453,8 +3462,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7911.14070.80",
@@ -3519,8 +3528,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7911.16070.80",
@@ -3585,8 +3594,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7911.19070.80",
@@ -3618,7 +3627,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676055677",
-      "Katalog sayfası: 300"
+      "Katalog sayfası: 300",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3655,8 +3665,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.12070.10",
@@ -3688,7 +3698,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676152925",
-      "Katalog sayfası: 300"
+      "Katalog sayfası: 300",
+      "Kapasite: 4 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3725,8 +3736,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15070.10",
@@ -3758,7 +3769,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676153410",
-      "Katalog sayfası: 300"
+      "Katalog sayfası: 300",
+      "Kapasite: 5 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3795,8 +3807,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.19070.10",
@@ -3826,9 +3838,14 @@
     "specs": "NOTR SERV.BANKOSU ACILI ARA RAFLI 150*70\n\nÜrün kodu: 7912.15078.30\nKategori: AHŞAP - GRANİT SERVİS ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676069216",
     "aciklama": "NOTR SERV.BANKOSU ACILI ARA RAFLI 150*70\n\nKategori: SERVİS ÜNİTELERİ › AHŞAP - GRANİT SERVİS ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676069216"
+      "Barkod: 8696676069216",
+      "Ölçü: 1500×700×850 mm"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1500,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -3858,8 +3875,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15078.30",
@@ -3874,7 +3891,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7912-15078-30",
     "urun_kodu": "7912.15078.30",
     "barkod": "8696676069216",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1500×700×850 mm"
   },
   {
     "category": "ahsap-granit-servis-uniteleri",
@@ -3886,7 +3904,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676176006",
-      "Katalog sayfası: 301"
+      "Katalog sayfası: 301",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3924,8 +3943,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.12070.A0",
@@ -3956,7 +3975,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676165093",
-      "Katalog sayfası: 301"
+      "Katalog sayfası: 301",
+      "Kapasite: 4 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -3994,8 +4014,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15070.A0",
@@ -4026,7 +4046,8 @@
     "teknik_ozellikler": [
       "Güç: 3.9 kW",
       "Barkod: 8696676247270",
-      "Katalog sayfası: 301"
+      "Katalog sayfası: 301",
+      "Kapasite: 5 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3.9",
@@ -4064,8 +4085,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.19070.A0",
@@ -4132,8 +4153,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.12078.A8",
@@ -4199,8 +4220,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.14078.A8",
@@ -4266,8 +4287,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.16078.A8",
@@ -4333,8 +4354,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.19078.A8",
@@ -4366,7 +4387,8 @@
     "teknik_ozellikler": [
       "Güç: 6.9 kW",
       "Barkod: 8696676191221",
-      "Katalog sayfası: 302"
+      "Katalog sayfası: 302",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "6.9",
@@ -4404,8 +4426,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.12070.A1",
@@ -4436,7 +4458,8 @@
     "teknik_ozellikler": [
       "Güç: 6.9 kW",
       "Barkod: 8696676191214",
-      "Katalog sayfası: 302"
+      "Katalog sayfası: 302",
+      "Kapasite: 4 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "6.9",
@@ -4474,8 +4497,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15070.A1",
@@ -4507,7 +4530,8 @@
       "Güç: 6.9 kW",
       "Barkod: 8696676191238",
       "Katalog sayfası: 302",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 5 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "6.9",
@@ -4545,8 +4569,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.19070.A1",
@@ -4612,8 +4636,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7912.15078.30A",
@@ -4930,7 +4954,8 @@
       "Güç: 0.88 kW",
       "Barkod: 8696676223489",
       "Katalog sayfası: 302",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: 301"
     ],
     "olculer": {
       "guc_kw": "0.88",
@@ -4968,8 +4993,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.27NTV.A4",
@@ -5002,7 +5027,8 @@
       "Güç: 0.88 kW",
       "Barkod: 8696676216054",
       "Katalog sayfası: 302",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: 457"
     ],
     "olculer": {
       "guc_kw": "0.88",
@@ -5040,8 +5066,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.37NTV.A4",
@@ -5103,8 +5129,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.07015.80",
@@ -5164,8 +5190,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.08015.80",
@@ -5225,8 +5251,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.10015.80",
@@ -5286,8 +5312,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.12015.80",
@@ -5347,8 +5373,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.14015.80",
@@ -5408,8 +5434,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.15015.80",
@@ -5469,8 +5495,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.16015.80",
@@ -5530,8 +5556,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7999.19015.80",
@@ -5563,7 +5589,8 @@
       "Güç: 2 kW",
       "Barkod: 8696676437459",
       "Katalog sayfası: 308",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: (11+11) * GN 2/1"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -5600,8 +5627,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.14018.00",
@@ -5634,7 +5661,8 @@
       "Güç: 2 kW",
       "Barkod: 8696676431259",
       "Katalog sayfası: 307",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: 11* GN 2/1"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -5671,8 +5699,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70182.00",
@@ -5741,8 +5769,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7943.70182.00",
@@ -5774,7 +5802,8 @@
       "Güç: 2 kW",
       "Barkod: 8696676446093",
       "Katalog sayfası: 308",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: GN 2/1 x 22"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -5811,8 +5840,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.14018.01",
@@ -5844,7 +5873,8 @@
       "Güç: 2 kW",
       "Barkod: 8696676431266",
       "Katalog sayfası: 307",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: GN 2/1 x 11"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -5881,8 +5911,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70182.01",
@@ -5914,7 +5944,8 @@
       "Güç: 2 kW",
       "Barkod: 8696676445713",
       "Katalog sayfası: 309",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: GN 2/1 x 5"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -5951,8 +5982,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70130.01",
@@ -6021,8 +6052,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70130.00",
@@ -6052,7 +6083,8 @@
     "aciklama": "BANKET ARABALARI ONBA 70182\n\n70130 NOTR TEK INOX KAPI  BANKET\n\nKategori: BANKET ARABALARI",
     "teknik_ozellikler": [
       "Barkod: 8696676443115",
-      "Katalog sayfası: 311"
+      "Katalog sayfası: 311",
+      "Kapasite: GN 2/1 x 5"
     ],
     "olculer": {
       "genislik_mm": 910,
@@ -6087,8 +6119,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70130.03",
@@ -6118,7 +6150,8 @@
     "aciklama": "70182 NOTR TEK INOX KAPI  BANKET\n\nKategori: BANKET ARABALARI",
     "teknik_ozellikler": [
       "Barkod: 8696676445409",
-      "Katalog sayfası: 311"
+      "Katalog sayfası: 311",
+      "Kapasite: GN 2/1 x 11"
     ],
     "olculer": {
       "genislik_mm": 910,
@@ -6153,8 +6186,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7919.70182.03",
@@ -6187,7 +6220,8 @@
       "Güç: 0.31 kW",
       "Barkod: 8696676443610",
       "Katalog sayfası: 310",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: GN 2/1 x 3"
     ],
     "olculer": {
       "kapasite_lt": "500",
@@ -6362,8 +6396,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52108.11",
@@ -6432,8 +6466,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52144.11",
@@ -6502,8 +6536,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52180.11",
@@ -6572,8 +6606,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77108.12",
@@ -6642,8 +6676,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77144.12",
@@ -6712,8 +6746,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77180.12",
@@ -6782,8 +6816,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52108.10",
@@ -6852,8 +6886,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52144.10",
@@ -6921,8 +6955,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.52180.10",
@@ -6991,8 +7025,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77108.10",
@@ -7061,8 +7095,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77144.10",
@@ -7130,8 +7164,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7868.77180.10",
@@ -7269,8 +7303,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7819.15G11.01",
@@ -7339,8 +7373,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7819.15G21.01",
@@ -7371,10 +7405,15 @@
     "teknik_ozellikler": [
       "Güç: 2 kW",
       "Barkod: 8696676153250",
-      "Katalog sayfası: 319"
+      "Katalog sayfası: 319",
+      "Ölçü: 1565×725×1440 mm",
+      "Kapasite: 72 lt"
     ],
     "olculer": {
-      "guc_kw": "2"
+      "guc_kw": "2",
+      "genislik_mm": 1565,
+      "derinlik_mm": 725,
+      "yukseklik_mm": 1440
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7425,7 +7464,8 @@
     "pdf_sayfalar": [
       319
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "1565×725×1440 mm"
   },
   {
     "category": "salad-barlar",
@@ -7437,10 +7477,15 @@
     "teknik_ozellikler": [
       "Güç: 2 kW",
       "Barkod: 8696676153182",
-      "Katalog sayfası: 319"
+      "Katalog sayfası: 319",
+      "Ölçü: 1565×725×1440 mm",
+      "Kapasite: 72 lt"
     ],
     "olculer": {
-      "guc_kw": "2"
+      "guc_kw": "2",
+      "genislik_mm": 1565,
+      "derinlik_mm": 725,
+      "yukseklik_mm": 1440
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7491,7 +7536,8 @@
     "pdf_sayfalar": [
       319
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "1565×725×1440 mm"
   },
   {
     "category": "salad-barlar",
@@ -7503,10 +7549,15 @@
     "teknik_ozellikler": [
       "Güç: 2 kW",
       "Barkod: 8696676202705",
-      "Katalog sayfası: 319"
+      "Katalog sayfası: 319",
+      "Ölçü: 1565×725×1440 mm",
+      "Kapasite: 72 lt"
     ],
     "olculer": {
-      "guc_kw": "2"
+      "guc_kw": "2",
+      "genislik_mm": 1565,
+      "derinlik_mm": 725,
+      "yukseklik_mm": 1440
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7557,7 +7608,8 @@
     "pdf_sayfalar": [
       319
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "1565×725×1440 mm"
   },
   {
     "category": "servis-arabalar",
@@ -8011,8 +8063,8 @@
     "bayi_iskonto": 0.65,
     "odeme_carpani": 0.35,
     "kalan_oran": 0.35,
-    "iskonto_yuzde": 65.0,
-    "iskonto_oran": 65.0,
+    "iskonto_yuzde": 65,
+    "iskonto_oran": 65,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7959.55659.01",
@@ -8077,8 +8129,8 @@
     "bayi_iskonto": 0.73,
     "odeme_carpani": 0.27,
     "kalan_oran": 0.27,
-    "iskonto_yuzde": 73.0,
-    "iskonto_oran": 73.0,
+    "iskonto_yuzde": 73,
+    "iskonto_oran": 73,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "7959.55302.02",
@@ -8655,9 +8707,14 @@
     "aciklama": "YUK TASIMA ARABASI 60*80\n\nKategori: ARABALAR",
     "teknik_ozellikler": [
       "Barkod: 8696676043001",
-      "Katalog sayfası: 340"
+      "Katalog sayfası: 340",
+      "Ölçü: 800×600×850 mm"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -8706,7 +8763,8 @@
     "pdf_sayfalar": [
       340
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "800×600×850 mm"
   },
   {
     "category": "servis-arabalar",
@@ -8888,8 +8946,8 @@
     "bayi_iskonto": 0.65,
     "odeme_carpani": 0.35,
     "kalan_oran": 0.35,
-    "iskonto_yuzde": 65.0,
-    "iskonto_oran": 65.0,
+    "iskonto_yuzde": 65,
+    "iskonto_oran": 65,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "0913.00507.01",
@@ -8955,8 +9013,8 @@
     "bayi_iskonto": 0.65,
     "odeme_carpani": 0.35,
     "kalan_oran": 0.35,
-    "iskonto_yuzde": 65.0,
-    "iskonto_oran": 65.0,
+    "iskonto_yuzde": 65,
+    "iskonto_oran": 65,
     "para_birimi": "EUR",
     "fiyat_kaynagi": "ozti-fiyat-listesi-2026",
     "stok_no": "0913.00508.01",
@@ -9459,7 +9517,8 @@
     "aciklama": "İki ürün arasında sadece montaj farkı vardır Çok Amaçlı Arabalar",
     "teknik_ozellikler": [
       "Barkod: 8696676074388",
-      "Katalog sayfası: 343"
+      "Katalog sayfası: 343",
+      "Kapasite: 180-480 ADET"
     ],
     "olculer": {
       "genislik_mm": 1100,
@@ -9528,7 +9587,8 @@
     "aciklama": "İki ürün arasında sadece montaj farkı vardır Çok Amaçlı Arabalar",
     "teknik_ozellikler": [
       "Barkod: 8697435932901",
-      "Katalog sayfası: 343"
+      "Katalog sayfası: 343",
+      "Kapasite: 200 kg"
     ],
     "olculer": {
       "genislik_mm": 530,
@@ -10080,7 +10140,8 @@
     "aciklama": "Çok Amaçlı Arabalar\n\nTABAK TASIMA ARABASI TIA20\n\nKategori: ARABALAR › ÇOK AMAÇLI ARABALAR › ÇOK AMAÇLI ARABALAR (KATLI TABAK ARABALARI)",
     "teknik_ozellikler": [
       "Barkod: 8696676848132",
-      "Katalog sayfası: 344"
+      "Katalog sayfası: 344",
+      "Kapasite: 20 Adet"
     ],
     "olculer": {
       "genislik_mm": 340,

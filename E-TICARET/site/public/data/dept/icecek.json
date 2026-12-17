@@ -6798,7 +6798,8 @@
     "aciklama": "CAY MAKINASI 80 BARDAK\n\nKategori: ÇAY OCAKLARI VE KAHVE MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676432393",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 80 Bardak"
     ],
     "olculer": {
       "genislik_mm": 650,
@@ -6865,9 +6866,15 @@
     "aciklama": "CAY MAKINASI 120 BARDAK\n\nKategori: ÇAY OCAKLARI VE KAHVE MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676432386",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 330×335×445 mm",
+      "Kapasite: 120 Bardak"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 330,
+      "derinlik_mm": 335,
+      "yukseklik_mm": 445
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -6916,7 +6923,8 @@
     "pdf_sayfalar": [
       453
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "330×335×445 mm"
   },
   {
     "category": "cay-makinasi",
@@ -6927,7 +6935,8 @@
     "aciklama": "CAY MAKINASI 160 BARDAK\n\nKategori: ÇAY OCAKLARI VE KAHVE MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676432706",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 160 Bardak"
     ],
     "olculer": {
       "genislik_mm": 650,
@@ -6994,9 +7003,15 @@
     "aciklama": "CAY MAKINASI 250 BARDAK\n\nKategori: ÇAY OCAKLARI VE KAHVE MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676432379",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 370×370×500 mm",
+      "Kapasite: 250 Bardak"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 370,
+      "derinlik_mm": 370,
+      "yukseklik_mm": 500
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -7045,7 +7060,8 @@
     "pdf_sayfalar": [
       453
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "370×370×500 mm"
   },
   {
     "category": "cay-makinasi",
@@ -7056,7 +7072,8 @@
     "aciklama": "CAY MAKINASI 400 BARDAK\n\nKategori: ÇAY OCAKLARI VE KAHVE MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676432362",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 400 Bardak"
     ],
     "olculer": {
       "genislik_mm": 650,
@@ -7125,11 +7142,16 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8696676432355",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 280×280×400 mm",
+      "Kapasite: 80 Bardak/Glass"
     ],
     "olculer": {
       "kapasite_lt": "30",
-      "guc_kw": "3"
+      "guc_kw": "3",
+      "genislik_mm": 280,
+      "derinlik_mm": 280,
+      "yukseklik_mm": 400
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7181,7 +7203,8 @@
     "pdf_sayfalar": [
       453
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "280×280×400 mm"
   },
   {
     "category": "su-otomati",
@@ -7194,7 +7217,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8696676432348",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 120 Bardak/Glass"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -7267,11 +7291,16 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8696676440466",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 350×350×470 mm",
+      "Kapasite: 160 Bardak/Glass"
     ],
     "olculer": {
       "kapasite_lt": "30",
-      "guc_kw": "3"
+      "guc_kw": "3",
+      "genislik_mm": 350,
+      "derinlik_mm": 350,
+      "yukseklik_mm": 470
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7323,7 +7352,8 @@
     "pdf_sayfalar": [
       453
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "350×350×470 mm"
   },
   {
     "category": "su-otomati",
@@ -7336,7 +7366,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 4 kW",
       "Barkod: 8696676432331",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 250 Bardak/Glass"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -7409,11 +7440,16 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 4 kW",
       "Barkod: 8696676432324",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 420×420×560 mm",
+      "Kapasite: 400 Bardak/Glass"
     ],
     "olculer": {
       "kapasite_lt": "30",
-      "guc_kw": "4"
+      "guc_kw": "4",
+      "genislik_mm": 420,
+      "derinlik_mm": 420,
+      "yukseklik_mm": 560
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -7465,7 +7501,8 @@
     "pdf_sayfalar": [
       453
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "420×420×560 mm"
   },
   {
     "category": "cay-kazanlari",
@@ -7478,7 +7515,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 4 kW",
       "Barkod: 8682304621680",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -7770,7 +7808,8 @@
       "Kapasite (kazan): 60 lt",
       "Güç: 4 kW",
       "Barkod: 8696676489502",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -7843,7 +7882,8 @@
       "Kapasite (kazan): 60 lt",
       "Güç: 4 kW",
       "Barkod: 8696676509903",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: Su Kapasite:30L"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -7916,7 +7956,8 @@
       "Kapasite (kazan): 60 lt",
       "Güç: 4 kW",
       "Barkod: 8682304621567",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -8062,7 +8103,8 @@
       "Kapasite (kazan): 60 lt",
       "Güç: 4 kW",
       "Barkod: 8682304621574",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -8135,7 +8177,8 @@
       "Kapasite (kazan): 6 lt",
       "Güç: 4 kW",
       "Barkod: 8696676509910",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Kapasite: 30+30L"
     ],
     "olculer": {
       "kapasite_lt": "6",
@@ -8208,7 +8251,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8682304620300",
-      "Katalog sayfası: 454"
+      "Katalog sayfası: 454",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -8281,7 +8325,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8682304620232",
-      "Katalog sayfası: 454"
+      "Katalog sayfası: 454",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -8354,7 +8399,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8682304621314",
-      "Katalog sayfası: 454"
+      "Katalog sayfası: 454",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -8427,7 +8473,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8696676645540",
-      "Katalog sayfası: 454"
+      "Katalog sayfası: 454",
+      "Kapasite: 30 L"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -8500,7 +8547,8 @@
       "Kapasite (kazan): 30 lt",
       "Güç: 3 kW",
       "Barkod: 8682304621369",
-      "Katalog sayfası: 454"
+      "Katalog sayfası: 454",
+      "Kapasite: 30 lt"
     ],
     "olculer": {
       "kapasite_lt": "30",
@@ -8879,7 +8927,8 @@
       "Kapasite (kazan): 22 lt",
       "Güç: 0.28 kW",
       "Barkod: 8696676434915",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Kapasite: 22 lt"
     ],
     "olculer": {
       "kapasite_lt": "22",
@@ -8953,7 +9002,8 @@
       "Kapasite (kazan): 40 lt",
       "Güç: 0.28 kW",
       "Barkod: 8696676454951",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Kapasite: 40 Lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
@@ -9027,7 +9077,8 @@
       "Kapasite (kazan): 22 lt",
       "Güç: 0.28 kW",
       "Barkod: 8696676454968",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Kapasite: 22 lt"
     ],
     "olculer": {
       "kapasite_lt": "22",
@@ -9101,7 +9152,8 @@
       "Kapasite (kazan): 40 lt",
       "Güç: 0.31 kW",
       "Barkod: 8696676454975",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Kapasite: 40 lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
@@ -9175,11 +9227,16 @@
       "Kapasite (kazan): 40 lt",
       "Güç: 0.31 kW",
       "Barkod: 8696676427894",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Ölçü: 520×185×665 mm",
+      "Kapasite: 20 lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
-      "guc_kw": "0.31"
+      "guc_kw": "0.31",
+      "genislik_mm": 520,
+      "derinlik_mm": 185,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9231,7 +9288,8 @@
     "pdf_sayfalar": [
       467
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "520×185×665 mm"
   },
   {
     "category": "ayran-makinesi",
@@ -9244,11 +9302,16 @@
       "Kapasite (kazan): 20 lt",
       "Güç: 1.2 kW",
       "Barkod: 8696676427900",
-      "Katalog sayfası: 467"
+      "Katalog sayfası: 467",
+      "Ölçü: 520×185×665 mm",
+      "Kapasite: 20 lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.2"
+      "guc_kw": "1.2",
+      "genislik_mm": 520,
+      "derinlik_mm": 185,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9300,7 +9363,8 @@
     "pdf_sayfalar": [
       467
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "520×185×665 mm"
   },
   {
     "category": "limonata-serbet",
@@ -9314,11 +9378,16 @@
       "Güç: 1.2 kW",
       "Barkod: 8696676427917",
       "Katalog sayfası: 467",
-      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+      "Ölçü: 520×365×665 mm",
+      "Kapasite: 20+20 L"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.2"
+      "guc_kw": "1.2",
+      "genislik_mm": 520,
+      "derinlik_mm": 365,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9371,7 +9440,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+    "olcu_etiket": "520×365×665 mm"
   },
   {
     "category": "ayran-makinesi",
@@ -9385,11 +9455,16 @@
       "Güç: 1.2 kW",
       "Barkod: 8696676427931",
       "Katalog sayfası: 467",
-      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+      "Ölçü: 520×365×665 mm",
+      "Kapasite: 20+20"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.2"
+      "guc_kw": "1.2",
+      "genislik_mm": 520,
+      "derinlik_mm": 365,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9442,7 +9517,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+    "olcu_etiket": "520×365×665 mm"
   },
   {
     "category": "ayran-makinesi",
@@ -9456,11 +9532,16 @@
       "Güç: 1.2 kW",
       "Barkod: 8696676427924",
       "Katalog sayfası: 467",
-      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+      "Ölçü: 520×365×665 mm",
+      "Kapasite: 20+20 L"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.2"
+      "guc_kw": "1.2",
+      "genislik_mm": 520,
+      "derinlik_mm": 365,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9513,7 +9594,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+    "olcu_etiket": "520×365×665 mm"
   },
   {
     "category": "limonata-serbet",
@@ -9527,11 +9609,16 @@
       "Güç: 1.4 kW",
       "Barkod: 8696676427948",
       "Katalog sayfası: 467",
-      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+      "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+      "Ölçü: 520×545×665 mm",
+      "Kapasite: 60 lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
-      "guc_kw": "1.4"
+      "guc_kw": "1.4",
+      "genislik_mm": 520,
+      "derinlik_mm": 545,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9584,7 +9671,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt."
+    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
+    "olcu_etiket": "520×545×665 mm"
   },
   {
     "category": "ayran-makinesi",
@@ -9599,11 +9687,16 @@
       "Barkod: 8696676427955",
       "Katalog sayfası: 467",
       "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
-      "Saatte 120 lt"
+      "Saatte 120 lt",
+      "Ölçü: 520×545×665 mm",
+      "Kapasite: 60 lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.4"
+      "guc_kw": "1.4",
+      "genislik_mm": 520,
+      "derinlik_mm": 545,
+      "yukseklik_mm": 665
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9656,7 +9749,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.\nSaatte 120 lt"
+    "description": "8477.00SSA.03 545 520 665 2’li şerbet + Ayran 20+20+20 lt.\nSaatte 120 lt",
+    "olcu_etiket": "520×545×665 mm"
   },
   {
     "category": "granita-slush",
@@ -9673,11 +9767,16 @@
       "545 520 665 2’li şerbet + Ayran 20+20+20 lt.",
       "Saatte 120 lt’ye kadar verim",
       "162 mm musluk yüksekliği",
-      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+      "Ölçü: 195×530×770 mm",
+      "Kapasite: 12 LT"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "1.4"
+      "guc_kw": "1.4",
+      "genislik_mm": 195,
+      "derinlik_mm": 530,
+      "yukseklik_mm": 770
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9730,7 +9829,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "545 520 665 2’li şerbet + Ayran 20+20+20 lt.\nSaatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+    "description": "545 520 665 2’li şerbet + Ayran 20+20+20 lt.\nSaatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+    "olcu_etiket": "195×530×770 mm"
   },
   {
     "category": "granita-slush",
@@ -9746,11 +9846,16 @@
       "Katalog sayfası: 467",
       "Saatte 120 lt’ye kadar verim",
       "162 mm musluk yüksekliği",
-      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+      "Ölçü: 390×520×770 mm",
+      "Kapasite: 12+12 LT"
     ],
     "olculer": {
       "kapasite_lt": "12",
-      "guc_kw": "1.4"
+      "guc_kw": "1.4",
+      "genislik_mm": 390,
+      "derinlik_mm": 520,
+      "yukseklik_mm": 770
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9803,7 +9908,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Saatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+    "description": "Saatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+    "olcu_etiket": "390×520×770 mm"
   },
   {
     "category": "granita-slush",
@@ -9819,11 +9925,16 @@
       "Katalog sayfası: 467",
       "Saatte 120 lt’ye kadar verim",
       "162 mm musluk yüksekliği",
-      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+      "6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+      "Ölçü: 590×530×770 mm",
+      "Kapasite: 12+12+12 LT"
     ],
     "olculer": {
       "kapasite_lt": "12",
-      "guc_kw": "1.4"
+      "guc_kw": "1.4",
+      "genislik_mm": 590,
+      "derinlik_mm": 530,
+      "yukseklik_mm": 770
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9876,7 +9987,8 @@
       467
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Saatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir."
+    "description": "Saatte 120 lt’ye kadar verim\n162 mm musluk yüksekliği\n6,5 lt hacminde şeffaf biriktirme kabı ve damlama tepsisi ile beraber verilir.",
+    "olcu_etiket": "590×530×770 mm"
   },
   {
     "id": "senox__senox-bbl-a",

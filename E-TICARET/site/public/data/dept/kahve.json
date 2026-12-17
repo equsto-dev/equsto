@@ -5715,11 +5715,16 @@
       "Kapasite (kazan): 20 lt",
       "Güç: 4 kW",
       "Barkod: 8696676432294",
-      "Katalog sayfası: 453"
+      "Katalog sayfası: 453",
+      "Ölçü: 370×370×500 mm",
+      "Kapasite: 16 lt kahve"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "4"
+      "guc_kw": "4",
+      "genislik_mm": 370,
+      "derinlik_mm": 370,
+      "yukseklik_mm": 500
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -5772,7 +5777,8 @@
       453
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Açıklama:\nÇAY MAKİNESİ ELEKTRİKLİ ÇAY OCAĞI"
+    "description": "Açıklama:\nÇAY MAKİNESİ ELEKTRİKLİ ÇAY OCAĞI",
+    "olcu_etiket": "370×370×500 mm"
   },
   {
     "category": "filtre-kahve-makineleri",
@@ -6070,11 +6076,15 @@
       "Güç: 2.4 kW",
       "Barkod: 8696676853112",
       "Katalog sayfası: 456",
-      "4 lt su tankı"
+      "4 lt su tankı",
+      "Ölçü: 325×670×574 mm"
     ],
     "olculer": {
       "kapasite_lt": "4",
-      "guc_kw": "2.4"
+      "guc_kw": "2.4",
+      "genislik_mm": 325,
+      "derinlik_mm": 670,
+      "yukseklik_mm": 574
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -6127,7 +6137,8 @@
       456
     ],
     "equsto_site_markup": 0.0388,
-    "description": "BASIC MILK 1 GRINDER + 1 ÇİKOLATA SU TANKLI 120 KAHVE /110 SICAK SU\nSMART MILK  1 GRINDER + 1 ÇİKOLATA SU TANKLI\nBASIC MILK  1 GRINDER + 1 ÇİKOLATA SU TANKLI\n1 grinder (550g) ,1 çikolata (450g)\n4 lt su tankı\nOpsiyonel şebeke bağlantı kiti\nBasic milk yada smart milk seçeneği\n120 bardak kahve /gün\n110 bardak sıcak su /gün"
+    "description": "BASIC MILK 1 GRINDER + 1 ÇİKOLATA SU TANKLI 120 KAHVE /110 SICAK SU\nSMART MILK  1 GRINDER + 1 ÇİKOLATA SU TANKLI\nBASIC MILK  1 GRINDER + 1 ÇİKOLATA SU TANKLI\n1 grinder (550g) ,1 çikolata (450g)\n4 lt su tankı\nOpsiyonel şebeke bağlantı kiti\nBasic milk yada smart milk seçeneği\n120 bardak kahve /gün\n110 bardak sıcak su /gün",
+    "olcu_etiket": "325×670×574 mm"
   },
   {
     "category": "wmf-kahve-makinalari",
@@ -6214,9 +6225,14 @@
     "aciklama": "Opsiyonel soğuk kahve özelliği\n9580.1500S.PLUS  DYNAMIC MILK + 1 GRINDER  + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\nEASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\n\nKategori: WMF KAHVE MAKİNALARI",
     "teknik_ozellikler": [
       "Barkod: 8696676483487",
-      "Katalog sayfası: 456"
+      "Katalog sayfası: 456",
+      "Ölçü: 590×325×716 mm"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 590,
+      "derinlik_mm": 325,
+      "yukseklik_mm": 716
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -6266,7 +6282,8 @@
       456
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Opsiyonel soğuk kahve özelliği\n9580.1500S.PLUS  DYNAMIC MILK + 1 GRINDER  + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\nEASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI"
+    "description": "Opsiyonel soğuk kahve özelliği\n9580.1500S.PLUS  DYNAMIC MILK + 1 GRINDER  + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\nEASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI",
+    "olcu_etiket": "590×325×716 mm"
   },
   {
     "category": "wmf-kahve-makinalari",
@@ -6278,10 +6295,14 @@
     "teknik_ozellikler": [
       "Güç: 3.5 kW",
       "Barkod: 8696676529628",
-      "Katalog sayfası: 456"
+      "Katalog sayfası: 456",
+      "Ölçü: 590×325×716 mm"
     ],
     "olculer": {
-      "guc_kw": "3.5"
+      "guc_kw": "3.5",
+      "genislik_mm": 590,
+      "derinlik_mm": 325,
+      "yukseklik_mm": 716
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -6333,7 +6354,8 @@
       456
     ],
     "equsto_site_markup": 0.0388,
-    "description": "EASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\nEASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\n9580.1500S.P2GC  DYNAMIC MILK + 2 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\n2 grinder  ,1 çikolata"
+    "description": "EASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\nEASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\n9580.1500S.P2GC  DYNAMIC MILK + 2 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\n2 grinder  ,1 çikolata",
+    "olcu_etiket": "590×325×716 mm"
   },
   {
     "category": "wmf-kahve-makinalari",
@@ -6423,11 +6445,15 @@
       "Barkod: 8696676532642",
       "Katalog sayfası: 456",
       "Opsiyonel 4,5 lt su tankı",
-      "Opsiyonel fresh ﬁlter"
+      "Opsiyonel fresh ﬁlter",
+      "Ölçü: 590×325×716 mm"
     ],
     "olculer": {
       "kapasite_lt": "4.5",
-      "guc_kw": "3.5"
+      "guc_kw": "3.5",
+      "genislik_mm": 590,
+      "derinlik_mm": 325,
+      "yukseklik_mm": 716
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -6480,7 +6506,8 @@
       456
     ],
     "equsto_site_markup": 0.0388,
-    "description": "EASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\n9580.1500S.P2GC  DYNAMIC MILK + 2 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\n2 grinder  ,1 çikolata\nOpsiyonel Şebeke bağlantılı\nOpsiyonel 4,5 lt su tankı\nBasic milk, easy milk, dynamic milk seçeneği\nOpsiyonel fresh ﬁlter\nOtomatik temizleme özelliği"
+    "description": "EASY MILK + 1 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI\n9580.1500S.P2GC  DYNAMIC MILK + 2 GRINDER + 1 ÇİKOLATA SU BAĞLANTILI 180 KAHVE / 143 SICAK SU / 140 ÇİKOLATA\n2 grinder  ,1 çikolata\nOpsiyonel Şebeke bağlantılı\nOpsiyonel 4,5 lt su tankı\nBasic milk, easy milk, dynamic milk seçeneği\nOpsiyonel fresh ﬁlter\nOtomatik temizleme özelliği",
+    "olcu_etiket": "590×325×716 mm"
   },
   {
     "category": "wmf-kahve-makinalari",
@@ -56527,7 +56554,17 @@
     "satis_eur_indirimli": 13600,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 13600
+    "satis_fiyati_eur": 13600,
+    "olculer": {
+      "genislik_mm": 1040,
+      "derinlik_mm": 630,
+      "yukseklik_mm": 505
+    },
+    "olcu_etiket": "1040×630×505 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 1040×630×505 mm",
+      "Kapasite: 7 lt"
+    ]
   },
   {
     "id": "faema__x60-s10",
@@ -56579,7 +56616,16 @@
     "satis_eur_indirimli": 12700,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 12700
+    "satis_fiyati_eur": 12700,
+    "olculer": {
+      "genislik_mm": 370,
+      "derinlik_mm": 620,
+      "yukseklik_mm": 762
+    },
+    "olcu_etiket": "370×620×762 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 370×620×762 mm"
+    ]
   },
   {
     "id": "faema__x30-cs10",
@@ -56631,7 +56677,16 @@
     "satis_eur_indirimli": 9800,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 9800
+    "satis_fiyati_eur": 9800,
+    "olculer": {
+      "genislik_mm": 370,
+      "derinlik_mm": 620,
+      "yukseklik_mm": 762
+    },
+    "olcu_etiket": "370×620×762 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 370×620×762 mm"
+    ]
   },
   {
     "id": "faema__x20-cs10",
@@ -56709,7 +56764,17 @@
     "satis_eur_indirimli": 2110,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 2110
+    "satis_fiyati_eur": 2110,
+    "olculer": {
+      "genislik_mm": 290,
+      "derinlik_mm": 435,
+      "yukseklik_mm": 738
+    },
+    "olcu_etiket": "290×435×738 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 290×435×738 mm",
+      "Güç: 360 W"
+    ]
   },
   {
     "id": "faema__fri4l-scaldatazze",
@@ -56735,7 +56800,17 @@
     "satis_eur_indirimli": 2415,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 2415
+    "satis_fiyati_eur": 2415,
+    "olculer": {
+      "genislik_mm": 290,
+      "derinlik_mm": 435,
+      "yukseklik_mm": 738
+    },
+    "olcu_etiket": "290×435×738 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 290×435×738 mm",
+      "Güç: 360 W"
+    ]
   },
   {
     "id": "casadio__nettuno-a-1-tall-cup",
@@ -56865,7 +56940,17 @@
     "satis_eur_indirimli": 575,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 575
+    "satis_fiyati_eur": 575,
+    "olculer": {
+      "genislik_mm": 194,
+      "derinlik_mm": 307,
+      "yukseklik_mm": 440
+    },
+    "olcu_etiket": "194×307×440 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 194×307×440 mm",
+      "Güç: 300 W"
+    ]
   },
   {
     "id": "casadio__mi40-touch",
@@ -56891,7 +56976,17 @@
     "satis_eur_indirimli": 665,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 665
+    "satis_fiyati_eur": 665,
+    "olculer": {
+      "genislik_mm": 194,
+      "derinlik_mm": 307,
+      "yukseklik_mm": 560
+    },
+    "olcu_etiket": "194×307×560 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 194×307×560 mm",
+      "Güç: 480 W"
+    ]
   },
   {
     "id": "casadio__mc6",
@@ -56917,7 +57012,17 @@
     "satis_eur_indirimli": 365,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 365
+    "satis_fiyati_eur": 365,
+    "olculer": {
+      "genislik_mm": 230,
+      "derinlik_mm": 370,
+      "yukseklik_mm": 600
+    },
+    "olcu_etiket": "230×370×600 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 230×370×600 mm",
+      "Güç: 340 W"
+    ]
   },
   {
     "id": "casadio__leo-55",
@@ -56943,7 +57048,17 @@
     "satis_eur_indirimli": 380,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 380
+    "satis_fiyati_eur": 380,
+    "olculer": {
+      "genislik_mm": 131,
+      "derinlik_mm": 183,
+      "yukseklik_mm": 380
+    },
+    "olcu_etiket": "131×183×380 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 131×183×380 mm",
+      "Güç: 390 W"
+    ]
   },
   {
     "id": "casadio__cps-tamper-c18",
@@ -56969,7 +57084,16 @@
     "satis_eur_indirimli": 270,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 270
+    "satis_fiyati_eur": 270,
+    "olculer": {
+      "genislik_mm": 165,
+      "derinlik_mm": 210,
+      "yukseklik_mm": 405
+    },
+    "olcu_etiket": "165×210×405 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 165×210×405 mm"
+    ]
   },
   {
     "id": "casadio__pogo-c83",
@@ -57281,7 +57405,17 @@
     "satis_eur_indirimli": 4445,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 4445
+    "satis_fiyati_eur": 4445,
+    "olculer": {
+      "genislik_mm": 805,
+      "derinlik_mm": 685,
+      "yukseklik_mm": 975
+    },
+    "olcu_etiket": "805×685×975 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 805×685×975 mm",
+      "Güç: 18225 W"
+    ]
   },
   {
     "id": "animo__1007175-cb-1x40-l",

@@ -1691,7 +1691,8 @@
       "Güç: 0,5 kW",
       "Mutbex kodu: 118.MS10",
       "Model: MS-10",
-      "PDF kod: MS10"
+      "PDF kod: MS10",
+      "Ölçü: 390×260×445 mm"
     ],
     "keywords": [
       "Şenox",
@@ -1740,12 +1741,16 @@
     "senox_pdf_rejected": false,
     "el_guc": 0.5,
     "olculer": {
-      "guc_kw": 0.5
+      "guc_kw": 0.5,
+      "genislik_mm": 390,
+      "derinlik_mm": 260,
+      "yukseklik_mm": 445
     },
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
-    "description": "Senox MS10 Set Üstü Stand Mikser, 10 lt, 500 w Komple Çelik 500 Watt Çırpıcı Aparat Karıştırma Aparatı Yoğurma Aparatı Devir Ayar Düğmeli"
+    "description": "Senox MS10 Set Üstü Stand Mikser, 10 lt, 500 w Komple Çelik 500 Watt Çırpıcı Aparat Karıştırma Aparatı Yoğurma Aparatı Devir Ayar Düğmeli",
+    "olcu_etiket": "390×260×445 mm"
   },
   {
     "id": "senox__senox-vm-01",
@@ -2065,7 +2070,8 @@
       "Güç: 0,9 kW",
       "Mutbex kodu: 118.MS07",
       "Model: MS-07",
-      "PDF kod: MS07"
+      "PDF kod: MS07",
+      "Ölçü: 380×240×405 mm"
     ],
     "keywords": [
       "Şenox",
@@ -2114,12 +2120,16 @@
     "senox_pdf_rejected": false,
     "el_guc": 0.9,
     "olculer": {
-      "guc_kw": 0.9
+      "guc_kw": 0.9,
+      "genislik_mm": 380,
+      "derinlik_mm": 240,
+      "yukseklik_mm": 405
     },
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
-    "description": "Senox Stand Mikser Mutfak Şefi 7 L, MS07 Komple Çelik Güç: 900 W Çırpıcı Aparat Karıştırma Aparatı Yoğurma Aparatı Devir Ayar Düğmeli"
+    "description": "Senox Stand Mikser Mutfak Şefi 7 L, MS07 Komple Çelik Güç: 900 W Çırpıcı Aparat Karıştırma Aparatı Yoğurma Aparatı Devir Ayar Düğmeli",
+    "olcu_etiket": "380×240×405 mm"
   },
   {
     "id": "santos__no-11",
@@ -2829,7 +2839,8 @@
       "6,4 kg.",
       "182 x 186 x 530 mm.",
       "244 x 215 x 600 mm.",
-      "Elektrik voltaj: 220-240 V"
+      "Elektrik voltaj: 220-240 V",
+      "Kapasite: 0,675 lt"
     ],
     "images": [
       "images/catalog/cafemarkt/santos-no54-bar-mikseri-shaker-bar-mikserleri-santos-22449-12-O.jpg"
@@ -8657,7 +8668,8 @@
       "Güç: 2.15 kW",
       "Barkod: 8696676893583",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 30 kg"
     ],
     "olculer": {
       "guc_kw": "2.15",
@@ -8728,7 +8740,8 @@
       "Güç: 2.15 kW",
       "Barkod: 8696676373931",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 50 kg"
     ],
     "olculer": {
       "guc_kw": "2.15",
@@ -8799,10 +8812,15 @@
       "Güç: 0.55 kW",
       "Barkod: 8696676464981",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Ölçü: 620×450×560 mm",
+      "Kapasite: 20 Lt"
     ],
     "olculer": {
-      "guc_kw": "0.55"
+      "guc_kw": "0.55",
+      "genislik_mm": 620,
+      "derinlik_mm": 450,
+      "yukseklik_mm": 560
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -8853,7 +8871,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "620×450×560 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -8866,10 +8885,15 @@
       "Güç: 0.55 kW",
       "Barkod: 8696676464998",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 620×450×560 mm",
+      "Kapasite: 20 L"
     ],
     "olculer": {
-      "guc_kw": "0.55"
+      "guc_kw": "0.55",
+      "genislik_mm": 620,
+      "derinlik_mm": 450,
+      "yukseklik_mm": 560
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -8920,7 +8944,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "620×450×560 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -8933,10 +8958,15 @@
       "Güç: 0.75 kW",
       "Barkod: 8696676465001",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Ölçü: 750×550×650 mm",
+      "Kapasite: 30 Lt"
     ],
     "olculer": {
-      "guc_kw": "0.75"
+      "guc_kw": "0.75",
+      "genislik_mm": 750,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 650
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -8987,7 +9017,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "750×550×650 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9000,10 +9031,15 @@
       "Güç: 0.75 kW",
       "Barkod: 8696676465018",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 750×550×650 mm",
+      "Kapasite: 30 Lt"
     ],
     "olculer": {
-      "guc_kw": "0.75"
+      "guc_kw": "0.75",
+      "genislik_mm": 750,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 650
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9054,7 +9090,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "750×550×650 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9067,10 +9104,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465025",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Ölçü: 850×550×750 mm",
+      "Kapasite: 50 Lt"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 850,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 750
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9121,7 +9163,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "850×550×750 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9134,10 +9177,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465032",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 850×550×750 mm",
+      "Kapasite: 50 Lt"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 850,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 750
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9188,7 +9236,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "850×550×750 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9201,7 +9250,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465049",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 80 Lt"
     ],
     "olculer": {
       "guc_kw": "1.5",
@@ -9273,10 +9323,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465056",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 950×650×780 mm",
+      "Kapasite: 80 Lt"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 950,
+      "derinlik_mm": 650,
+      "yukseklik_mm": 780
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9327,7 +9382,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "950×650×780 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9340,7 +9396,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465063",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 130 Lt"
     ],
     "olculer": {
       "guc_kw": "1.5",
@@ -9412,10 +9469,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465070",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 1150×800×900 mm",
+      "Kapasite: 130 Lt"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 1150,
+      "derinlik_mm": 800,
+      "yukseklik_mm": 900
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9466,7 +9528,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "1150×800×900 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9479,10 +9542,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465087",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Ölçü: 1300×900×1050 mm",
+      "Kapasite: 160 L"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 1300,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 1050
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9533,7 +9601,8 @@
     "pdf_sayfalar": [
       131
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "1300×900×1050 mm"
   },
   {
     "category": "hamur-yogurma-makineleri",
@@ -9546,10 +9615,15 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676465094",
       "Katalog sayfası: 131",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Ölçü: 1300×900×1050 mm",
+      "Kapasite: 160 L"
     ],
     "olculer": {
-      "guc_kw": "1.5"
+      "guc_kw": "1.5",
+      "genislik_mm": 1300,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 1050
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9601,7 +9675,8 @@
       131
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Açıklama:\nHAMUR YOĞURMA MAKİNESİ UHM100 MN"
+    "description": "Açıklama:\nHAMUR YOĞURMA MAKİNESİ UHM100 MN",
+    "olcu_etiket": "1300×900×1050 mm"
   },
   {
     "category": "mikserler",
@@ -9885,10 +9960,15 @@
     "aciklama": "MIKSER 10 LT MONOFAZE CE DKP\n\nKategori: MİKSERLER",
     "teknik_ozellikler": [
       "Kapasite (kazan): 10 lt",
-      "Barkod: 8696676464592"
+      "Barkod: 8696676464592",
+      "Ölçü: 525×510×660 mm",
+      "Kapasite: 10 Lt"
     ],
     "olculer": {
-      "kapasite_lt": "10"
+      "kapasite_lt": "10",
+      "genislik_mm": 525,
+      "derinlik_mm": 510,
+      "yukseklik_mm": 660
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -9934,7 +10014,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__0810-00010-15",
     "urun_kodu": "0810.00010.15",
     "barkod": "8696676464592",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "525×510×660 mm"
   },
   {
     "category": "mikserler",
@@ -9948,7 +10029,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676033286",
       "Katalog sayfası: 133",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 20 Lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
@@ -10021,7 +10103,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676033293",
       "Katalog sayfası: 133",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: 20 Lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
@@ -10094,7 +10177,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676033323",
       "Katalog sayfası: 133",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 40 Lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
@@ -10167,7 +10251,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676033361",
       "Katalog sayfası: 133",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 60 Lt"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -10240,7 +10325,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676373955",
       "Katalog sayfası: 134",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 20 Lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
@@ -10313,7 +10399,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676373962",
       "Katalog sayfası: 134",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 40 Lt"
     ],
     "olculer": {
       "kapasite_lt": "40",
@@ -10386,7 +10473,8 @@
       "Güç: 1.5 kW",
       "Barkod: 8696676373986",
       "Katalog sayfası: 134",
-      "Elektrik voltaj: 400V"
+      "Elektrik voltaj: 400V",
+      "Kapasite: 60 Lt"
     ],
     "olculer": {
       "kapasite_lt": "60",
@@ -11182,10 +11270,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 10 lt",
       "Barkod: 8696676356538",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 220×85×100 mm"
     ],
     "olculer": {
-      "kapasite_lt": "10"
+      "kapasite_lt": "10",
+      "genislik_mm": 220,
+      "derinlik_mm": 85,
+      "yukseklik_mm": 100
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11236,7 +11328,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "220×85×100 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11313,10 +11406,14 @@
     "aciklama": "MIKSER 10 LT CIRPMA TELI\n\nKategori: MİKSER AKSESUAR",
     "teknik_ozellikler": [
       "Kapasite (kazan): 10 lt",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 105×105×220 mm"
     ],
     "olculer": {
-      "kapasite_lt": "10"
+      "kapasite_lt": "10",
+      "genislik_mm": 105,
+      "derinlik_mm": 105,
+      "yukseklik_mm": 220
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11366,7 +11463,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "105×105×220 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11378,10 +11476,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 10 lt",
       "Barkod: 8696676909147",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 300×202×370 mm"
     ],
     "olculer": {
-      "kapasite_lt": "10"
+      "kapasite_lt": "10",
+      "genislik_mm": 300,
+      "derinlik_mm": 202,
+      "yukseklik_mm": 370
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11432,7 +11534,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "300×202×370 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11572,10 +11675,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 20 lt",
       "Barkod: 8696676453701",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 180×180×305 mm"
     ],
     "olculer": {
-      "kapasite_lt": "20"
+      "kapasite_lt": "20",
+      "genislik_mm": 180,
+      "derinlik_mm": 180,
+      "yukseklik_mm": 305
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11626,7 +11733,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "180×180×305 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11638,10 +11746,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 20 lt",
       "Barkod: 8696676493363",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 420×420×275 mm"
     ],
     "olculer": {
-      "kapasite_lt": "20"
+      "kapasite_lt": "20",
+      "genislik_mm": 420,
+      "derinlik_mm": 420,
+      "yukseklik_mm": 275
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11692,7 +11804,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "420×420×275 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11704,10 +11817,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 40 lt",
       "Barkod: 8696676005818",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 120×120×410 mm"
     ],
     "olculer": {
-      "kapasite_lt": "40"
+      "kapasite_lt": "40",
+      "genislik_mm": 120,
+      "derinlik_mm": 120,
+      "yukseklik_mm": 410
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11758,7 +11875,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "120×120×410 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11836,10 +11954,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 40 lt",
       "Barkod: 8696676005849",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 235×235×390 mm"
     ],
     "olculer": {
-      "kapasite_lt": "40"
+      "kapasite_lt": "40",
+      "genislik_mm": 235,
+      "derinlik_mm": 235,
+      "yukseklik_mm": 390
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11890,7 +12012,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "235×235×390 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11901,10 +12024,14 @@
     "aciklama": "MIKSER 40 LT KAZAN\n\nKategori: MİKSER AKSESUAR",
     "teknik_ozellikler": [
       "Kapasite (kazan): 40 lt",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 520×520×415 mm"
     ],
     "olculer": {
-      "kapasite_lt": "40"
+      "kapasite_lt": "40",
+      "genislik_mm": 520,
+      "derinlik_mm": 520,
+      "yukseklik_mm": 415
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -11954,7 +12081,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "520×520×415 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -11965,10 +12093,14 @@
     "aciklama": "ÇIRPMA PARATI\n\nMIKSER 60 LT S BOYNUZ\n\nKategori: MİKSER AKSESUAR",
     "teknik_ozellikler": [
       "Kapasite (kazan): 60 lt",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 465×465×145 mm"
     ],
     "olculer": {
-      "kapasite_lt": "60"
+      "kapasite_lt": "60",
+      "genislik_mm": 465,
+      "derinlik_mm": 465,
+      "yukseklik_mm": 145
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -12018,7 +12150,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "465×465×145 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -12093,10 +12226,14 @@
     "aciklama": "YOĞURMA APARATI KARIŞTIRICI APARAT\n\nMIKSER 60 LT CIRPMA TELI\n\nKategori: MİKSER AKSESUAR",
     "teknik_ozellikler": [
       "Kapasite (kazan): 60 lt",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 270×270×450 mm"
     ],
     "olculer": {
-      "kapasite_lt": "60"
+      "kapasite_lt": "60",
+      "genislik_mm": 270,
+      "derinlik_mm": 270,
+      "yukseklik_mm": 450
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -12147,7 +12284,8 @@
       134
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Açıklama:\nYOĞURMA APARATI KARIŞTIRICI APARAT"
+    "description": "Açıklama:\nYOĞURMA APARATI KARIŞTIRICI APARAT",
+    "olcu_etiket": "270×270×450 mm"
   },
   {
     "category": "mikser-aksesuar",
@@ -12159,10 +12297,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 60 lt",
       "Barkod: 8696676040468",
-      "Katalog sayfası: 134"
+      "Katalog sayfası: 134",
+      "Ölçü: 580×580×425 mm"
     ],
     "olculer": {
-      "kapasite_lt": "60"
+      "kapasite_lt": "60",
+      "genislik_mm": 580,
+      "derinlik_mm": 580,
+      "yukseklik_mm": 425
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -12213,7 +12355,8 @@
     "pdf_sayfalar": [
       134
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "580×580×425 mm"
   },
   {
     "category": "hobart-mikserler",
@@ -12226,11 +12369,16 @@
       "Kapasite (kazan): 20 lt",
       "Güç: 0.37 kW",
       "Barkod: 8696676265359",
-      "Katalog sayfası: 135"
+      "Katalog sayfası: 135",
+      "Ölçü: 524×601×737 mm",
+      "Kapasite: 20 lt"
     ],
     "olculer": {
       "kapasite_lt": "20",
-      "guc_kw": "0.37"
+      "guc_kw": "0.37",
+      "genislik_mm": 524,
+      "derinlik_mm": 601,
+      "yukseklik_mm": 737
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -12283,7 +12431,8 @@
       135
     ],
     "equsto_site_markup": 0.0388,
-    "description": "1 adet kap koruyucu\nZamanlayıcı\n4 ﬁx hız artı hareket hızı\nDişli transmisyon\n20 dakikalık zamanlayıcı\nErgonomik dışa"
+    "description": "1 adet kap koruyucu\nZamanlayıcı\n4 ﬁx hız artı hareket hızı\nDişli transmisyon\n20 dakikalık zamanlayıcı\nErgonomik dışa",
+    "olcu_etiket": "524×601×737 mm"
   },
   {
     "category": "robot-coupe-el-mikserleri",
@@ -12982,7 +13131,8 @@
     "teknik_ozellikler": [
       "Güç: 0.75 kW",
       "Barkod: 8696676273729",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 1200 adet/saat"
     ],
     "olculer": {
       "guc_kw": "0.75",
@@ -13053,7 +13203,8 @@
     "teknik_ozellikler": [
       "Güç: 0.75 kW",
       "Barkod: 8696676273736",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 1200 adet/saat"
     ],
     "olculer": {
       "guc_kw": "0.75",
@@ -13124,7 +13275,8 @@
     "teknik_ozellikler": [
       "Güç: 1 kW",
       "Barkod: 8696676309688",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 600 adet/saat"
     ],
     "olculer": {
       "guc_kw": "1",
@@ -13195,7 +13347,8 @@
     "teknik_ozellikler": [
       "Güç: 1 kW",
       "Barkod: 8696676309695",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 600 adet/saat"
     ],
     "olculer": {
       "guc_kw": "1",
@@ -13266,7 +13419,8 @@
     "teknik_ozellikler": [
       "Güç: 1 kW",
       "Barkod: 8696676275716",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 300 adet/saat"
     ],
     "olculer": {
       "guc_kw": "1",
@@ -13337,7 +13491,8 @@
     "teknik_ozellikler": [
       "Güç: 0.55 kW",
       "Barkod: 8696676309701",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 600 adet/saat"
     ],
     "olculer": {
       "guc_kw": "0.55",
@@ -13408,7 +13563,8 @@
     "teknik_ozellikler": [
       "Güç: 0.55 kW",
       "Barkod: 8696676275709",
-      "Katalog sayfası: 139"
+      "Katalog sayfası: 139",
+      "Kapasite: 600 adet/saat"
     ],
     "olculer": {
       "guc_kw": "0.55",
@@ -13479,10 +13635,14 @@
     "teknik_ozellikler": [
       "Güç: 0.75 kW",
       "Barkod: 8696676833435",
-      "Katalog sayfası: 140"
+      "Katalog sayfası: 140",
+      "Ölçü: 2850×1050×1150 mm"
     ],
     "olculer": {
-      "guc_kw": "0.75"
+      "guc_kw": "0.75",
+      "genislik_mm": 2850,
+      "derinlik_mm": 1050,
+      "yukseklik_mm": 1150
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -13533,7 +13693,8 @@
     "pdf_sayfalar": [
       140
     ],
-    "equsto_site_markup": 0.0388
+    "equsto_site_markup": 0.0388,
+    "olcu_etiket": "2850×1050×1150 mm"
   },
   {
     "category": "hamur-acma-makineleri",
@@ -76103,7 +76264,8 @@
     ],
     "teknik_ozellikler": [
       "Stok: PLM20",
-      "PDF kod: PLM20"
+      "PDF kod: PLM20",
+      "Ölçü: 520×420×760 mm"
     ],
     "keywords": [
       "Senox",
@@ -76127,7 +76289,13 @@
     "senox_pdf_match": "PLM20",
     "senox_pdf_fuzzy": false,
     "senox_mutbex_match": "",
-    "equsto_site_markup": 0
+    "equsto_site_markup": 0,
+    "olculer": {
+      "genislik_mm": 520,
+      "derinlik_mm": 420,
+      "yukseklik_mm": 760
+    },
+    "olcu_etiket": "520×420×760 mm"
   },
   {
     "category": "hazirlik",
@@ -76164,7 +76332,8 @@
     ],
     "teknik_ozellikler": [
       "Stok: PLM30",
-      "PDF kod: PLM30"
+      "PDF kod: PLM30",
+      "Ölçü: 545×440×882 mm"
     ],
     "keywords": [
       "Senox",
@@ -76188,7 +76357,13 @@
     "senox_pdf_match": "PLM30",
     "senox_pdf_fuzzy": false,
     "senox_mutbex_match": "",
-    "equsto_site_markup": 0
+    "equsto_site_markup": 0,
+    "olculer": {
+      "genislik_mm": 545,
+      "derinlik_mm": 440,
+      "yukseklik_mm": 882
+    },
+    "olcu_etiket": "545×440×882 mm"
   },
   {
     "category": "hazirlik",
@@ -125958,7 +126133,17 @@
     "satis_eur_indirimli": 360,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 360
+    "satis_fiyati_eur": 360,
+    "olculer": {
+      "genislik_mm": 180,
+      "derinlik_mm": 180,
+      "yukseklik_mm": 420
+    },
+    "olcu_etiket": "180×180×420 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 180×180×420 mm",
+      "Kapasite: 1,25 lt"
+    ]
   },
   {
     "id": "santos__33100",
@@ -126036,7 +126221,18 @@
     "satis_eur_indirimli": 320,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
-    "satis_fiyati_eur": 320
+    "satis_fiyati_eur": 320,
+    "olculer": {
+      "genislik_mm": 200,
+      "derinlik_mm": 200,
+      "yukseklik_mm": 460
+    },
+    "olcu_etiket": "200×200×460 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 200×200×460 mm",
+      "Kapasite: 1,5 Lt",
+      "Güç: 400 W"
+    ]
   },
   {
     "id": "casadio__ice-b102-c10-paslanmaz-celik",
@@ -126102,9 +126298,9 @@
     "equsto_kod": "EQ-XTS.EASY.400.M",
     "price": "₺68.393,00 KDV dahil",
     "fiyat_tl": 68393,
-    "liste_fiyati_eur": 2070.0,
-    "satis_eur_indirimli": 1035.0,
-    "satis_fiyati_eur": 1035.0,
+    "liste_fiyati_eur": 2070,
+    "satis_eur_indirimli": 1035,
+    "satis_fiyati_eur": 1035,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -126129,9 +126325,9 @@
     "equsto_kod": "EQ-XTS.EASY.500.SM",
     "price": "₺124.890,00 KDV dahil",
     "fiyat_tl": 124890,
-    "liste_fiyati_eur": 3780.0,
-    "satis_eur_indirimli": 1890.0,
-    "satis_fiyati_eur": 1890.0,
+    "liste_fiyati_eur": 3780,
+    "satis_eur_indirimli": 1890,
+    "satis_fiyati_eur": 1890,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -126156,9 +126352,9 @@
     "equsto_kod": "EQ-XTS.EASY.B.500-800",
     "price": "₺233.591,00 KDV dahil",
     "fiyat_tl": 233591,
-    "liste_fiyati_eur": 7070.0,
-    "satis_eur_indirimli": 3535.0,
-    "satis_fiyati_eur": 3535.0,
+    "liste_fiyati_eur": 7070,
+    "satis_eur_indirimli": 3535,
+    "satis_fiyati_eur": 3535,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -126183,9 +126379,9 @@
     "equsto_kod": "EQ-XTS.EASY.B.500-1000",
     "price": "₺236.564,00 KDV dahil",
     "fiyat_tl": 236564,
-    "liste_fiyati_eur": 7160.0,
-    "satis_eur_indirimli": 3580.0,
-    "satis_fiyati_eur": 3580.0,
+    "liste_fiyati_eur": 7160,
+    "satis_eur_indirimli": 3580,
+    "satis_fiyati_eur": 3580,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -126210,9 +126406,9 @@
     "equsto_kod": "EQ-XTS.EASY.500-1000",
     "price": "₺254.076,00 KDV dahil",
     "fiyat_tl": 254076,
-    "liste_fiyati_eur": 7690.0,
-    "satis_eur_indirimli": 3845.0,
-    "satis_fiyati_eur": 3845.0,
+    "liste_fiyati_eur": 7690,
+    "satis_eur_indirimli": 3845,
+    "satis_fiyati_eur": 3845,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -126237,9 +126433,9 @@
     "equsto_kod": "EQ-XTS.EASY.600-1300",
     "price": "₺288.437,00 KDV dahil",
     "fiyat_tl": 288437,
-    "liste_fiyati_eur": 8730.0,
-    "satis_eur_indirimli": 4365.0,
-    "satis_fiyati_eur": 4365.0,
+    "liste_fiyati_eur": 8730,
+    "satis_eur_indirimli": 4365,
+    "satis_fiyati_eur": 4365,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
