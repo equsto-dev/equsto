@@ -968,12 +968,220 @@
     if (L.showMutbexCatMosaic !== false) renderCatMosaic(cfg.categoryMosaic);
   }
 
+  function catalogRowToRailUnit(row) {
+    if (!row) return null;
+    var img = '';
+    if (Array.isArray(row.images) && row.images[0]) img = String(row.images[0]);
+    else if (row.img) img = String(row.img);
+    else if (row.gorsel_url) img = String(row.gorsel_url);
+    var price = '';
+    if (global.EqustoPriceDisplay && typeof global.EqustoPriceDisplay.formatCard === 'function') {
+      price = global.EqustoPriceDisplay.formatCard(row) || '';
+    } else if (row.fiyat_tl != null && Number(row.fiyat_tl) > 0) {
+      try {
+        price =
+          '₺' +
+          Number(row.fiyat_tl).toLocaleString('tr-TR', {
+            minimumFractionDigits: 0,
+            maximumFractionDigits: 0,
+          });
+      } catch (_) {
+        price = '₺' + String(row.fiyat_tl);
+      }
+    } else if (row.price) {
+      price = String(row.price).split('\n')[0];
+    }
+    var id = String(row.id || row.sku || '').trim();
+    var name = String(row.name || row.ad || row.n || '').trim();
+    if (!id && !name) return null;
+    return {
+      id: id,
+      sku: String(row.marka_urun_kodu || row.model || row.sku || id).trim(),
+      n: name,
+      b: String(row.brand || row.marka_ad || row.b || '').trim(),
+      p: price,
+      img: img,
+      c: String(row.dept || row.category || row.c || '').trim(),
+      dept: String(row.dept || '').trim(),
+      raw: row,
+    };
+  }
+
+  function productHrefRail(u) {
+    if (typeof global.productHrefHome === 'function') {
+      try {
+        var href = global.productHrefHome(u);
+        if (href) return href;
+      } catch (_) {}
+    }
+    var dept = (u && (u.dept || u.c)) || '';
+    var id = (u && u.id) || '';
+    if (dept && id) return '/shop/' + encodeURIComponent(dept) + '/' + encodeURIComponent(id);
+    if (id) return '/shop/' + encodeURIComponent(id);
+    return '/shop';
+  }
+
+  function renderRailCard(u) {
+    if (!u) return '';
+    var rawImg = u.img || '';
+    var src = rawImg ? imgSrc(rawImg) : '';
+    var img = src
+      ? '<img src="' +
+        esc(src) +
+        '" alt="" loading="lazy" decoding="async" onerror="typeof __eqImgFail===\'function\'&&__eqImgFail(this)">'
+      : '<span style="font-size:10px;color:var(--eq-text-subtle);">Görsel</span>';
+    var href = productHrefRail(u);
+    var name = (u.n || '').substring(0, 70) + ((u.n || '').length > 70 ? '…' : '');
+    return (
+      '<a class="eq-rail-card" href="' +
+      esc(attrPath(href)) +
+      '">' +
+      '<div class="eq-rail-card-img">' +
+      img +
+      '</div>' +
+      '<div class="eq-rail-card-info">' +
+      '<div class="eq-rail-card-brand">' +
+      esc(u.b || '') +
+      '</div>' +
+      '<div class="eq-rail-card-name">' +
+      esc(name) +
+      '</div>' +
+      '<div class="eq-rail-card-price">' +
+      esc(u.p || '') +
+      '</div>' +
+      '<span class="eq-cm-rail-cta">' +
+      esc(__homeT('home.rail_cta', 'Ürünü incele')) +
+      '</span>' +
+      '</div></a>'
+    );
+  }
+
+  function loadRailPoolFromDepts(deptIds) {
+    var ids = deptIds && deptIds.length ? deptIds : ['pisirme', 'sogutma', 'hazirlik', 'yikama', 'kahve', 'icecek'];
+    var jobs = ids.map(function (dept) {
+      if (global.EqustoShopCatalog && typeof global.EqustoShopCatalog.loadDept === 'function') {
+        return global.EqustoShopCatalog.loadDept(dept).catch(function () {
+          return [];
+        });
+      }
+      var ver =
+        (global.EqustoShopCatalog && global.EqustoShopCatalog.catalogVersion) ||
+        '20261217-home-yeni';
+      return fetch('/data/dept/' + encodeURIComponent(dept) + '.json?v=' + encodeURIComponent(ver), {
+        cache: 'default',
+        headers: { Accept: 'application/json' },
+      })
+        .then(function (r) {
+          return r.ok ? r.json() : [];
+        })
+        .then(function (data) {
+          return Array.isArray(data) ? data : [];
+        })
+        .catch(function () {
+          return [];
+        });
+    });
+    return Promise.all(jobs).then(function (parts) {
+      var pool = [];
+      for (var i = 0; i < parts.length; i++) {
+        var arr = parts[i] || [];
+        for (var j = 0; j < arr.length; j++) {
+          var unit = catalogRowToRailUnit(arr[j]);
+          if (unit) pool.push(unit);
+        }
+      }
+      return pool;
+    });
+  }
+
+  function fillHomeNewRail() {
+    var el = document.getElementById('eq-rail-yeni');
+    var section =
+      document.querySelector('.eq-home-cm-mutbex > section.eq-mx-o-6') ||
+      document.querySelector('.eq-home-cm-mutbex > .eq-mx-o-6') ||
+      (el && el.closest('section'));
+    var cfg = getCfg();
+    var L = cfg.layout || {};
+    if (L.showHomeNewRail === false) {
+      if (section) {
+        section.hidden = true;
+        section.style.display = 'none';
+      }
+      return Promise.resolve();
+    }
+    if (!el) return Promise.resolve();
+
+    var spec = (cfg.rails && cfg.rails.yeni) || { mode: 'auto', limit: 4 };
+    var poolPromise;
+    if (typeof global.__eqAllProducts === 'function') {
+      try {
+        var existing = global.__eqAllProducts();
+        if (Array.isArray(existing) && existing.length) {
+          poolPromise = Promise.resolve(existing);
+        }
+      } catch (_) {}
+    }
+    if (!poolPromise) poolPromise = loadRailPoolFromDepts(null);
+
+    return poolPromise
+      .then(function (pool) {
+        if (typeof global.eqHomeVitrinExclude === 'function') {
+          pool = (pool || []).filter(function (u) {
+            return !global.eqHomeVitrinExclude(u);
+          });
+        }
+        var pick =
+          global.EqVitrinConfig && typeof global.EqVitrinConfig.pickProducts === 'function'
+            ? global.EqVitrinConfig.pickProducts(pool, spec)
+            : (pool || []).slice(0, Number(spec.limit) || 4);
+        if (!pick || !pick.length) {
+          if (section) {
+            section.hidden = true;
+            section.style.display = 'none';
+          }
+          return;
+        }
+        el.innerHTML = pick.map(renderRailCard).join('');
+        if (section) {
+          section.hidden = false;
+          section.style.display = '';
+        }
+        if (typeof global.eqFixDataImagesInDom === 'function') {
+          global.eqFixDataImagesInDom(el);
+        }
+      })
+      .catch(function () {
+        if (section) {
+          section.hidden = true;
+          section.style.display = 'none';
+        }
+      });
+  }
+
+  function ensureRenderHomeRails() {
+    if (typeof global.renderRailCard !== 'function') {
+      global.renderRailCard = renderRailCard;
+    }
+    if (typeof global.renderHomeRails !== 'function') {
+      global.renderHomeRails = function () {
+        try {
+          if (typeof global.eqMxFillSpotlight === 'function') global.eqMxFillSpotlight();
+        } catch (_) {}
+        fillHomeNewRail();
+        renderMxSections();
+      };
+      global.renderHomeRails.__eqHomeMxNative = true;
+    }
+  }
+
   function patchRenderHomeRailsForMx() {
+    ensureRenderHomeRails();
     if (typeof global.renderHomeRails !== 'function' || global.renderHomeRails.__eqMxSectionsPatched) return;
     var orig = global.renderHomeRails;
     global.renderHomeRails = function () {
       orig.apply(this, arguments);
       renderMxSections();
+      fillHomeNewRail();
     };
     global.renderHomeRails.__eqMxSectionsPatched = true;
   }
@@ -988,6 +1196,7 @@
       patchRenderCard();
       fillSpotlight();
       renderMxSections();
+      fillHomeNewRail();
     };
     var runBoot = function () {
       if (global.EqVitrinConfig && global.EqVitrinConfig.load) {
@@ -1013,6 +1222,8 @@
 
   global.eqMxFillSpotlight = fillSpotlight;
   global.eqMxRenderSections = renderMxSections;
+  global.eqMxFillHomeNewRail = fillHomeNewRail;
+  global.renderRailCard = global.renderRailCard || renderRailCard;
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);

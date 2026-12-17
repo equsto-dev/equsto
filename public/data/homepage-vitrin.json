@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-05-18",
+  "updated": "2026-12-17",
   "layout": {
     "showWorldFirstBanner": true,
     "showPlatformHero": true,
@@ -16,22 +16,54 @@
     "showMutbexCatMosaic": true,
     "showMutbexDeptShowcases": true,
     "showHomeCatalogGrid": true,
-    "showHomeNewRail": false,
+    "showHomeNewRail": true,
     "showHomeTwinCta": false
   },
   "pageTitle": "Equsto Endüstriyel Mutfak Ekipmanları",
   "spotlightTitle": "Haftanın öne çıkanları",
   "ticker": [
-    { "strong": "9 Taksit", "text": "vade farksız", "aktif": true },
-    { "strong": "Ücretsiz kargo", "text": "5.000 ₺ üzeri", "aktif": true },
-    { "strong": "Proje Fabrikası", "text": "anlık teklif", "aktif": true },
-    { "strong": "Öztiryakiler", "text": "soğutma & pişirme", "aktif": true }
+    {
+      "strong": "9 Taksit",
+      "text": "vade farksız",
+      "aktif": true
+    },
+    {
+      "strong": "Ücretsiz kargo",
+      "text": "5.000 ₺ üzeri",
+      "aktif": true
+    },
+    {
+      "strong": "Proje Fabrikası",
+      "text": "anlık teklif",
+      "aktif": true
+    },
+    {
+      "strong": "Öztiryakiler",
+      "text": "soğutma & pişirme",
+      "aktif": true
+    }
   ],
   "promoChips": [
-    { "strong": "9 Taksit", "text": "anlaşmalı kartlarda vade farksız", "aktif": true },
-    { "strong": "Ücretsiz kargo", "text": "5.000 ₺ ve üzeri siparişlerde", "aktif": true },
-    { "strong": "Proje Fabrikası", "text": "beş dakikada liste, anlık teklif", "aktif": true },
-    { "strong": "Öztiryakiler", "text": "soğutma ve pişirme vitrininde", "aktif": true }
+    {
+      "strong": "9 Taksit",
+      "text": "anlaşmalı kartlarda vade farksız",
+      "aktif": true
+    },
+    {
+      "strong": "Ücretsiz kargo",
+      "text": "5.000 ₺ ve üzeri siparişlerde",
+      "aktif": true
+    },
+    {
+      "strong": "Proje Fabrikası",
+      "text": "beş dakikada liste, anlık teklif",
+      "aktif": true
+    },
+    {
+      "strong": "Öztiryakiler",
+      "text": "soğutma ve pişirme vitrininde",
+      "aktif": true
+    }
   ],
   "heroSlides": [
     {
@@ -75,21 +107,142 @@
     }
   ],
   "stories": [
-    { "label": "Proje Fabrikası", "go": "pfos", "emoji": "📋", "bg": "#dce8f4", "frame": "#9eb8d4", "image": "/images/home/hero-bar-cocktailstation.png", "aktif": true, "sort": 1 },
-    { "label": "Bar Design", "go": "besos", "emoji": "🍸", "bg": "#e0f2f1", "image": "/images/home/hero-bar-cocktailstation.png?v=20260520barcover", "aktif": true, "sort": 2 },
-    { "label": "Pişirme Ekipmanları", "dept": "pisirme", "emoji": "🍳", "bg": "#e8f8ee", "image": "/data/images/konveksiyonlu-kombi-firin-gazli-20xgn-2-1-tepsi-kit-arabali_1.jpg", "aktif": true, "sort": 3 },
-    { "label": "Soğutma Ekipmanları", "dept": "sogutma", "emoji": "❄️", "bg": "#e8f4fc", "image": "/data/images/öztiryakiler-gn-600-nmv-tek-kapılı-dik-tip-buzdolabı-k-tip-79k406nmv00_1.jpg", "aktif": true, "sort": 4 },
-    { "label": "Kahve Ekipmanları", "dept": "kahve", "emoji": "☕", "bg": "#fff8e6", "image": "/data/images/dalla-corte-zero-barista-espresso-kahve-makinesi-3-gruplu-siyah_1.png", "aktif": true, "sort": 5 },
-    { "label": "Yıkama Ekipmanları", "dept": "yikama", "emoji": "💧", "bg": "#e3f2fd", "image": "/data/images/arisco-bulaşık-makinesi-set-altı-500-tabaksaat-dw500_1.jpg", "aktif": true, "sort": 6 },
-    { "label": "Hazırlık Ekipmanları", "dept": "hazirlik", "emoji": "🔪", "bg": "#e8f5e9", "image": "/data/images/dito-sama-80-litre-planet-mikser-elektromekanik-hız-varyatörlü-600186-bmxe80_1.jpg", "aktif": true, "sort": 7 },
-    { "label": "İçecek Ekipmanları", "dept": "icecek", "emoji": "🥤", "bg": "#ede7f6", "image": "/data/images/brema-küp-buz-makinesi-160-kg-cb1565_1.jpg", "aktif": true, "sort": 8 },
-    { "label": "Servis & Teşhir", "go": "marketReyon", "emoji": "🍽️", "bg": "#fce8f0", "image": "/data/images/öztiryakiler-elektrikli-benmari-hareketli-servis-raflı-130x70-78541378510_1.jpg", "aktif": true, "sort": 9 },
-    { "label": "Çalışma Tezgahları", "dept": "tezgah", "emoji": "▦", "bg": "#f3e5f5", "image": "/data/images/arisco-paslanmaz-çalışma-tezgahı-160x60x85-demonte-ta616d-work-table_1.jpg", "aktif": true, "sort": 10 },
-    { "label": "Dolaplar", "dept": "dolap", "emoji": "🗄️", "bg": "#e8f4fc", "image": "/data/images/set-alti-dolapli-tezgah_1.jpg", "aktif": true, "sort": 11 },
-    { "label": "Davlumbazlar", "dept": "davlumbaz", "emoji": "💨", "bg": "#fff8e1", "image": "/data/images/halton-kch-i-davlumbaz_1.jpg", "aktif": true, "sort": 12 },
-    { "label": "Taşıma Ekipmanları", "dept": "tasima", "emoji": "🚚", "bg": "#e0f7fa", "image": "/data/images/atalay-ata-4060-15_1.jpg", "aktif": true, "sort": 13 },
-    { "label": "Arabalar", "dept": "araba", "emoji": "🛒", "bg": "#e8f5e9", "image": "/data/images/servis-arabasi-procart-220_1.jpg", "aktif": true, "sort": 14 },
-    { "label": "İstif Rafları", "dept": "istif", "emoji": "📦", "bg": "#ede7f6", "image": "/data/images/i-stif-rafi_1.jpg", "aktif": true, "sort": 15 }
+    {
+      "label": "Proje Fabrikası",
+      "go": "pfos",
+      "emoji": "📋",
+      "bg": "#dce8f4",
+      "frame": "#9eb8d4",
+      "image": "/images/home/hero-bar-cocktailstation.png",
+      "aktif": true,
+      "sort": 1
+    },
+    {
+      "label": "Bar Design",
+      "go": "besos",
+      "emoji": "🍸",
+      "bg": "#e0f2f1",
+      "image": "/images/home/hero-bar-cocktailstation.png?v=20260520barcover",
+      "aktif": true,
+      "sort": 2
+    },
+    {
+      "label": "Pişirme Ekipmanları",
+      "dept": "pisirme",
+      "emoji": "🍳",
+      "bg": "#e8f8ee",
+      "image": "/data/images/konveksiyonlu-kombi-firin-gazli-20xgn-2-1-tepsi-kit-arabali_1.jpg",
+      "aktif": true,
+      "sort": 3
+    },
+    {
+      "label": "Soğutma Ekipmanları",
+      "dept": "sogutma",
+      "emoji": "❄️",
+      "bg": "#e8f4fc",
+      "image": "/data/images/öztiryakiler-gn-600-nmv-tek-kapılı-dik-tip-buzdolabı-k-tip-79k406nmv00_1.jpg",
+      "aktif": true,
+      "sort": 4
+    },
+    {
+      "label": "Kahve Ekipmanları",
+      "dept": "kahve",
+      "emoji": "☕",
+      "bg": "#fff8e6",
+      "image": "/data/images/dalla-corte-zero-barista-espresso-kahve-makinesi-3-gruplu-siyah_1.png",
+      "aktif": true,
+      "sort": 5
+    },
+    {
+      "label": "Yıkama Ekipmanları",
+      "dept": "yikama",
+      "emoji": "💧",
+      "bg": "#e3f2fd",
+      "image": "/data/images/arisco-bulaşık-makinesi-set-altı-500-tabaksaat-dw500_1.jpg",
+      "aktif": true,
+      "sort": 6
+    },
+    {
+      "label": "Hazırlık Ekipmanları",
+      "dept": "hazirlik",
+      "emoji": "🔪",
+      "bg": "#e8f5e9",
+      "image": "/data/images/dito-sama-80-litre-planet-mikser-elektromekanik-hız-varyatörlü-600186-bmxe80_1.jpg",
+      "aktif": true,
+      "sort": 7
+    },
+    {
+      "label": "İçecek Ekipmanları",
+      "dept": "icecek",
+      "emoji": "🥤",
+      "bg": "#ede7f6",
+      "image": "/data/images/brema-küp-buz-makinesi-160-kg-cb1565_1.jpg",
+      "aktif": true,
+      "sort": 8
+    },
+    {
+      "label": "Servis & Teşhir",
+      "go": "marketReyon",
+      "emoji": "🍽️",
+      "bg": "#fce8f0",
+      "image": "/data/images/öztiryakiler-elektrikli-benmari-hareketli-servis-raflı-130x70-78541378510_1.jpg",
+      "aktif": true,
+      "sort": 9
+    },
+    {
+      "label": "Çalışma Tezgahları",
+      "dept": "tezgah",
+      "emoji": "▦",
+      "bg": "#f3e5f5",
+      "image": "/data/images/arisco-paslanmaz-çalışma-tezgahı-160x60x85-demonte-ta616d-work-table_1.jpg",
+      "aktif": true,
+      "sort": 10
+    },
+    {
+      "label": "Dolaplar",
+      "dept": "dolap",
+      "emoji": "🗄️",
+      "bg": "#e8f4fc",
+      "image": "/data/images/set-alti-dolapli-tezgah_1.jpg",
+      "aktif": true,
+      "sort": 11
+    },
+    {
+      "label": "Davlumbazlar",
+      "dept": "davlumbaz",
+      "emoji": "💨",
+      "bg": "#fff8e1",
+      "image": "/data/images/halton-kch-i-davlumbaz_1.jpg",
+      "aktif": true,
+      "sort": 12
+    },
+    {
+      "label": "Taşıma Ekipmanları",
+      "dept": "tasima",
+      "emoji": "🚚",
+      "bg": "#e0f7fa",
+      "image": "/data/images/atalay-ata-4060-15_1.jpg",
+      "aktif": true,
+      "sort": 13
+    },
+    {
+      "label": "Arabalar",
+      "dept": "araba",
+      "emoji": "🛒",
+      "bg": "#e8f5e9",
+      "image": "/data/images/servis-arabasi-procart-220_1.jpg",
+      "aktif": true,
+      "sort": 14
+    },
+    {
+      "label": "İstif Rafları",
+      "dept": "istif",
+      "emoji": "📦",
+      "bg": "#ede7f6",
+      "image": "/data/images/i-stif-rafi_1.jpg",
+      "aktif": true,
+      "sort": 15
+    }
   ],
   "spotlight": {
     "mode": "skus",
@@ -120,11 +273,12 @@
     "yeni": {
       "mode": "skus",
       "skus": [
-        "Öztiryakiler GN 600 NMV Tek Kapılı Dik Tip Buzdolabı K Tip 79K4.06NMV.00",
-        "Öztiryakiler TAG 270 NMV Çift Kapılı Tezgah Tip Buzdolabı 79E4.27NMV.00",
-        "Öztiryakiler TAG 370 NMV Üç Kapılı Tezgah Tip Buzdolabı 79E4.37NMV.00"
+        "oztiryakiler-endustriyel-mutfak__79e3-06ntv-00",
+        "atalay-endustriyel-mutfak-ekipmanlari__asfe-1273std",
+        "csa-inox__cs-dbn-700-ak",
+        "senox__senox-ggm-m-20"
       ],
-      "limit": 12
+      "limit": 4
     }
   },
   "productBadges": {
@@ -223,16 +377,98 @@
     }
   ],
   "categoryMosaic": [
-    { "label": "Buz Makineleri", "dept": "sogutma", "size": "sm", "bg": "#d4edda", "image": "/data/images/öztiryakiler-gn-600-nmv-tek-kapılı-dik-tip-buzdolabı-k-tip-79k406nmv00_1.jpg", "aktif": true, "sort": 1 },
-    { "label": "Mikserler", "dept": "hazirlik", "size": "sm", "bg": "#d4edda", "image": "", "aktif": true, "sort": 2 },
-    { "label": "Kıyma Makineleri", "dept": "hazirlik", "size": "sm", "bg": "#c8e6c9", "image": "", "aktif": true, "sort": 3 },
-    { "label": "Kahve Ekipmanları", "dept": "kahve", "size": "sm", "bg": "#b2dfdb", "image": "/images/home/hero-bar-cocktailstation.png", "aktif": true, "sort": 4 },
-    { "label": "Endüstriyel Mutfak Ekipmanları", "dept": "pisirme", "size": "lg", "bg": "#1b5e20", "textLight": true, "image": "/data/images/öztiryakiler-tag-370-nmv-üç-kapılı-tezgah-tip-buzdolabı-79e437nmv00_1.png", "aktif": true, "sort": 5 },
-    { "label": "Derin Dondurucular ve Buzdolapları", "dept": "sogutma", "size": "lg", "bg": "#0d47a1", "textLight": true, "image": "/data/images/öztiryakiler-tag-270-nmv-çift-kapılı-tezgah-tip-buzdolabı-79e427nmv00_1.jpg", "aktif": true, "sort": 6 },
-    { "label": "Fırınlar", "dept": "pisirme", "size": "sm", "bg": "#e3f2fd", "image": "", "aktif": true, "sort": 7 },
-    { "label": "Ocaklar", "dept": "pisirme", "size": "sm", "bg": "#e3f2fd", "image": "", "aktif": true, "sort": 8 },
-    { "label": "Yıkama Hatları", "dept": "yikama", "size": "sm", "bg": "#e1f5fe", "image": "", "aktif": true, "sort": 9 },
-    { "label": "İçecek & Bar", "dept": "icecek", "size": "sm", "bg": "#e1f5fe", "image": "/images/imt300/imt300-1.jpg", "aktif": true, "sort": 10 }
+    {
+      "label": "Buz Makineleri",
+      "dept": "sogutma",
+      "size": "sm",
+      "bg": "#d4edda",
+      "image": "/data/images/öztiryakiler-gn-600-nmv-tek-kapılı-dik-tip-buzdolabı-k-tip-79k406nmv00_1.jpg",
+      "aktif": true,
+      "sort": 1
+    },
+    {
+      "label": "Mikserler",
+      "dept": "hazirlik",
+      "size": "sm",
+      "bg": "#d4edda",
+      "image": "",
+      "aktif": true,
+      "sort": 2
+    },
+    {
+      "label": "Kıyma Makineleri",
+      "dept": "hazirlik",
+      "size": "sm",
+      "bg": "#c8e6c9",
+      "image": "",
+      "aktif": true,
+      "sort": 3
+    },
+    {
+      "label": "Kahve Ekipmanları",
+      "dept": "kahve",
+      "size": "sm",
+      "bg": "#b2dfdb",
+      "image": "/images/home/hero-bar-cocktailstation.png",
+      "aktif": true,
+      "sort": 4
+    },
+    {
+      "label": "Endüstriyel Mutfak Ekipmanları",
+      "dept": "pisirme",
+      "size": "lg",
+      "bg": "#1b5e20",
+      "textLight": true,
+      "image": "/data/images/öztiryakiler-tag-370-nmv-üç-kapılı-tezgah-tip-buzdolabı-79e437nmv00_1.png",
+      "aktif": true,
+      "sort": 5
+    },
+    {
+      "label": "Derin Dondurucular ve Buzdolapları",
+      "dept": "sogutma",
+      "size": "lg",
+      "bg": "#0d47a1",
+      "textLight": true,
+      "image": "/data/images/öztiryakiler-tag-270-nmv-çift-kapılı-tezgah-tip-buzdolabı-79e427nmv00_1.jpg",
+      "aktif": true,
+      "sort": 6
+    },
+    {
+      "label": "Fırınlar",
+      "dept": "pisirme",
+      "size": "sm",
+      "bg": "#e3f2fd",
+      "image": "",
+      "aktif": true,
+      "sort": 7
+    },
+    {
+      "label": "Ocaklar",
+      "dept": "pisirme",
+      "size": "sm",
+      "bg": "#e3f2fd",
+      "image": "",
+      "aktif": true,
+      "sort": 8
+    },
+    {
+      "label": "Yıkama Hatları",
+      "dept": "yikama",
+      "size": "sm",
+      "bg": "#e1f5fe",
+      "image": "",
+      "aktif": true,
+      "sort": 9
+    },
+    {
+      "label": "İçecek & Bar",
+      "dept": "icecek",
+      "size": "sm",
+      "bg": "#e1f5fe",
+      "image": "/images/imt300/imt300-1.jpg",
+      "aktif": true,
+      "sort": 10
+    }
   ],
   "deptShowcases": [
     {

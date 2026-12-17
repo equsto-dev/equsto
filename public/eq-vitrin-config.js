@@ -14,6 +14,56 @@
       .replace(/"/g, '&quot;');
   }
 
+  function __vitrinT(k, fb) {
+    try {
+      if (typeof global.eqT === 'function') {
+        var v = global.eqT(k, null);
+        if (v != null && v !== k) return v;
+      }
+    } catch (_) {}
+    return fb != null ? fb : k;
+  }
+
+  function vitrinSlideCopy(s) {
+    var href = String((s && s.href) || '');
+    var title = (s && s.title) || '';
+    var subtitle = (s && s.subtitle) || '';
+    if (/pfos/i.test(href) || /proje fabrik/i.test(title)) {
+      return {
+        title: __vitrinT('nav.pfos', title),
+        subtitle: __vitrinT('home.vitrin_slide_pfos_sub', subtitle),
+      };
+    }
+    if (/bar-design|besos/i.test(href) || /bar design/i.test(title)) {
+      return {
+        title: __vitrinT('nav.bar_design', title),
+        subtitle: __vitrinT('home.vitrin_slide_bar_sub', subtitle),
+      };
+    }
+    if (/shop\/pisirme|endüstriyel mutfak vitrini/i.test(href + title)) {
+      return {
+        title: __vitrinT('home.main_title', title) === 'All Products' ? title : title,
+        subtitle: __vitrinT('home.vitrin_slide_catalog_sub', subtitle),
+      };
+    }
+    if (/oztiryakiler/i.test(title)) {
+      return { title: title, subtitle: subtitle };
+    }
+    return { title: title, subtitle: subtitle };
+  }
+
+  function vitrinTickerCopy(it) {
+    var strong = (it && it.strong) || '';
+    var text = (it && it.text) || '';
+    if (/proje fabrik/i.test(strong)) {
+      return {
+        strong: __vitrinT('nav.pfos', strong),
+        text: __vitrinT('home.vitrin_ticker_pfos_text', text),
+      };
+    }
+    return { strong: strong, text: text };
+  }
+
   function attrPath(p) {
     if (typeof global.eqAttrPath === 'function') return global.eqAttrPath(p);
     return p ? String(p) : '';
@@ -113,13 +163,13 @@
     }
 
     var camps = (et.k || []).filter(function (k) {
-      return k && k.aktif !== false;
+      return k && k.aktif !== false && k.active !== false;
     });
     if (camps.length) {
       var tick = camps.map(function (k, i) {
         return {
           strong: String(k.ad || '').trim(),
-          text: String(k.acik || '').trim(),
+          text: String(k.acik || k.desc || k.description || '').trim(),
           aktif: true,
           sort: 80 + i,
           fromAdmin: true,
@@ -150,10 +200,21 @@
       });
   }
 
+  var loadPromise = null;
+
   function load() {
+    if (loadPromise) return loadPromise;
+    loadPromise = loadOnce();
+    return loadPromise;
+  }
+
+  function loadOnce() {
     return fetchJson(DEFAULT_JSON)
+      .catch(function () {
+        return { version: '1.0', layout: {} };
+      })
       .then(function (fileCfg) {
-        var cfg = fileCfg;
+        var cfg = fileCfg && typeof fileCfg === 'object' ? fileCfg : { version: '1.0', layout: {} };
         state.source = 'file';
         var base = apiBase();
         if (!base) {
@@ -222,6 +283,31 @@
     });
   }
 
+  /** Öne çıkanlar: Atalay + Öztiryakiler karışık (görselli ürünler). */
+  function pickFeaturedMixed(pool, limit) {
+    limit = Number(limit) || 12;
+    if (!Array.isArray(pool) || !pool.length) return [];
+    var ozti = [];
+    var atalay = [];
+    var rest = [];
+    for (var i = 0; i < pool.length; i++) {
+      var u = pool[i];
+      if (!u || !u.img) continue;
+      var b = String(u.b || '');
+      if (/öztiryakiler/i.test(b)) ozti.push(u);
+      else if (/atalay/i.test(b)) atalay.push(u);
+      else rest.push(u);
+    }
+    var half = Math.ceil(limit / 2);
+    var out = [];
+    for (var o = 0; o < half && o < ozti.length; o++) out.push(ozti[o]);
+    for (var a = 0; a < half && a < atalay.length; a++) out.push(atalay[a]);
+    for (var r = 0; out.length < limit && r < rest.length; r++) out.push(rest[r]);
+    return out.slice(0, limit);
+  }
+
+  global.eqPickFeaturedMixed = pickFeaturedMixed;
+
   function pickProducts(pool, spec) {
     if (!Array.isArray(pool) || !pool.length) return [];
     pool = filterPoolByDept(pool, spec);
@@ -264,7 +350,7 @@
       var carousel = vitrin.querySelector('.eq-mx-hero');
       var stories = vitrin.querySelector('.eq-mx-story-wrap');
       var spotlight = vitrin.querySelector('.eq-mx-spotlight-wrap');
-      if (ticker) ticker.style.display = L.showMutbexTicker === false ? 'none' : '';
+      if (ticker) ticker.style.display = 'none';
       if (carousel) carousel.style.display = L.showMutbexCarousel === false ? 'none' : '';
       if (stories) stories.style.display = L.showMutbexStories === false ? 'none' : '';
       var popCats = vitrin.querySelector('.eq-mx-pop-cats-wrap');
@@ -302,15 +388,16 @@
     }
     var newRail = document.querySelector('.eq-home-cm-mutbex > .eq-mx-o-6');
     if (newRail) {
-      var showNew = L.showHomeNewRail !== false;
-      newRail.hidden = !showNew;
-      newRail.style.display = showNew ? '' : 'none';
+      /* Ürün kartları eq-home-mutbex fillHomeNewRail ile gelince açılır; boş gri kutu göstermeyelim. */
+      if (L.showHomeNewRail === false) {
+        newRail.hidden = true;
+        newRail.style.display = 'none';
+      }
     }
     var twinCta = document.querySelector('.eq-home-cm-mutbex > .eq-cm-twin-wrap.eq-mx-o-8');
     if (twinCta) {
-      var showTwin = L.showHomeTwinCta !== false;
-      twinCta.hidden = !showTwin;
-      twinCta.style.display = showTwin ? '' : 'none';
+      twinCta.hidden = true;
+      twinCta.style.display = 'none';
     }
     var homeMain = document.querySelector('.eq-home-cm-mutbex > main.main');
     if (homeMain) {
@@ -327,17 +414,22 @@
 
   function renderTicker(cfg) {
     var track = document.querySelector('.eq-mx-ticker__track');
+    var wrap = document.querySelector('.eq-mx-ticker');
+    if (wrap) wrap.style.display = 'none';
     if (!track) return;
+    track.innerHTML = '';
+    return;
     var items = activeList(cfg.ticker);
     if (!items.length) return;
     var html = '';
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
+      var tc = vitrinTickerCopy(it);
       html +=
         '<span class="eq-mx-ticker__item"><strong>' +
-        esc(it.strong || '') +
+        esc(tc.strong || '') +
         '</strong> ' +
-        esc(it.text || '') +
+        esc(tc.text || '') +
         '</span>';
     }
     track.innerHTML = html + html;
@@ -361,7 +453,16 @@
     inner.innerHTML = html;
   }
 
+  function isHomeMainSliderLocked() {
+    if (document.querySelector('[data-eq-slider-kilit="1"]')) return true;
+    var mount = document.getElementById('eq-home-slider-mount');
+    if (!mount) return false;
+    if (mount.getAttribute('data-eq-slider-kilit') === '1') return true;
+    return !!mount.querySelector('.eq-decor-slider-only');
+  }
+
   function renderHeroFromConfig(cfg) {
+    if (isHomeMainSliderLocked()) return;
     var slidesEl = document.querySelector('.eq-mx-hero__slides');
     var thumbsEl = document.querySelector('.eq-mx-hero__thumbs');
     if (!slidesEl || !thumbsEl) return;
@@ -371,6 +472,7 @@
     var tHtml = '';
     for (var i = 0; i < slides.length; i++) {
       var s = slides[i];
+      var copy = vitrinSlideCopy(s);
       var bg = s.image
         ? 'background-image:' +
           (typeof global.eqCssBgUrl === 'function'
@@ -386,16 +488,16 @@
         '" style="' +
         bg +
         '"><div class="eq-mx-hero__slide-cap"><h2>' +
-        esc(s.title || '') +
+        esc(copy.title || '') +
         '</h2><p>' +
-        esc(s.subtitle || '') +
+        esc(copy.subtitle || '') +
         '</p></div></a>';
       var thumb = s.thumb || s.image || '';
       tHtml +=
         '<button type="button" class="eq-mx-hero__thumb' +
         active +
         '" aria-label="' +
-        esc(s.title || '') +
+        esc(copy.title || '') +
         '">' +
         (thumb
           ? '<img src="' +
@@ -472,6 +574,7 @@
     mergeEticaret: mergeEticaret,
     reload: function () {
       state.ready = false;
+      loadPromise = null;
       return load().then(function (cfg) {
         if (document.body && document.body.classList.contains('eq-home')) {
           applyHome(cfg);
@@ -490,4 +593,7 @@
   } else {
     global.EqVitrinConfig.applyHome();
   }
+  global.addEventListener('equsto:i18n-ready', function () {
+    whenReady(applyHome);
+  });
 })(typeof window !== 'undefined' ? window : global);
