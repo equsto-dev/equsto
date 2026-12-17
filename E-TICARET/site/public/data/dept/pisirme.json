@@ -5037,7 +5037,13 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 300
+    },
+    "olcu_etiket": "800×600×300 mm"
   },
   {
     "category": "sanayi-ocaklari",
@@ -15358,7 +15364,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "800×700×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 800×700×850 mm"
+    ]
   },
   {
     "category": "kuzineler",
@@ -15396,7 +15411,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 1200,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "1200×700×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 1200×700×850 mm"
+    ]
   },
   {
     "category": "sanayi-ocaklari",
@@ -19881,7 +19905,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 400,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "400×900×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 400×900×850 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -19918,7 +19951,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "800×900×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 800×900×850 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -19955,7 +19997,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 1200,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "1200×900×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 1200×900×850 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -19993,7 +20044,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 400,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 300
+    },
+    "olcu_etiket": "400×900×300 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 400×900×300 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -20031,7 +20091,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 300
+    },
+    "olcu_etiket": "800×900×300 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 800×900×300 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -20213,7 +20282,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 800,
+      "derinlik_mm": 900,
+      "yukseklik_mm": 850
+    },
+    "olcu_etiket": "800×900×850 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 800×900×850 mm"
+    ]
   },
   {
     "category": "sanayi-ocaklari",
@@ -21477,7 +21555,8 @@
       "Radyan Sayısı: 5",
       "Tepsi Olmadan Derinlik: 76 Cm",
       "Yükseklik: 132 cm",
-      "Elektrik gücü: 8 kW"
+      "Elektrik gücü: 8 kW",
+      "Güç: 8 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21495,7 +21574,8 @@
     "kdv_oran": 20,
     "olculer": {
       "genislik_mm": 720,
-      "yukseklik_mm": 1320
+      "yukseklik_mm": 1320,
+      "guc_kw": 8
     },
     "olcu_etiket": "720×1320 mm"
   },
@@ -21544,7 +21624,8 @@
       "Tepsi Olmadan Derinlik: 78 Cm",
       "Derinlik: 111 cm",
       "Yükseklik: 147 cm",
-      "Elektrik gücü: 13 kW"
+      "Elektrik gücü: 13 kW",
+      "Güç: 13 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21563,7 +21644,8 @@
     "olculer": {
       "genislik_mm": 910,
       "derinlik_mm": 1110,
-      "yukseklik_mm": 1470
+      "yukseklik_mm": 1470,
+      "guc_kw": 13
     },
     "olcu_etiket": "910×1110×1470 mm"
   },
@@ -21612,7 +21694,8 @@
       "Rezistans Sayısı: 7x2",
       "Tepsi Olmadan Derinlik: 78 Cm",
       "Yükseklik: 186 cm",
-      "Elektrik gücü: 18 kW"
+      "Elektrik gücü: 18 kW",
+      "Güç: 18 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* istenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* işletme genel giderlerini düşürmesi.\n* işletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* isteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21630,7 +21713,8 @@
     "kdv_oran": 20,
     "olculer": {
       "genislik_mm": 910,
-      "yukseklik_mm": 1860
+      "yukseklik_mm": 1860,
+      "guc_kw": 18
     },
     "olcu_etiket": "910×1860 mm"
   },
@@ -21680,7 +21764,8 @@
       "Radyan Sayısı: 5",
       "Tepsi Olmadan Derinlik: 76 Cm",
       "Yükseklik: 153 cm",
-      "Elektrik gücü: 8 kW"
+      "Elektrik gücü: 8 kW",
+      "Güç: 8 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21698,7 +21783,8 @@
     "kdv_oran": 20,
     "olculer": {
       "genislik_mm": 990,
-      "yukseklik_mm": 1530
+      "yukseklik_mm": 1530,
+      "guc_kw": 8
     },
     "olcu_etiket": "990×1530 mm"
   },
@@ -21747,7 +21833,8 @@
       "Tepsi Olmadan Derinlik: 78 Cm",
       "Derinlik: 111 cm",
       "Yükseklik: 153 cm",
-      "Elektrik gücü: 13 kW"
+      "Elektrik gücü: 13 kW",
+      "Güç: 13 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21766,7 +21853,8 @@
     "olculer": {
       "genislik_mm": 910,
       "derinlik_mm": 1110,
-      "yukseklik_mm": 1530
+      "yukseklik_mm": 1530,
+      "guc_kw": 13
     },
     "olcu_etiket": "910×1110×1530 mm"
   },
@@ -21815,7 +21903,8 @@
       "Radyan Sayısı: 7x2",
       "Tepsi Olmadan Derinlik: 78 Cm",
       "Yükseklik: 192 cm",
-      "Elektrik gücü: 18 kW"
+      "Elektrik gücü: 18 kW",
+      "Güç: 18 kW"
     ],
     "description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
     "atalay_web_description": "* Hijyenik ve el değmeden kesim yapabilmesi.\n* Kullanımının basit olması ve herhangi bir tecrübeye ihtiyaç duyulmaması.\n* Parçaların rahatlıkla sökülüp çıkartılarak kolaylıkla temizlenmesi.\n* 24 saat çalışma özelliği.\n* İstenilen kalınlıkta, hassas ve sürekli döner kesim yapabilmesi.\n* Kumanda sayesinde uzaktan kontrol edebilme imkanı.\n* İşletme genel giderlerini düşürmesi.\n* İşletmeye prestij kazandırması.\n* Kesim esnasında etin üzerinde ayarlanabilir baskı özelliği.\n* İsteğe göre motor devrini ayarlayabilme özelliği.\n* Sökülebilir raylı ve süzgeçti et haznesi.\n* Sökülebilir et kesme bıçağı.\n* 140 mm. çapında dairesel kesme bıçağı ile geniş kesim imkanı.\n* Otomatik bıçak bileme motoru.\n* Motorun zarar görmesini engelliyecek döner şişi yatak mekanizması.\n* Hava filtreli soğutucu fanlar.\n* Çift yönde dönebilen ve yağdan izole edilmiş döner motoru.\n* Güvenlik açısından acil stop düğmesi.\n* Döner ocağının ileri geri hareket edebilmesi ve açısının ayarlanabilir olması.\n* Döner ocağının rahat temizlenmesine olanak sağlayan ayarlanabilir kanatlar bulunması.\n* Temizlik sırasında radvanların zarar görmemesi için koruma sacının bulunması.\n* Kesilen etin sıcaklığını muhafaza etmek için ısıtıcı.\n* Dik tip döner ocağının istenildiği anda “Çift sıra V modeli\" döner ocağına donüşebilme özelliği.\n* Uzun ömürlü radyan ve teller.\n* Emniyet ventilli musluklar.\n* Kolaylıkla program güncellemesi.\n* Monofaze çalışması.\n* Düşük enerji tüketimi.\n* Herhangi bir arıza ya da elektrik kesintisi halinde manuel kesim olanağı.",
@@ -21833,7 +21922,8 @@
     "kdv_oran": 20,
     "olculer": {
       "genislik_mm": 910,
-      "yukseklik_mm": 1920
+      "yukseklik_mm": 1920,
+      "guc_kw": 18
     },
     "olcu_etiket": "910×1920 mm"
   },
@@ -22292,9 +22382,13 @@
     "olculer": {
       "genislik_mm": 800,
       "derinlik_mm": 800,
-      "yukseklik_mm": 1400
+      "yukseklik_mm": 1400,
+      "guc_kw": 6.4
     },
-    "olcu_etiket": "800×800×1400 mm"
+    "olcu_etiket": "800×800×1400 mm",
+    "teknik_ozellikler": [
+      "Güç: 6,4 kW"
+    ]
   },
   {
     "category": "adr-seri-doner-robotu",
@@ -22335,9 +22429,13 @@
     "olculer": {
       "genislik_mm": 900,
       "derinlik_mm": 1100,
-      "yukseklik_mm": 1470
+      "yukseklik_mm": 1470,
+      "guc_kw": 10.4
     },
-    "olcu_etiket": "900×1100×1470 mm"
+    "olcu_etiket": "900×1100×1470 mm",
+    "teknik_ozellikler": [
+      "Güç: 10,4 kW"
+    ]
   },
   {
     "category": "adr-seri-doner-robotu",
@@ -22378,9 +22476,13 @@
     "olculer": {
       "genislik_mm": 900,
       "derinlik_mm": 1100,
-      "yukseklik_mm": 1470
+      "yukseklik_mm": 1470,
+      "guc_kw": 13
     },
-    "olcu_etiket": "900×1100×1470 mm"
+    "olcu_etiket": "900×1100×1470 mm",
+    "teknik_ozellikler": [
+      "Güç: 13 kW"
+    ]
   },
   {
     "category": "adr-seri-doner-robotu",
@@ -22421,9 +22523,13 @@
     "olculer": {
       "genislik_mm": 800,
       "derinlik_mm": 800,
-      "yukseklik_mm": 1400
+      "yukseklik_mm": 1400,
+      "guc_kw": 8
     },
-    "olcu_etiket": "800×800×1400 mm"
+    "olcu_etiket": "800×800×1400 mm",
+    "teknik_ozellikler": [
+      "Güç: 8 kW"
+    ]
   },
   {
     "category": "adr-seri-doner-robotu",
@@ -23068,12 +23174,14 @@
     "olculer": {
       "genislik_mm": 310,
       "derinlik_mm": 310,
-      "yukseklik_mm": 570
+      "yukseklik_mm": 570,
+      "guc_kw": 2.95
     },
     "olcu_etiket": "310×310×570 mm",
     "teknik_ozellikler": [
       "Elektrik voltaj: 220-240 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Güç: 2,95 kW"
     ]
   },
   {
@@ -26799,8 +26907,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 380-415 V"
-    ]
+      "Elektrik voltaj: 380-415 V",
+      "Ölçü: 790×735×600 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 790,
+      "derinlik_mm": 735,
+      "yukseklik_mm": 600
+    },
+    "olcu_etiket": "790×735×600 mm"
   },
   {
     "category": "kaynatma-tenceresi",
@@ -26839,8 +26954,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 380-415 V"
-    ]
+      "Elektrik voltaj: 380-415 V",
+      "Ölçü: 495×735×600 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 495,
+      "derinlik_mm": 735,
+      "yukseklik_mm": 600
+    },
+    "olcu_etiket": "495×735×600 mm"
   },
   {
     "category": "kaynatma-tenceresi",
@@ -26879,8 +27001,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 220-240 V"
-    ]
+      "Elektrik voltaj: 220-240 V",
+      "Ölçü: 490×485×670 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 490,
+      "derinlik_mm": 485,
+      "yukseklik_mm": 670
+    },
+    "olcu_etiket": "490×485×670 mm"
   },
   {
     "category": "kaynatma-tenceresi",
@@ -26919,8 +27048,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 380-415 V"
-    ]
+      "Elektrik voltaj: 380-415 V",
+      "Ölçü: 490×485×670 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 490,
+      "derinlik_mm": 485,
+      "yukseklik_mm": 670
+    },
+    "olcu_etiket": "490×485×670 mm"
   },
   {
     "category": "cay-makineleri",
@@ -26958,7 +27094,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 585,
+      "derinlik_mm": 410,
+      "yukseklik_mm": 445
+    },
+    "olcu_etiket": "585×410×445 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 585×410×445 mm"
+    ]
   },
   {
     "category": "cay-makineleri",
@@ -26995,7 +27140,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 455,
+      "derinlik_mm": 410,
+      "yukseklik_mm": 445
+    },
+    "olcu_etiket": "455×410×445 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 455×410×445 mm"
+    ]
   },
   {
     "category": "cay-makineleri",
@@ -27032,7 +27186,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 740,
+      "derinlik_mm": 410,
+      "yukseklik_mm": 445
+    },
+    "olcu_etiket": "740×410×445 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 740×410×445 mm"
+    ]
   },
   {
     "category": "yardimci-ekipmanlar",
@@ -27559,7 +27722,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 320,
+      "derinlik_mm": 365,
+      "yukseklik_mm": 227
+    },
+    "olcu_etiket": "320×365×227 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 320×365×227 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -27596,7 +27768,16 @@
     "equsto_kar_oran": 0.0388,
     "equsto_site_markup": 0.0388,
     "kur_eur_try": 56.1423,
-    "kdv_oran": 20
+    "kdv_oran": 20,
+    "olculer": {
+      "genislik_mm": 635,
+      "derinlik_mm": 365,
+      "yukseklik_mm": 227
+    },
+    "olcu_etiket": "635×365×227 mm",
+    "teknik_ozellikler": [
+      "Ölçü: 635×365×227 mm"
+    ]
   },
   {
     "category": "ocaklar",
@@ -29846,8 +30027,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 220-240 V"
-    ]
+      "Elektrik voltaj: 220-240 V",
+      "Ölçü: 930×100×600 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 930,
+      "derinlik_mm": 100,
+      "yukseklik_mm": 600
+    },
+    "olcu_etiket": "930×100×600 mm"
   },
   {
     "category": "firinlar",
@@ -29886,8 +30074,15 @@
     "kur_eur_try": 56.1423,
     "kdv_oran": 20,
     "teknik_ozellikler": [
-      "Elektrik voltaj: 220-240 V"
-    ]
+      "Elektrik voltaj: 220-240 V",
+      "Ölçü: 490×100×600 mm"
+    ],
+    "olculer": {
+      "genislik_mm": 490,
+      "derinlik_mm": 100,
+      "yukseklik_mm": 600
+    },
+    "olcu_etiket": "490×100×600 mm"
   },
   {
     "category": "taban-raflari",
@@ -132679,11 +132874,15 @@
       "Kapasite (kazan): 500 lt",
       "Güç: 56 kW",
       "Barkod: 8696676255916",
-      "Katalog sayfası: 22"
+      "Katalog sayfası: 22",
+      "Ölçü: 1650×1928×1087 mm"
     ],
     "olculer": {
       "kapasite_lt": "500",
-      "guc_kw": "56"
+      "guc_kw": "56",
+      "genislik_mm": 1650,
+      "derinlik_mm": 1928,
+      "yukseklik_mm": 1087
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -132735,7 +132934,8 @@
     "pdf_sayfalar": [
       22
     ],
-    "description": "Devrilme mekanizmasının güvenliğini sağlayan tertibat kapak tam açılmadığında\nDevrilme mekanizmasının güvenliğini sağlayan tertibat kapak tam açılmadığında\nGaz, elektrik ve buhar ile çalışan modeller mevcuttur.\nElektrikli devirme işlemi cihaz üzerinden kumanda edilir.\nİndirekt (dolaylı) ısıtma sistemine bağlı olarak homojen ısı dağılımı sayesinde zaman"
+    "description": "Devrilme mekanizmasının güvenliğini sağlayan tertibat kapak tam açılmadığında\nDevrilme mekanizmasının güvenliğini sağlayan tertibat kapak tam açılmadığında\nGaz, elektrik ve buhar ile çalışan modeller mevcuttur.\nElektrikli devirme işlemi cihaz üzerinden kumanda edilir.\nİndirekt (dolaylı) ısıtma sistemine bağlı olarak homojen ısı dağılımı sayesinde zaman",
+    "olcu_etiket": "1650×1928×1087 mm"
   },
   {
     "category": "buharli-kaynatma-tenceeleri",
@@ -132747,10 +132947,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 500 lt",
       "Barkod: 8696676265090",
-      "Katalog sayfası: 23"
+      "Katalog sayfası: 23",
+      "Ölçü: 1208×1208×1020 mm"
     ],
     "olculer": {
-      "kapasite_lt": "500"
+      "kapasite_lt": "500",
+      "genislik_mm": 1208,
+      "derinlik_mm": 1208,
+      "yukseklik_mm": 1020
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -132801,7 +133005,8 @@
     "pdf_sayfalar": [
       23
     ],
-    "description": "Paslanmaz çelik gövde.\nAyarlanabilir endüstriyel tip metal ayaklar.\nİzolasyonlu çift cidarlı paslanmaz çelik, basınçlı kapak.\nSızdırmaya dayanıklı silikon conta.\nBuhar kaçışını önleyici ka"
+    "description": "Paslanmaz çelik gövde.\nAyarlanabilir endüstriyel tip metal ayaklar.\nİzolasyonlu çift cidarlı paslanmaz çelik, basınçlı kapak.\nSızdırmaya dayanıklı silikon conta.\nBuhar kaçışını önleyici ka",
+    "olcu_etiket": "1208×1208×1020 mm"
   },
   {
     "category": "buharli-kaynatma-tenceeleri",
@@ -132813,10 +133018,14 @@
     "teknik_ozellikler": [
       "Kapasite (kazan): 400 lt",
       "Barkod: 8696676265083",
-      "Katalog sayfası: 23"
+      "Katalog sayfası: 23",
+      "Ölçü: 1005×1005×1100 mm"
     ],
     "olculer": {
-      "kapasite_lt": "400"
+      "kapasite_lt": "400",
+      "genislik_mm": 1005,
+      "derinlik_mm": 1005,
+      "yukseklik_mm": 1100
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -132867,7 +133076,8 @@
     "pdf_sayfalar": [
       23
     ],
-    "description": "OKBT 400-500 BUHARLI KAYNATMA TENCERESİ\nPaslanmaz çelik gövde.\nAyarlanabilir endüstriyel tip metal ayaklar.\nİzolasyonlu çift cidarlı paslanmaz çelik, basınçlı kapak.\nSızdırmaya dayanıklı silikon conta.\nBuhar kaçışını önleyici kapak kilit mekanizması.\nEmniyetli ve yay tertibatlı kapak kaldırma sistemi."
+    "description": "OKBT 400-500 BUHARLI KAYNATMA TENCERESİ\nPaslanmaz çelik gövde.\nAyarlanabilir endüstriyel tip metal ayaklar.\nİzolasyonlu çift cidarlı paslanmaz çelik, basınçlı kapak.\nSızdırmaya dayanıklı silikon conta.\nBuhar kaçışını önleyici kapak kilit mekanizması.\nEmniyetli ve yay tertibatlı kapak kaldırma sistemi.",
+    "olcu_etiket": "1005×1005×1100 mm"
   },
   {
     "category": "dolaplar-ve-taban-raflari-ara-tezgahlar",
@@ -140057,12 +140267,15 @@
       "Derinlik: 896 mm",
       "Yükseklik: 1089 mm",
       "Barkod: 8696676520540",
-      "Katalog sayfası: 72"
+      "Katalog sayfası: 72",
+      "Kapasite: 10 GN 1/1",
+      "Güç: 19 kW"
     ],
     "olculer": {
       "genislik_mm": 1008,
       "derinlik_mm": 896,
-      "yukseklik_mm": 1089
+      "yukseklik_mm": 1089,
+      "guc_kw": 19
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -140129,7 +140342,8 @@
       "Yükseklik: 1089 mm",
       "Güç: 37 kW",
       "Barkod: 8696676479701",
-      "Katalog sayfası: 72"
+      "Katalog sayfası: 72",
+      "Kapasite: 20 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1008,
@@ -140203,7 +140417,8 @@
       "Yükseklik: 1089 mm",
       "Güç: 66 kW",
       "Barkod: 8696676520564",
-      "Katalog sayfası: 72"
+      "Katalog sayfası: 72",
+      "Kapasite: 20 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1008,
@@ -140277,7 +140492,8 @@
       "Yükseklik: 1089 mm",
       "Güç: 19 kW",
       "Barkod: 8696676479787",
-      "Katalog sayfası: 72"
+      "Katalog sayfası: 72",
+      "Kapasite: 40 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1008,
@@ -140351,7 +140567,8 @@
       "Yükseklik: 1089 mm",
       "Güç: 66 kW",
       "Barkod: 8696676520571",
-      "Katalog sayfası: 72"
+      "Katalog sayfası: 72",
+      "Kapasite: 40 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1008,
@@ -140425,7 +140642,8 @@
       "Yükseklik: 2021 mm",
       "Güç: 40 kW",
       "Barkod: 8696676280482",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 20 GN 2/1 veya 40 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1100,
@@ -140573,7 +140791,8 @@
       "Yükseklik: 2021 mm",
       "Güç: 40 kW",
       "Barkod: 8696676520441",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 40 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1100,
@@ -140721,7 +140940,8 @@
       "Yükseklik: 1220 mm",
       "Güç: 30 kW",
       "Barkod: 8696676269654",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 10 GN 2/1 veya 20 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1100,
@@ -140795,7 +141015,8 @@
       "Yükseklik: 1067 mm",
       "Güç: 21 kW",
       "Barkod: 8696676269838",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 10 GN 2/1 veya 20 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 1100,
@@ -140869,7 +141090,8 @@
       "Yükseklik: 1220 mm",
       "Güç: 19 kW",
       "Barkod: 8696676267810",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 10 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 900,
@@ -140943,7 +141165,8 @@
       "Yükseklik: 1057 mm",
       "Güç: 17 kW",
       "Barkod: 8696676274405",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 10 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 900,
@@ -141018,7 +141241,8 @@
       "Yükseklik: 778 mm",
       "Güç: 11 kW",
       "Barkod: 8696676269463",
-      "Katalog sayfası: 73"
+      "Katalog sayfası: 73",
+      "Kapasite: 6 GN 1/1"
     ],
     "olculer": {
       "genislik_mm": 900,
@@ -141747,7 +141971,8 @@
       "Derinlik: 797 mm",
       "Yükseklik: 541 mm",
       "Güç: 5.7 kW",
-      "Katalog sayfası: 93"
+      "Katalog sayfası: 93",
+      "Kapasite: 13"
     ],
     "olculer": {
       "genislik_mm": 600,
@@ -144640,7 +144865,8 @@
       "Güç: 10 kW",
       "Barkod: 8696676100049",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 4+4 Adet Ø25 cm"
     ],
     "olculer": {
       "genislik_mm": 760,
@@ -144790,7 +145016,8 @@
       "Güç: 12 kW",
       "Barkod: 8696676100056",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 4+4 Adet Ø30 cm 5+5 Adet Ø25cm"
     ],
     "olculer": {
       "genislik_mm": 880,
@@ -144865,7 +145092,8 @@
       "Güç: 12 kW",
       "Barkod: 8696676871406",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 6+6 adet Ø30 cm"
     ],
     "olculer": {
       "genislik_mm": 1180,
@@ -144940,7 +145168,8 @@
       "Güç: 16 kW",
       "Barkod: 8696676871413",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 6+6 Adet Ø30 cm"
     ],
     "olculer": {
       "genislik_mm": 1220,
@@ -145016,7 +145245,8 @@
       "Güç: 16 kW",
       "Barkod: 8696676129026",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 9+9 Adet Ø30 cm"
     ],
     "olculer": {
       "genislik_mm": 1180,
@@ -145091,7 +145321,8 @@
       "Güç: 18 kW",
       "Barkod: 8696676309947",
       "Katalog sayfası: 94",
-      "Elektrik voltaj: 380 V"
+      "Elektrik voltaj: 380 V",
+      "Kapasite: 9+9 Adet Ø30 cm"
     ],
     "olculer": {
       "genislik_mm": 1180,
@@ -145316,7 +145547,8 @@
       "Yükseklik: 1630 mm",
       "Güç: 9.5 kW",
       "Barkod: 8696676462512",
-      "Katalog sayfası: 95"
+      "Katalog sayfası: 95",
+      "Kapasite: 6 adet 34 cm piiza"
     ],
     "olculer": {
       "genislik_mm": 1360,
@@ -145392,7 +145624,8 @@
       "Yükseklik: 380 mm",
       "Güç: 9.5 kW",
       "Barkod: 8696676459611",
-      "Katalog sayfası: 95"
+      "Katalog sayfası: 95",
+      "Kapasite: 6 adet 34 cm piiza"
     ],
     "olculer": {
       "genislik_mm": 1360,
@@ -145467,12 +145700,15 @@
       "Derinlik: 486 mm",
       "Yükseklik: 72 mm",
       "Barkod: 8696676269357",
-      "Katalog sayfası: 96"
+      "Katalog sayfası: 96",
+      "Kapasite: 40 adet/ saat",
+      "Güç: 14 Kw"
     ],
     "olculer": {
       "genislik_mm": 710,
       "derinlik_mm": 486,
-      "yukseklik_mm": 72
+      "yukseklik_mm": 72,
+      "guc_kw": 14
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -145539,12 +145775,15 @@
       "Derinlik: 486 mm",
       "Yükseklik: 72 mm",
       "Barkod: 8696676272388",
-      "Katalog sayfası: 96"
+      "Katalog sayfası: 96",
+      "Kapasite: 300-350 adet/saat",
+      "Güç: 21 kw"
     ],
     "olculer": {
       "genislik_mm": 710,
       "derinlik_mm": 486,
-      "yukseklik_mm": 72
+      "yukseklik_mm": 72,
+      "guc_kw": 21
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -145609,10 +145848,15 @@
     "teknik_ozellikler": [
       "Güç: 9.8 kW",
       "Barkod: 8696676272395",
-      "Katalog sayfası: 96"
+      "Katalog sayfası: 96",
+      "Ölçü: 3028×984×1290 mm",
+      "Kapasite: 450-500 adet/saat"
     ],
     "olculer": {
-      "guc_kw": "9.8"
+      "guc_kw": "9.8",
+      "genislik_mm": 3028,
+      "derinlik_mm": 984,
+      "yukseklik_mm": 1290
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -145663,7 +145907,8 @@
     "pdf_sayfalar": [
       96
     ],
-    "description": "Microi\"lemci kontrollü, programlanabilir pi\"irme sistemi ve program hafızalama\nözelliği ile pi\"irilerek ürünler aynı standartta ve hızlı olarak elde edilir. Lahmacun, pide"
+    "description": "Microi\"lemci kontrollü, programlanabilir pi\"irme sistemi ve program hafızalama\nözelliği ile pi\"irilerek ürünler aynı standartta ve hızlı olarak elde edilir. Lahmacun, pide",
+    "olcu_etiket": "3028×984×1290 mm"
   },
   {
     "category": "konvoyerlu-pide-ve-lahmacun-firinlari-ve-kuzu-firinlari",
@@ -149754,9 +149999,14 @@
     "aciklama": "DONER OCAĞI ALT ARABASI 50*70\n\nKategori: DOLAPLAR VE RAFLAR",
     "teknik_ozellikler": [
       "Barkod: 8696676058135",
-      "Katalog sayfası: 282"
+      "Katalog sayfası: 282",
+      "Ölçü: 700×500×850 mm"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 500,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -149804,7 +150054,8 @@
     "pdf_eslesme": true,
     "pdf_sayfalar": [
       282
-    ]
+    ],
+    "olcu_etiket": "700×500×850 mm"
   },
   {
     "category": "hareketli-bain-marie",
@@ -149816,7 +150067,8 @@
     "teknik_ozellikler": [
       "Güç: 2 kW",
       "Barkod: 8696676272081",
-      "Katalog sayfası: 335"
+      "Katalog sayfası: 335",
+      "Kapasite: 2 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "2",
@@ -149886,7 +150138,8 @@
     "teknik_ozellikler": [
       "Güç: 3 kW",
       "Barkod: 8696676273767",
-      "Katalog sayfası: 335"
+      "Katalog sayfası: 335",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "3",
@@ -149956,7 +150209,8 @@
     "teknik_ozellikler": [
       "Güç: 4 kW",
       "Barkod: 8696676274412",
-      "Katalog sayfası: 335"
+      "Katalog sayfası: 335",
+      "Kapasite: 4 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "4",
@@ -150026,7 +150280,8 @@
     "teknik_ozellikler": [
       "Güç: 2.6 kW",
       "Barkod: 8696676267186",
-      "Katalog sayfası: 336"
+      "Katalog sayfası: 336",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "2.6",
@@ -150095,7 +150350,8 @@
     "teknik_ozellikler": [
       "Güç: 2.6 kW",
       "Barkod: 8696676267193",
-      "Katalog sayfası: 336"
+      "Katalog sayfası: 336",
+      "Kapasite: 2 GN 1/1-200"
     ],
     "olculer": {
       "guc_kw": "2.6",
@@ -150164,10 +150420,15 @@
     "teknik_ozellikler": [
       "Güç: 3.6 kW",
       "Barkod: 8696676043742",
-      "Katalog sayfası: 337"
+      "Katalog sayfası: 337",
+      "Ölçü: 700×1300×850 mm",
+      "Kapasite: 3 GN 1/1-200"
     ],
     "olculer": {
-      "guc_kw": "3.6"
+      "guc_kw": "3.6",
+      "genislik_mm": 700,
+      "derinlik_mm": 1300,
+      "yukseklik_mm": 850
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -150218,7 +150479,8 @@
     "pdf_sayfalar": [
       337
     ],
-    "description": "!GN küvetler ayrıca sipariş edilmelidir."
+    "description": "!GN küvetler ayrıca sipariş edilmelidir.",
+    "olcu_etiket": "700×1300×850 mm"
   },
   {
     "category": "kombi-firin",
@@ -293745,7 +294007,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Gazlı Krep Ve Pancake, 40x40x20 cm, LPG\n\nÜrün kodu: KRCS.PNKGL\n\nEstetik ve fonksyonel tasarım.\nLpg ve Ng ile çalışabilme özelliği.\nPaslanmaz çelik gövde.\nTeflon Kaplama.\n\nÖlçü: 40x40x20 cm",
-    "url_slug": "karacasan-gazli-krep-ve-pancake-40x40x20-cm-lpg"
+    "url_slug": "karacasan-gazli-krep-ve-pancake-40x40x20-cm-lpg",
+    "olculer": {
+      "genislik_mm": 400,
+      "derinlik_mm": 400,
+      "yukseklik_mm": 200
+    },
+    "olcu_etiket": "400×400×200 mm"
   },
   {
     "category": "pisirme",
@@ -299820,7 +300088,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Blender, 27x18x28 cm\n\nÜrün kodu: KRCS.AMPD.28\n\nPaslanmaz çelik gövde\n\nÖlçü: 27x18x28 cm",
-    "url_slug": "karacasan-blender-27x18x28-cm"
+    "url_slug": "karacasan-blender-27x18x28-cm",
+    "olculer": {
+      "genislik_mm": 270,
+      "derinlik_mm": 180,
+      "yukseklik_mm": 280
+    },
+    "olcu_etiket": "270×180×280 mm"
   },
   {
     "category": "pisirme",
@@ -309069,7 +309343,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Blender, 37x27x37 cm\n\nÜrün kodu: KRCS.SMPD.27\n\nPaslanmaz çelik gövde\n\nÖlçü: 37x27x37 cm",
-    "url_slug": "karacasan-blender-37x27x37-cm"
+    "url_slug": "karacasan-blender-37x27x37-cm",
+    "olculer": {
+      "genislik_mm": 370,
+      "derinlik_mm": 270,
+      "yukseklik_mm": 370
+    },
+    "olcu_etiket": "370×270×370 mm"
   },
   {
     "category": "pisirme",
@@ -309121,7 +309401,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Streç Makinası, 15x20x30 cm\n\nÜrün kodu: KRCS.SMPD.30\n\nFilmin yabancı maddelerden korunmasını sağlayan koruma.\nPaslanmaz çelik gövde.\n\nÖlçü: 15x20x30 cm",
-    "url_slug": "karacasan-strec-makinasi-15x20x30-cm"
+    "url_slug": "karacasan-strec-makinasi-15x20x30-cm",
+    "olculer": {
+      "genislik_mm": 150,
+      "derinlik_mm": 200,
+      "yukseklik_mm": 300
+    },
+    "olcu_etiket": "150×200×300 mm"
   },
   {
     "category": "pisirme",
@@ -309173,7 +309459,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "Karacasan Streç Makinası, 27x22x40 cm\n\nÜrün kodu: KRCS.SMPD.32\n\nFilmin yabancı maddelerden korunmasını sağlayan koruma.\nPaslanmaz çelik gövde.\n\nÖlçü: 27x22x40 cm",
-    "url_slug": "karacasan-strec-makinasi-27x22x40-cm"
+    "url_slug": "karacasan-strec-makinasi-27x22x40-cm",
+    "olculer": {
+      "genislik_mm": 270,
+      "derinlik_mm": 220,
+      "yukseklik_mm": 400
+    },
+    "olcu_etiket": "270×220×400 mm"
   },
   {
     "category": "pisirme",

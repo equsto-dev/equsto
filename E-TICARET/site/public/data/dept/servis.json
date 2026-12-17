@@ -12,7 +12,8 @@
     "teknik_ozellikler": [
       "Mutbex kodu: 118.KRS009",
       "Model: KRS-009",
-      "PDF kod: KRS009"
+      "PDF kod: KRS009",
+      "Ölçü: 425×225×30 mm"
     ],
     "keywords": [
       "Şenox",
@@ -62,7 +63,13 @@
     "equsto_site_markup": 0,
     "kdv_oran": 20,
     "alis_oran": 0.45,
-    "description": "Senox ABS Plastik Exclusive Karşılama Tepsisi Abs Plastik 2 Adet Fincan + Adet Malzeme Bölmesi Kaymaz Silikon Ayak Koli İçi Adet: 12 Hacim: 0.041 m3"
+    "description": "Senox ABS Plastik Exclusive Karşılama Tepsisi Abs Plastik 2 Adet Fincan + Adet Malzeme Bölmesi Kaymaz Silikon Ayak Koli İçi Adet: 12 Hacim: 0.041 m3",
+    "olculer": {
+      "genislik_mm": 425,
+      "derinlik_mm": 225,
+      "yukseklik_mm": 30
+    },
+    "olcu_etiket": "425×225×30 mm"
   },
   {
     "id": "senox__senox-snx-25-g",

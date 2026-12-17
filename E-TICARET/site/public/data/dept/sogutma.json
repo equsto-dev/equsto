@@ -36656,7 +36656,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.37 kW",
       "Barkod: 8696676393281",
-      "Katalog sayfası: 168"
+      "Katalog sayfası: 168",
+      "Kapasite: 700 L"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -36728,7 +36729,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.37 kW",
       "Barkod: 8696676393380",
-      "Katalog sayfası: 168"
+      "Katalog sayfası: 168",
+      "Kapasite: 1400 L"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -36800,7 +36802,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.57 kW",
       "Barkod: 8696676394035",
-      "Katalog sayfası: 169"
+      "Katalog sayfası: 169",
+      "Kapasite: 700"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -36872,7 +36875,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.8 kW",
       "Barkod: 8696676410063",
-      "Katalog sayfası: 169"
+      "Katalog sayfası: 169",
+      "Kapasite: 1400"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -36944,7 +36948,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.37 kW",
       "Barkod: 8696676397852",
-      "Katalog sayfası: 170"
+      "Katalog sayfası: 170",
+      "Kapasite: 700"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -37016,7 +37021,8 @@
       "Kapasite (kazan): 700 lt",
       "Güç: 0.37 kW",
       "Barkod: 8696676393397",
-      "Katalog sayfası: 170"
+      "Katalog sayfası: 170",
+      "Kapasite: 1400"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -37089,7 +37095,8 @@
       "Güç: 0.37 kW",
       "Barkod: 8696676397869",
       "Katalog sayfası: 170",
-      "Not: Kapasite bilgiler brüt hacme göre verilmiştir."
+      "Not: Kapasite bilgiler brüt hacme göre verilmiştir.",
+      "Kapasite: 700"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -37163,7 +37170,8 @@
       "Güç: 0.37 kW",
       "Barkod: 8696676417703",
       "Katalog sayfası: 170",
-      "Not: Kapasite bilgiler brüt hacme göre verilmiştir."
+      "Not: Kapasite bilgiler brüt hacme göre verilmiştir.",
+      "Kapasite: 1400"
     ],
     "olculer": {
       "kapasite_lt": "700",
@@ -37233,9 +37241,15 @@
     "specs": "GN 600 NMV TEK INOX KAPI DIK TIP BUZDOLABI K TİP\n\nÜrün kodu: 79K3.06NMV.00\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676481216",
     "aciklama": "GN 600 NMV TEK INOX KAPI DIK TIP BUZDOLABI K TİP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676481216"
+      "Barkod: 8696676481216",
+      "Ölçü: 654×830×2000 mm",
+      "Kapasite: 600 L"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 654,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37280,7 +37294,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-06nmv-00",
     "urun_kodu": "79K3.06NMV.00",
     "barkod": "8696676481216",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "654×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37290,9 +37305,15 @@
     "specs": "GN 1200 NMV CIFT INOX KAPI DIK TIP BUZDOLABI K TİP\n\nÜrün kodu: 79K3.12NMV.00\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676481230",
     "aciklama": "GN 1200 NMV CIFT INOX KAPI DIK TIP BUZDOLABI K TİP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676481230"
+      "Barkod: 8696676481230",
+      "Ölçü: 1344×830×2000 mm",
+      "Kapasite: 1200 L"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1344,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37337,7 +37358,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-12nmv-00",
     "urun_kodu": "79K3.12NMV.00",
     "barkod": "8696676481230",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1344×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37347,9 +37369,17 @@
     "specs": "GN 600 NMV TEK INOX KAPI DIK TIP BUZDOLABI K TİP\n\nÜrün kodu: 79K4.06NMV.00\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676481254",
     "aciklama": "GN 600 NMV TEK INOX KAPI DIK TIP BUZDOLABI K TİP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676481254"
+      "Barkod: 8696676481254",
+      "Ölçü: 830×654×2000 mm",
+      "Kapasite: 600 L",
+      "Güç: 0,24 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 830,
+      "derinlik_mm": 654,
+      "yukseklik_mm": 2000,
+      "guc_kw": 0.24
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37394,7 +37424,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k4-06nmv-00",
     "urun_kodu": "79K4.06NMV.00",
     "barkod": "8696676481254",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "830×654×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37404,9 +37435,17 @@
     "specs": "GN 1200 NMV CIFT INOX KAPI DIK TIP BUZDOLABI K TİP\n\nÜrün kodu: 79K4.12NMV.00\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676481193",
     "aciklama": "GN 1200 NMV CIFT INOX KAPI DIK TIP BUZDOLABI K TİP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676481193"
+      "Barkod: 8696676481193",
+      "Ölçü: 830×1344×2000 mm",
+      "Kapasite: 1200 L",
+      "Güç: 0,372 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 830,
+      "derinlik_mm": 1344,
+      "yukseklik_mm": 2000,
+      "guc_kw": 0.372
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37451,7 +37490,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k4-12nmv-00",
     "urun_kodu": "79K4.12NMV.00",
     "barkod": "8696676481193",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "830×1344×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37461,9 +37501,15 @@
     "specs": "GN 600 NMV IKI YARIM KAPILI BUZDOLABI 430 K TIP\n\nÜrün kodu: 79K4.06NMV.10\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544782",
     "aciklama": "GN 600 NMV IKI YARIM KAPILI BUZDOLABI 430 K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544782"
+      "Barkod: 8696676544782",
+      "Ölçü: 654×830×2000 mm",
+      "Kapasite: 600"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 654,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37508,7 +37554,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k4-06nmv-10",
     "urun_kodu": "79K4.06NMV.10",
     "barkod": "8696676544782",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "654×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37518,9 +37565,15 @@
     "specs": "GN 1200 NMV DORT YARIM KAPILI BUZDOLABI 430 K TIP\n\nÜrün kodu: 79K4.12NMV.10\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544829",
     "aciklama": "GN 1200 NMV DORT YARIM KAPILI BUZDOLABI 430 K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544829"
+      "Barkod: 8696676544829",
+      "Ölçü: 1344×830×2000 mm",
+      "Kapasite: 1200"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1344,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37565,7 +37618,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k4-12nmv-10",
     "urun_kodu": "79K4.12NMV.10",
     "barkod": "8696676544829",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1344×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37575,9 +37629,15 @@
     "specs": "GN 1200 NMV DORT YARIM KAPILI BUZDOLABI  K TIP\n\nÜrün kodu: 79K3.12NMV.10\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544744",
     "aciklama": "GN 1200 NMV DORT YARIM KAPILI BUZDOLABI  K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544744"
+      "Barkod: 8696676544744",
+      "Ölçü: 1344×830×2000 mm",
+      "Kapasite: 1200"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1344,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37622,7 +37682,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-12nmv-10",
     "urun_kodu": "79K3.12NMV.10",
     "barkod": "8696676544744",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1344×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37632,9 +37693,15 @@
     "specs": "GN 600 NMV IKI YARIM KAPILI BUZDOLABI  K TIP\n\nÜrün kodu: 79K3.06NMV.10\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544706",
     "aciklama": "GN 600 NMV IKI YARIM KAPILI BUZDOLABI  K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544706"
+      "Barkod: 8696676544706",
+      "Ölçü: 654×830×2000 mm",
+      "Kapasite: 600"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 654,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37679,7 +37746,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-06nmv-10",
     "urun_kodu": "79K3.06NMV.10",
     "barkod": "8696676544706",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "654×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37689,9 +37757,15 @@
     "specs": "GN 600 NMV IKI YARIM  CAM KAPILI BUZDOLABI  K TIP\n\nÜrün kodu: 79K3.06NMV.11\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544713",
     "aciklama": "GN 600 NMV IKI YARIM  CAM KAPILI BUZDOLABI  K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544713"
+      "Barkod: 8696676544713",
+      "Ölçü: 654×830×2000 mm",
+      "Kapasite: 600"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 654,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37736,7 +37810,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-06nmv-11",
     "urun_kodu": "79K3.06NMV.11",
     "barkod": "8696676544713",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "654×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -37746,9 +37821,15 @@
     "specs": "GN 1200 NMV DORT YARIM CAM KAPILI BUZDOLABI  K TIP\n\nÜrün kodu: 79K3.12NMV.11\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544751",
     "aciklama": "GN 1200 NMV DORT YARIM CAM KAPILI BUZDOLABI  K TIP\n\nKategori: BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR › BUZDOLAPLARI VE DERİN DONDURUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544751"
+      "Barkod: 8696676544751",
+      "Ölçü: 1344×830×2000 mm",
+      "Kapasite: 1200"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1344,
+      "derinlik_mm": 830,
+      "yukseklik_mm": 2000
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -37793,7 +37874,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79k3-12nmv-11",
     "urun_kodu": "79K3.12NMV.11",
     "barkod": "8696676544751",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1344×830×2000 mm"
   },
   {
     "category": "buzdolaplari-ve-derin-dondurucular",
@@ -38218,9 +38300,17 @@
     "specs": "TA 260 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.26NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456443",
     "aciklama": "TA 260 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456443"
+      "Barkod: 8696676456443",
+      "Ölçü: 600×1314×850 mm",
+      "Kapasite: 252 L",
+      "Güç: 0,21 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 600,
+      "derinlik_mm": 1314,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.21
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38265,7 +38355,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26nmv-00",
     "urun_kodu": "79E3.26NMV.00",
     "barkod": "8696676456443",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "600×1314×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38275,9 +38366,15 @@
     "specs": "TA 360 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.36NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456450",
     "aciklama": "TA 360 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456450"
+      "Barkod: 8696676456450",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38322,7 +38419,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36nmv-00",
     "urun_kodu": "79E3.36NMV.00",
     "barkod": "8696676456450",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38332,9 +38430,15 @@
     "specs": "TA 460 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.46NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460280",
     "aciklama": "TA 460 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460280"
+      "Barkod: 8696676460280",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38379,7 +38483,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46nmv-00",
     "urun_kodu": "79E3.46NMV.00",
     "barkod": "8696676460280",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38389,9 +38494,17 @@
     "specs": "TA 260 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.26LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457457",
     "aciklama": "TA 260 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457457"
+      "Barkod: 8696676457457",
+      "Ölçü: 600×1314×850 mm",
+      "Kapasite: 252",
+      "Güç: 0,50 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 600,
+      "derinlik_mm": 1314,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.5
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38436,7 +38549,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26lmv-00",
     "urun_kodu": "79E3.26LMV.00",
     "barkod": "8696676457457",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "600×1314×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38446,9 +38560,15 @@
     "specs": "TA 360 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.36LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457464",
     "aciklama": "TA 360 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457464"
+      "Barkod: 8696676457464",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38493,7 +38613,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36lmv-00",
     "urun_kodu": "79E3.36LMV.00",
     "barkod": "8696676457464",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38503,9 +38624,15 @@
     "specs": "TA 460 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.46LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543785",
     "aciklama": "TA 460 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543785"
+      "Barkod: 8696676543785",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38550,7 +38677,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46lmv-00",
     "urun_kodu": "79E3.46LMV.00",
     "barkod": "8696676543785",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38560,9 +38688,17 @@
     "specs": "TA 260 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.26NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456467",
     "aciklama": "TA 260 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456467"
+      "Barkod: 8696676456467",
+      "Ölçü: 600×1314×850 mm",
+      "Kapasite: 252",
+      "Güç: 0,21 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 600,
+      "derinlik_mm": 1314,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.21
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38607,7 +38743,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26nmv-01",
     "urun_kodu": "79E3.26NMV.01",
     "barkod": "8696676456467",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "600×1314×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38617,9 +38754,15 @@
     "specs": "TA 360 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.36NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676458072",
     "aciklama": "TA 360 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676458072"
+      "Barkod: 8696676458072",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38664,7 +38807,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36nmv-01",
     "urun_kodu": "79E3.36NMV.01",
     "barkod": "8696676458072",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38674,9 +38818,15 @@
     "specs": "TA 460 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.46NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676461195",
     "aciklama": "TA 460 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676461195"
+      "Barkod: 8696676461195",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38721,7 +38871,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46nmv-01",
     "urun_kodu": "79E3.46NMV.01",
     "barkod": "8696676461195",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38731,9 +38882,15 @@
     "specs": "TA 260 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.26NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460181",
     "aciklama": "TA 260 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460181"
+      "Barkod: 8696676460181",
+      "Ölçü: 1314×600×850 mm",
+      "Kapasite: 252"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38778,7 +38935,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26nmv-02",
     "urun_kodu": "79E3.26NMV.02",
     "barkod": "8696676460181",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38788,9 +38946,15 @@
     "specs": "TA 360 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.36NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460037",
     "aciklama": "TA 360 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460037"
+      "Barkod: 8696676460037",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38835,7 +38999,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36nmv-02",
     "urun_kodu": "79E3.36NMV.02",
     "barkod": "8696676460037",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38845,9 +39010,15 @@
     "specs": "TA 460 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.46NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914073",
     "aciklama": "TA 460 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914073"
+      "Barkod: 8696676914073",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38892,7 +39063,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46nmv-02",
     "urun_kodu": "79E3.46NMV.02",
     "barkod": "8696676914073",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38902,9 +39074,15 @@
     "specs": "TA 260 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.26LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460839",
     "aciklama": "TA 260 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460839"
+      "Barkod: 8696676460839",
+      "Ölçü: 1314×600×850 mm",
+      "Kapasite: 252"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -38949,7 +39127,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26lmv-02",
     "urun_kodu": "79E3.26LMV.02",
     "barkod": "8696676460839",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -38959,9 +39138,15 @@
     "specs": "TA 360 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.36LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543730",
     "aciklama": "TA 360 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543730"
+      "Barkod: 8696676543730",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39006,7 +39191,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36lmv-02",
     "urun_kodu": "79E3.36LMV.02",
     "barkod": "8696676543730",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39016,9 +39202,15 @@
     "specs": "TA 460 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.46LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543792",
     "aciklama": "TA 460 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543792"
+      "Barkod: 8696676543792",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39063,7 +39255,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46lmv-02",
     "urun_kodu": "79E3.46LMV.02",
     "barkod": "8696676543792",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39073,9 +39266,15 @@
     "specs": "TA 260 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.26NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543709",
     "aciklama": "TA 260 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543709"
+      "Barkod: 8696676543709",
+      "Ölçü: 1314×600×850 mm",
+      "Kapasite: 252"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39120,7 +39319,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26nmv-03",
     "urun_kodu": "79E3.26NMV.03",
     "barkod": "8696676543709",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39130,9 +39330,15 @@
     "specs": "TA 360 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.36NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543754",
     "aciklama": "TA 360 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543754"
+      "Barkod: 8696676543754",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39177,7 +39383,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36nmv-03",
     "urun_kodu": "79E3.36NMV.03",
     "barkod": "8696676543754",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39187,9 +39394,15 @@
     "specs": "TA 460 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.46NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914080",
     "aciklama": "TA 460 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914080"
+      "Barkod: 8696676914080",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39234,7 +39447,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46nmv-03",
     "urun_kodu": "79E3.46NMV.03",
     "barkod": "8696676914080",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39244,9 +39458,15 @@
     "specs": "TA 260 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.26LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914059",
     "aciklama": "TA 260 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914059"
+      "Barkod: 8696676914059",
+      "Ölçü: 1314×600×850 mm",
+      "Kapasite: 252"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39291,7 +39511,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-26lmv-03",
     "urun_kodu": "79E3.26LMV.03",
     "barkod": "8696676914059",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39301,9 +39522,15 @@
     "specs": "TA 360 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.36LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543747",
     "aciklama": "TA 360 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543747"
+      "Barkod: 8696676543747",
+      "Ölçü: 1780×600×850 mm",
+      "Kapasite: 380"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39348,7 +39575,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-36lmv-03",
     "urun_kodu": "79E3.36LMV.03",
     "barkod": "8696676543747",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39358,9 +39586,15 @@
     "specs": "TA 460 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.46LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914066",
     "aciklama": "TA 460 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914066"
+      "Barkod: 8696676914066",
+      "Ölçü: 2246×600×850 mm",
+      "Kapasite: 518"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 600,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39405,7 +39639,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-46lmv-03",
     "urun_kodu": "79E3.46LMV.03",
     "barkod": "8696676914066",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×600×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39415,9 +39650,17 @@
     "specs": "TAG 270 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.27NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456788",
     "aciklama": "TAG 270 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456788"
+      "Barkod: 8696676456788",
+      "Ölçü: 700×1314×850 mm",
+      "Kapasite: 301 L",
+      "Güç: 0,3 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1314,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.3
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39462,7 +39705,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27nmv-00",
     "urun_kodu": "79E3.27NMV.00",
     "barkod": "8696676456788",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "700×1314×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39472,9 +39716,17 @@
     "specs": "TAG 370 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.37NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456399",
     "aciklama": "TAG 370 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456399"
+      "Barkod: 8696676456399",
+      "Ölçü: 700×1780×850 mm",
+      "Kapasite: 457 L",
+      "Güç: 0,3 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1780,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.3
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39519,7 +39771,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37nmv-00",
     "urun_kodu": "79E3.37NMV.00",
     "barkod": "8696676456399",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "700×1780×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39529,9 +39782,15 @@
     "specs": "TAG 470 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.47NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457051",
     "aciklama": "TAG 470 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457051"
+      "Barkod: 8696676457051",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39576,7 +39835,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47nmv-00",
     "urun_kodu": "79E3.47NMV.00",
     "barkod": "8696676457051",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39586,9 +39846,17 @@
     "specs": "TAG 270 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.27NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457075",
     "aciklama": "TAG 270 NMV CIFT INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457075"
+      "Barkod: 8696676457075",
+      "Ölçü: 700×1314×850 mm",
+      "Kapasite: 301 L",
+      "Güç: 0,3 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1314,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.3
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39633,7 +39901,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27nmv-00",
     "urun_kodu": "79E4.27NMV.00",
     "barkod": "8696676457075",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "700×1314×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39643,9 +39912,17 @@
     "specs": "TAG 370 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.37NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456887",
     "aciklama": "TAG 370 NMV 3 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456887"
+      "Barkod: 8696676456887",
+      "Ölçü: 700×1780×850 mm",
+      "Kapasite: 457 L",
+      "Güç: 0,3 kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1780,
+      "yukseklik_mm": 850,
+      "guc_kw": 0.3
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39690,7 +39967,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37nmv-00",
     "urun_kodu": "79E4.37NMV.00",
     "barkod": "8696676456887",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "700×1780×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39700,9 +39978,15 @@
     "specs": "TAG 470 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.47NMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460044",
     "aciklama": "TAG 470 NMV 4 INOX KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460044"
+      "Barkod: 8696676460044",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39747,7 +40031,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47nmv-00",
     "urun_kodu": "79E4.47NMV.00",
     "barkod": "8696676460044",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39757,9 +40042,15 @@
     "specs": "TAG 270 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.27LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676456405",
     "aciklama": "TAG 270 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676456405"
+      "Barkod: 8696676456405",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39804,7 +40095,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27lmv-00",
     "urun_kodu": "79E3.27LMV.00",
     "barkod": "8696676456405",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39814,9 +40106,15 @@
     "specs": "TAG 370 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.37LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457334",
     "aciklama": "TAG 370 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457334"
+      "Barkod: 8696676457334",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39861,7 +40159,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37lmv-00",
     "urun_kodu": "79E3.37LMV.00",
     "barkod": "8696676457334",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39871,9 +40170,15 @@
     "specs": "TAG 470 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.47LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914097",
     "aciklama": "TAG 470 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914097"
+      "Barkod: 8696676914097",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39918,7 +40223,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47lmv-00",
     "urun_kodu": "79E3.47LMV.00",
     "barkod": "8696676914097",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39928,9 +40234,15 @@
     "specs": "TAG 270 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.27LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457280",
     "aciklama": "TAG 270 LMV CIFT INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457280"
+      "Barkod: 8696676457280",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -39975,7 +40287,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27lmv-00",
     "urun_kodu": "79E4.27LMV.00",
     "barkod": "8696676457280",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -39985,9 +40298,15 @@
     "specs": "TAG 370 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.37LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544003",
     "aciklama": "TAG 370 LMV 3 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544003"
+      "Barkod: 8696676544003",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40032,7 +40351,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37lmv-00",
     "urun_kodu": "79E4.37LMV.00",
     "barkod": "8696676544003",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40042,9 +40362,15 @@
     "specs": "TAG 470 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.47LMV.00\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544041",
     "aciklama": "TAG 470 LMV 4 INOX KAPI YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544041"
+      "Barkod: 8696676544041",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40089,7 +40415,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47lmv-00",
     "urun_kodu": "79E4.47LMV.00",
     "barkod": "8696676544041",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40099,9 +40426,15 @@
     "specs": "TAG 270 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.27NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460143",
     "aciklama": "TAG 270 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460143"
+      "Barkod: 8696676460143",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40146,7 +40479,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27nmv-01",
     "urun_kodu": "79E3.27NMV.01",
     "barkod": "8696676460143",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40156,9 +40490,15 @@
     "specs": "TAG 370 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.37NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460303",
     "aciklama": "TAG 370 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460303"
+      "Barkod: 8696676460303",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40203,7 +40543,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37nmv-01",
     "urun_kodu": "79E3.37NMV.01",
     "barkod": "8696676460303",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40213,9 +40554,15 @@
     "specs": "TAG 470 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.47NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457044",
     "aciklama": "TAG 470 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457044"
+      "Barkod: 8696676457044",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40260,7 +40607,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47nmv-01",
     "urun_kodu": "79E3.47NMV.01",
     "barkod": "8696676457044",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40270,9 +40618,15 @@
     "specs": "TAG 270 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.27NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676459758",
     "aciklama": "TAG 270 NMV CIFT CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676459758"
+      "Barkod: 8696676459758",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40317,7 +40671,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27nmv-01",
     "urun_kodu": "79E4.27NMV.01",
     "barkod": "8696676459758",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40327,9 +40682,15 @@
     "specs": "TAG 370 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.37NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676459697",
     "aciklama": "TAG 370 NMV 3 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676459697"
+      "Barkod: 8696676459697",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40374,7 +40735,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37nmv-01",
     "urun_kodu": "79E4.37NMV.01",
     "barkod": "8696676459697",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40384,9 +40746,15 @@
     "specs": "TAG 470 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.47NMV.01\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544072",
     "aciklama": "TAG 470 NMV 4 CAM KAPI YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544072"
+      "Barkod: 8696676544072",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40431,7 +40799,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47nmv-01",
     "urun_kodu": "79E4.47NMV.01",
     "barkod": "8696676544072",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40441,9 +40810,15 @@
     "specs": "TAG 270 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.27NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457037",
     "aciklama": "TAG 270 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457037"
+      "Barkod: 8696676457037",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40488,7 +40863,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27nmv-02",
     "urun_kodu": "79E3.27NMV.02",
     "barkod": "8696676457037",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40498,9 +40874,15 @@
     "specs": "TAG 370 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.37NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457006",
     "aciklama": "TAG 370 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457006"
+      "Barkod: 8696676457006",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40545,7 +40927,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37nmv-02",
     "urun_kodu": "79E3.37NMV.02",
     "barkod": "8696676457006",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40555,9 +40938,15 @@
     "specs": "TAG 470 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.47NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457013",
     "aciklama": "TAG 470 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457013"
+      "Barkod: 8696676457013",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40602,7 +40991,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47nmv-02",
     "urun_kodu": "79E3.47NMV.02",
     "barkod": "8696676457013",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40612,9 +41002,15 @@
     "specs": "TAG 270 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.27NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460402",
     "aciklama": "TAG 270 NMV 4  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460402"
+      "Barkod: 8696676460402",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40659,7 +41055,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27nmv-02",
     "urun_kodu": "79E4.27NMV.02",
     "barkod": "8696676460402",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40669,9 +41066,15 @@
     "specs": "TAG 370 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.37NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544034",
     "aciklama": "TAG 370 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544034"
+      "Barkod: 8696676544034",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40716,7 +41119,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37nmv-02",
     "urun_kodu": "79E4.37NMV.02",
     "barkod": "8696676544034",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40726,9 +41130,15 @@
     "specs": "TAG 470 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.47NMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544089",
     "aciklama": "TAG 470 NMV 8  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544089"
+      "Barkod: 8696676544089",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40773,7 +41183,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47nmv-02",
     "urun_kodu": "79E4.47NMV.02",
     "barkod": "8696676544089",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40783,9 +41194,15 @@
     "specs": "TAG 270 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.27LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676457884",
     "aciklama": "TAG 270 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676457884"
+      "Barkod: 8696676457884",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40830,7 +41247,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27lmv-02",
     "urun_kodu": "79E3.27LMV.02",
     "barkod": "8696676457884",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40840,9 +41258,15 @@
     "specs": "TAG 370 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.37LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543761",
     "aciklama": "TAG 370 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543761"
+      "Barkod: 8696676543761",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40887,7 +41311,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37lmv-02",
     "urun_kodu": "79E3.37LMV.02",
     "barkod": "8696676543761",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40897,9 +41322,15 @@
     "specs": "TAG 470 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.47LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676914103",
     "aciklama": "TAG 470 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676914103"
+      "Barkod: 8696676914103",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -40944,7 +41375,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47lmv-02",
     "urun_kodu": "79E3.47LMV.02",
     "barkod": "8696676914103",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -40954,9 +41386,15 @@
     "specs": "TAG 270 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.27LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543983",
     "aciklama": "TAG 270 LMV 4  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543983"
+      "Barkod: 8696676543983",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41001,7 +41439,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27lmv-02",
     "urun_kodu": "79E4.27LMV.02",
     "barkod": "8696676543983",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41011,9 +41450,15 @@
     "specs": "TAG 370 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.37LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544010",
     "aciklama": "TAG 370 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544010"
+      "Barkod: 8696676544010",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41058,7 +41503,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37lmv-02",
     "urun_kodu": "79E4.37LMV.02",
     "barkod": "8696676544010",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41068,9 +41514,15 @@
     "specs": "TAG 470 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.47LMV.02\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544058",
     "aciklama": "TAG 470 LMV 8  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544058"
+      "Barkod: 8696676544058",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41115,7 +41567,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47lmv-02",
     "urun_kodu": "79E4.47LMV.02",
     "barkod": "8696676544058",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41125,9 +41578,15 @@
     "specs": "TAG 270 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.27NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676480622",
     "aciklama": "TAG 270 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676480622"
+      "Barkod: 8696676480622",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41172,7 +41631,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27nmv-03",
     "urun_kodu": "79E4.27NMV.03",
     "barkod": "8696676480622",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41182,9 +41642,15 @@
     "specs": "TAG 370 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.37NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460099",
     "aciklama": "TAG 370 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460099"
+      "Barkod: 8696676460099",
+      "Ölçü: 700×1780×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1780,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41229,7 +41695,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37nmv-03",
     "urun_kodu": "79E4.37NMV.03",
     "barkod": "8696676460099",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "700×1780×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41239,9 +41706,15 @@
     "specs": "TAG 470 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E4.47NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544096",
     "aciklama": "TAG 470 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544096"
+      "Barkod: 8696676544096",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41286,7 +41759,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47nmv-03",
     "urun_kodu": "79E4.47NMV.03",
     "barkod": "8696676544096",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41296,9 +41770,15 @@
     "specs": "TAG 270 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.27LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543990",
     "aciklama": "TAG 270 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543990"
+      "Barkod: 8696676543990",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41343,7 +41823,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-27lmv-03",
     "urun_kodu": "79E4.27LMV.03",
     "barkod": "8696676543990",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41353,9 +41834,15 @@
     "specs": "TAG 370 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.37LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544027",
     "aciklama": "TAG 370 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544027"
+      "Barkod: 8696676544027",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41400,7 +41887,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-37lmv-03",
     "urun_kodu": "79E4.37LMV.03",
     "barkod": "8696676544027",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41410,9 +41898,15 @@
     "specs": "TAG 470 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E4.47LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676544065",
     "aciklama": "TAG 470 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676544065"
+      "Barkod: 8696676544065",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41457,7 +41951,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e4-47lmv-03",
     "urun_kodu": "79E4.47LMV.03",
     "barkod": "8696676544065",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41467,9 +41962,15 @@
     "specs": "TAG 270 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.27NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460365",
     "aciklama": "TAG 270 NMV 6  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460365"
+      "Barkod: 8696676460365",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41514,7 +42015,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27nmv-03",
     "urun_kodu": "79E3.27NMV.03",
     "barkod": "8696676460365",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41524,9 +42026,15 @@
     "specs": "TAG 370 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.37NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676478322",
     "aciklama": "TAG 370 NMV 9  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676478322"
+      "Barkod: 8696676478322",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41571,7 +42079,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37nmv-03",
     "urun_kodu": "79E3.37NMV.03",
     "barkod": "8696676478322",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41581,9 +42090,15 @@
     "specs": "TAG 470 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nÜrün kodu: 79E3.47NMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543860",
     "aciklama": "TAG 470 NMV 12  CEKMECE YATAY TIP BUZDOLABI\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543860"
+      "Barkod: 8696676543860",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41628,7 +42143,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47nmv-03",
     "urun_kodu": "79E3.47NMV.03",
     "barkod": "8696676543860",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41638,9 +42154,15 @@
     "specs": "TAG 270 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.27LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543716",
     "aciklama": "TAG 270 LMV 6  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543716"
+      "Barkod: 8696676543716",
+      "Ölçü: 1314×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1314,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41685,7 +42207,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-27lmv-03",
     "urun_kodu": "79E3.27LMV.03",
     "barkod": "8696676543716",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1314×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41695,9 +42218,15 @@
     "specs": "TAG 370 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.37LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676460792",
     "aciklama": "TAG 370 LMV 9  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676460792"
+      "Barkod: 8696676460792",
+      "Ölçü: 1780×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41742,7 +42271,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-37lmv-03",
     "urun_kodu": "79E3.37LMV.03",
     "barkod": "8696676460792",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×700×850 mm"
   },
   {
     "category": "tezgah-tipi-sogutucular",
@@ -41752,9 +42282,15 @@
     "specs": "TAG 470 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nÜrün kodu: 79E3.47LMV.03\nKategori: TEZGAH TİPİ SOĞUTUCULAR\n\nTeknik Özellikler\nBarkod: 8696676543853",
     "aciklama": "TAG 470 LMV 12  CEKMECE YATAY TIP DERIN DONDURUCU\n\nKategori: TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR › TEZGAH TİPİ SOĞUTUCULAR",
     "teknik_ozellikler": [
-      "Barkod: 8696676543853"
+      "Barkod: 8696676543853",
+      "Ölçü: 2246×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2246,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -41799,7 +42335,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-47lmv-03",
     "urun_kodu": "79E3.47LMV.03",
     "barkod": "8696676543853",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2246×700×850 mm"
   },
   {
     "category": "slim-tip-buzdolaplari",
@@ -41812,7 +42349,8 @@
       "Kapasite (kazan): 150 lt",
       "Güç: 0.75 kW",
       "Barkod: 8696676981822",
-      "Katalog sayfası: 190"
+      "Katalog sayfası: 190",
+      "Kapasite: 159"
     ],
     "olculer": {
       "kapasite_lt": "150",
@@ -41884,7 +42422,8 @@
       "Kapasite (kazan): 7919.10 lt",
       "Güç: 0.75 kW",
       "Barkod: 8696676057305",
-      "Katalog sayfası: 190"
+      "Katalog sayfası: 190",
+      "Kapasite: 190"
     ],
     "olculer": {
       "kapasite_lt": "7919.10",
@@ -41953,9 +42492,15 @@
     "specs": "TAG 270 NTV İKİ INOX KAPILI EVYELİ BUZDOLABI\n\nÜrün kodu: 7919.27NTV.E0\nKategori: INOX BUZDOLAPLARI\n\nTeknik Özellikler\nBarkod: 8696676419400",
     "aciklama": "TAG 270 NTV İKİ INOX KAPILI EVYELİ BUZDOLABI\n\nKategori: INOX BUZDOLAPLARI",
     "teknik_ozellikler": [
-      "Barkod: 8696676419400"
+      "Barkod: 8696676419400",
+      "Ölçü: 1420×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1420,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42000,7 +42545,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7919-27ntv-e0",
     "urun_kodu": "7919.27NTV.E0",
     "barkod": "8696676419400",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1420×700×850 mm"
   },
   {
     "category": "inox-buzdolaplari",
@@ -42010,9 +42556,15 @@
     "specs": "TAG 370 NTV ÜÇ INOX KAPILI EVYELİ BUZDOLABI\n\nÜrün kodu: 7919.37NTV.E0\nKategori: INOX BUZDOLAPLARI\n\nTeknik Özellikler\nBarkod: 8696676419431",
     "aciklama": "TAG 370 NTV ÜÇ INOX KAPILI EVYELİ BUZDOLABI\n\nKategori: INOX BUZDOLAPLARI",
     "teknik_ozellikler": [
-      "Barkod: 8696676419431"
+      "Barkod: 8696676419431",
+      "Ölçü: 1880×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1880,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42057,7 +42609,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7919-37ntv-e0",
     "urun_kodu": "7919.37NTV.E0",
     "barkod": "8696676419431",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1880×700×850 mm"
   },
   {
     "category": "inox-buzdolaplari",
@@ -42067,9 +42620,15 @@
     "specs": "TAG 270 NTV İKİ INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 142*70\n\nÜrün kodu: 7919.27NTV.S0\nKategori: INOX BUZDOLAPLARI\n\nTeknik Özellikler\nBarkod: 8696676485870",
     "aciklama": "TAG 270 NTV İKİ INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 142*70\n\nKategori: INOX BUZDOLAPLARI",
     "teknik_ozellikler": [
-      "Barkod: 8696676485870"
+      "Barkod: 8696676485870",
+      "Ölçü: 1420×700×850 mm",
+      "Kapasite: 301"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1420,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42114,7 +42673,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7919-27ntv-s0",
     "urun_kodu": "7919.27NTV.S0",
     "barkod": "8696676485870",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1420×700×850 mm"
   },
   {
     "category": "inox-buzdolaplari",
@@ -42124,9 +42684,15 @@
     "specs": "TAG 370 NTV ÜÇ INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 188*70\n\nÜrün kodu: 7919.37NTV.S0\nKategori: INOX BUZDOLAPLARI\n\nTeknik Özellikler\nBarkod: 8696676485900",
     "aciklama": "TAG 370 NTV ÜÇ INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 188*70\n\nKategori: INOX BUZDOLAPLARI",
     "teknik_ozellikler": [
-      "Barkod: 8696676485900"
+      "Barkod: 8696676485900",
+      "Ölçü: 1880×700×850 mm",
+      "Kapasite: 457"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1880,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42171,7 +42737,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7919-37ntv-s0",
     "urun_kodu": "7919.37NTV.S0",
     "barkod": "8696676485900",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1880×700×850 mm"
   },
   {
     "category": "inox-buzdolaplari",
@@ -42181,9 +42748,15 @@
     "specs": "TAG 470 NTV DÖRT INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 240*70\n\nÜrün kodu: 7919.47NTV.S0\nKategori: INOX BUZDOLAPLARI\n\nTeknik Özellikler\nBarkod: 8696676485955",
     "aciklama": "TAG 470 NTV DÖRT INOX KAPILI BUZDOLABI PİZZA HAZIRLIK TABLALI 240*70\n\nKategori: INOX BUZDOLAPLARI",
     "teknik_ozellikler": [
-      "Barkod: 8696676485955"
+      "Barkod: 8696676485955",
+      "Ölçü: 2400×700×850 mm",
+      "Kapasite: 625"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2400,
+      "derinlik_mm": 700,
+      "yukseklik_mm": 850
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42228,7 +42801,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__7919-47ntv-s0",
     "urun_kodu": "7919.47NTV.S0",
     "barkod": "8696676485955",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2400×700×850 mm"
   },
   {
     "category": "tezgah-tipi-havuzlu-buzdolaplari",
@@ -42242,7 +42816,8 @@
       "Güç: 0.5 kW",
       "Barkod: 8696676974428",
       "Katalog sayfası: 190, 300",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Kapasite: 280 L"
     ],
     "olculer": {
       "kapasite_lt": "280",
@@ -42317,7 +42892,8 @@
       "Güç: 0.57 kW",
       "Barkod: 8696676938789",
       "Katalog sayfası: 190, 300",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Kapasite: 457"
     ],
     "olculer": {
       "kapasite_lt": "280",
@@ -42391,7 +42967,8 @@
       "Güç: 0.5 kW",
       "Barkod: 8696676427818",
       "Katalog sayfası: 190",
-      "Elektrik voltaj: 230V"
+      "Elektrik voltaj: 230V",
+      "Kapasite: 625"
     ],
     "olculer": {
       "kapasite_lt": "460",
@@ -42464,7 +43041,8 @@
       "Güç: 0.8 kW",
       "Barkod: 8696676454906",
       "Katalog sayfası: 193",
-      "Elektrik voltaj: 220V"
+      "Elektrik voltaj: 220V",
+      "Kapasite: 340"
     ],
     "olculer": {
       "kapasite_lt": "328",
@@ -42538,7 +43116,8 @@
       "Güç: 0.8 kW",
       "Barkod: 8696676360399",
       "Katalog sayfası: 193",
-      "Elektrik voltaj: 220V"
+      "Elektrik voltaj: 220V",
+      "Kapasite: 480"
     ],
     "olculer": {
       "kapasite_lt": "328",
@@ -42613,7 +43192,8 @@
       "Barkod: 8696676034924",
       "Katalog sayfası: 193",
       "GN1/3-150 kapasiteli, kolay temi",
-      "Elektrik voltaj: 220V"
+      "Elektrik voltaj: 220V",
+      "Kapasite: 665"
     ],
     "olculer": {
       "kapasite_lt": "520",
@@ -42741,9 +43321,15 @@
     "specs": "PZC 35 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC35.L0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676456504",
     "aciklama": "PZC 35 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676456504"
+      "Barkod: 8696676456504",
+      "Ölçü: 1320×340×300 mm",
+      "Kapasite: 5 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1320,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 300
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42788,7 +43374,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc35-l0",
     "urun_kodu": "79E3.PZC35.L0",
     "barkod": "8696676456504",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1320×340×300 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -42798,9 +43385,15 @@
     "specs": "PZC 54 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC54.L0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676456511",
     "aciklama": "PZC 54 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676456511"
+      "Barkod: 8696676456511",
+      "Ölçü: 1780×340×300 mm",
+      "Kapasite: 8 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 300
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42845,7 +43438,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc54-l0",
     "urun_kodu": "79E3.PZC54.L0",
     "barkod": "8696676456511",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×340×300 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -42855,9 +43449,15 @@
     "specs": "PZC 72 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC72.L0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676460075",
     "aciklama": "PZC 72 ALCAK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676460075"
+      "Barkod: 8696676460075",
+      "Ölçü: 2250×340×300 mm",
+      "Kapasite: 11 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2250,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 300
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42902,7 +43502,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc72-l0",
     "urun_kodu": "79E3.PZC72.L0",
     "barkod": "8696676460075",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2250×340×300 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -42912,9 +43513,15 @@
     "specs": "PZC 35 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC35.H0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676457945",
     "aciklama": "PZC 35 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676457945"
+      "Barkod: 8696676457945",
+      "Ölçü: 1320×340×600 mm",
+      "Kapasite: 5 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1320,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 600
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -42959,7 +43566,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc35-h0",
     "urun_kodu": "79E3.PZC35.H0",
     "barkod": "8696676457945",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1320×340×600 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -42969,9 +43577,15 @@
     "specs": "PZC 54 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC54.H0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676458102",
     "aciklama": "PZC 54 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676458102"
+      "Barkod: 8696676458102",
+      "Ölçü: 1780×340×600 mm",
+      "Kapasite: 8 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 600
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43016,7 +43630,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc54-h0",
     "urun_kodu": "79E3.PZC54.H0",
     "barkod": "8696676458102",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×340×600 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -43026,9 +43641,15 @@
     "specs": "PZC 72 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC72.H0\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676478339",
     "aciklama": "PZC 72 YUKSEK PLEXIGLASS KAPAKLI  PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676478339"
+      "Barkod: 8696676478339",
+      "Ölçü: 2250×340×600 mm",
+      "Kapasite: 11 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2250,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 600
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43073,7 +43694,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc72-h0",
     "urun_kodu": "79E3.PZC72.H0",
     "barkod": "8696676478339",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2250×340×600 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -43083,9 +43705,15 @@
     "specs": "PZC 35 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC35.00\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676460105",
     "aciklama": "PZC 35 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676460105"
+      "Barkod: 8696676460105",
+      "Ölçü: 1320×340×440 mm",
+      "Kapasite: 5 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1320,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 440
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43130,7 +43758,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc35-00",
     "urun_kodu": "79E3.PZC35.00",
     "barkod": "8696676460105",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1320×340×440 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -43140,9 +43769,15 @@
     "specs": "PZC 54 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC54.00\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676459604",
     "aciklama": "PZC 54 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676459604"
+      "Barkod: 8696676459604",
+      "Ölçü: 1780×340×440 mm",
+      "Kapasite: 8 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 1780,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 440
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43187,7 +43822,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc54-00",
     "urun_kodu": "79E3.PZC54.00",
     "barkod": "8696676459604",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "1780×340×440 mm"
   },
   {
     "category": "soguk-hazirlik-uniteleri",
@@ -43197,9 +43833,15 @@
     "specs": "PZC 72 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nÜrün kodu: 79E3.PZC72.00\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ\n\nTeknik Özellikler\nBarkod: 8696676460051",
     "aciklama": "PZC 72 TEZGAH USTU CAMLI PIZZA HAZIRLIK UNITESI\n\nKategori: SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ › SOĞUK HAZIRLIK ÜNİTELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676460051"
+      "Barkod: 8696676460051",
+      "Ölçü: 2250×340×440 mm",
+      "Kapasite: 11 x GN1/4"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 2250,
+      "derinlik_mm": 340,
+      "yukseklik_mm": 440
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43244,7 +43886,8 @@
     "id": "oztiryakiler-endustriyel-mutfak__79e3-pzc72-00",
     "urun_kodu": "79E3.PZC72.00",
     "barkod": "8696676460051",
-    "pdf_eslesme": false
+    "pdf_eslesme": false,
+    "olcu_etiket": "2250×340×440 mm"
   },
   {
     "category": "buz-makineleri",
@@ -43256,7 +43899,8 @@
     "teknik_ozellikler": [
       "Güç: 0.449 kW",
       "Barkod: 8696676530327",
-      "Katalog sayfası: 199"
+      "Katalog sayfası: 199",
+      "Kapasite: 11,5kg"
     ],
     "olculer": {
       "guc_kw": "0.449",
@@ -43326,9 +43970,15 @@
     "specs": "HOSHIZAKI BUZ MAKINESI IM-45NE-HC 46 KG\n\nAçıklama:\nHOSHIZAKI BUZ MAKINESI IM-45NE-HC 46 KG\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.IM45N.EHC\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nBarkod: 8696676927233",
     "aciklama": "HOSHIZAKI BUZ MAKINESI IM-45NE-HC 46 KG\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676927233"
+      "Barkod: 8696676927233",
+      "Ölçü: 456×503×840 mm",
+      "Güç: 275W"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 456,
+      "derinlik_mm": 503,
+      "yukseklik_mm": 840
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43376,7 +44026,8 @@
     "pdf_eslesme": false,
     "equsto_site_markup": 0.0388,
     "buz_makinesi_indirim_oran": 0.03,
-    "buz_makinesi_indirim_not": "2026-08-10 site −%3"
+    "buz_makinesi_indirim_not": "2026-08-10 site −%3",
+    "olcu_etiket": "456×503×840 mm"
   },
   {
     "category": "buz-makineleri",
@@ -43386,9 +44037,16 @@
     "specs": "HOSHIZAKI BUZ MAKINESI IM-65NE-HC 62 KG\n\nAçıklama:\nHOSHIZAKI BUZ MAKINESI IM-65NE-HC 62 KG\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.IM65N.EHC\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nBarkod: 8696676927226",
     "aciklama": "HOSHIZAKI BUZ MAKINESI IM-65NE-HC 62 KG\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676927226"
+      "Barkod: 8696676927226",
+      "Ölçü: 506×633×840 mm",
+      "Güç: 320kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 506,
+      "derinlik_mm": 633,
+      "yukseklik_mm": 840,
+      "guc_kw": 320
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43436,7 +44094,8 @@
     "pdf_eslesme": false,
     "equsto_site_markup": 0.0388,
     "buz_makinesi_indirim_oran": 0.03,
-    "buz_makinesi_indirim_not": "2026-08-10 site −%3"
+    "buz_makinesi_indirim_not": "2026-08-10 site −%3",
+    "olcu_etiket": "506×633×840 mm"
   },
   {
     "category": "buz-makineleri",
@@ -43446,9 +44105,16 @@
     "specs": "HOSHIZAKI BUZ MAKINESI IM-240DNE-HC 210KG\n\nÜrün kodu: 9805.IM240D.NHC\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nBarkod: 8696676530297",
     "aciklama": "HOSHIZAKI BUZ MAKINESI IM-240DNE-HC 210KG\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Barkod: 8696676530297"
+      "Barkod: 8696676530297",
+      "Ölçü: 700×1084×500 mm",
+      "Güç: 0.93kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 1084,
+      "yukseklik_mm": 500,
+      "guc_kw": 0.93
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43496,7 +44162,8 @@
     "pdf_eslesme": false,
     "equsto_site_markup": 0.0388,
     "buz_makinesi_indirim_oran": 0.03,
-    "buz_makinesi_indirim_not": "2026-08-10 site −%3"
+    "buz_makinesi_indirim_not": "2026-08-10 site −%3",
+    "olcu_etiket": "700×1084×500 mm"
   },
   {
     "category": "buz-makineleri",
@@ -43507,9 +44174,16 @@
     "aciklama": "HOSHIZAKI BUZ MAKINESI IM-240XNE-HC 210KG\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676530310",
-      "Katalog sayfası: 200"
+      "Katalog sayfası: 200",
+      "Ölçü: 697×1082×485 mm",
+      "Güç: 0.93kW"
     ],
-    "olculer": null,
+    "olculer": {
+      "genislik_mm": 697,
+      "derinlik_mm": 1082,
+      "yukseklik_mm": 485,
+      "guc_kw": 0.93
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -43560,7 +44234,8 @@
     ],
     "equsto_site_markup": 0.0388,
     "buz_makinesi_indirim_oran": 0.03,
-    "buz_makinesi_indirim_not": "2026-08-10 site −%3"
+    "buz_makinesi_indirim_not": "2026-08-10 site −%3",
+    "olcu_etiket": "697×1082×485 mm"
   },
   {
     "category": "buz-makineleri",
@@ -43844,7 +44519,8 @@
     "aciklama": "Buz üretimi ve hazne kapasitesi arasında optimum uyum\nÇift çözdürme sistemi DEPOLAMA KAPASİTESİ BUZ KAPASİTESİ KAPASİTE AĞIRLIK SDE 18 230 V 50 Hz.",
     "teknik_ozellikler": [
       "Barkod: 8696676475512",
-      "Katalog sayfası: 205"
+      "Katalog sayfası: 205",
+      "Kapasite: 18"
     ],
     "olculer": {
       "genislik_mm": 334,
@@ -43914,7 +44590,8 @@
     "aciklama": "Buz üretimi ve hazne kapasitesi arasında optimum uyum\nÇift çözdürme sistemi DEPOLAMA KAPASİTESİ BUZ KAPASİTESİ KAPASİTE AĞIRLIK SDE 18 230 V 50 Hz.",
     "teknik_ozellikler": [
       "Barkod: 8696676475529",
-      "Katalog sayfası: 205"
+      "Katalog sayfası: 205",
+      "Kapasite: 24"
     ],
     "olculer": {
       "genislik_mm": 336,
@@ -43986,7 +44663,8 @@
       "Barkod: 8696676475536",
       "Katalog sayfası: 205",
       "Ana şalter(AÇIK/KAPALI)",
-      "Buz üretimi ve hazne kapasitesi arasında optimum uyum"
+      "Buz üretimi ve hazne kapasitesi arasında optimum uyum",
+      "Kapasite: 30"
     ],
     "olculer": {
       "genislik_mm": 336,
@@ -44058,7 +44736,8 @@
       "Barkod: 8696676475550",
       "Katalog sayfası: 205",
       "Ana şalter(AÇIK/KAPALI)",
-      "Buz üretimi ve hazne kapasitesi arasında optimum uyum"
+      "Buz üretimi ve hazne kapasitesi arasında optimum uyum",
+      "Kapasite: 38"
     ],
     "olculer": {
       "genislik_mm": 376,
@@ -44266,7 +44945,8 @@
     "aciklama": "BUZ MAKİNESİ\n\nSIMAG BUZ MAKINASI SDE84 82 kg/gün\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
       "Barkod: 8696676475581",
-      "Katalog sayfası: 206"
+      "Katalog sayfası: 206",
+      "Kapasite: 82"
     ],
     "olculer": {
       "genislik_mm": 670,
@@ -44551,7 +45231,8 @@
       "Kapasite (kazan): 315 lt",
       "Güç: 1.6 kW",
       "Barkod: 8696676805319",
-      "Katalog sayfası: 208"
+      "Katalog sayfası: 208",
+      "Kapasite: 320"
     ],
     "olculer": {
       "kapasite_lt": "315",
@@ -44625,7 +45306,8 @@
     "aciklama": "Buz üretimi ve hazne kapasitesi arasında optimum uyum\nSürekli üretim SV145-SV225-SV325-SV545-SPN125-SPN255-SPN405 modeller için Buz Makineleri",
     "teknik_ozellikler": [
       "Barkod: 8696676016531",
-      "Katalog sayfası: 208"
+      "Katalog sayfası: 208",
+      "Kapasite: 390"
     ],
     "olculer": {
       "genislik_mm": 1150,
@@ -44695,7 +45377,8 @@
       "Barkod: 8696676132361",
       "Katalog sayfası: 208",
       "Buz üretimi ve hazne kapasitesi arasında optimum uyum",
-      "Ufaltımış eb"
+      "Ufaltımış eb",
+      "Kapasite: 70"
     ],
     "olculer": {
       "kapasite_lt": "100",
@@ -44914,7 +45597,8 @@
     "teknik_ozellikler": [
       "Güç: 1.2 kW",
       "Barkod: 8696676123383",
-      "Katalog sayfası: 209"
+      "Katalog sayfası: 209",
+      "Kapasite: 320"
     ],
     "olculer": {
       "guc_kw": "1.2",
@@ -44988,7 +45672,8 @@
       "Kapasite (kazan): 125 lt",
       "Güç: 0.75 kW",
       "Barkod: 8696676380243",
-      "Katalog sayfası: 209"
+      "Katalog sayfası: 209",
+      "Kapasite: 125 L"
     ],
     "olculer": {
       "kapasite_lt": "125",
@@ -45128,7 +45813,9 @@
     "specs": "OZTI BUZ MAKINESI OKB22A 25KG/GUN HAZNE 6 KG FULL CUBE\n\nAçıklama:\nBUZ MAKİNESİ OKB25A\n\nOZTI BUZ MAKINESI OKB22A 25KG/GUN HAZNE 6 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.OKB25.A0\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 201",
     "aciklama": "BUZ MAKİNESİ OKB25A\n\nOZTI BUZ MAKINESI OKB22A 25KG/GUN HAZNE 6 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 201"
+      "Katalog sayfası: 201",
+      "Kapasite: 28 kg",
+      "Güç: 270W"
     ],
     "olculer": {
       "genislik_mm": 387,
@@ -45195,7 +45882,9 @@
     "specs": "OZTI BUZ MAKINESI OKB37A 37KG/GUN HAZNE 16 KG FULL CUBE\n\nAçıklama:\nBUZ MAKİNESİ\n\nOZTI BUZ MAKINESI OKB37A 37KG/GUN HAZNE 16 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.OKB37.A0\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 201",
     "aciklama": "BUZ MAKİNESİ\n\nOZTI BUZ MAKINESI OKB37A 37KG/GUN HAZNE 16 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 201"
+      "Katalog sayfası: 201",
+      "Kapasite: 37",
+      "Güç: 380W"
     ],
     "olculer": {
       "genislik_mm": 603,
@@ -45262,7 +45951,9 @@
     "specs": "OZTI BUZ MAKINESI OKB46A 46KG/GUN HAZNE 16 KG FULL CUBE\n\nAçıklama:\nBUZ MAKİNESİ OKB68A\n\nOZTI BUZ MAKINESI OKB46A 46KG/GUN HAZNE 16 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.OKB46.A0\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 202",
     "aciklama": "BUZ MAKİNESİ OKB68A\n\nOZTI BUZ MAKINESI OKB46A 46KG/GUN HAZNE 16 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 202"
+      "Katalog sayfası: 202",
+      "Kapasite: 46",
+      "Güç: 455W"
     ],
     "olculer": {
       "genislik_mm": 497,
@@ -45329,7 +46020,9 @@
     "specs": "OZTI BUZ MAKINESI OKB68A 68KG/GUN HAZNE 40 KG FULL CUBE\n\nÜrün kodu: 9805.OKB68.A0\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 202",
     "aciklama": "OZTI BUZ MAKINESI OKB68A 68KG/GUN HAZNE 40 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 202"
+      "Katalog sayfası: 202",
+      "Kapasite: 68",
+      "Güç: 700W"
     ],
     "olculer": {
       "genislik_mm": 735,
@@ -45396,7 +46089,8 @@
     "specs": "OZTI BUZ MAKINESI OKB88A 88KG/GUN HAZNE 40 KG FULL CUBE\n\nÜrün kodu: 9805.OKB88.A0\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 202",
     "aciklama": "OZTI BUZ MAKINESI OKB88A 88KG/GUN HAZNE 40 KG FULL CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 202"
+      "Katalog sayfası: 202",
+      "Kapasite: 88/üretim"
     ],
     "olculer": {
       "genislik_mm": 735,
@@ -45463,7 +46157,9 @@
     "specs": "OZTI BUZ MAKINESI OFB100A 100KG/GUN HAZNE 20 KG FLAKE\n\nÜrün kodu: 9805.OFB10.0A\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 204",
     "aciklama": "OZTI BUZ MAKINESI OFB100A 100KG/GUN HAZNE 20 KG FLAKE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 204"
+      "Katalog sayfası: 204",
+      "Kapasite: 95KG/ÜRETİM",
+      "Güç: 220V – 50hz 550W"
     ],
     "olculer": {
       "genislik_mm": 496,
@@ -45597,7 +46293,9 @@
     "specs": "OZTI BUZ MAKINESI ODB200A 200KG/GUN FLAT ICE CUBE\n\nÜrün kodu: 9805.ODB20.0A\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 203, 204",
     "aciklama": "OZTI BUZ MAKINESI ODB200A 200KG/GUN FLAT ICE CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 203, 204"
+      "Katalog sayfası: 203, 204",
+      "Kapasite: 200 KG/ÜRETİM",
+      "Güç: 220V – 50hz 1600W"
     ],
     "olculer": {
       "genislik_mm": 770,
@@ -45665,7 +46363,9 @@
     "specs": "OZTI BUZ MAKINESI ODB414A 414KG/GUN FLAT ICE CUBE\n\nAçıklama:\nBUZ MAKİNESİ ODB200A\n\nOZTI BUZ MAKINESI ODB414A 414KG/GUN FLAT ICE CUBE\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.ODB41.4A\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 203",
     "aciklama": "BUZ MAKİNESİ ODB200A\n\nOZTI BUZ MAKINESI ODB414A 414KG/GUN FLAT ICE CUBE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 203"
+      "Katalog sayfası: 203",
+      "Kapasite: 414KG/ÜRETİM",
+      "Güç: 220V – 50hz 3000W"
     ],
     "olculer": {
       "genislik_mm": 497,
@@ -45731,8 +46431,16 @@
     "price": "₺200.946,00 KDV dahil",
     "specs": "OZTI BUZ MAKINESI OFB165A 165KG/GUN FLAKE\n\nÜrün kodu: 9805.OFB16.5A\nKategori: BUZ MAKİNELERİ",
     "aciklama": "OZTI BUZ MAKINESI OFB165A 165KG/GUN FLAKE\n\nKategori: BUZ MAKİNELERİ",
-    "teknik_ozellikler": [],
-    "olculer": null,
+    "teknik_ozellikler": [
+      "Ölçü: 569×560×600 mm",
+      "Kapasite: 160KG/ÜRETİM",
+      "Güç: 220V – 50hz 650W"
+    ],
+    "olculer": {
+      "genislik_mm": 569,
+      "derinlik_mm": 560,
+      "yukseklik_mm": 600
+    },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
       "Öztiryakiler",
@@ -45779,7 +46487,8 @@
     "pdf_eslesme": false,
     "equsto_site_markup": 0.0388,
     "buz_makinesi_indirim_oran": 0.03,
-    "buz_makinesi_indirim_not": "2026-08-10 site −%3"
+    "buz_makinesi_indirim_not": "2026-08-10 site −%3",
+    "olcu_etiket": "569×560×600 mm"
   },
   {
     "category": "buz-makineleri",
@@ -45789,7 +46498,9 @@
     "specs": "OZTI BUZ MAKINESI OFB320A 320KG/GUN FLAKE\n\nAçıklama:\nBUZ MAKİNESİ OFB165A\n\nOZTI BUZ MAKINESI OFB320A 320KG/GUN FLAKE\n\nKategori: BUZ MAKİNELERİ\n\nÜrün kodu: 9805.OFB32.0A\nKategori: BUZ MAKİNELERİ\n\nTeknik Özellikler\nKatalog sayfası: 204",
     "aciklama": "BUZ MAKİNESİ OFB165A\n\nOZTI BUZ MAKINESI OFB320A 320KG/GUN FLAKE\n\nKategori: BUZ MAKİNELERİ",
     "teknik_ozellikler": [
-      "Katalog sayfası: 204"
+      "Katalog sayfası: 204",
+      "Kapasite: 320KG/ÜRETİM",
+      "Güç: 220V – 50hz 1100W"
     ],
     "olculer": {
       "genislik_mm": 560,
@@ -45859,7 +46570,8 @@
       "Kapasite (kazan): 8 lt",
       "Güç: 2.4 kW",
       "Barkod: 8696676040130",
-      "Katalog sayfası: 210"
+      "Katalog sayfası: 210",
+      "Kapasite: 18,75 kg /saat"
     ],
     "olculer": {
       "kapasite_lt": "8",
@@ -45932,7 +46644,8 @@
       "Kapasite (kazan): 15 lt",
       "Güç: 2.4 kW",
       "Barkod: 8696676450557",
-      "Katalog sayfası: 210"
+      "Katalog sayfası: 210",
+      "Kapasite: 18,75 kg /saat"
     ],
     "olculer": {
       "kapasite_lt": "15",
@@ -46006,7 +46719,8 @@
       "Kapasite (kazan): 16 lt",
       "Güç: 2.7 kW",
       "Barkod: 8696676037734",
-      "Katalog sayfası: 210"
+      "Katalog sayfası: 210",
+      "Kapasite: 18,75 kg /saat"
     ],
     "olculer": {
       "kapasite_lt": "16",
@@ -46080,7 +46794,8 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 2.4 kW",
       "Barkod: 8696676433574",
-      "Katalog sayfası: 210"
+      "Katalog sayfası: 210",
+      "Kapasite: 18,75 kg /saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -46156,7 +46871,8 @@
       "Barkod: 8696676423933",
       "Katalog sayfası: 210",
       "Elektrik voltaj: 230/400 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Kapasite: 33,75 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -46230,7 +46946,8 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 2.7 kW",
       "Barkod: 8696676423940",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Kapasite: 18,75 kg /saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -46304,7 +47021,8 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 3.9 kW",
       "Barkod: 8696676423957",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Kapasite: 33,75 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -46380,7 +47098,8 @@
       "Barkod: 8696676040093",
       "Katalog sayfası: 210",
       "Elektrik voltaj: 230/400 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Kapasite: 22,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "6",
@@ -46456,7 +47175,8 @@
       "Barkod: 8696676423964",
       "Katalog sayfası: 210",
       "Elektrik voltaj: 230/400 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Kapasite: 22,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "15",
@@ -46532,7 +47252,8 @@
       "Barkod: 8696676040109",
       "Katalog sayfası: 210",
       "Elektrik voltaj: 230/400 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Kapasite: 22,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "10",
@@ -46608,7 +47329,8 @@
       "Barkod: 8696676423971",
       "Katalog sayfası: 210",
       "Elektrik voltaj: 230/400 V",
-      "Elektrik frekans: 50/60 Hz"
+      "Elektrik frekans: 50/60 Hz",
+      "Kapasite: 22,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -46682,11 +47404,16 @@
       "Kapasite (kazan): 6 lt",
       "Güç: 4.2 kW",
       "Barkod: 8696676040116",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Ölçü: 730×550×1550 mm",
+      "Kapasite: 37,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "6",
-      "guc_kw": "4.2"
+      "guc_kw": "4.2",
+      "genislik_mm": 730,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 1550
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -46739,7 +47466,8 @@
       211
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Yumuşak dondurma 550 730\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt"
+    "description": "Yumuşak dondurma 550 730\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt",
+    "olcu_etiket": "730×550×1550 mm"
   },
   {
     "category": "dondurma-makineleri",
@@ -46752,11 +47480,16 @@
       "Kapasite (kazan): 15 lt",
       "Güç: 4.5 kW",
       "Barkod: 8696676423988",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Ölçü: 730×550×1550 mm",
+      "Kapasite: 37,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "15",
-      "guc_kw": "4.5"
+      "guc_kw": "4.5",
+      "genislik_mm": 730,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 1550
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -46809,7 +47542,8 @@
       211
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt"
+    "description": "Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt",
+    "olcu_etiket": "730×550×1550 mm"
   },
   {
     "category": "dondurma-makineleri",
@@ -46822,11 +47556,16 @@
       "Kapasite (kazan): 15 lt",
       "Güç: 5.2 kW",
       "Barkod: 8696676040123",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Ölçü: 730×550×1550 mm",
+      "Kapasite: 37,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "15",
-      "guc_kw": "5.2"
+      "guc_kw": "5.2",
+      "genislik_mm": 730,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 1550
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -46879,7 +47618,8 @@
       211
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Yumuşak dondurma 550 730\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt"
+    "description": "Yumuşak dondurma 550 730\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt",
+    "olcu_etiket": "730×550×1550 mm"
   },
   {
     "category": "dondurma-makineleri",
@@ -46892,11 +47632,16 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 4.5 kW",
       "Barkod: 8696676423995",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Ölçü: 730×550×1550 mm",
+      "Kapasite: 37,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
-      "guc_kw": "4.5"
+      "guc_kw": "4.5",
+      "genislik_mm": 730,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 1550
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -46949,7 +47694,8 @@
       211
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Pompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt"
+    "description": "Pompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt",
+    "olcu_etiket": "730×550×1550 mm"
   },
   {
     "category": "dondurma-makineleri",
@@ -46962,11 +47708,16 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 5.2 kW",
       "Barkod: 8696676424008",
-      "Katalog sayfası: 211"
+      "Katalog sayfası: 211",
+      "Ölçü: 730×550×1550 mm",
+      "Kapasite: 67,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
-      "guc_kw": "5.2"
+      "guc_kw": "5.2",
+      "genislik_mm": 730,
+      "derinlik_mm": 550,
+      "yukseklik_mm": 1550
     },
     "keywords": [
       "Öztiryakiler Endüstriyel Mutfak",
@@ -47019,7 +47770,8 @@
       211
     ],
     "equsto_site_markup": 0.0388,
-    "description": "Pompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt"
+    "description": "Pompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt\nPompalı - Karıştırıcılı Yumuşak dondurma - Donmuş Yoğurt",
+    "olcu_etiket": "730×550×1550 mm"
   },
   {
     "category": "dondurma-makineleri",
@@ -47032,7 +47784,8 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 5.2 kW",
       "Barkod: 8696676424015",
-      "Katalog sayfası: 212"
+      "Katalog sayfası: 212",
+      "Kapasite: 37,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -47105,7 +47858,8 @@
       "Kapasite (kazan): 11 lt",
       "Güç: 5.2 kW",
       "Barkod: 8696676424022",
-      "Katalog sayfası: 212"
+      "Katalog sayfası: 212",
+      "Kapasite: 67,5 kg/saat"
     ],
     "olculer": {
       "kapasite_lt": "11",
@@ -53121,7 +53875,8 @@
       "Güç: 0.5 kW",
       "Barkod: 8696676974428",
       "Katalog sayfası: 190, 300",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Kapasite: 280 L"
     ],
     "olculer": {
       "kapasite_lt": "280",
@@ -53196,7 +53951,8 @@
       "Güç: 0.57 kW",
       "Barkod: 8696676938789",
       "Katalog sayfası: 190, 300",
-      "Elektrik voltaj: 220 V"
+      "Elektrik voltaj: 220 V",
+      "Kapasite: 457"
     ],
     "olculer": {
       "kapasite_lt": "280",
@@ -118005,7 +118761,8 @@
     ],
     "teknik_ozellikler": [
       "Stok: CF6650KROM",
-      "PDF kod: CF6650KROM"
+      "PDF kod: CF6650KROM",
+      "Ölçü: 1906×743×840 mm"
     ],
     "keywords": [
       "Senox",
@@ -118029,7 +118786,13 @@
     "senox_pdf_match": "CF6650KROM",
     "senox_pdf_fuzzy": false,
     "senox_mutbex_match": "",
-    "equsto_site_markup": 0
+    "equsto_site_markup": 0,
+    "olculer": {
+      "genislik_mm": 1906,
+      "derinlik_mm": 743,
+      "yukseklik_mm": 840
+    },
+    "olcu_etiket": "1906×743×840 mm"
   },
   {
     "category": "sogutma",
@@ -118061,7 +118824,8 @@
     ],
     "teknik_ozellikler": [
       "Stok: CF6600KROM",
-      "PDF kod: CF6600KROM"
+      "PDF kod: CF6600KROM",
+      "Ölçü: 1775×743×840 mm"
     ],
     "keywords": [
       "Senox",
@@ -118085,7 +118849,13 @@
     "senox_pdf_match": "CF6600KROM",
     "senox_pdf_fuzzy": false,
     "senox_mutbex_match": "",
-    "equsto_site_markup": 0
+    "equsto_site_markup": 0,
+    "olculer": {
+      "genislik_mm": 1775,
+      "derinlik_mm": 743,
+      "yukseklik_mm": 840
+    },
+    "olcu_etiket": "1775×743×840 mm"
   },
   {
     "category": "sogutma",
@@ -118117,7 +118887,8 @@
     ],
     "teknik_ozellikler": [
       "Stok: CF5500KROM",
-      "PDF kod: CF5500KROM"
+      "PDF kod: CF5500KROM",
+      "Ölçü: 1492×743×840 mm"
     ],
     "keywords": [
       "Senox",
@@ -118141,7 +118912,13 @@
     "senox_pdf_match": "CF5500KROM",
     "senox_pdf_fuzzy": false,
     "senox_mutbex_match": "",
-    "equsto_site_markup": 0
+    "equsto_site_markup": 0,
+    "olculer": {
+      "genislik_mm": 1492,
+      "derinlik_mm": 743,
+      "yukseklik_mm": 840
+    },
+    "olcu_etiket": "1492×743×840 mm"
   },
   {
     "category": "sogutma",
@@ -153425,7 +154202,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-ABA 15-1/1 Elektrikli Banket Arabası, 59x87x155 cm\n\nÜrün kodu: CS.ABA.15.1/1\n\nÖlçü: 59x87x155 cm",
-    "url_slug": "csa-cs-aba-15-1-1-elektrikli-banket-arabasi-59x87x155-cm"
+    "url_slug": "csa-cs-aba-15-1-1-elektrikli-banket-arabasi-59x87x155-cm",
+    "olculer": {
+      "genislik_mm": 590,
+      "derinlik_mm": 870,
+      "yukseklik_mm": 1550
+    },
+    "olcu_etiket": "590×870×1550 mm"
   },
   {
     "category": "sogutma",
@@ -153475,7 +154258,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-ABA 6-2/1 Elektrikli Banket Arabası, 84x92x109 cm\n\nÜrün kodu: CS.ABA.6.2/1\n\nÖlçü: 84x92x109 cm",
-    "url_slug": "csa-cs-aba-6-2-1-elektrikli-banket-arabasi-84x92x109-cm"
+    "url_slug": "csa-cs-aba-6-2-1-elektrikli-banket-arabasi-84x92x109-cm",
+    "olculer": {
+      "genislik_mm": 840,
+      "derinlik_mm": 920,
+      "yukseklik_mm": 1090
+    },
+    "olcu_etiket": "840×920×1090 mm"
   },
   {
     "category": "sogutma",
@@ -155019,7 +155808,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBL 700-CM Dikey Çekmeceli Derin Dondurucu, 70x81x207 cm\n\nÜrün kodu: CS.DBL.700.CM\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dbl-700-cm-dikey-cekmeceli-derin-dondurucu-70x81x207-cm"
+    "url_slug": "csa-cs-dbl-700-cm-dikey-cekmeceli-derin-dondurucu-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155069,7 +155864,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBLK 700-CM Dikey Çekmeceli Derin Dondurucu, 70x81x207 cm\n\nÜrün kodu: CS.DBLK.700.CM\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dblk-700-cm-dikey-cekmeceli-derin-dondurucu-70x81x207-cm"
+    "url_slug": "csa-cs-dblk-700-cm-dikey-cekmeceli-derin-dondurucu-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155119,7 +155920,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBN 600-SRP Şarap Dolabı, 70x71x207 cm\n\nÜrün kodu: CS.DBN.600.SRP\n\nÖlçü: 70x71x207 cm",
-    "url_slug": "csa-cs-dbn-600-srp-sarap-dolabi-70x71x207-cm"
+    "url_slug": "csa-cs-dbn-600-srp-sarap-dolabi-70x71x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 710,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×710×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155169,7 +155976,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBN 700-CM Çekmeceli Dikey Buzdolabı, 70x81x207 cm\n\nÜrün kodu: CS.DBN.700.CM\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dbn-700-cm-cekmeceli-dikey-buzdolabi-70x81x207-cm"
+    "url_slug": "csa-cs-dbn-700-cm-cekmeceli-dikey-buzdolabi-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155219,7 +156032,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBN 700-PN-AK Dikey Buzdolabı, 70x81x207 cm\n\nÜrün kodu: CS.DBN.700.PN.AK\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dbn-700-pn-ak-dikey-buzdolabi-70x81x207-cm"
+    "url_slug": "csa-cs-dbn-700-pn-ak-dikey-buzdolabi-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155269,7 +156088,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBNK 700-CM Çekmeceli Dikey Buzdolabı, 70x81x207 cm\n\nÜrün kodu: CS.DBNK.700.CM\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dbnk-700-cm-cekmeceli-dikey-buzdolabi-70x81x207-cm"
+    "url_slug": "csa-cs-dbnk-700-cm-cekmeceli-dikey-buzdolabi-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -155319,7 +156144,13 @@
     "kaynak_fiyat_listesi": "csa-katalog-2025",
     "fiyat_bekleniyor": false,
     "specs": "CSA CS-DBNK 700-PN-AK Dikey Buzdolabı, 70x81x207 cm\n\nÜrün kodu: CS.DBNK.700.PN.AK\n\nÖlçü: 70x81x207 cm",
-    "url_slug": "csa-cs-dbnk-700-pn-ak-dikey-buzdolabi-70x81x207-cm"
+    "url_slug": "csa-cs-dbnk-700-pn-ak-dikey-buzdolabi-70x81x207-cm",
+    "olculer": {
+      "genislik_mm": 700,
+      "derinlik_mm": 810,
+      "yukseklik_mm": 2070
+    },
+    "olcu_etiket": "700×810×2070 mm"
   },
   {
     "category": "sogutma",
@@ -157455,9 +158286,9 @@
     "equsto_kod": "EQ-KASTEL.KP.30-12",
     "price": "₺65.749,00 KDV dahil",
     "fiyat_tl": 65749,
-    "liste_fiyati_eur": 1990.0,
-    "satis_eur_indirimli": 995.0,
-    "satis_fiyati_eur": 995.0,
+    "liste_fiyati_eur": 1990,
+    "satis_eur_indirimli": 995,
+    "satis_fiyati_eur": 995,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157482,9 +158313,9 @@
     "equsto_kod": "EQ-KASTEL.KP.80-40",
     "price": "₺120.265,00 KDV dahil",
     "fiyat_tl": 120265,
-    "liste_fiyati_eur": 3640.0,
-    "satis_eur_indirimli": 1820.0,
-    "satis_fiyati_eur": 1820.0,
+    "liste_fiyati_eur": 3640,
+    "satis_eur_indirimli": 1820,
+    "satis_fiyati_eur": 1820,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157509,9 +158340,9 @@
     "equsto_kod": "EQ-KASTEL.KP.160-70",
     "price": "₺173.129,00 KDV dahil",
     "fiyat_tl": 173129,
-    "liste_fiyati_eur": 5240.0,
-    "satis_eur_indirimli": 2620.0,
-    "satis_fiyati_eur": 2620.0,
+    "liste_fiyati_eur": 5240,
+    "satis_eur_indirimli": 2620,
+    "satis_fiyati_eur": 2620,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157536,9 +158367,9 @@
     "equsto_kod": "EQ-KASTEL.KP.140-70",
     "price": "₺163.217,00 KDV dahil",
     "fiyat_tl": 163217,
-    "liste_fiyati_eur": 4940.0,
-    "satis_eur_indirimli": 2470.0,
-    "satis_fiyati_eur": 2470.0,
+    "liste_fiyati_eur": 4940,
+    "satis_eur_indirimli": 2470,
+    "satis_fiyati_eur": 2470,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157563,9 +158394,9 @@
     "equsto_kod": "EQ-KASTEL.KP.160",
     "price": "₺166.520,00 KDV dahil",
     "fiyat_tl": 166520,
-    "liste_fiyati_eur": 5040.0,
-    "satis_eur_indirimli": 2520.0,
-    "satis_fiyati_eur": 2520.0,
+    "liste_fiyati_eur": 5040,
+    "satis_eur_indirimli": 2520,
+    "satis_fiyati_eur": 2520,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157590,9 +158421,9 @@
     "equsto_kod": "EQ-KASTEL.KS.150-60",
     "price": "₺183.701,00 KDV dahil",
     "fiyat_tl": 183701,
-    "liste_fiyati_eur": 5560.0,
-    "satis_eur_indirimli": 2780.0,
-    "satis_fiyati_eur": 2780.0,
+    "liste_fiyati_eur": 5560,
+    "satis_eur_indirimli": 2780,
+    "satis_fiyati_eur": 2780,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157617,9 +158448,9 @@
     "equsto_kod": "EQ-KASTEL.KS.120-20",
     "price": "₺153.305,00 KDV dahil",
     "fiyat_tl": 153305,
-    "liste_fiyati_eur": 4640.0,
-    "satis_eur_indirimli": 2320.0,
-    "satis_fiyati_eur": 2320.0,
+    "liste_fiyati_eur": 4640,
+    "satis_eur_indirimli": 2320,
+    "satis_fiyati_eur": 2320,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157644,9 +158475,9 @@
     "equsto_kod": "EQ-KASTEL.KQ.252",
     "price": "₺188.657,00 KDV dahil",
     "fiyat_tl": 188657,
-    "liste_fiyati_eur": 5710.0,
-    "satis_eur_indirimli": 2855.0,
-    "satis_fiyati_eur": 2855.0,
+    "liste_fiyati_eur": 5710,
+    "satis_eur_indirimli": 2855,
+    "satis_fiyati_eur": 2855,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157671,9 +158502,9 @@
     "equsto_kod": "EQ-KASTEL.KQ.152",
     "price": "₺167.842,00 KDV dahil",
     "fiyat_tl": 167842,
-    "liste_fiyati_eur": 5080.0,
-    "satis_eur_indirimli": 2540.0,
-    "satis_fiyati_eur": 2540.0,
+    "liste_fiyati_eur": 5080,
+    "satis_eur_indirimli": 2540,
+    "satis_fiyati_eur": 2540,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157698,9 +158529,9 @@
     "equsto_kod": "EQ-KASTEL.KQ.402",
     "price": "₺256.720,00 KDV dahil",
     "fiyat_tl": 256720,
-    "liste_fiyati_eur": 7770.0,
-    "satis_eur_indirimli": 3885.0,
-    "satis_fiyati_eur": 3885.0,
+    "liste_fiyati_eur": 7770,
+    "satis_eur_indirimli": 3885,
+    "satis_fiyati_eur": 3885,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
@@ -157725,9 +158556,9 @@
     "equsto_kod": "EQ-KASTEL.KQ.302",
     "price": "₺205.507,00 KDV dahil",
     "fiyat_tl": 205507,
-    "liste_fiyati_eur": 6220.0,
-    "satis_eur_indirimli": 3110.0,
-    "satis_fiyati_eur": 3110.0,
+    "liste_fiyati_eur": 6220,
+    "satis_eur_indirimli": 3110,
+    "satis_fiyati_eur": 3110,
     "satis_oran": 0.5,
     "iskonto_oran": 50,
     "kdv_oran": 20,
