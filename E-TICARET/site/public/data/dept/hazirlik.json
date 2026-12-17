@@ -112704,9 +112704,9 @@
     "marka_urun_kodu": "MOD300V",
     "equsto_kod": "EQ-GASTROTE.MOD300V",
     "images": [
-      "images/catalog/gastrotech/web/mod300v.jpg"
+      "images/catalog/gastrotech/web/mod300v-vertical.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/mod300v.jpg",
+    "image": "images/catalog/gastrotech/web/mod300v-vertical.jpg",
     "keywords": [
       "Gastrotech",
       "MOD300V",
@@ -112732,7 +112732,7 @@
     "gastrotech_model": "MOD300V",
     "fiyat_bekleniyor": false,
     "specs": "Gıda Dilimleme Makinesi/Dikey\nÜrün kodu: MOD300V",
-    "gastrotech_image": "images/catalog/gastrotech/web/mod300v.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/mod300v-vertical.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "gastrotech_image_url": "https://gastrotech.com.tr/api/v1/media/8f309bc4-6326-4359-b055-303f1276470e/file/",
     "fiyat_kaynak": "gastrotech-2025-2027",
@@ -112896,9 +112896,9 @@
     "marka_urun_kodu": "C-62",
     "equsto_kod": "EQ-GASTROTE.C62",
     "images": [
-      "images/catalog/gastrotech/web/c-62.jpg"
+      "images/catalog/gastrotech/web/c-62-floor.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/c-62.jpg",
+    "image": "images/catalog/gastrotech/web/c-62-floor.jpg",
     "keywords": [
       "Gastrotech",
       "C-62",
@@ -112924,7 +112924,7 @@
     "gastrotech_model": "C-62",
     "fiyat_bekleniyor": false,
     "specs": "Vakum Makinesi\nÜrün kodu: C-62\nÖlçü: 772x682x1034 mm",
-    "gastrotech_image": "images/catalog/gastrotech/web/c-62.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/c-62-floor.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027",
     "olculer": {
@@ -113465,9 +113465,9 @@
     "marka_urun_kodu": "WIK185",
     "equsto_kod": "EQ-GASTROTE.WIK185",
     "images": [
-      "images/catalog/gastrotech/web/wik185.jpg"
+      "images/catalog/gastrotech/web/wik185-whisk.jpg"
     ],
-    "image": "images/catalog/gastrotech/web/wik185.jpg",
+    "image": "images/catalog/gastrotech/web/wik185-whisk.jpg",
     "keywords": [
       "Gastrotech",
       "WIK185",
@@ -113493,7 +113493,7 @@
     "gastrotech_model": "WIK185",
     "fiyat_bekleniyor": false,
     "specs": "El Mikseri Parçalayıcı\nÜrün kodu: WIK185",
-    "gastrotech_image": "images/catalog/gastrotech/web/wik185.jpg",
+    "gastrotech_image": "images/catalog/gastrotech/web/wik185-whisk.jpg",
     "gastrotech_image_source": "pdf-normalize",
     "fiyat_kaynak": "gastrotech-2025-2027"
   },
