@@ -582,6 +582,47 @@ body.eq-imt-page .imt-fmt-cap span {
   line-height: 1.5;
 }
 
+.imt-ice-forms {
+  padding: 28px 20px 8px;
+  background: #000;
+}
+
+.imt-ice-forms-inner {
+  max-width: var(--imt-frame-max, 1100px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.imt-ice-forms figure {
+  margin: 0;
+  background: #000;
+}
+
+.imt-ice-forms img {
+  width: 100%;
+  height: clamp(120px, 18vw, 200px);
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: #000;
+}
+
+.imt-ice-forms figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (max-width: 800px) {
+  .imt-ice-forms-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 800px) {
   .imt-cols {
     grid-template-columns: 1fr;
