@@ -1054,11 +1054,59 @@
     );
   }
 
+  function bindYeniStripDrag(track) {
+    if (!track || track.__eqYeniStripDragBound) return;
+    track.__eqYeniStripDragBound = true;
+
+    var isDown = false;
+    var dragging = false;
+    var startX = 0;
+    var scrollStart = 0;
+    var THRESH = 8;
+
+    function onMove(e) {
+      if (!isDown) return;
+      var dx = e.pageX - startX;
+      if (!dragging && Math.abs(dx) > THRESH) {
+        dragging = true;
+        track.classList.add('is-dragging');
+        track.__eqYeniStripDidDrag = true;
+      }
+      if (dragging) track.scrollLeft = scrollStart - dx;
+    }
+
+    function endDrag() {
+      if (!isDown) return;
+      isDown = false;
+      track.classList.remove('is-dragging');
+      document.removeEventListener('mousemove', onMove);
+      document.removeEventListener('mouseup', endDrag);
+      if (dragging) {
+        global.setTimeout(function () {
+          track.__eqYeniStripDidDrag = false;
+        }, 120);
+      }
+      dragging = false;
+    }
+
+    track.addEventListener('mousedown', function (e) {
+      if (e.button !== 0) return;
+      if (e.target && e.target.closest && e.target.closest('.eq-mx-yeni-strip__nav')) return;
+      isDown = true;
+      dragging = false;
+      track.__eqYeniStripDidDrag = false;
+      startX = e.pageX;
+      scrollStart = track.scrollLeft;
+      document.addEventListener('mousemove', onMove);
+      document.addEventListener('mouseup', endDrag);
+    });
+  }
+
   function bindYeniStripNav() {
     var wrap = document.querySelector('.eq-mx-yeni-strip');
     var track = document.getElementById('eq-rail-yeni');
     if (!wrap || !track) return;
-    bindPopCatsDrag(track);
+    bindYeniStripDrag(track);
     var prev = wrap.querySelector('.eq-mx-yeni-strip__nav--prev');
     var next = wrap.querySelector('.eq-mx-yeni-strip__nav--next');
     var step = Math.max(200, Math.floor(track.clientWidth * 0.82));
@@ -1224,9 +1272,25 @@
         bindYeniStripNav();
         el.querySelectorAll('.eq-mx-yeni-strip__card').forEach(function (link) {
           link.addEventListener('click', function (e) {
-            if (el.__eqPopCatDidDrag) {
+            if (el.__eqYeniStripDidDrag) {
               e.preventDefault();
+              e.stopPropagation();
+              return;
             }
+            var href = link.getAttribute('href') || '';
+            if (!href || href === '#') {
+              e.preventDefault();
+              return;
+            }
+            /* Bazı tarayıcılarda drag track click'i yutabiliyor — kesin navigasyon. */
+            e.preventDefault();
+            if (typeof global.eqGo === 'function' && href.indexOf('/shop/') === 0) {
+              try {
+                location.assign(href);
+                return;
+              } catch (_) {}
+            }
+            location.assign(href);
           });
         });
         if (typeof global.eqFixDataImagesInDom === 'function') {
