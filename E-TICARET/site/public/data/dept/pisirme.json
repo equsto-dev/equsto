@@ -278809,14 +278809,14 @@
     "dept": "pisirme",
     "category": "konveksiyonel-firinlar",
     "brand": "Salva",
-    "name": "Salva 5*",
+    "name": "Salva KX-5+H Basic Elektrikli Konveksiyonlu Pastane Fırını, 5 Tepsi 60x40",
     "price": "₺265.484,00 KDV dahil",
-    "specs": "",
+    "specs": "Salva KX-5+H Basic Elektrikli Konveksiyonlu Pastane Fırını\nSeri: Kwik-Co\nTepsi: 5 adet 60x40 (66x46)\nTepsi aralığı: 7,6 cm\nGüç: 7,5 kW\nAğırlık: 112 kg\nÖlçü (mm): 915x1059x535",
     "images": [
       "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
     ],
     "sku": "SALVA-5",
-    "model": "5*",
+    "model": "KX-5+H Basic",
     "fiyat_tl": 265484,
     "kaynak_fiyat_listesi": "kef-katalog-2025",
     "fiyat_kaynak": "kef-katalog-2025",
@@ -278824,15 +278824,18 @@
     "oem_brand": "Salva",
     "equsto_kod": "SALVA-5",
     "marka_kodu": "SALVA",
-    "marka_urun_kodu": "5*",
+    "marka_urun_kodu": "KX-5+H Basic",
     "kategori_yolu": [
       "Pişirme",
       "Pastane ve pizza fırınları"
     ],
     "keywords": [
       "Salva",
-      "5*",
-      "Salva 5*"
+      "KX-5+H",
+      "KX-5+H Basic",
+      "Kwik-Co",
+      "pastane fırını",
+      "konveksiyonlu fırın"
     ],
     "fiyat_bekleniyor": false,
     "image": "images/catalog/kef/web/salva-kx-5-h-elektrikli-pastane-firinlari.jpg"
