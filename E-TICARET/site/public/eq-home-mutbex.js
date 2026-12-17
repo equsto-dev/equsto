@@ -1094,6 +1094,25 @@
     });
   }
 
+  var __eqNewRailFillGen = 0;
+
+  function pickRailBySkus(pool, skus, limit) {
+    limit = Number(limit) || 4;
+    var map = Object.create(null);
+    for (var i = 0; i < (pool || []).length; i++) {
+      var u = pool[i];
+      if (!u) continue;
+      var keys = [u.id, u.sku, u.n].filter(Boolean);
+      for (var j = 0; j < keys.length; j++) map[String(keys[j]).toLowerCase()] = u;
+    }
+    var picked = [];
+    for (var k = 0; k < (skus || []).length && picked.length < limit; k++) {
+      var hit = map[String(skus[k]).toLowerCase()];
+      if (hit) picked.push(hit);
+    }
+    return picked;
+  }
+
   function fillHomeNewRail() {
     var el = document.getElementById('eq-rail-yeni');
     var section =
@@ -1111,29 +1130,34 @@
     }
     if (!el) return Promise.resolve();
 
-    var spec = (cfg.rails && cfg.rails.yeni) || { mode: 'auto', limit: 4 };
-    var poolPromise;
-    if (typeof global.__eqAllProducts === 'function') {
-      try {
-        var existing = global.__eqAllProducts();
-        if (Array.isArray(existing) && existing.length) {
-          poolPromise = Promise.resolve(existing);
-        }
-      } catch (_) {}
-    }
-    if (!poolPromise) poolPromise = loadRailPoolFromDepts(null);
-
-    return poolPromise
+    var gen = ++__eqNewRailFillGen;
+    /* Curated ray: her zaman dept kataloğundan yükle; __eqAllProducts / auto fallback kullanma. */
+    return loadRailPoolFromDepts(null)
       .then(function (pool) {
-        if (typeof global.eqHomeVitrinExclude === 'function') {
-          pool = (pool || []).filter(function (u) {
-            return !global.eqHomeVitrinExclude(u);
-          });
+        if (gen !== __eqNewRailFillGen) return;
+        /* Config async tamamlanmış olabilir — spec'i pool sonrası yeniden oku. */
+        cfg = getCfg();
+        L = cfg.layout || {};
+        if (L.showHomeNewRail === false) {
+          if (section) {
+            section.hidden = true;
+            section.style.display = 'none';
+          }
+          return;
         }
-        var pick =
-          global.EqVitrinConfig && typeof global.EqVitrinConfig.pickProducts === 'function'
-            ? global.EqVitrinConfig.pickProducts(pool, spec)
-            : (pool || []).slice(0, Number(spec.limit) || 4);
+        var spec = (cfg.rails && cfg.rails.yeni) || {};
+        var skus = Array.isArray(spec.skus) ? spec.skus : [];
+        var limit = Number(spec.limit) || 4;
+        var pick = [];
+        if (skus.length) {
+          pick = pickRailBySkus(pool, skus, limit);
+        } else if (global.EqVitrinConfig && typeof global.EqVitrinConfig.pickProducts === 'function') {
+          pick = global.EqVitrinConfig.pickProducts(pool, { mode: 'auto', limit: limit });
+        } else {
+          pick = (pool || []).filter(function (u) {
+            return u && u.img;
+          }).slice(0, limit);
+        }
         if (!pick || !pick.length) {
           if (section) {
             section.hidden = true;
@@ -1151,6 +1175,7 @@
         }
       })
       .catch(function () {
+        if (gen !== __eqNewRailFillGen) return;
         if (section) {
           section.hidden = true;
           section.style.display = 'none';
