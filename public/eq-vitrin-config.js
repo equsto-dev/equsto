@@ -527,19 +527,22 @@
         if (typeof global.eqMxFillSpotlight === 'function') global.eqMxFillSpotlight();
         var cfg = get();
         var pool = typeof global.__eqAllProducts === 'function' ? global.__eqAllProducts() : [];
-        if (!Array.isArray(pool) || !pool.length) return;
         var rails = cfg.rails || {};
         var rK = document.getElementById('eq-rail-kampanyali');
         var rC = document.getElementById('eq-rail-cok-satan');
-        var rY = document.getElementById('eq-rail-yeni');
         var renderRailCard = global.renderRailCard;
-        if (typeof renderRailCard !== 'function') {
-          orig();
-          return;
+        if (Array.isArray(pool) && pool.length && typeof renderRailCard === 'function') {
+          if (rK) rK.innerHTML = pickProducts(pool, rails.kampanyali).map(renderRailCard).join('');
+          if (rC) rC.innerHTML = pickProducts(pool, rails.cokSatan).map(renderRailCard).join('');
         }
-        if (rK) rK.innerHTML = pickProducts(pool, rails.kampanyali).map(renderRailCard).join('');
-        if (rC) rC.innerHTML = pickProducts(pool, rails.cokSatan).map(renderRailCard).join('');
-        if (rY) rY.innerHTML = pickProducts(pool, rails.yeni).map(renderRailCard).join('');
+        /* Yeni eklenen rayı eq-home-mutbex fillHomeNewRail doldurur (curated SKU). */
+        if (typeof global.eqMxFillHomeNewRail === 'function') {
+          global.eqMxFillHomeNewRail();
+        } else {
+          try {
+            orig();
+          } catch (__) {}
+        }
       } catch (_) {
         try {
           orig();
