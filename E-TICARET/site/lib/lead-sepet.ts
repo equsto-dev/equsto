@@ -1,4 +1,5 @@
 import { db } from "@/lib/db";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 import { loadUnifiedShopCart } from "@/lib/member-auth";
 import { normalizeShopCartItems, type ShopCartLine } from "@/lib/shop-cart";
 
@@ -8,6 +9,7 @@ export type LeadSepetSatir = {
   c: string;
   p: string;
   q: number;
+  href?: string;
   quote?: boolean;
 };
 
@@ -21,14 +23,18 @@ function phoneTail(v: string): string {
 }
 
 export function leadSepetFromItems(raw: unknown): LeadSepetSatir[] {
-  return normalizeShopCartItems(raw).map((it: ShopCartLine) => ({
-    n: String(it.n || "").trim(),
-    b: String(it.b || "").trim(),
-    c: String(it.c || "").trim(),
-    p: String(it.p || "").trim(),
-    q: Math.max(1, Number(it.q) || 1),
-    quote: !!it.quote,
-  }));
+  return normalizeShopCartItems(raw).map((it: ShopCartLine) => {
+    const href = shopProductPath(it.href) || "";
+    return {
+      n: String(it.n || "").trim(),
+      b: String(it.b || "").trim(),
+      c: String(it.c || "").trim(),
+      p: String(it.p || "").trim(),
+      q: Math.max(1, Number(it.q) || 1),
+      ...(href ? { href } : {}),
+      quote: !!it.quote,
+    };
+  });
 }
 
 export function formatLeadSepet(items: LeadSepetSatir[]): string {
@@ -37,7 +43,9 @@ export function formatLeadSepet(items: LeadSepetSatir[]): string {
     .map((it, i) => {
       const qty = it.q > 1 ? ` (x${it.q})` : "";
       const bits = [it.n, it.b, it.c, it.p].filter(Boolean);
-      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const line = `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const path = shopProductPath(it.href);
+      return path ? `${line}\n   https://equsto.com${path}` : line;
     })
     .join("\n");
 }

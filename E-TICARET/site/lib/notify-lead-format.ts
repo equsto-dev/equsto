@@ -24,7 +24,10 @@ function formatNotifySepet(raw: unknown): string {
       const bits = [it.n, it.b, it.c, it.p].map((x) => String(x || "").trim()).filter(Boolean);
       if (!bits.length) return "";
       const qty = Number(it.q) > 1 ? ` (x${Number(it.q)})` : "";
-      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const line = `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const href = String((it as { href?: unknown }).href || "").trim();
+      const path = href.startsWith("/shop/") ? href.split("?")[0] : "";
+      return path ? `${line}\n   https://equsto.com${path}` : line;
     })
     .filter(Boolean)
     .join("\n");

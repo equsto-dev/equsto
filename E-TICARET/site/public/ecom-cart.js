@@ -3742,6 +3742,7 @@
           c: x.c,
           p: x.p,
           img: x.img,
+          href: x.href,
           q: x.q,
           quote: !!x.quote,
         };

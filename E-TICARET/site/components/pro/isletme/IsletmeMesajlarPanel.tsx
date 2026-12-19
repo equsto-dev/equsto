@@ -73,7 +73,9 @@ function sepetLines(row: MusteriAdminRow): string {
     .map((it, i) => {
       const qty = Number(it.q) > 1 ? ` (x${it.q})` : "";
       const bits = [it.n, it.b, it.c, it.p].map((x) => String(x || "").trim()).filter(Boolean);
-      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const line = `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const path = shopProductPath(it.href);
+      return path ? `${line}\n   https://equsto.com${path}` : line;
     })
     .join("\n");
 }
@@ -299,12 +301,26 @@ export default function IsletmeMesajlarPanel() {
             render: (_, r) => {
               const items = Array.isArray(r.sepet) ? r.sepet : [];
               if (!items.length) return <Typography.Text type="secondary">—</Typography.Text>;
-              const first = String(items[0]?.n || items[0]?.c || "ürün").trim();
+              const first = items[0];
+              const firstName = String(first?.n || first?.c || "ürün").trim();
+              const firstPath = shopProductPath(first?.href);
               const more = items.length > 1 ? ` +${items.length - 1}` : "";
               const tag = r.sepet_kaynak === "guncel" ? " · güncel" : "";
               return (
                 <span>
-                  {items.length} ürün · {first}
+                  {items.length} ürün ·{" "}
+                  {firstPath ? (
+                    <Typography.Link
+                      href={firstPath}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {firstName}
+                    </Typography.Link>
+                  ) : (
+                    firstName
+                  )}
                   {more}
                   {tag}
                 </span>

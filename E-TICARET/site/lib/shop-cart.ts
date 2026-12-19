@@ -1,4 +1,5 @@
 import type { Prisma } from "@/lib/prisma";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 
 export type ShopCartLine = {
   id?: string;
@@ -7,6 +8,7 @@ export type ShopCartLine = {
   c?: string;
   p?: string;
   img?: string;
+  href?: string;
   q?: number;
   quote?: boolean;
 };
@@ -55,6 +57,7 @@ export function normalizeShopCartLine(x: unknown): ShopCartLine | null {
   const p = String(o.p ?? "").trim();
   const quote = !!(o.quote || isQuotePriceLabel(p));
   const id = String(o.id ?? "").trim() || lineId({ n, b, c });
+  const href = shopProductPath(o.href) || "";
   return {
     id,
     n,
@@ -62,6 +65,7 @@ export function normalizeShopCartLine(x: unknown): ShopCartLine | null {
     c,
     p,
     img: String(o.img ?? "").trim(),
+    ...(href ? { href } : {}),
     q: quote ? 1 : Math.max(1, Math.min(99, Math.round(Number(o.q) || 1))),
     quote,
   };
@@ -79,6 +83,7 @@ export function normalizeShopCartItems(raw: unknown): ShopCartLine[] {
       map[id].q = it.quote ? 1 : Math.max(map[id].q ?? 1, it.q ?? 1);
       if (it.p) map[id].p = it.p;
       if (it.img && !map[id].img) map[id].img = it.img;
+      if (it.href && !map[id].href) map[id].href = it.href;
       if (it.quote) map[id].quote = true;
     } else {
       map[id] = it;

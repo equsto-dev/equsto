@@ -1,4 +1,5 @@
 import { db } from "@/lib/db";
+import { linkLeadSepet } from "@/lib/isletme/sepet-urun-link";
 import { formatLeadSepet, leadSepetFromItems, type LeadSepetSatir } from "@/lib/lead-sepet";
 import { sendInstantAlert } from "@/lib/notify";
 import { checkRateLimit } from "@/lib/rate-limit";
@@ -30,7 +31,8 @@ export async function recordSepetEklemeleri(opts: {
     mail: String(opts.ekleyen?.mail || "").trim(),
     tel: String(opts.ekleyen?.tel || "").trim(),
   };
-  const sepet = shopCartItemsToJson(normalizeShopCartItems(opts.after));
+  const linked = await linkLeadSepet(leadSepetFromItems(opts.after));
+  const sepet = shopCartItemsToJson(linked);
   await db.sepetEkleme.createMany({
     data: added.map((it) => ({
       cartKey: opts.cartKey,
@@ -62,8 +64,8 @@ export async function notifySepetEklemeleri(opts: {
     mail: String(opts.ekleyen?.mail || "").trim(),
     tel: String(opts.ekleyen?.tel || "").trim(),
   };
-  const eklenen = formatLeadSepet(leadSepetFromItems(opts.added));
-  const sepet = formatLeadSepet(leadSepetFromItems(opts.after));
+  const eklenen = formatLeadSepet(await linkLeadSepet(leadSepetFromItems(opts.added)));
+  const sepet = formatLeadSepet(await linkLeadSepet(leadSepetFromItems(opts.after)));
   const body = [
     `Kim: ${kim(ekleyen)}`,
     ekleyen.tel ? `Tel: ${ekleyen.tel}` : "",

@@ -134,7 +134,7 @@ export function rowToHitFromRow(row: CatalogRow): CatalogSearchHit | null {
   };
 }
 
-async function loadCatalogRows(): Promise<CatalogRow[]> {
+export async function loadCatalogRows(): Promise<Record<string, unknown>[]> {
   if (cache) return cache.rows;
   try {
     const rows = await loadEkipmanlarJson();

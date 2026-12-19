@@ -9,7 +9,10 @@ import {
   type SepetEklemeAdminRow,
   type AcikSepetAdminRow,
 } from "@/lib/pro-admin-client";
+import { shopProductPath } from "@/lib/isletme/urun-href";
 import { useAdminTablePagination } from "@/lib/yonetim/table-pagination";
+
+type SepetSatir = { n?: string; b?: string; c?: string; p?: string; q?: number; href?: string };
 
 function formatTrDate(iso: string) {
   if (!iso) return "—";
@@ -26,17 +29,66 @@ function formatTrDate(iso: string) {
   }
 }
 
-function sepetText(
-  items: Array<{ n?: string; b?: string; c?: string; p?: string; q?: number }> | undefined,
-): string {
+function urunYolu(href: unknown): string | null {
+  return shopProductPath(href);
+}
+
+function tamLink(href: unknown): string {
+  const path = urunYolu(href);
+  return path ? `https://equsto.com${path}` : "";
+}
+
+function sepetText(items: SepetSatir[] | undefined): string {
   const list = Array.isArray(items) ? items : [];
   return list
     .map((it, i) => {
       const qty = Number(it.q) > 1 ? ` (x${it.q})` : "";
       const bits = [it.n, it.b, it.c, it.p].map((x) => String(x || "").trim()).filter(Boolean);
-      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const line = `${i + 1}. ${bits.join(" — ")}${qty}`;
+      const link = tamLink(it.href);
+      return link ? `${line}\n   ${link}` : line;
     })
     .join("\n");
+}
+
+function UrunBaglantisi({
+  href,
+  label,
+}: {
+  href?: string;
+  label: string;
+}) {
+  const path = urunYolu(href);
+  if (!path) return <span>{label}</span>;
+  return (
+    <Typography.Link
+      href={path}
+      target="_blank"
+      rel="noreferrer"
+      onClick={(e) => e.stopPropagation()}
+    >
+      {label}
+    </Typography.Link>
+  );
+}
+
+function SepetBaglantilari({ items }: { items: SepetSatir[] | undefined }) {
+  const list = Array.isArray(items) ? items : [];
+  if (!list.length) return <>—</>;
+  return (
+    <span>
+      {list.map((it, i) => {
+        const name = String(it.n || "ürün").trim() || "ürün";
+        const qty = Number(it.q) > 1 ? ` (x${it.q})` : "";
+        return (
+          <span key={`${name}-${i}`}>
+            {i > 0 ? " · " : ""}
+            <UrunBaglantisi href={it.href} label={`${name}${qty}`} />
+          </span>
+        );
+      })}
+    </span>
+  );
 }
 
 export default function IsletmeSepetlerPanel() {
@@ -63,6 +115,7 @@ export default function IsletmeSepetlerPanel() {
     load();
   }, [load]);
 
+  const detailLink = detail ? tamLink(detail.href) : "";
   const detailSections: AlanSection[] = detail
     ? [
         {
@@ -74,8 +127,13 @@ export default function IsletmeSepetlerPanel() {
             ...(detail.mail ? [{ label: "E-posta", value: detail.mail, copyText: detail.mail }] : []),
             { label: "Adet", value: String(detail.adet || 1) },
             { label: "Tarih", value: formatTrDate(detail.created_at) },
+            ...(detailLink
+              ? [{ label: "Ürün linki", value: detailLink, copyText: detailLink }]
+              : []),
           ],
-          actions: [],
+          actions: detailLink
+            ? [{ label: "Ürünü aç", href: detailLink, tone: "map" as const }]
+            : [],
         },
         {
           title: "Sepet",
@@ -91,7 +149,7 @@ export default function IsletmeSepetlerPanel() {
     <>
       <Typography.Paragraph type="secondary" style={{ marginBottom: 16 }}>
         Müşteri sepete ürün eklediğinde kayıt burada durur ve size bildirim gider.
-        Satıra tıklayınca o andaki sepet açılır.
+        Ürün adına tıklayınca ürün sayfası açılır. Satıra tıklayınca o andaki sepet açılır.
       </Typography.Paragraph>
 
       <Space style={{ marginBottom: 16 }}>
@@ -132,24 +190,37 @@ export default function IsletmeSepetlerPanel() {
           {
             title: "Ürün",
             dataIndex: "urun",
-            ellipsis: true,
             render: (_, r) => {
               const bits = [r.urun, r.marka, r.kod].filter(Boolean);
               const qty = r.adet > 1 ? ` (x${r.adet})` : "";
-              return `${bits.join(" — ")}${qty}`;
+              const label = `${bits.join(" — ")}${qty}`;
+              const link = tamLink(r.href);
+              return (
+                <span>
+                  <UrunBaglantisi href={r.href} label={label} />
+                  {link ? (
+                    <>
+                      <br />
+                      <Typography.Link
+                        href={urunYolu(r.href) || link}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        style={{ fontSize: 12 }}
+                      >
+                        {link}
+                      </Typography.Link>
+                    </>
+                  ) : null}
+                </span>
+              );
             },
           },
           {
             title: "Sepet",
             dataIndex: "sepet",
-            width: 220,
-            ellipsis: true,
-            render: (_, r) => {
-              const items = Array.isArray(r.sepet) ? r.sepet : [];
-              if (!items.length) return "—";
-              const first = String(items[0]?.n || "ürün");
-              return items.length > 1 ? `${items.length} ürün · ${first}` : first;
-            },
+            width: 280,
+            render: (_, r) => <SepetBaglantilari items={r.sepet} />,
           },
         ]}
       />
@@ -182,8 +253,7 @@ export default function IsletmeSepetlerPanel() {
           {
             title: "Sepet",
             dataIndex: "sepet",
-            ellipsis: true,
-            render: (_, r) => sepetText(r.sepet).replace(/\n/g, " · ") || "—",
+            render: (_, r) => <SepetBaglantilari items={r.sepet} />,
           },
         ]}
       />

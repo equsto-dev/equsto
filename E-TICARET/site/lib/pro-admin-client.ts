@@ -1154,6 +1154,7 @@ export type MusteriAdminRow = {
     c: string;
     p: string;
     q: number;
+    href?: string;
     quote?: boolean;
   }>;
   sepet_kaynak?: "kayit" | "guncel" | null;
@@ -1467,7 +1468,8 @@ export type SepetEklemeAdminRow = {
   kod: string;
   fiyat: string;
   adet: number;
-  sepet: Array<{ n: string; b: string; c: string; p: string; q: number }>;
+  href?: string;
+  sepet: Array<{ n: string; b: string; c: string; p: string; q: number; href?: string }>;
   kim: string;
   mail: string;
   tel: string;
@@ -1479,7 +1481,7 @@ export type AcikSepetAdminRow = {
   kim: string;
   mail: string;
   tel: string;
-  sepet: Array<{ n: string; b: string; c: string; p: string; q: number }>;
+  sepet: Array<{ n: string; b: string; c: string; p: string; q: number; href?: string }>;
   updated_at: string;
 };
 

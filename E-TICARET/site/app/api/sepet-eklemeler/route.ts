@@ -2,6 +2,7 @@ import { NextRequest } from "next/server";
 import { assertAdminBearer } from "@/lib/auth";
 import { adminErr, adminOk } from "@/lib/admin-response";
 import { db } from "@/lib/db";
+import { sepetSatirHref, sepetUrunLinkIndex, withSepetUrunLinks } from "@/lib/isletme/sepet-urun-link";
 import { leadSepetFromItems } from "@/lib/lead-sepet";
 import { acikSepetKim } from "@/lib/sepet-ekleme";
 
@@ -33,9 +34,17 @@ export async function GET(req: NextRequest) {
       ]),
     );
 
+    let linkIndex: Awaited<ReturnType<typeof sepetUrunLinkIndex>> | null = null;
+    try {
+      linkIndex = await sepetUrunLinkIndex();
+    } catch (e) {
+      console.error("[sepet-eklemeler] ürün linki", e);
+    }
+
     const acik = carts
       .map((cart) => {
-        const sepet = leadSepetFromItems(cart.items);
+        const raw = leadSepetFromItems(cart.items);
+        const sepet = linkIndex ? withSepetUrunLinks(raw, linkIndex) : raw;
         if (!sepet.length) return null;
         const email = cart.cartKey.startsWith("email:")
           ? cart.cartKey.slice("email:".length).trim().toLowerCase()
@@ -53,20 +62,33 @@ export async function GET(req: NextRequest) {
       .filter((row): row is NonNullable<typeof row> => !!row);
 
     return adminOk({
-      data: eklemeler.map((row) => ({
-        id: row.id,
-        cartKey: row.cartKey,
-        urun: row.urunAd,
-        marka: row.marka,
-        kod: row.kod,
-        fiyat: row.fiyat,
-        adet: row.adet,
-        sepet: leadSepetFromItems(row.sepet),
-        kim: row.uyeAd || row.uyeTel || row.uyeMail || "Ziyaretçi",
-        mail: row.uyeMail,
-        tel: row.uyeTel,
-        created_at: row.createdAt.toISOString(),
-      })),
+      data: eklemeler.map((row) => {
+        const raw = leadSepetFromItems(row.sepet);
+        const sepet = linkIndex ? withSepetUrunLinks(raw, linkIndex) : raw;
+        const href = linkIndex
+          ? sepetSatirHref(linkIndex, {
+              n: row.urunAd,
+              b: row.marka,
+              c: row.kod,
+              href: sepet.find((it) => it.n === row.urunAd || (row.kod && it.c === row.kod))?.href,
+            })
+          : "";
+        return {
+          id: row.id,
+          cartKey: row.cartKey,
+          urun: row.urunAd,
+          marka: row.marka,
+          kod: row.kod,
+          fiyat: row.fiyat,
+          adet: row.adet,
+          href,
+          sepet,
+          kim: row.uyeAd || row.uyeTel || row.uyeMail || "Ziyaretçi",
+          mail: row.uyeMail,
+          tel: row.uyeTel,
+          created_at: row.createdAt.toISOString(),
+        };
+      }),
       acik,
     });
   } catch (e) {

@@ -30,6 +30,7 @@ import {
   liveSepetIndex,
   resolveLeadSepet,
 } from "@/lib/lead-sepet";
+import { linkLeadSepet, sepetUrunLinkIndex, withSepetUrunLinks } from "@/lib/isletme/sepet-urun-link";
 import { shopCartItemsToJson } from "@/lib/shop-cart";
 
 export const dynamic = "force-dynamic";
@@ -105,7 +106,14 @@ export async function GET(req: NextRequest, ctx: Ctx) {
       if (!current.length) return admin;
       return { ...admin, sepet: current, sepet_kaynak: "guncel" as const };
     });
-    return adminOk({ data, count: data.length });
+    let linked = data;
+    try {
+      const index = await sepetUrunLinkIndex();
+      linked = data.map((row) => ({ ...row, sepet: withSepetUrunLinks(row.sepet, index) }));
+    } catch (e) {
+      console.error("[musteriler] sepet link", e);
+    }
+    return adminOk({ data: linked, count: linked.length });
   } catch (e) {
     const msg = e instanceof Error ? e.message : "Liste alınamadı";
     return adminErr(msg, 503);
@@ -160,6 +168,11 @@ export async function POST(req: NextRequest, ctx: Ctx) {
   } catch (e) {
     console.error("[musteriler] sepet", e);
     sepet = leadSepetFromItems(body.sepet);
+  }
+  try {
+    sepet = await linkLeadSepet(sepet);
+  } catch (e) {
+    console.error("[musteriler] sepet link", e);
   }
   if (kaynak === "whatsapp-modal" && !memberSession) {
     try {
