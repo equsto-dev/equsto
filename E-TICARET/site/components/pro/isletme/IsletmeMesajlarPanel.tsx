@@ -207,8 +207,9 @@ export default function IsletmeMesajlarPanel() {
     <>
       <Typography.Paragraph type="secondary" style={{ marginBottom: 16 }}>
         Satıra tıklayınca mesaj form olarak açılır. Sepet sütunu, müşterinin mesaj
-        anındaki ürünlerini gösterir. Telefon, e-posta ve adres alanlarından
-        WhatsApp, arama veya haritaya geçebilir, metni kopyalayabilirsiniz.
+        anındaki ürünlerini gösterir. Sepete eklenenler Sepetler sekmesinde durur.
+        Telefon, e-posta ve adres alanlarından WhatsApp, arama veya haritaya
+        geçebilir, metni kopyalayabilirsiniz.
       </Typography.Paragraph>
 
       <Space style={{ marginBottom: 16 }}>

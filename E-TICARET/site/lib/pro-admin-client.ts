@@ -1459,6 +1459,47 @@ export async function downloadPfosListeKaynak(
   return {};
 }
 
+export type SepetEklemeAdminRow = {
+  id: string;
+  cartKey: string;
+  urun: string;
+  marka: string;
+  kod: string;
+  fiyat: string;
+  adet: number;
+  sepet: Array<{ n: string; b: string; c: string; p: string; q: number }>;
+  kim: string;
+  mail: string;
+  tel: string;
+  created_at: string;
+};
+
+export type AcikSepetAdminRow = {
+  cartKey: string;
+  kim: string;
+  mail: string;
+  tel: string;
+  sepet: Array<{ n: string; b: string; c: string; p: string; q: number }>;
+  updated_at: string;
+};
+
+export async function fetchSepetEklemeler(): Promise<{
+  rows: SepetEklemeAdminRow[];
+  acik: AcikSepetAdminRow[];
+  error?: string;
+}> {
+  const body = await adminFetch<{
+    success?: boolean;
+    data?: SepetEklemeAdminRow[];
+    acik?: AcikSepetAdminRow[];
+    error?: string;
+  }>("/api/sepet-eklemeler");
+  if (body.error || body.success === false) {
+    return { rows: [], acik: [], error: body.error || "Sepet kayıtları alınamadı" };
+  }
+  return { rows: body.data || [], acik: body.acik || [] };
+}
+
 export async function fetchMusteriler(): Promise<{
   rows: MusteriAdminRow[];
   error?: string;

@@ -33,6 +33,10 @@ const IsletmeMesajlarPanel = dynamic(
   () => import("@/components/pro/isletme/IsletmeMesajlarPanel"),
   { loading: () => null },
 );
+const IsletmeSepetlerPanel = dynamic(
+  () => import("@/components/pro/isletme/IsletmeSepetlerPanel"),
+  { loading: () => null },
+);
 const IsletmeRaporlarPanel = dynamic(
   () => import("@/components/pro/isletme/IsletmeRaporlarPanel"),
   { loading: () => null },
@@ -60,6 +64,7 @@ const TAB_KEYS = [
   "teklifler",
   "pfos",
   "mesajlar",
+  "sepetler",
   "musteriler",
   "raporlar",
   "kullanici",
@@ -83,6 +88,8 @@ function tabPanel(key: TabKey, focusSiparis: string | null) {
       return <IsletmePfosUsagePanel />;
     case "mesajlar":
       return <IsletmeMesajlarPanel />;
+    case "sepetler":
+      return <IsletmeSepetlerPanel />;
     case "musteriler":
       return <IsletmeMusterilerPanel />;
     case "raporlar":
@@ -157,6 +164,15 @@ function IsletmePageInner() {
               </>
             ),
             children: tabPanel("mesajlar", null),
+          },
+          {
+            key: "sepetler",
+            label: (
+              <>
+                <ShoppingOutlined /> Sepetler
+              </>
+            ),
+            children: tabPanel("sepetler", null),
           },
           {
             key: "musteriler",

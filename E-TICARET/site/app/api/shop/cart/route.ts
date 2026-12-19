@@ -14,7 +14,9 @@ import {
   normalizeShopCartItems,
   resolveShopCartKey,
   shopCartItemsToJson,
+  type ShopCartLine,
 } from "@/lib/shop-cart";
+import { notifySepetEklemeleri, recordSepetEklemeleri } from "@/lib/sepet-ekleme";
 
 export const dynamic = "force-dynamic";
 
@@ -60,6 +62,43 @@ async function readKey(
   
   const cartKey = resolveShopCartKey(syncToken, memberEmail);
   return { cartKey, syncToken, memberEmail, memberId, token };
+}
+
+async function noteCartAdds(
+  cartKey: string,
+  before: unknown,
+  after: ShopCartLine[],
+  memberId: string | null,
+) {
+  try {
+    let ekleyen = { ad: "", mail: "", tel: "" };
+    if (memberId) {
+      const member = await db.shopMember.findUnique({
+        where: { id: memberId },
+        select: { name: true, email: true, telefon: true },
+      });
+      if (member) {
+        ekleyen = {
+          ad: member.name || "",
+          mail: member.email || "",
+          tel: member.telefon || "",
+        };
+      }
+    }
+    const added = await recordSepetEklemeleri({
+      cartKey,
+      before,
+      after,
+      ekleyen,
+    });
+    if (added.length) {
+      void notifySepetEklemeleri({ cartKey, added, after, ekleyen }).catch((e) => {
+        console.error("[shop/cart] sepet bildirim", e);
+      });
+    }
+  } catch (e) {
+    console.error("[shop/cart] sepet kaydı", e);
+  }
 }
 
 export async function GET(req: NextRequest) {
@@ -134,6 +173,7 @@ export async function PUT(req: NextRequest) {
         memberEmail,
         items: merged,
       });
+      await noteCartAdds(cartKey, existing, saved, memberId);
       return json(
         {
           success: true,
@@ -154,6 +194,7 @@ export async function PUT(req: NextRequest) {
       create: { cartKey, items: shopCartItemsToJson(merged) },
       update: { items: shopCartItemsToJson(merged) },
     });
+    await noteCartAdds(cartKey, existing?.items ?? [], normalizeShopCartItems(row.items), memberId);
     return json(
       {
         success: true,

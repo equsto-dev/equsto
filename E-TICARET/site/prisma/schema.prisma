@@ -413,6 +413,25 @@ model Musteri {
   @@index([createdAt])
 }
 
+/// Vitrin sepetine eklenen ürün — yönetim kaydı ve bildirim
+model SepetEkleme {
+  id        String   @id @default(cuid())
+  cartKey   String
+  urunAd    String   @default("")
+  marka     String   @default("")
+  kod       String   @default("")
+  fiyat     String   @default("")
+  adet      Int      @default(1)
+  sepet     Json     @default("[]")
+  uyeAd     String   @default("")
+  uyeMail   String   @default("")
+  uyeTel    String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([cartKey])
+}
+
 /// Vitrin sepeti — cihazlar arası (guest UUID veya üye e-postası)
 model ShopCart {
   cartKey   String   @id
