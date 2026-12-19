@@ -58,11 +58,11 @@ function UrunBaglantisi({
   href?: string;
   label: string;
 }) {
-  const path = urunYolu(href);
-  if (!path) return <span>{label}</span>;
+  const link = tamLink(href);
+  if (!link) return <span>{label}</span>;
   return (
     <Typography.Link
-      href={path}
+      href={link}
       target="_blank"
       rel="noreferrer"
       onClick={(e) => e.stopPropagation()}
@@ -202,11 +202,11 @@ export default function IsletmeSepetlerPanel() {
                     <>
                       <br />
                       <Typography.Link
-                        href={urunYolu(r.href) || link}
+                        href={link}
                         target="_blank"
                         rel="noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        style={{ fontSize: 12 }}
+                        style={{ fontSize: 12, wordBreak: "break-all" }}
                       >
                         {link}
                       </Typography.Link>

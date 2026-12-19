@@ -311,7 +311,7 @@ export default function IsletmeMesajlarPanel() {
                   {items.length} ürün ·{" "}
                   {firstPath ? (
                     <Typography.Link
-                      href={firstPath}
+                      href={`https://equsto.com${firstPath}`}
                       target="_blank"
                       rel="noreferrer"
                       onClick={(e) => e.stopPropagation()}
