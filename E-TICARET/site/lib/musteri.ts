@@ -1,4 +1,5 @@
 import type { Musteri } from "@/lib/prisma";
+import { leadSepetFromItems, type LeadSepetSatir } from "@/lib/lead-sepet";
 
 export type MusteriAdminRow = {
   _id: string;
@@ -14,6 +15,8 @@ export type MusteriAdminRow = {
   kaynak: string | null;
   sayfa: string | null;
   mesaj: string | null;
+  sepet: LeadSepetSatir[];
+  sepet_kaynak: "kayit" | "guncel" | null;
   created_at: string;
 };
 
@@ -33,6 +36,8 @@ export function musteriToAdmin(m: Musteri): MusteriAdminRow {
     kaynak: m.kaynak,
     sayfa: m.sayfa,
     mesaj: m.mesaj,
+    sepet: leadSepetFromItems(m.sepet ?? []),
+    sepet_kaynak: leadSepetFromItems(m.sepet ?? []).length ? "kayit" : null,
     created_at: m.createdAt.toISOString(),
   };
 }

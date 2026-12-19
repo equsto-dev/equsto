@@ -3,7 +3,7 @@
 import ShopDrawerShell from "@/components/shop/ShopDrawerShell";
 import ShopEqustoChrome from "@/components/shop/ShopEqustoChrome";
 import { mountEqShopChromeLayout } from "@/lib/shop/sync-shop-chrome";
-import { SHOP_ASSET_V } from "@/lib/shop/assets";
+import { ECOM_ASSET_V, SHOP_ASSET_V } from "@/lib/shop/assets";
 import { useEffect } from "react";
 import Script from "next/script";
 
@@ -19,11 +19,11 @@ export default function AuthVitrinChrome() {
       <ShopDrawerShell />
       <Script src={`/nav.js?v=${v}&m=20260919-hdr-tools`} strategy="afterInteractive" />
       <link rel="stylesheet" href={`/contact.css?v=${v}`} />
-      <Script src={`/contact.js?v=${v}`} strategy="afterInteractive" />
+      <Script src={`/contact.js?v=${ECOM_ASSET_V}&m=20261219-lead-sepet`} strategy="afterInteractive" />
       <Script src={`/eq-header-search.js?v=${v}`} strategy="afterInteractive" />
       <Script src={`/eq-shop-header.js?v=${v}`} strategy="afterInteractive" />
       <Script
-        src={`/ecom-cart.js?v=${v}`}
+        src={`/ecom-cart.js?v=${ECOM_ASSET_V}`}
         strategy="afterInteractive"
         onReady={() => {
           try {

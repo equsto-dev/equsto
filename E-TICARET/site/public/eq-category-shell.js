@@ -25,6 +25,42 @@
     return /teklif\s+iste|teklif\s+i[çc]in/i.test(String(x.price || ""));
   }
 
+  function cartRow(x) {
+    var img = "";
+    if (x && x.img) img = String(x.img);
+    else if (x && x.images && x.images[0]) img = String(x.images[0]);
+    var price = "";
+    if (x && x.p) price = String(x.p);
+    else if (x && Number(x.fiyat_tl) > 0) price = String(x.fiyat_tl);
+    else price = formatPriceRow(x);
+    return {
+      n: String((x && (x.n || x.name)) || "").trim(),
+      b: String((x && (x.b || x.brand || x.oem_brand)) || "").trim(),
+      c: String((x && (x.c || x.sku || x.model || x.urun_kodu || x.code)) || "").trim(),
+      p: String(price || "").trim(),
+      img: String(img || "").trim(),
+    };
+  }
+
+  function cartAddAttrs(x) {
+    var row = cartRow(x);
+    if (global.EqustoCart && typeof global.EqustoCart.cartAddButtonAttrs === "function") {
+      return global.EqustoCart.cartAddButtonAttrs(row);
+    }
+    return (
+      'type="button" data-equsto-cart="1" data-eq-n="' +
+      esc(row.n) +
+      '" data-eq-b="' +
+      esc(row.b) +
+      '" data-eq-c="' +
+      esc(row.c) +
+      '" data-eq-p="' +
+      esc(row.p) +
+      '"' +
+      (row.img ? ' data-eq-img="' + esc(row.img) + '"' : "")
+    );
+  }
+
   function quoteWaMsg(x) {
     var name = String((x && x.name) || "ürün").trim();
     var sku = String((x && (x.sku || x.model || x.urun_kodu)) || "").trim();
@@ -203,14 +239,11 @@
           '<button type="button" class="eq-dept-plp-card__btn eq-dept-plp-card__btn--quote eq-dept-plp-card__btn--wa" data-eq-wa-msg="' +
           esc(quoteWaMsg(x)) +
           '" data-eq-track="whatsapp_click" data-eq-track-source="marka_plp">Teklif iste</button>';
-      } else if (global.EqustoCart && typeof global.EqustoCart.cartAddButtonAttrs === "function") {
-        cartBtn =
-          '<button class="eq-dept-plp-card__btn" ' +
-          global.EqustoCart.cartAddButtonAttrs(x) +
-          ">SEPETE EKLE</button>";
       } else {
         cartBtn =
-          '<button type="button" class="eq-dept-plp-card__btn" onclick="location.href=\'/sepet\'">SEPETE EKLE</button>';
+          '<button class="eq-dept-plp-card__btn" ' +
+          cartAddAttrs(x) +
+          ">SEPETE EKLE</button>";
       }
       return (
         '<article class="eq-dept-plp-card' +
@@ -251,7 +284,9 @@
         ? '<button type="button" class="eq-cat-card__btn eq-dept-plp-card__btn--wa" data-eq-wa-msg="' +
           esc(quoteWaMsg(x)) +
           '" data-eq-track="whatsapp_click" data-eq-track-source="marka_card">Teklif iste</button>'
-        : '<button type="button" class="eq-cat-card__btn" onclick="location.href=\'/sepet\'">SEPETE EKLE</button>';
+        : '<button class="eq-cat-card__btn" ' +
+          cartAddAttrs(x) +
+          ">SEPETE EKLE</button>";
       return (
         '<article class="eq-cat-card">' +
         '<a class="eq-cat-card__img" href="' + esc(href) + '">' + img + "</a>" +

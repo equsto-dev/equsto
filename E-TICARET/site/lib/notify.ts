@@ -1,4 +1,5 @@
 import type { Musteri, Siparis } from "@/lib/prisma";
+import { formatLeadSepet, leadSepetFromItems } from "@/lib/lead-sepet";
 import { skuPathSlug } from "@/lib/catalog-product-slug";
 import { shopProductPath } from "@/lib/isletme/urun-href";
 import { appendWaChatMessage, isInternalWhatsAppPhone } from "@/lib/wa-chat";
@@ -390,6 +391,10 @@ function leadBody(m: Musteri): string {
     m.mail ? `E-posta: ${m.mail}` : "",
     m.mesaj ? `Mesaj: ${m.mesaj}` : "",
     m.not && !m.mesaj ? `Not: ${m.not}` : "",
+    (() => {
+      const sepet = formatLeadSepet(leadSepetFromItems(m.sepet ?? []));
+      return sepet ? `Sepet:\n${sepet}` : "";
+    })(),
     m.kaynak ? `Kaynak: ${m.kaynak}` : "",
     m.sayfa ? `Sayfa: ${m.sayfa}` : "",
     ...customerWhatsAppLines(m.tel, m.mesaj),

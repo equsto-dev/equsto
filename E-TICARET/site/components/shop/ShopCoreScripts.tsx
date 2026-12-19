@@ -36,7 +36,7 @@ export default function ShopCoreScripts() {
         onReady={() => (window as Window & { EqustoCart?: { syncBadge?: () => void } }).EqustoCart?.syncBadge?.()}
       />
       <Script
-        src={`/contact.js?v=${cartV}&m=20261111-wa-guest`}
+        src={`/contact.js?v=${cartV}&m=20261219-lead-sepet`}
         strategy="afterInteractive"
         onReady={() => {
           try {

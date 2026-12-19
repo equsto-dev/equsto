@@ -12,7 +12,23 @@ export type LeadNotifyFields = {
   not?: string | null;
   kaynak?: string | null;
   sayfa?: string | null;
+  sepet?: unknown;
 };
+
+function formatNotifySepet(raw: unknown): string {
+  if (!Array.isArray(raw) || !raw.length) return "";
+  return raw
+    .map((item, i) => {
+      if (!item || typeof item !== "object") return "";
+      const it = item as { n?: unknown; b?: unknown; c?: unknown; p?: unknown; q?: unknown };
+      const bits = [it.n, it.b, it.c, it.p].map((x) => String(x || "").trim()).filter(Boolean);
+      if (!bits.length) return "";
+      const qty = Number(it.q) > 1 ? ` (x${Number(it.q)})` : "";
+      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+    })
+    .filter(Boolean)
+    .join("\n");
+}
 
 /**
  * Sahip WhatsApp bildirimi — gönderen bilgileri her zaman üstte (önizlemede de görünsün).
@@ -33,7 +49,10 @@ export function leadBodyForWhatsApp(m: LeadNotifyFields): string {
   ];
   if (kaynak) lines.push(`Kaynak: ${kaynak}`);
   if (sayfa) lines.push(`Sayfa: ${sayfa}`);
-  lines.push("", "Mesaj:", msg, "", `Panel: ${siteUrl()}/yonetim/isletme`);
+  const sepet = formatNotifySepet(m.sepet);
+  lines.push("", "Mesaj:", msg);
+  if (sepet) lines.push("", "Sepet:", sepet);
+  lines.push("", `Panel: ${siteUrl()}/yonetim/isletme`);
   return lines.join("\n");
 }
 

@@ -24,6 +24,13 @@ import {
 import { appendWaChatMessage, normalizeChatPhone } from "@/lib/wa-chat";
 import { checkRateLimit, clientIpFromRequest } from "@/lib/rate-limit";
 import { sameSiteBrowserError } from "@/lib/same-site";
+import {
+  leadSepetFromItems,
+  liveSepetForLead,
+  liveSepetIndex,
+  resolveLeadSepet,
+} from "@/lib/lead-sepet";
+import { shopCartItemsToJson } from "@/lib/shop-cart";
 
 export const dynamic = "force-dynamic";
 
@@ -61,7 +68,44 @@ export async function GET(req: NextRequest, ctx: Ctx) {
       orderBy: { createdAt: "desc" },
       take: 5000,
     });
-    return adminOk({ data: rows.map(musteriToAdmin), count: rows.length });
+    let live: Awaited<ReturnType<typeof liveSepetIndex>> | null = null;
+    try {
+      live = await liveSepetIndex();
+    } catch (e) {
+      console.error("[musteriler] canlı sepet", e);
+    }
+    const storedByPhone = new Map<string, ReturnType<typeof leadSepetFromItems>>();
+    const storedByMail = new Map<string, ReturnType<typeof leadSepetFromItems>>();
+    for (const row of rows) {
+      const items = leadSepetFromItems(row.sepet);
+      if (!items.length) continue;
+      const mail = String(row.mail || "")
+        .trim()
+        .toLowerCase();
+      const tail = String(row.tel || "").replace(/\D/g, "").slice(-10);
+      if (mail && !storedByMail.has(mail)) storedByMail.set(mail, items);
+      if (tail.length >= 10 && !storedByPhone.has(tail)) storedByPhone.set(tail, items);
+    }
+    const data = rows.map((row) => {
+      const admin = musteriToAdmin(row);
+      if (admin.sepet.length) return admin;
+      const mail = String(row.mail || "")
+        .trim()
+        .toLowerCase();
+      const tail = String(row.tel || "").replace(/\D/g, "").slice(-10);
+      const fromLead =
+        (mail && storedByMail.get(mail)) ||
+        (tail.length >= 10 ? storedByPhone.get(tail) : undefined) ||
+        [];
+      if (fromLead.length) {
+        return { ...admin, sepet: fromLead, sepet_kaynak: "guncel" as const };
+      }
+      if (!live) return admin;
+      const current = liveSepetForLead(live, row.mail, row.tel);
+      if (!current.length) return admin;
+      return { ...admin, sepet: current, sepet_kaynak: "guncel" as const };
+    });
+    return adminOk({ data, count: data.length });
   } catch (e) {
     const msg = e instanceof Error ? e.message : "Liste alınamadı";
     return adminErr(msg, 503);
@@ -97,6 +141,26 @@ export async function POST(req: NextRequest, ctx: Ctx) {
     if (u.email?.trim()) data.mail = u.email.trim();
     if (u.name?.trim()) data.yetkili = u.name.trim();
   }
+  const syncToken =
+    String(body.syncToken ?? "").trim() ||
+    req.cookies.get("equsto_cart_sync")?.value ||
+    "";
+  let sepet = leadSepetFromItems([]);
+  try {
+    const memberId = memberSession
+      ? await getMemberIdByToken(readBearerToken(req) || readTokenFromBody(body) || "")
+      : null;
+    sepet = await resolveLeadSepet({
+      mail: data.mail,
+      tel: data.tel,
+      memberId,
+      syncToken,
+      clientItems: body.sepet,
+    });
+  } catch (e) {
+    console.error("[musteriler] sepet", e);
+    sepet = leadSepetFromItems(body.sepet);
+  }
   if (kaynak === "whatsapp-modal" && !memberSession) {
     try {
       data.tel = requireValidTrMemberPhone(data.tel || "");
@@ -113,7 +177,9 @@ export async function POST(req: NextRequest, ctx: Ctx) {
   if (err) return adminErr(err, 400);
 
   try {
-    const row = await db.musteri.create({ data });
+    const row = await db.musteri.create({
+      data: { ...data, sepet: shopCartItemsToJson(sepet) },
+    });
     if (kaynak === "whatsapp-modal") {
       void notifyWhatsAppModalLead(row).catch((e) => {
         console.error("[notify] whatsapp-modal", e);

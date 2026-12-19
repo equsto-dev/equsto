@@ -3,7 +3,7 @@
 import Script from "next/script";
 import { usePathname } from "next/navigation";
 import AssetCdnConfigScript from "@/components/shop/AssetCdnConfigScript";
-import { SHOP_ASSET_V } from "@/lib/shop/assets";
+import { ECOM_ASSET_V, SHOP_ASSET_V } from "@/lib/shop/assets";
 
 const v = SHOP_ASSET_V;
 
@@ -55,7 +55,7 @@ export default function BesosScripts() {
       <Script src={`/eq-besos-pricing.js?v=${v}`} strategy="afterInteractive" />
       <Script src={`/eq-kur-live.js?v=${v}`} strategy="afterInteractive" />
       <Script
-        src={`/ecom-cart.js?v=${v}`}
+        src={`/ecom-cart.js?v=${ECOM_ASSET_V}`}
         strategy="afterInteractive"
         onReady={() => window.EqustoCart?.syncBadge?.()}
       />
@@ -70,7 +70,7 @@ export default function BesosScripts() {
         }}
       />
       <Script
-        src={`/contact.js?v=${v}`}
+        src={`/contact.js?v=${ECOM_ASSET_V}&m=20261219-lead-sepet`}
         strategy="afterInteractive"
         onReady={() => {
           try {

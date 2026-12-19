@@ -403,6 +403,8 @@ model Musteri {
   kaynak  String?
   sayfa   String?
   mesaj   String? @db.Text
+  /// Mesaj anındaki vitrin sepeti (ürün satırları)
+  sepet   Json     @default("[]")
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt

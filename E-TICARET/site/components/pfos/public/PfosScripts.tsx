@@ -1,7 +1,7 @@
 "use client";
 
 import AssetCdnConfigScript from "@/components/shop/AssetCdnConfigScript";
-import { SHOP_ASSET_V } from "@/lib/shop/assets";
+import { ECOM_ASSET_V, SHOP_ASSET_V } from "@/lib/shop/assets";
 import { useEffect } from "react";
 import Script from "next/script";
 
@@ -69,13 +69,13 @@ export default function PfosScripts() {
       <Script src={`/nav.js?v=${v}&m=20260918-caglayan-out`} strategy="afterInteractive" onReady={refreshNavDrawer} />
       <Script src={`/eq-header-search.js?v=${v}`} strategy="afterInteractive" />
       <Script
-        src={`/ecom-cart.js?v=${v}`}
+        src={`/ecom-cart.js?v=${ECOM_ASSET_V}`}
         strategy="afterInteractive"
         onReady={() => window.EqustoCart?.syncBadge?.()}
       />
       <Script src={`/eq-footer.js?v=${v}&m=20260918-seo-footer`} strategy="afterInteractive" />
       <Script src={`/equsto-member.js?v=${v}`} strategy="lazyOnload" />
-      <Script src={`/contact.js?v=${v}`} strategy="lazyOnload" />
+      <Script src={`/contact.js?v=${ECOM_ASSET_V}&m=20261219-lead-sepet`} strategy="lazyOnload" />
     </>
   );
 }

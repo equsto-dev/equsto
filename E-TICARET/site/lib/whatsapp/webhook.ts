@@ -4,6 +4,8 @@ import { notifyNewLead } from "@/lib/notify";
 import { whatsAppAppSecret } from "./config";
 import { markWhatsAppRead } from "./meta-client";
 import { extractSayfaUrlFromWhatsAppText } from "./sayfa-url";
+import { resolveLeadSepet } from "@/lib/lead-sepet";
+import { shopCartItemsToJson } from "@/lib/shop-cart";
 
 export type InboundWhatsAppMessage = {
   from: string;
@@ -131,6 +133,12 @@ export async function handleInboundWhatsAppMessage(
   const sayfa = extractSayfaUrlFromWhatsAppText(text) || "whatsapp";
 
   try {
+    let sepet = [] as Awaited<ReturnType<typeof resolveLeadSepet>>;
+    try {
+      sepet = await resolveLeadSepet({ tel });
+    } catch (e) {
+      console.error("[whatsapp] sepet", e);
+    }
     const row = await db.musteri.create({
       data: {
         firma: "",
@@ -140,6 +148,7 @@ export async function handleInboundWhatsAppMessage(
         kaynak,
         sayfa,
         mesaj: text || null,
+        sepet: shopCartItemsToJson(sepet),
         not: [
           text,
           `wa_id: ${msg.from}`,

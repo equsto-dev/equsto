@@ -66,6 +66,18 @@ function resolveSayfaHref(row: MusteriAdminRow): string | null {
   return normalizeSayfaHref(fromMsg);
 }
 
+function sepetLines(row: MusteriAdminRow): string {
+  const items = Array.isArray(row.sepet) ? row.sepet : [];
+  if (!items.length) return "";
+  return items
+    .map((it, i) => {
+      const qty = Number(it.q) > 1 ? ` (x${it.q})` : "";
+      const bits = [it.n, it.b, it.c, it.p].map((x) => String(x || "").trim()).filter(Boolean);
+      return `${i + 1}. ${bits.join(" — ")}${qty}`;
+    })
+    .join("\n");
+}
+
 function messageBody(row: MusteriAdminRow): string {
   const mesaj = String(row.mesaj || "").trim();
   if (mesaj) return mesaj;
@@ -92,6 +104,7 @@ function mesajFormu(
   const productPath = href ? shopProductPath(href) : null;
   const body = messageBody(row);
   const parsed = parseSiparisNot(body);
+  const sepet = sepetLines(row);
   const gonderen: AlanSection = {
     title: "Gönderen",
     headline: ad,
@@ -119,7 +132,21 @@ function mesajFormu(
           : []),
     ],
   };
-  return [gonderen, ...siparisNotBolumleri(parsed, { mesajBaslik: "Mesaj" })];
+  const sections = [gonderen, ...siparisNotBolumleri(parsed, { mesajBaslik: "Mesaj" })];
+  if (sepet) {
+    sections.push({
+      title: row.sepet_kaynak === "guncel" ? "Sepet · şu anki" : "Sepet · mesaj anı",
+      body: sepet,
+      actions: [{ label: "Sepeti kopyala", copyText: sepet, tone: "copy" }],
+    });
+  } else {
+    sections.push({
+      title: "Sepet",
+      body: "Sepet kaydı yok.",
+      actions: [],
+    });
+  }
+  return sections;
 }
 
 function isInboxLead(row: MusteriAdminRow) {
@@ -179,7 +206,8 @@ export default function IsletmeMesajlarPanel() {
   return (
     <>
       <Typography.Paragraph type="secondary" style={{ marginBottom: 16 }}>
-        Satıra tıklayınca mesaj form olarak açılır. Telefon, e-posta ve adres alanlarından
+        Satıra tıklayınca mesaj form olarak açılır. Sepet sütunu, müşterinin mesaj
+        anındaki ürünlerini gösterir. Telefon, e-posta ve adres alanlarından
         WhatsApp, arama veya haritaya geçebilir, metni kopyalayabilirsiniz.
       </Typography.Paragraph>
 
@@ -260,6 +288,26 @@ export default function IsletmeMesajlarPanel() {
             render: (_, r) => {
               const text = messageBody(r).replace(/\s+/g, " ").trim() || "—";
               return <span>{text}</span>;
+            },
+          },
+          {
+            title: "Sepet",
+            dataIndex: "sepet",
+            width: 220,
+            ellipsis: true,
+            render: (_, r) => {
+              const items = Array.isArray(r.sepet) ? r.sepet : [];
+              if (!items.length) return <Typography.Text type="secondary">—</Typography.Text>;
+              const first = String(items[0]?.n || items[0]?.c || "ürün").trim();
+              const more = items.length > 1 ? ` +${items.length - 1}` : "";
+              const tag = r.sepet_kaynak === "guncel" ? " · güncel" : "";
+              return (
+                <span>
+                  {items.length} ürün · {first}
+                  {more}
+                  {tag}
+                </span>
+              );
             },
           },
           {

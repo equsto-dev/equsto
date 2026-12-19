@@ -25,7 +25,7 @@ export default function MarkaHubScripts() {
       <AssetCdnConfigScript />
       <Script src={`/eq-price-display.js?v=${ecomV}`} strategy="beforeInteractive" />
       <Script src={`/eq-site-urls.js?v=${markaV}`} strategy="beforeInteractive" />
-      <Script src={`/eq-marka-scripts-loader.js?v=${markaV}&m=20261111-quote-wa-cta`} strategy="afterInteractive" />
+      <Script src={`/eq-marka-scripts-loader.js?v=${markaV}&m=20261219-cart-add`} strategy="afterInteractive" />
     </>
   );
 }

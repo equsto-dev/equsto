@@ -27,6 +27,15 @@ describe("leadBodyForWhatsApp", () => {
     assert.match(text, /^E-posta: —$/m);
   });
 
+  it("includes cart lines when the lead has a cart", () => {
+    const text = leadBodyForWhatsApp({
+      yetkili: "Ayşe Yılmaz",
+      mesaj: "Sepete ekledim",
+      sepet: [{ n: "Vosco VB-10S", b: "Vosco", c: "VB-10S", p: "12000", q: 2 }],
+    });
+    assert.match(text, /^Sepet:\n1\. Vosco VB-10S — Vosco — VB-10S — 12000 \(x2\)$/m);
+  });
+
   it("puts name and phone in the alert headline", () => {
     const text = ownerWhatsAppAlertText("Equsto — WhatsApp modal mesajı", {
       yetkili: "Ayşe Yılmaz",

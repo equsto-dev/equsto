@@ -935,6 +935,27 @@
     });
   }
 
+  function attachCartToLead(payload) {
+    try {
+      if (window.EqustoCart && typeof window.EqustoCart.syncToken === "function") {
+        payload.syncToken = window.EqustoCart.syncToken();
+      } else {
+        var tok = "";
+        try {
+          tok = localStorage.getItem("equsto_cart_sync_v1") || "";
+        } catch (eTok) {}
+        if (tok) payload.syncToken = tok;
+      }
+      if (window.EqustoCart && typeof window.EqustoCart.snapshot === "function") {
+        payload.sepet = window.EqustoCart.snapshot();
+      } else {
+        var raw = localStorage.getItem("equsto-ecom-cart-v1");
+        if (raw) payload.sepet = JSON.parse(raw);
+      }
+    } catch (eCart) {}
+    return payload;
+  }
+
   function equstoWaSubmitFromModalCore(text) {
     var msgEl = document.getElementById("equsto-wa-msg");
     var st = document.getElementById("equsto-wa-status");
@@ -978,6 +999,7 @@
       var guestTel = resolveGuestPhoneDigits();
       if (guestTel) payload.telefon = guestTel;
     }
+    attachCartToLead(payload);
 
     fetch(eqMsgApiBase() + "/musteriler", {
       method: "POST",
@@ -1480,6 +1502,7 @@
       kaynak: "iletisim-fab",
       sayfa: window.location.href || "",
     };
+    attachCartToLead(payload);
     fetch(eqMsgApiBase() + "/musteriler", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -1706,14 +1729,16 @@
     fetch(eqMsgApiBase() + "/musteriler", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        ad: ad + " " + soyad,
-        telefon: tel,
-        eposta: mail,
-        mesaj: fullMesaj,
-        kaynak: "iletisim-sayfa",
-        sayfa: window.location.href || "",
-      }),
+      body: JSON.stringify(
+        attachCartToLead({
+          ad: ad + " " + soyad,
+          telefon: tel,
+          eposta: mail,
+          mesaj: fullMesaj,
+          kaynak: "iletisim-sayfa",
+          sayfa: window.location.href || "",
+        }),
+      ),
     })
       .then(function (r) {
         return r.json().then(function (j) {

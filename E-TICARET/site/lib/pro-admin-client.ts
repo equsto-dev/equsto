@@ -1148,6 +1148,15 @@ export type MusteriAdminRow = {
   kaynak: string | null;
   sayfa: string | null;
   mesaj: string | null;
+  sepet?: Array<{
+    n: string;
+    b: string;
+    c: string;
+    p: string;
+    q: number;
+    quote?: boolean;
+  }>;
+  sepet_kaynak?: "kayit" | "guncel" | null;
   created_at: string;
 };
 

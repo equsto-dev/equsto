@@ -783,9 +783,9 @@
       var fromTag = parseItemFromEl(tagged);
       if (fromTag && (fromTag.n || fromTag.b)) return fromTag;
     }
-    var nameEl = card.querySelector('.prod-name');
-    var brandEl = card.querySelector('.prod-brand');
-    var priceEl = card.querySelector('.prod-price');
+    var nameEl = card.querySelector('.prod-name, .eq-dept-plp-card__name, .eq-cat-card__name');
+    var brandEl = card.querySelector('.prod-brand, .eq-cat-card__brand');
+    var priceEl = card.querySelector('.prod-price, .eq-dept-plp-card__price, .eq-cat-card__price');
     var n = nameEl ? String(nameEl.textContent || '').trim() : '';
     var b = brandEl ? String(brandEl.textContent || '').trim() : '';
     var pRaw = priceEl ? String(priceEl.textContent || '').trim() : '';
@@ -3496,6 +3496,10 @@
       e.preventDefault();
       e.stopPropagation();
       var it = parseItemFromEl(trig);
+      if (!it || (!it.n && !it.b)) {
+        var card = trig.closest("article, .prod-card-wrap, .eq-dept-plp-card, .eq-cat-card");
+        if (card) it = parseItemFromCard(card) || it;
+      }
       var useToast = trig.getAttribute('data-eq-cart-toast') === '1';
       addFromItem(it, { silent: useToast });
       if (useToast) {
@@ -3729,6 +3733,23 @@
     render: renderPanelList,
     startPolling: startCartPagePolling,
     _load: load,
+    snapshot: function () {
+      return load().map(function (x) {
+        return {
+          id: x.id,
+          n: x.n,
+          b: x.b,
+          c: x.c,
+          p: x.p,
+          img: x.img,
+          q: x.q,
+          quote: !!x.quote,
+        };
+      });
+    },
+    syncToken: function () {
+      return getSyncToken();
+    },
   };
 
   function scheduleCartInit() {
