@@ -1,8 +1,8 @@
 /**
  * YÜKSEL YERLİ 2025 PDF → dept/*.json + ekipmanlar.json
  *
- * Sayfa 29–109 (soğutucu + dondurucu): liste × 0.40 × 1.067 × 1.10 (%60 isk + %6.7 ÖTV + %10 kar)
- * Diğer: liste × 0.40 × 1.10 (satış %40 + %10 kar)
+ * Soğutucu + dondurucu (sayfa 29–112): liste × 0.40 × 1.067 × 1.10 (%60 isk + %6.7 ÖTV + %10 kar)
+ * Diğer (raf, araba, thermobox, filtre): liste × 0.40 × 1.10 (%60 isk + %10 kar)
  *
  *   npm run catalog:yuksel:yerli:import
  */
@@ -21,7 +21,7 @@ const PAY_FACTOR = Number(process.env.EQUSTO_YUKSEL_PAY_FACTOR || "0.40");
 const KAR = Number(process.env.EQUSTO_YUKSEL_KAR || "0.10");
 const OTV = Number(process.env.EQUSTO_YUKSEL_OTV || "0.067");
 const PAGE_OTV_MIN = 29;
-const PAGE_OTV_MAX = 109;
+const PAGE_OTV_MAX = 112;
 const ISKONTO = 1 - PAY_FACTOR; // 0.60
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
 const BRAND = "Yüksel Endüstriyel";

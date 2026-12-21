@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * yukselendustriyel.com/thermobox — Avatherm Thermobox (37 ürün)
- * Görseller + tasima dept + YÜKSEL YERLİ 2025 PDF fiyat (%55 iskonto)
+ * Görseller + tasima dept + YÜKSEL YERLİ 2025 PDF fiyat (%60 iskonto + %10 kar)
  *
  *   node scripts/sync-yukselendustriyel-thermobox.mjs
  *   node scripts/sync-yukselendustriyel-thermobox.mjs --fetch-only
@@ -19,8 +19,9 @@ const HOST = "https://www.yukselendustriyel.com";
 const UA = "Mozilla/5.0 (Equsto; +https://equsto.com)";
 const THERMOBOX_CAT_ID = 42;
 const MIN_IMG = 3000;
-const ISKONTO = Number(process.env.EQUSTO_YUKSEL_ISKONTO || "0.55");
-const NET_MULT = 1 - ISKONTO;
+const PAY_FACTOR = 0.4;
+const KAR = 0.1;
+const ISKONTO = 1 - PAY_FACTOR;
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
 const KAYNAK_PDF = "yuksel-2025-yerli-pdf";
 const LISTE = "YÜKSEL YERLİ - 2025";
@@ -85,13 +86,14 @@ function fmtTry(n) {
 }
 
 function priceFromEuro(listEur) {
-  const netEur = Math.round(listEur * NET_MULT * 100) / 100;
+  const netEur = Math.round(listEur * PAY_FACTOR * (1 + KAR) * 100) / 100;
   const netTry = netEur * EUR_TRY;
   const kdvDahil = netTry * (1 + KDV / 100);
   return {
     netEur,
-    price: `₺${fmtTry(netTry)} + KDV\nKDV Dahil ₺${fmtTry(kdvDahil)}`,
-    fiyat_tl: Math.round(netTry),
+    price: `₺${fmtTry(Math.round(kdvDahil))} KDV dahil`,
+    fiyat_tl: Math.round(kdvDahil),
+    fiyat_tl_net: Math.round(netTry),
   };
 }
 
@@ -192,13 +194,15 @@ function dedupeThermoboxRows(rows) {
 }
 
 function applyPrice(row, hit) {
-  const { netEur, price, fiyat_tl } = priceFromEuro(hit.listEur);
+  const { netEur, price, fiyat_tl, fiyat_tl_net } = priceFromEuro(hit.listEur);
   row.price = price;
   row.fiyat_tl = fiyat_tl;
+  row.fiyat_tl_net = fiyat_tl_net;
   row.liste_fiyati_eur = hit.listEur;
   row.satis_eur_net = netEur;
   row.satis_eur_indirimli = netEur;
   row.iskonto_oran = Math.round(ISKONTO * 100);
+  row.kar_oran = Math.round(KAR * 100);
   row.kaynak_fiyat_listesi = KAYNAK_PDF;
   delete row.fiyat_bekleniyor;
   if (hit.model && (!row.sku || row.sku.includes("-"))) row.sku = hit.model;

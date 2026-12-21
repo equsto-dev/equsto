@@ -1,0 +1,29 @@
+{
+  "kur": 55.0824,
+  "updated": 421,
+  "images": 411,
+  "described": 421,
+  "price_fixes": [
+    {
+      "sku": "M0395050",
+      "once": 500.0,
+      "pdf": 69.0
+    },
+    {
+      "sku": "M0394050",
+      "once": 430.0,
+      "pdf": 56.0
+    },
+    {
+      "sku": "M0385050",
+      "once": 500.0,
+      "pdf": 50.0
+    },
+    {
+      "sku": "ASBHK-2N70",
+      "once": 2662.0,
+      "pdf": 2654.0
+    }
+  ],
+  "missing_price": []
+}

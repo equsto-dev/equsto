@@ -8,7 +8,7 @@ Kaynak: https://www.yukselendustriyel.com/tasima-arabalari/ (WC cat 50)
 Script: npm run catalog:yukselendustriyel:araba
 Dept: araba · category: tasima-arabalari
 Fiyat: public/data/fiyat-listeleri/yuksel/2025-yerli/araba-fiyatlar.json
-İskonto: %55 (satış = liste × 0.45)
+İskonto: %60 + %10 kar (satış = liste × 0.40 × 1.10)
 Görsel: images/catalog/yuksel/web/yuksel-{sku}_1.jpg → S3 equsto-assets
 
 ── AVATHERM → Taşıma ekipmanları (dept: tasima) ───────────────────────────

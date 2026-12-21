@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * YÜKSEL YERLİ 2025 PDF arabalar → dept/araba.json fiyat (%55 iskonto)
+ * YÜKSEL YERLİ 2025 PDF arabalar → dept/araba.json fiyat (%60 iskonto + %10 kar)
  *
  *   npm run catalog:yuksel:araba:prices
  */
@@ -14,8 +14,9 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PDF = process.env.YUKSEL_PDF || String.raw`C:\D Disk\FİYAT LİSTELERİ\YÜKSEL YERLİ - 2025.pdf`;
 const PRICE_JSON = path.join(ROOT, "public/data/fiyat-listeleri/yuksel/2025-yerli/araba-fiyatlar.json");
 const ARABA_JSON = path.join(ROOT, "public/data/dept/araba.json");
-const ISKONTO = Number(process.env.EQUSTO_YUKSEL_ISKONTO || "0.55");
-const NET_MULT = 1 - ISKONTO;
+const PAY_FACTOR = 0.4;
+const KAR = 0.1;
+const ISKONTO = 1 - PAY_FACTOR;
 const KDV = Number(process.env.EQUSTO_KDV_ORAN || "20");
 const KAYNAK = "yuksel-2025-yerli-pdf";
 const LISTE = "YÜKSEL YERLİ - 2025";
@@ -38,13 +39,14 @@ function fmtTry(n) {
 }
 
 function priceFromEuro(listEur) {
-  const netEur = Math.round(listEur * NET_MULT * 100) / 100;
+  const netEur = Math.round(listEur * PAY_FACTOR * (1 + KAR) * 100) / 100;
   const netTry = netEur * EUR_TRY;
   const kdvDahil = netTry * (1 + KDV / 100);
   return {
     netEur,
-    price: `₺${fmtTry(netTry)} + KDV\nKDV Dahil ₺${fmtTry(kdvDahil)}`,
-    fiyat_tl: Math.round(netTry),
+    price: `₺${fmtTry(Math.round(kdvDahil))} KDV dahil`,
+    fiyat_tl: Math.round(kdvDahil),
+    fiyat_tl_net: Math.round(netTry),
   };
 }
 
@@ -118,13 +120,15 @@ function resolvePdfModel(row, pdf) {
 }
 
 function applyPrice(row, hit) {
-  const { netEur, price, fiyat_tl } = priceFromEuro(hit.listEur);
+  const { netEur, price, fiyat_tl, fiyat_tl_net } = priceFromEuro(hit.listEur);
   row.price = price;
   row.fiyat_tl = fiyat_tl;
+  row.fiyat_tl_net = fiyat_tl_net;
   row.liste_fiyati_eur = hit.listEur;
   row.satis_eur_net = netEur;
   row.satis_eur_indirimli = netEur;
   row.iskonto_oran = Math.round(ISKONTO * 100);
+  row.kar_oran = Math.round(KAR * 100);
   row.kaynak_fiyat_listesi = KAYNAK;
   if (hit.model === "MB126X" || /COP ARABASI|ÇÖP ARABASI/i.test(String(row.name || ""))) {
     row.brand = "Portashelf";
@@ -138,7 +142,7 @@ function applyPrice(row, hit) {
     `Kaynak: ${LISTE}`,
     `Model / kod: ${hit.model}`,
     `Liste fiyatı (EUR): ${hit.listEur}`,
-    `Equsto net (%${Math.round(ISKONTO * 100)} iskonto, EUR): ${netEur.toFixed(2)}`,
+    `Equsto net (satış %40 + %10 kar, EUR): ${netEur.toFixed(2)}`,
     `Kur: 1 EUR = ${EUR_TRY} TRY (KDV %${KDV})`,
     `Eşleşme: ${hit.via}`,
   ].join("\n");

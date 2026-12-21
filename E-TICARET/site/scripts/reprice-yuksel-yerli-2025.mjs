@@ -2,13 +2,13 @@
 /**
  * Yüksel yerli 2025 fiyat yeniden hesaplama (onaylı formül).
  *
- * Sayfa 29–109 (soğutucu + dondurucu):
+ * Soğutucu + dondurucu (katalog sayfa 29–112):
  *   liste × 0.40 × 1.067 × 1.10 × kur × 1.20
  *   (%60 iskonto + %6.7 ÖTV + %10 kar + KDV %20)
  *
- * Diğer Yüksel yerli:
+ * Diğer Yüksel yerli (raf, araba, thermobox, filtre):
  *   liste × 0.40 × 1.10 × kur × 1.20
- *   (satış %40 + %10 kar + KDV %20)
+ *   (%60 iskonto + %10 kar + KDV %20)
  *
  * Liste EUR PDF'den geri yüklenir; Cafemarkt override alanları temizlenir.
  *
@@ -31,7 +31,7 @@ const PAY_FACTOR = 0.4; // satış %40 / %60 iskonto
 const KAR = 0.1;
 const OTV = 0.067;
 const PAGE_OTV_MIN = 29;
-const PAGE_OTV_MAX = 109;
+const PAGE_OTV_MAX = 112;
 const KAYNAK = "yuksel-2025-yerli-pdf";
 
 const tcmb = await fetchTcmbEurRate();
