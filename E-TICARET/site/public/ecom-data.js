@@ -10,6 +10,30 @@
 
   /** v3: tek kaynak `ekipmanlar.json`; lite (11 örnek) kaldırıldı — eski LS önbelleği temizlensin. */
   var STORAGE_KEY = 'equsto-ecom-ekipmanlar-json-v3';
+
+  function isSiteHiddenProduct(row) {
+    if (!row || typeof row !== 'object') return false;
+    if (row.site_gizli === true) return true;
+    var brand = String(row.brand || '').trim().toLocaleLowerCase('tr');
+    if (brand === 'victoria arduino') return true;
+    return String(row.id || '').toLowerCase().indexOf('victoria-arduino__') === 0;
+  }
+
+  function isAdminCatalogPage() {
+    try {
+      var path = String(location.pathname || '');
+      return path.indexOf('admin.html') !== -1 || path.indexOf('/yonetim') === 0;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function storefrontCatalogRows(rows) {
+    if (!Array.isArray(rows) || isAdminCatalogPage()) return rows;
+    return rows.filter(function (row) {
+      return !isSiteHiddenProduct(row);
+    });
+  }
   var DEFAULT_URL = './data/ekipmanlar.json';
   var __eqCatMem = null;
   var __eqCatInflight = null;
@@ -168,6 +192,8 @@
     return fetch(url, { cache: "default", headers: { Accept: "application/json" } }).then(function (r) {
       if (!r.ok) throw new Error("dept " + dept + " HTTP " + r.status);
       return r.json();
+    }).then(function (data) {
+      return storefrontCatalogRows(Array.isArray(data) ? data : []);
     });
   }
 
@@ -277,8 +303,8 @@
           safeRemove();
         } else {
           clearFilePreviewUI();
-          __eqCatMem = j;
-          return j;
+          __eqCatMem = storefrontCatalogRows(j);
+          return __eqCatMem;
         }
       }
       if (j && Array.isArray(j.items) && j.items.length) {
@@ -286,8 +312,8 @@
           safeRemove();
         } else {
           clearFilePreviewUI();
-          __eqCatMem = j.items;
-          return j.items;
+          __eqCatMem = storefrontCatalogRows(j.items);
+          return __eqCatMem;
         }
       }
       // Geçersiz / boş önbellek: tekrar dosyadan dene (Admin’de 0 ürün + kırmızı şerit sebebi olabiliyor)
@@ -295,8 +321,8 @@
     }
     __eqCatInflight = fetchEkipmanlarFromNetwork()
       .then(function (data) {
-        __eqCatMem = data;
-        return data;
+        __eqCatMem = storefrontCatalogRows(data);
+        return __eqCatMem;
       })
       .finally(function () {
         __eqCatInflight = null;
@@ -317,8 +343,8 @@
     __eqCatMem = null;
     __eqCatInflight = null;
     var data = await fetchEkipmanlarFromNetwork();
-    __eqCatMem = data;
-    return data;
+    __eqCatMem = storefrontCatalogRows(data);
+    return __eqCatMem;
   }
 
   window.EqustoEcomData = {

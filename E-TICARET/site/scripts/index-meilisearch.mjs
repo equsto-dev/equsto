@@ -12,6 +12,7 @@ import { Meilisearch } from "meilisearch";
 import "./load-env.mjs";
 import { printMeiliConnectionHint } from "./lib/meili-error-hint.mjs";
 import { isBarDesignShopProduct } from "./lib/bar-design-shop-exclude.mjs";
+import { isSiteHiddenProduct } from "./lib/site-hidden-product.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEPT_DIR = path.join(ROOT, "public/data/dept");
@@ -245,7 +246,7 @@ function loadCatalogRows() {
   const ekipLegacy = path.join(ROOT, "public/data/ekipmanlar.json");
 
   function pushRow(row, deptFallback) {
-    if (isBarDesignShopProduct(row)) return;
+    if (isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) return;
     const doc = rowToDoc(row, deptFallback);
     if (!doc || seen.has(doc.id)) return;
     seen.add(doc.id);

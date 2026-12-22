@@ -11,6 +11,7 @@ import {
 } from "@/lib/meilisearch";
 import { canonicalizeSearchHits } from "@/lib/canonicalize-search-hits";
 import { meiliSearchQuery } from "@/lib/search-query";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { meiliSearchParams } from "@/lib/meili-search-params";
 import { logSearchQuery } from "@/lib/search-log";
 import {
@@ -108,7 +109,9 @@ export async function GET(req: NextRequest) {
         fbOffset + limit,
       );
     }
-    const hits = await canonicalizeSearchHits(fbHits);
+    const hits = (await canonicalizeSearchHits(fbHits)).filter(
+      (hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>),
+    );
     const total = fb.estimatedTotalHits;
     logSearchQuery(q, total, "fallback");
     return searchResponse({
@@ -148,7 +151,9 @@ export async function GET(req: NextRequest) {
 
       return searchResponse({
         query: q,
-        hits: await canonicalizeSearchHits(hits),
+        hits: (await canonicalizeSearchHits(hits)).filter(
+          (hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>),
+        ),
         offset,
         limit,
         estimatedTotalHits: total,
@@ -244,7 +249,9 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    hits = await canonicalizeSearchHits(hits);
+    hits = (await canonicalizeSearchHits(hits)).filter(
+      (hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>),
+    );
     if (!meiliOpts.rerankPool) {
       hits = rankSearchHitsByRelevance(q, hits);
     }

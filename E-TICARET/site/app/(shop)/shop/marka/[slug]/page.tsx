@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import BrandPlpCrawlLinks from "@/components/shop/BrandPlpCrawlLinks";
 import BrandHubJsonLd from "@/components/seo/BrandHubJsonLd";
 import MarkaHubScripts from "@/components/vitrin/MarkaHubScripts";
@@ -80,6 +81,7 @@ export function buildMarkaMetadata(
   lang: "tr" | "en",
 ): Metadata {
   const { slug } = params;
+  if (slug === "victoria-arduino") notFound();
   const hub = getBrandHubMeta(slug);
   const label = brandHubLabel(slug);
   const origin = getSiteOrigin();
@@ -133,6 +135,7 @@ export async function MarkaSlugPageInner({
   slug: string;
   lang: "tr" | "en";
 }) {
+  if (slug === "victoria-arduino") notFound();
   const label = brandHubLabel(slug);
   const homeHref = lang === "en" ? "/en" : "/";
   const breadcrumbJsonLd = buildMarkaBreadcrumbJsonLd(slug, lang);

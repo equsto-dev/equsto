@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import "./load-env.mjs";
 import { PrismaClient } from "@prisma/client";
 import { isBarDesignShopProduct } from "./lib/bar-design-shop-exclude.mjs";
+import { isSiteHiddenProduct } from "./lib/site-hidden-product.mjs";
 import { embedImageFromUrl } from "../lib/search/gemini-image-embedding";
 import { upsertVisualEmbedding } from "../lib/search/visual-embedding-db";
 
@@ -63,7 +64,7 @@ function loadCatalogRows() {
   const ekipPath = path.join(ROOT, "var/catalog/ekipmanlar.json");
 
   function pushRow(row: Record<string, unknown>, deptFallback = "") {
-    if (isBarDesignShopProduct(row)) return;
+    if (isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) return;
     const dept = String(row.dept || deptFallback || "").trim();
     const id = productId(row, dept);
     const image = firstImage(row);
