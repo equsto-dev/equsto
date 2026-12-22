@@ -20,6 +20,7 @@ import {
   buildSubcategoryUrls,
 } from "./lib/sitemap-entities.mjs";
 import { MARKA_HUB_SLUGS } from "./lib/brand-hub-slugs.mjs";
+import { isSiteHiddenProduct } from "./lib/site-hidden-product.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = path.join(ROOT, "public");
@@ -357,6 +358,7 @@ function buildProducts(rows, langPrefix = "") {
   for (const row of rows) {
     const name = String(row.name || "").trim();
     if (!name) continue;
+    if (isSiteHiddenProduct(row)) continue;
     if (!hasSellablePrice(row)) continue;
     const dept = resolveDept(row);
     if (!SHOP_DEPTS.includes(dept) || dept === "dolap") continue;

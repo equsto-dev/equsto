@@ -3,6 +3,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { isSiteHiddenProduct } from "./site-hidden-product.mjs";
 
 export const ORIGIN = "https://equsto.com";
 export const SHOP_DEPTS = [
@@ -175,7 +176,8 @@ export function loadEkipmanlar(publicDir) {
   }
   if (!fs.existsSync(p)) return [];
   const rows = JSON.parse(fs.readFileSync(p, "utf8"));
-  return Array.isArray(rows) ? rows : [];
+  if (!Array.isArray(rows)) return [];
+  return rows.filter((row) => !isSiteHiddenProduct(row));
 }
 
 /** eq-dept-tips.js RAW satırlarından tip/dept çiftleri */

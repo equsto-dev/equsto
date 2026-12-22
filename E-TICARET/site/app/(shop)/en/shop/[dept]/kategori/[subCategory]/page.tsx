@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { getSubcategoryLanding, filterProductsBySubcategory } from "@/lib/shop/subcategory";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { isShopDeptSlug, type ShopDeptSlug } from "@/lib/shop/depts";
 import SubcategoryLandingPage from "@/components/shop/SubcategoryLandingPage";
 import ShopBodyClass from "@/components/shop/ShopBodyClass";
@@ -80,7 +81,10 @@ export default async function SubcategoryLandingPageRoute({
 
   // Load and filter products for this subcategory
   const rows = (await import("@/lib/catalog-json").then((m) => m.loadEkipmanlarJson())) as Record<string, unknown>[];
-  const products = filterProductsBySubcategory(rows, subCategory);
+  const products = filterProductsBySubcategory(
+    rows.filter((row) => !isSiteHiddenProduct(row)),
+    subCategory,
+  );
 
   // Check if there are products for this subcategory
   if (products.length === 0) notFound();

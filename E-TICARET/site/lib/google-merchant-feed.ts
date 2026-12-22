@@ -5,6 +5,7 @@ import { getSiteOrigin } from "@/lib/site-origin";
 import { resolveShopDept } from "@/lib/shop/category-dept";
 import { isShopDeptSlug } from "@/lib/shop/depts";
 import { isBarDesignShopProduct } from "@/lib/shop/bar-design-exclusive";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { absoluteAssetUrl } from "@/lib/asset-cdn";
 import { resolveKdvDahilTry } from "@/lib/shop/consumer-price";
 import { isUntrustedPublishedPrice } from "@/lib/shop/price-trust";
@@ -237,7 +238,7 @@ export async function buildMerchantFeedItems(opts?: {
   const seenIds = new Set<string>();
 
   for (const row of rows) {
-    if (isBarDesignShopProduct(row)) continue;
+    if (isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) continue;
     if (opts?.includeQuoteOnly !== true && isQuoteOnlyProduct(row)) {
       stats.skippedQuoteOnly++;
       continue;

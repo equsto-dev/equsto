@@ -26,6 +26,7 @@ import { sortYikamaCatalogRows } from "@/lib/shop/yikama-plp-order";
 import { resolveShopDept } from "./category-dept";
 import { brandHubFacet } from "./brand-hub";
 import { isBarDesignShopProduct } from "@/lib/shop/bar-design-exclusive";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { SHOP_DEPTS, SHOP_DEPT_SLUGS, isShopDeptSlug, type ShopDeptSlug } from "@/lib/shop/depts";
 import { decodeCatalogRowText, decodeHtmlEntities } from "@/lib/text/decode-html-entities";
 import type { Metadata } from "next";
@@ -41,14 +42,18 @@ function urlDeptToFileDept(urlDept: string): string {
 /** tezgah PLP/PDP — eski dolap.json ürünlerini de dahil et (URL birleşik) */
 async function loadDeptCatalogRows(urlDept: string): Promise<CatalogRow[]> {
   const fileDept = urlDeptToFileDept(urlDept);
-  const primary =
+  const primaryRaw =
     (await readJsonFile<CatalogRow[]>(dataRel("dept", `${fileDept}.json`))) || [];
-  if (!Array.isArray(primary)) return [];
+  if (!Array.isArray(primaryRaw)) return [];
+  const primary = primaryRaw.filter((row) => !isSiteHiddenProduct(row));
   if (urlDept !== "tezgah") return primary;
 
-  const dolap =
+  const dolapRaw =
     (await readJsonFile<CatalogRow[]>(dataRel("dept", "dolap.json"))) || [];
-  if (!Array.isArray(dolap) || !dolap.length) return primary;
+  const dolap = Array.isArray(dolapRaw)
+    ? dolapRaw.filter((row) => !isSiteHiddenProduct(row))
+    : [];
+  if (!dolap.length) return primary;
 
   const seen = new Set(
     primary.map((r) => String(r.id || r.sku || "").toLowerCase()).filter(Boolean),
@@ -100,7 +105,7 @@ export async function findProductForPdp(
   const exactInRows = (rows: CatalogRow[] | null | undefined, slug: string) => {
     if (!Array.isArray(rows)) return null;
     for (const row of rows) {
-      if (!row || isBarDesignShopProduct(row) || resolveShopDept(row) !== urlDept) continue;
+      if (!row || isBarDesignShopProduct(row) || isSiteHiddenProduct(row) || resolveShopDept(row) !== urlDept) continue;
       if (isExactCatalogSlug(row, slug)) return row;
     }
     return null;
@@ -114,7 +119,7 @@ export async function findProductForPdp(
   const matchInRows = (rows: CatalogRow[] | null | undefined, slug: string) => {
     if (!Array.isArray(rows)) return null;
     for (const row of rows) {
-      if (!row || isBarDesignShopProduct(row) || resolveShopDept(row) !== urlDept) continue;
+      if (!row || isBarDesignShopProduct(row) || isSiteHiddenProduct(row) || resolveShopDept(row) !== urlDept) continue;
       if (matchCatalogRowByPathSlug(row, slug)) return row;
     }
     return null;
@@ -145,7 +150,7 @@ export async function findProductForPdp(
   for (const slug of slugCandidates) {
     if (!ekipRows) break;
     for (const row of ekipRows) {
-      if (!row || isBarDesignShopProduct(row)) continue;
+      if (!row || isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) continue;
       const rowDept = resolveShopDept(row);
       if (!rowDept || !isShopDeptSlug(rowDept) || rowDept !== urlDept) continue;
       if (matchEkipRow(row, slug)) return { row, dept: urlDept };
@@ -155,7 +160,7 @@ export async function findProductForPdp(
   for (const slug of slugCandidates) {
     if (!ekipRows) break;
     for (const row of ekipRows) {
-      if (!row || isBarDesignShopProduct(row)) continue;
+      if (!row || isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) continue;
       const rowDept = resolveShopDept(row);
       if (!rowDept || !isShopDeptSlug(rowDept)) continue;
       if (matchEkipRow(row, slug)) return { row, dept: rowDept };
@@ -1031,7 +1036,7 @@ export async function getBrandCrawlLinks(
 export function isIndexableProductRow(row: CatalogRow): boolean {
   const name = String(row.name || "").trim();
   if (!name) return false;
-  if (isBarDesignShopProduct(row)) return false;
+  if (isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) return false;
   const dept = resolveShopDept(row);
   if (!dept || !isShopDeptSlug(dept)) return false;
   if (!catalogUrlSlug(row)) return false;

@@ -1174,7 +1174,14 @@
           return r.ok ? r.json() : [];
         })
         .then(function (data) {
-          return Array.isArray(data) ? data : [];
+          var rows = Array.isArray(data) ? data : [];
+          return rows.filter(function (row) {
+            if (!row || typeof row !== 'object') return false;
+            if (row.site_gizli === true) return false;
+            var brand = String(row.brand || '').trim().toLocaleLowerCase('tr');
+            if (brand === 'victoria arduino') return false;
+            return String(row.id || '').toLowerCase().indexOf('victoria-arduino__') !== 0;
+          });
         })
         .catch(function () {
           return [];

@@ -12,6 +12,7 @@ import {
   shouldDiversifySearchHits,
 } from "@/lib/rank-search-hits";
 import { isBarDesignShopProduct } from "@/lib/shop/bar-design-exclusive";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { formatConsumerPriceTry } from "@/lib/shop/consumer-price";
 
 export type CatalogSearchHit = {
@@ -92,7 +93,7 @@ function firstImage(row: CatalogRow) {
 }
 
 export function rowToHitFromRow(row: CatalogRow): CatalogSearchHit | null {
-  if (isBarDesignShopProduct(row)) return null;
+  if (isBarDesignShopProduct(row) || isSiteHiddenProduct(row)) return null;
   const name = String(row.name || "").trim();
   if (!name) return null;
   const dept = String(row.dept || "").trim();
@@ -138,7 +139,13 @@ export async function loadCatalogRows(): Promise<Record<string, unknown>[]> {
   if (cache) return cache.rows;
   try {
     const rows = await loadEkipmanlarJson();
-    const list = Array.isArray(rows) ? rows.filter((r) => !isBarDesignShopProduct(r as CatalogRow)) : [];
+    const list = Array.isArray(rows)
+      ? rows.filter(
+          (r) =>
+            !isBarDesignShopProduct(r as CatalogRow) &&
+            !isSiteHiddenProduct(r as CatalogRow),
+        )
+      : [];
     cache = { rows: list };
     lookupMaps = null;
     return list;

@@ -56,7 +56,22 @@
   }
 
   var PAGE_SIZE = 24;
-  var CATALOG_V = '20261217-dm10-cite';
+  var CATALOG_V = '20261222-va-gizli';
+
+  function isSiteHiddenProduct(row) {
+    if (!row || typeof row !== 'object') return false;
+    if (row.site_gizli === true) return true;
+    var brand = String(row.brand || '').trim().toLocaleLowerCase('tr');
+    if (brand === 'victoria arduino') return true;
+    return String(row.id || '').toLowerCase().indexOf('victoria-arduino__') === 0;
+  }
+
+  function visibleCatalogRows(rows) {
+    if (!Array.isArray(rows)) return [];
+    return rows.filter(function (row) {
+      return !isSiteHiddenProduct(row);
+    });
+  }
   var DEPT = (document.body && document.body.getAttribute('data-eq-dept')) || 'pisirme';
   /* Next.js URL slug → katalog dept id (data/dept/*.json) */
   if (DEPT === 'market-reyonlari') DEPT = 'market-reyon';
@@ -1505,7 +1520,7 @@
     render();
   }
 
-  var MARKET_REYON_JSON_V = '20261217-dm10-cite';
+  var MARKET_REYON_JSON_V = '20261222-va-gizli';
 
   function fetchMarketReyonDeptJson() {
     return fetch('/data/dept/market-reyon.json?v=' + MARKET_REYON_JSON_V, {
@@ -1583,7 +1598,8 @@
         })
         .then(parseDeptText)
         .then(function (data) {
-          return Array.isArray(data) ? data : data && data.items ? data.items : [];
+          var rows = Array.isArray(data) ? data : data && data.items ? data.items : [];
+          return visibleCatalogRows(rows);
         });
 
       /* /shop/dolap → /shop/tezgah; dolap.json ürünlerini tezgah PLP'ye ekle */
@@ -1599,7 +1615,7 @@
             return r.text().then(parseDeptText);
           })
           .then(function (data) {
-            var b = Array.isArray(data) ? data : data && data.items ? data.items : [];
+            var b = visibleCatalogRows(Array.isArray(data) ? data : data && data.items ? data.items : []);
             if (!b.length) return a;
             var seen = {};
             var i;

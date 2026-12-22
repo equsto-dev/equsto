@@ -4,6 +4,7 @@ import {
   type CatalogSearchHit,
 } from "@/lib/catalog-search-fallback";
 import { canonicalizeSearchHits } from "@/lib/canonicalize-search-hits";
+import { isSiteHiddenProduct } from "@/lib/shop/site-hidden-product";
 import { mergeSearchHits } from "@/lib/merge-search-hits";
 import { meiliSearchParams } from "@/lib/meili-search-params";
 import { PRODUCTS_INDEX, type getMeiliAdmin } from "@/lib/meilisearch";
@@ -96,6 +97,7 @@ async function fetchBrandSearchPool(
   }
 
   hits = await canonicalizeSearchHits(hits);
+  hits = hits.filter((hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>));
   if (shouldBoostBrandCooking(brand.slug)) {
     hits = rankBrandSearchHitsCookingFirst(hits, { diversifyHead: 48 });
   } else {
@@ -122,7 +124,9 @@ export async function fetchSearchFacetPool(
       offset: 0,
     });
     return {
-      hits: await canonicalizeSearchHits(fb.hits),
+      hits: (await canonicalizeSearchHits(fb.hits)).filter(
+        (hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>),
+      ),
       estimatedTotalHits: fb.estimatedTotalHits,
     };
   }
@@ -188,6 +192,7 @@ export async function fetchSearchFacetPool(
   }
 
   hits = await canonicalizeSearchHits(hits);
+  hits = hits.filter((hit) => !isSiteHiddenProduct(hit as unknown as Record<string, unknown>));
   hits = rankSearchHitsByRelevance(q, hits);
   return {
     hits: hits.slice(0, SEARCH_FACET_POOL_CAP),

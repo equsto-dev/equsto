@@ -6,7 +6,15 @@
 ;(function () {
   "use strict";
 
-  var CATALOG_V = "20261217-dm10-cite";
+  var CATALOG_V = "20261222-va-gizli";
+
+  function isSiteHiddenProduct(row) {
+    if (!row || typeof row !== "object") return false;
+    if (row.site_gizli === true) return true;
+    var brand = String(row.brand || "").trim().toLocaleLowerCase("tr");
+    if (brand === "victoria arduino") return true;
+    return String(row.id || "").toLowerCase().indexOf("victoria-arduino__") === 0;
+  }
   var __fullMem = null;
   var __fullInflight = null;
   var __deptMem = Object.create(null);
@@ -111,6 +119,9 @@
         if (!Array.isArray(data)) {
           throw new Error("dept " + dept + " geçersiz");
         }
+        data = data.filter(function (row) {
+          return !isSiteHiddenProduct(row);
+        });
         data.forEach(cleanCatalogRow);
         __deptMem[dept] = data;
         return data;
