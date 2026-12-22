@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import {
-  buildMarkaMetadata,
-  MarkaSlugPageInner,
-} from "../../../../shop/marka/[slug]/page";
+import { buildMarkaMetadata, MarkaSlugPageInner } from "@/lib/shop/marka-slug-page";
 
 export async function generateMetadata({
   params,

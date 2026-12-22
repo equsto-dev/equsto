@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BesosBarIstasyonlariContent } from "../../../besos/page";
+import { BesosBarIstasyonlariContent } from "@/components/besos/BesosPageContent";
 
 export const metadata: Metadata = {
   title: "Bar Stations · Besos Bar Design Studio",
