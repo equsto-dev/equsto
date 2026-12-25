@@ -4,7 +4,7 @@
 
  * Veri: /data/footer-vitrin.json — href her zaman dolu (eski site / sitemap).
 
- * @version vitrum-powered 20260918-seo-footer
+ * @version vitrum-powered 20261225-etbis
 
  */
 
@@ -756,6 +756,14 @@
       esc(t("footer.all_rights", "Tüm hakları saklıdır.")) +
 
       "</p>" +
+
+      '<a class="eq-mfoot-etbis" href="https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=12c47063-c7d0-469c-a946-b93f6cf479f3" target="_blank" rel="noopener noreferrer" data-i18n-skip>' +
+
+      '<img src="/etbis-qr.png?v=20261225-etbis" width="96" height="96" alt="ETBİS kayıt sorgulama karekodu" decoding="async">' +
+
+      "<span>ETBİS'E KAYITLIDIR</span>" +
+
+      "</a>" +
 
       "</div>" +
 

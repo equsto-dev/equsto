@@ -17,7 +17,7 @@ export default function AuthVitrinChrome() {
     <>
       <ShopEqustoChrome />
       <ShopDrawerShell />
-      <Script src={`/nav.js?v=${v}&m=20260919-hdr-tools`} strategy="afterInteractive" />
+      <Script src={`/nav.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" />
       <link rel="stylesheet" href={`/contact.css?v=${v}`} />
       <Script src={`/contact.js?v=${ECOM_ASSET_V}&m=20261219-lead-sepet`} strategy="afterInteractive" />
       <Script src={`/eq-header-search.js?v=${v}`} strategy="afterInteractive" />

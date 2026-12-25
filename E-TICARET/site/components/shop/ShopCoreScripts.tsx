@@ -13,7 +13,7 @@ export default function ShopCoreScripts() {
     <>
       <Script src={`/eq-device.js?v=${v}&m=20260919-shell`} strategy="afterInteractive" />
       <Script src={`/eq-price-display.js?v=${v}`} strategy="afterInteractive" />
-      <Script src={`/theme.js?v=${v}`} strategy="afterInteractive" />
+      <Script src={`/theme.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" />
       <AssetCdnConfigScript />
       <Script src={`/eq-site-urls.js?v=${cartV}`} strategy="afterInteractive" />
       <Script
@@ -26,7 +26,7 @@ export default function ShopCoreScripts() {
         }}
       />
       <Script src={`/equsto-logo.js?v=${v}`} strategy="afterInteractive" />
-      <Script src={`/nav.js?v=${v}&m=20260924-kahve-filtre`} strategy="afterInteractive" />
+      <Script src={`/nav.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" />
       <Script src="/eq-auth-api.js" strategy="afterInteractive" />
       <Script src={`/equsto-member.js?v=${v}&m=20260919-no-hdr-logout`} strategy="afterInteractive" />
       <Script src={`/equsto-auth-client.js?v=${v}`} strategy="afterInteractive" />
@@ -46,7 +46,7 @@ export default function ShopCoreScripts() {
         }}
       />
       <Script src={`/eq-photo-search.js?v=${v}`} strategy="lazyOnload" />
-      <Script src={`/eq-footer.js?v=${v}&m=20260918-seo-footer`} strategy="lazyOnload" />
+      <Script src={`/eq-footer.js?v=${v}&m=20261225-etbis`} strategy="lazyOnload" />
       <Script src={`/portabianco-cafemarkt-img-map.js?v=${v}`} strategy="lazyOnload" />
     </>
   );

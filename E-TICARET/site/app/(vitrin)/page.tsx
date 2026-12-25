@@ -38,9 +38,9 @@ export default function HomePage() {
         <link rel="preload" as="image" href={publicAssetUrl(PFOS_LCP_IMAGE)} fetchPriority="high" />
       ) : null}
       {/* eslint-disable-next-line @next/next/no-css-tags */}
-      <link rel="preload" href={`/theme.css?v=${SHOP_ASSET_V}&m=20261129-logo-align`} as="style" />
+      <link rel="preload" href={`/theme.css?v=${SHOP_ASSET_V}&m=20261225-etbis`} as="style" />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
-      <link rel="stylesheet" href={`/theme.css?v=${SHOP_ASSET_V}&m=20261129-logo-align`} />
+      <link rel="stylesheet" href={`/theme.css?v=${SHOP_ASSET_V}&m=20261225-etbis`} />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
       <link rel="stylesheet" href={`/eq-mobile.css?v=${SHOP_ASSET_V}&m=20261129-logo-align`} />
       <style id="eq-home-critical-css" dangerouslySetInnerHTML={{ __html: HOME_CRITICAL_CSS }} />

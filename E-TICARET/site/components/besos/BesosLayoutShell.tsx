@@ -17,7 +17,7 @@ export default function BesosLayoutShell({ children }: { children: ReactNode }) 
       <link rel="preconnect" href="https://www.youtube.com" />
       <link rel="preconnect" href="https://i.ytimg.com" />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
-      <link rel="stylesheet" href={`/theme.css?v=${SHOP_ASSET_V}&bd=${shellCssV}&m=20261129-logo-align`} />
+      <link rel="stylesheet" href={`/theme.css?v=${SHOP_ASSET_V}&bd=${shellCssV}&m=20261225-etbis`} />
       {/* eslint-disable-next-line @next/next/no-css-tags */}
       <link rel="stylesheet" href={`/besos-shell.css?v=${SHOP_ASSET_V}&mb=${shellCssV}&m=20261129-logo-align`} />
       {/* eslint-disable-next-line @next/next/no-css-tags */}

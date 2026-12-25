@@ -73,7 +73,7 @@ export const PFOS_SCRIPTS = [
   `/eq-analytics.js`,
 ];
 
-export const LOGIN_SCRIPTS = [`/auth-social.js?v=${v}`, `/theme.js?v=${v}`];
+export const LOGIN_SCRIPTS = [`/auth-social.js?v=${v}`, `/theme.js?v=${v}&m=20261225-etbis`];
 
 export const IMT300_SCRIPTS = [`/eq-youtube-embed.js`];
 
