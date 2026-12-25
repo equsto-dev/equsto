@@ -48,7 +48,7 @@ export default function PfosScripts() {
           __html: '(function(){try{document.body.classList.add("eq-shop","eq-pfos-public")}catch(e){}})();',
         }}
       />
-      <Script src={`/theme.js?v=${v}`} strategy="beforeInteractive" />
+      <Script src={`/theme.js?v=${v}&m=20261225-etbis`} strategy="beforeInteractive" />
       <AssetCdnConfigScript />
       <Script src={`/eq-site-urls.js?v=${v}`} strategy="beforeInteractive" />
       <Script
@@ -66,14 +66,14 @@ export default function PfosScripts() {
         strategy="afterInteractive"
         onReady={() => window.EQUSTO_LOGO_REFRESH?.()}
       />
-      <Script src={`/nav.js?v=${v}&m=20260918-caglayan-out`} strategy="afterInteractive" onReady={refreshNavDrawer} />
+      <Script src={`/nav.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" onReady={refreshNavDrawer} />
       <Script src={`/eq-header-search.js?v=${v}`} strategy="afterInteractive" />
       <Script
         src={`/ecom-cart.js?v=${ECOM_ASSET_V}`}
         strategy="afterInteractive"
         onReady={() => window.EqustoCart?.syncBadge?.()}
       />
-      <Script src={`/eq-footer.js?v=${v}&m=20260918-seo-footer`} strategy="afterInteractive" />
+      <Script src={`/eq-footer.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" />
       <Script src={`/equsto-member.js?v=${v}`} strategy="lazyOnload" />
       <Script src={`/contact.js?v=${ECOM_ASSET_V}&m=20261219-lead-sepet`} strategy="lazyOnload" />
     </>

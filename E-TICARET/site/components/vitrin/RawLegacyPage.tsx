@@ -45,7 +45,7 @@ export default function RawLegacyPage({
         // eslint-disable-next-line @next/next/no-css-tags
         <link rel="stylesheet" href={`/contact.css?v=${v}`} />
       ) : null}
-      <Script src={`/theme.js?v=${v}`} strategy="beforeInteractive" />
+      <Script src={`/theme.js?v=${v}&m=20261225-etbis`} strategy="beforeInteractive" />
       <AssetCdnConfigScript />
       <Script src={`/eq-site-urls.js?v=${v}`} strategy="beforeInteractive" />
       <div className={bodyClass} dangerouslySetInnerHTML={{ __html: bodyHtml }} />

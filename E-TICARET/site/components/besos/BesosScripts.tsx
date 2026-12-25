@@ -36,7 +36,7 @@ export default function BesosScripts() {
           <Script src={`/eq-besos-head-seo.js?v=${v}`} strategy="afterInteractive" />
         </>
       ) : null}
-      <Script src={`/theme.js?v=${v}`} strategy="beforeInteractive" />
+      <Script src={`/theme.js?v=${v}&m=20261225-etbis`} strategy="beforeInteractive" />
       <AssetCdnConfigScript />
       <Script src={`/eq-site-urls.js?v=${v}`} strategy="beforeInteractive" />
       <Script src={`/eq-i18n.js?v=${v}`} strategy="afterInteractive" />
@@ -50,7 +50,7 @@ export default function BesosScripts() {
           window.setTimeout(() => window.EQUSTO_LOGO_REFRESH?.(), 120);
         }}
       />
-      <Script src={`/nav.js?v=${v}&m=20260918-caglayan-out`} strategy="afterInteractive" />
+      <Script src={`/nav.js?v=${v}&m=20261225-etbis`} strategy="afterInteractive" />
       <Script src={`/eq-bar-module-url.js?v=${v}`} strategy="afterInteractive" />
       <Script src={`/eq-besos-pricing.js?v=${v}`} strategy="afterInteractive" />
       <Script src={`/eq-kur-live.js?v=${v}`} strategy="afterInteractive" />
@@ -62,7 +62,7 @@ export default function BesosScripts() {
       <Script src={`/eq-besos-actions.js?v=${v}`} strategy="afterInteractive" />
       <Script src={`/eq-besos-subnav-fix.js?v=${v}&m=20260916-subnav-center-js`} strategy="afterInteractive" />
       <Script
-        src={`/eq-footer.js?v=${v}&m=20260918-seo-footer`}
+        src={`/eq-footer.js?v=${v}&m=20261225-etbis`}
         strategy="afterInteractive"
         onReady={() => {
           window.__eqMountMarketFooter?.();
